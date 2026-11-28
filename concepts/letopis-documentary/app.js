@@ -9,7 +9,7 @@
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
   /* главы */
-  const tabs = $('.chapters button');
+  const tabs = $$('.chapters button');
   function selectChapter(button) {
     tabs.forEach(tab => {
       const active = tab === button;
@@ -17,7 +17,7 @@
       tab.setAttribute('aria-selected', String(active));
       tab.tabIndex = active ? 0 : -1;
     });
-    $('.chapter').forEach(panel => {
+    $$('.chapter').forEach(panel => {
       const active = panel.dataset.ch === button.dataset.ch;
       panel.classList.toggle('is-on', active);
       panel.id = 'chapter-' + panel.dataset.ch;
@@ -55,7 +55,7 @@
     nav.classList.toggle('is-open', open);
     navToggle.setAttribute('aria-expanded', String(open));
   });
-  $('#siteNav a').forEach(link => link.addEventListener('click', closeNav));
+  $$('#siteNav a').forEach(link => link.addEventListener('click', closeNav));
   addEventListener('keydown', event => {
     if (event.key === 'Escape' && nav.classList.contains('is-open')) {
       closeNav();

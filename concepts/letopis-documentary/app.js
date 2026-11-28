@@ -239,7 +239,7 @@
       ${p.id === 'nikolay' ? `<a class="btn tc__open" href="#example">Открыть страницу памяти</a>` : p.page ? `<p class="tc__live">Для этого человека можно собрать свою страницу памяти и связать её с древом.</p>` : `<p class="tc__live">Участник семьи. Расскажет о себе сам, если захочет.</p>`}`;
     $$('.tc__chips button', card).forEach(b => b.addEventListener('click', () => select(b.dataset.id)));
     highlight();
-    if (scroll) document.getElementById('tree').scrollIntoView({ behavior: 'smooth' });
+    if (scroll) document.getElementById('tree').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   };
   $$('[data-goto]').forEach(b => b.addEventListener('click', () => select(b.dataset.goto, true)));
   $$('.pill').forEach(b => b.addEventListener('click', () => {

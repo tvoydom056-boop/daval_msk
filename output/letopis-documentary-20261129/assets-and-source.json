@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-29",
+  "sourceCommit": "781a8f3fa341e12ec07f4098ff30c1708fe5574c",
+  "branch": "site/unified-work",
+  "head": "5af1c8e43ac7c8182efcc88456fc01e7bf37e3b4",
+  "files": {
+    "index.html": "1283a591fbcbe19ca39482a2994a08835d3c0ead9db0ff0bc77f74f45cf74598",
+    "base.css": "39485b28b5178e3a8fdad8918cca7022b3ba7c5aebff0ad08d8ebc7b08e8089b",
+    "documentary.css": "fb34b336cf5d764affcc4971b43f05145a0d6878ed7817ce09936697d483c4d6",
+    "details.css": "0c98bfa543ab48475f88af2551baa4515bea9297d1351aea9e37fb77be336456",
+    "app.js": "6de324d887e6db59fde722c0d85ed7a97d521da7b286b5653c458167ba62ca18"
+  },
+  "assets": [
+    {
+      "ref": "base.css",
+      "status": 200,
+      "bytes": 22615
+    },
+    {
+      "ref": "documentary.css",
+      "status": 200,
+      "bytes": 14221
+    },
+    {
+      "ref": "details.css",
+      "status": 200,
+      "bytes": 8857
+    },
+    {
+      "ref": "../../letopis/assets/img/family-1985.jpg",
+      "status": 200,
+      "bytes": 341418
+    },
+    {
+      "ref": "../../letopis/assets/img/bridge-1967.jpg",
+      "status": 200,
+      "bytes": 324054
+    },
+    {
+      "ref": "../../letopis/assets/img/nikolay-color.jpg",
+      "status": 200,
+      "bytes": 231581
+    },
+    {
+      "ref": "../../letopis/assets/img/wedding-1956.jpg",
+      "status": 200,
+      "bytes": 265911
+    },
+    {
+      "ref": "../../letopis/assets/img/bridge-1967.jpg",
+      "status": 200,
+      "bytes": 324054
+    },
+    {
+      "ref": "../../letopis/assets/img/family-1985.jpg",
+      "status": 200,
+      "bytes": 341418
+    },
+    {
+      "ref": "../../letopis/assets/img/medals.jpg",
+      "status": 200,
+      "bytes": 222449
+    },
+    {
+      "ref": "../../letopis/assets/img/nikolay-color.jpg",
+      "status": 200,
+      "bytes": 231581
+    },
+    {
+      "ref": "../../letopis/assets/img/nikolay-bw.jpg",
+      "status": 200,
+      "bytes": 215506
+    },
+    {
+      "ref": "../../letopis/assets/img/family-1985.jpg",
+      "status": 200,
+      "bytes": 341418
+    },
+    {
+      "ref": "../../letopis/assets/img/grave-qr.jpg",
+      "status": 200,
+      "bytes": 437664
+    },
+    {
+      "ref": "assets/qrcode.min.js",
+      "status": 200,
+      "bytes": 20768
+    },
+    {
+      "ref": "app.js",
+      "status": 200,
+      "bytes": 14458
+    }
+  ],
+  "missingAnchors": []
+}

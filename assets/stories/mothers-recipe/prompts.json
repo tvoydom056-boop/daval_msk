@@ -1,0 +1,36 @@
+{
+  "story_id": "mothers-recipe",
+  "title": "Мамин рецепт",
+  "fictional": true,
+  "ai_generated": true,
+  "character_ids": [
+    "grandmother",
+    "granddaughter"
+  ],
+  "prompts": [
+    {
+      "id": "01-cooking",
+      "role": "cover",
+      "aspect": "3:2 landscape",
+      "prompt": "Use case: photorealistic-natural. Asset type: a photograph for a fictional family album called Mother's Recipe. The same two completely fictional women throughout the series: grandmother about 72, a softly lined round face, short silver bob, cream knitted cardigan over a pale blouse; adult granddaughter about 29, oval face, dark-brown hair in a loose single braid, muted blue cotton shirt. The same ordinary lived-in kitchen: pale warm walls, one daylight window, wooden kitchen table, small green ceramic mugs. Candid family photography with natural skin texture and gently worn real materials, soft window daylight, affectionate everyday calm, no glamour retouching, no commercial posing. No logos, watermark, readable personal writing, generated captions or interface graphics. Plausible human anatomy, no extra limbs or fused fingers. These people and events are invented for a clearly labelled demo. Primary request: one landscape 3:2 medium-wide candid photograph of these women making dough together at the wooden table. Both faces clearly recognizable, both heads fully in frame. Grandmother rolls dough with a plain wooden rolling pin; granddaughter stands nearby holding a small bowl with both hands. A modest flour-dusted recipe card rests on the table; its writing is indistinct and not readable. Keep all hands fully visible and naturally positioned, spacious margins around their heads and elbows. The subjects stay in the central safe composition so the photo also crops naturally to a narrower album frame. Show an ordinary, believable home, not a studio kitchen. This first photo establishes the exact faces, clothing, mugs and kitchen for the subsequent images."
+    },
+    {
+      "id": "02-grandmother",
+      "role": "portrait",
+      "aspect": "4:5 portrait",
+      "prompt": "Use case: photorealistic-natural. Asset type: a photograph for a fictional family album called Mother's Recipe. The same two completely fictional women throughout the series: grandmother about 72, a softly lined round face, short silver bob, cream knitted cardigan over a pale blouse; adult granddaughter about 29, oval face, dark-brown hair in a loose single braid, muted blue cotton shirt. The same ordinary lived-in kitchen: pale warm walls, one daylight window, wooden kitchen table, small green ceramic mugs. Candid family photography with natural skin texture and gently worn real materials, soft window daylight, affectionate everyday calm, no glamour retouching, no commercial posing. No logos, watermark, readable personal writing, generated captions or interface graphics. Plausible human anatomy, no extra limbs or fused fingers. These people and events are invented for a clearly labelled demo. Reference image 1 establishes the exact fictional grandmother, her face, silver hair, clothing and kitchen: preserve those identities and details. Generate a different candid portrait, vertical 4:5, grandmother pausing by the same table, smiling gently toward her granddaughter just outside the frame. Her complete head and shoulders are visible with generous safe margins. Keep age lines, relaxed posture and ordinary skin texture. Same soft window daylight. No other person newly introduced, no changes to her age, face shape or hairstyle. Not a crop or copy of the first photograph; this is a new moment in the same visit."
+    },
+    {
+      "id": "03-hands-and-recipe",
+      "role": "detail",
+      "aspect": "1:1 square",
+      "prompt": "Use case: photorealistic-natural. Asset type: a photograph for a fictional family album called Mother's Recipe. The same two completely fictional women throughout the series: grandmother about 72, a softly lined round face, short silver bob, cream knitted cardigan over a pale blouse; adult granddaughter about 29, oval face, dark-brown hair in a loose single braid, muted blue cotton shirt. The same ordinary lived-in kitchen: pale warm walls, one daylight window, wooden kitchen table, small green ceramic mugs. Candid family photography with natural skin texture and gently worn real materials, soft window daylight, affectionate everyday calm, no glamour retouching, no commercial posing. No logos, watermark, readable personal writing, generated captions or interface graphics. Plausible human anatomy, no extra limbs or fused fingers. These people and events are invented for a clearly labelled demo. Reference image 1 establishes the exact kitchen, cream knitted sleeve, muted blue cotton sleeve, wooden table and green mugs: preserve them. Generate a new square 1:1 close photograph of the grandmother's two aged hands gently folding a piece of dough while the granddaughter's blue-sleeved hands rest naturally beside the recipe card, ready to learn. Four hands total, anatomically coherent fingers, no intersecting or fused hands, no extra hands. Include one green mug at the edge and the same recipe card with naturally blurred, unreadable marks. A quiet real cooking detail, natural flour texture. Do not introduce additional decorative objects, fake lettering or logos."
+    },
+    {
+      "id": "04-tea-and-album",
+      "role": "ending",
+      "aspect": "3:2 landscape",
+      "prompt": "Use case: photorealistic-natural. Asset type: a photograph for a fictional family album called Mother's Recipe. The same two completely fictional women throughout the series: grandmother about 72, a softly lined round face, short silver bob, cream knitted cardigan over a pale blouse; adult granddaughter about 29, oval face, dark-brown hair in a loose single braid, muted blue cotton shirt. The same ordinary lived-in kitchen: pale warm walls, one daylight window, wooden kitchen table, small green ceramic mugs. Candid family photography with natural skin texture and gently worn real materials, soft window daylight, affectionate everyday calm, no glamour retouching, no commercial posing. No logos, watermark, readable personal writing, generated captions or interface graphics. Plausible human anatomy, no extra limbs or fused fingers. These people and events are invented for a clearly labelled demo. Reference image 1 establishes the exact same two fictional women, faces, clothing, hairstyles, table, mugs and kitchen: preserve all identity details. Generate a new landscape 3:2 candid photograph after cooking. The same grandmother and granddaughter sit together at the wooden table, smiling softly and looking at a tablet supported by a plain folding stand. Both complete heads and relaxed hands visible. Two green mugs and a small plate of home-baked pastries on the table. Tablet screen angled away from camera; no legible text, no recognizable app interface, no invented UI. Emphasize the shared family moment and the value of keeping a digital album, not product advertising. Maintain the same soft daylight and ordinary home atmosphere."
+    }
+  ]
+}

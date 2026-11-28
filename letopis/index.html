@@ -90,19 +90,19 @@
     <div class="voice__grid">
       <div class="player" data-slot="АУДИО mp3/m4a, 20-60 с: голосовое или запись голоса героя. Чистим шум, подписываем дату">
         <p class="player__title">«Про первый мост»</p>
-        <p class="player__sub">Голосовое Николая Петровича, 2016 год, 0:42</p>
-        <canvas class="player__wave" id="wave" height="64"></canvas>
+        <p class="player__sub">Пример оформления записи из семейного архива</p>
+        <canvas class="player__wave" id="wave" height="64" aria-hidden="true"></canvas>
         <div class="player__row">
-          <button class="btn btn--dark player__btn" id="playBtn">Слушать</button>
-          <span class="player__time" id="playTime">0:00 / 0:42</span>
+          <button class="btn btn--dark player__btn" id="playBtn" type="button" disabled aria-describedby="playerNote">Запись не добавлена</button>
+          <span class="player__time" id="playTime">Нет аудиофайла</span>
         </div>
-        <p class="player__note">В макете звук не подключён: сюда ставится файл записи.</p>
+        <p class="player__note" id="playerNote">Демо: запись героя появится здесь, когда семья добавит аудиофайл.</p>
       </div>
       <div class="film media" data-slot="ВИДЕО 16:9, 45-60 с, со звуком (музыка). Фильм-воспоминание из фото: оживления, наезды, титры с годами. Постер: family-1985.jpg">
-        <img src="assets/img/family-1985.jpg" alt="Кадр из фильма-воспоминания" loading="lazy" decoding="async" width="1600" height="1200">
+        <img src="assets/img/family-1985.jpg" alt="Пример обложки фильма-воспоминания" loading="lazy" decoding="async" width="1600" height="1200">
         <div class="film__over">
-          <span class="film__play">Смотреть фильм</span>
-          <span class="film__len">Фильм-воспоминание, 1:00</span>
+          <span class="film__play">Пример обложки фильма</span>
+          <span class="film__len">Видео пока не добавлено</span>
         </div>
       </div>
     </div>

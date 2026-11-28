@@ -1,0 +1,727 @@
+{
+  "generatedDate": "2026-11-29",
+  "layout": {
+    "columns": 3,
+    "rows": 2
+  },
+  "variants": [
+    {
+      "id": "childhood",
+      "title": "Детство от руки",
+      "file": "childhood-extra-v3.png",
+      "referenceImage": "assets/album-sprites/source-sheets/childhood.png",
+      "assets": [
+        {
+          "id": "wax-tulips",
+          "title": "Тюльпаны мелками",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "two irregular wax-crayon tulips with butter-yellow cups, sage stems and visible grain"
+        },
+        {
+          "id": "wax-dandelion",
+          "title": "Одуванчик мелками",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a childlike wax-crayon dandelion with a fluffy cream seed head, olive stem and a few loose seeds close beside the head"
+        },
+        {
+          "id": "wax-butterfly",
+          "title": "Цветная бабочка",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a warmly imperfect crayon butterfly with asymmetrical peach and blue wings and rough wax texture"
+        },
+        {
+          "id": "ruled-notebook-leaf",
+          "title": "Листок из тетради",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a small blank butter-cream notebook leaf with faint blue ruling, a red margin and a ragged binding edge"
+        },
+        {
+          "id": "grosgrain-fork-tab",
+          "title": "Полосатая закладка",
+          "kind": "textile",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a short mustard grosgrain bookmark with one blue woven stripe and a forked lower end"
+        },
+        {
+          "id": "cotton-sewn-loop",
+          "title": "Хлопковая петелька",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "a small closed oval loop of cream cotton ribbon with one visible sage hand-sewn seam; transparent inside the loop"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Grainy wax crayon, warm yellow, sage green, terracotta and dusty blue.\nExact row-major items:\n1. TOP row, column 1: two irregular wax-crayon tulips with butter-yellow cups, sage stems and visible grain.\n2. TOP row, column 2: a childlike wax-crayon dandelion with a fluffy cream seed head, olive stem and a few loose seeds close beside the head.\n3. TOP row, column 3: a warmly imperfect crayon butterfly with asymmetrical peach and blue wings and rough wax texture.\n4. BOTTOM row, column 1: a small blank butter-cream notebook leaf with faint blue ruling, a red margin and a ragged binding edge.\n5. BOTTOM row, column 2: a short mustard grosgrain bookmark with one blue woven stripe and a forked lower end.\n6. BOTTOM row, column 3: a small closed oval loop of cream cotton ribbon with one visible sage hand-sewn seam; transparent inside the loop.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels.",
+      "refinements": [
+        {
+          "prompt": "Production cutout correction of this existing six-object craft sprite sheet. Preserve the six objects and positions exactly. Remove the faint gray/white translucent background haze everywhere outside objects and inside the cotton loop. Background must have truly empty alpha=0, no background glow, no gray rectangular canvas.\nKeep the 3-column 2-row layout, exactly SIX complete original objects, same colors and handmade materials. All items completely contained in their cell with generous TRUE transparent gutters. Only material or ink should be visible. No added white outline, no shadows, no glowing edges, no blur, no backdrop or paper page. Background and holes are truly alpha-transparent. Landscape 3:2. No new items, captions or text.",
+          "referenceImage": "output/album-warm/sprite-expansion-2026-11-29/rejected/childhood-extra.png"
+        },
+        {
+          "prompt": "Fix transparency only in this six-object craft sprite sheet. Preserve exactly the same six objects, their materials, colors, silhouettes and grid positions. The upper-left tulips and upper-middle dandelion still have a faint translucent gray rectangular matte outside the crayon artwork. Remove that matte COMPLETELY. All empty pixels between and around ALL objects must be fully transparent alpha=0, not low-opacity white or gray. Preserve only the actual colored wax/crayon strokes, paper and cloth. The tiny gaps between dandelion rays and the hole inside the cotton ribbon loop must also be fully transparent. No halo, no shadows, no light glows, no background canvas, no noise in empty areas, no printed checkerboard. Six separate cutout objects, 3 columns by 2 rows, landscape3:2. Keep generous empty transparent gutters, preserve the whole dandelion including its floating seeds. No other artistic changes.",
+          "referenceImage": "output/album-warm/sprite-expansion-2026-11-29/rejected/childhood-extra-v2.png"
+        }
+      ]
+    },
+    {
+      "id": "cutout-home",
+      "title": "Дом из вырезок",
+      "file": "cutout-home-extra.png",
+      "referenceImage": "assets/album-sprites/source-sheets/cutout-home.png",
+      "assets": [
+        {
+          "id": "paper-marigold",
+          "title": "Бумажный бархатец",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a layered burnt-orange marigold cut from fibrous paper with uneven petals and a short olive stem"
+        },
+        {
+          "id": "paper-cornflower",
+          "title": "Бумажный василёк",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a dusty-blue cornflower assembled from narrow jagged paper petals with a small cream centre"
+        },
+        {
+          "id": "paper-cat",
+          "title": "Кот из вырезок",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a seated caramel paper-cut cat with a generous cream outline and simple hand-drawn features"
+        },
+        {
+          "id": "column-rule-scrap",
+          "title": "Газетный лоскут",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "an irregular cream newsprint scrap containing only fine brown column rules and empty spaces without any letters or words"
+        },
+        {
+          "id": "half-round-doily",
+          "title": "Полукруглая салфетка",
+          "kind": "paper",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a warm-ivory half-round paper doily with a restrained punched lace border and softly worn edges; punched holes truly transparent"
+        },
+        {
+          "id": "gingham-cross-tie",
+          "title": "Клетчатое крепление",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "two flat faded-red gingham ribbon strips crossing off-centre into an uneven plus shape with lightly frayed ends"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Layered torn paper, cream, brick-red, faded mustard and dusty blue.\nExact row-major items:\n1. TOP row, column 1: a layered burnt-orange marigold cut from fibrous paper with uneven petals and a short olive stem.\n2. TOP row, column 2: a dusty-blue cornflower assembled from narrow jagged paper petals with a small cream centre.\n3. TOP row, column 3: a seated caramel paper-cut cat with a generous cream outline and simple hand-drawn features.\n4. BOTTOM row, column 1: an irregular cream newsprint scrap containing only fine brown column rules and empty spaces without any letters or words.\n5. BOTTOM row, column 2: a warm-ivory half-round paper doily with a restrained punched lace border and softly worn edges; punched holes truly transparent.\n6. BOTTOM row, column 3: two flat faded-red gingham ribbon strips crossing off-centre into an uneven plus shape with lightly frayed ends.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels."
+    },
+    {
+      "id": "starry-childhood",
+      "title": "Звёздное детство",
+      "file": "starry-childhood-extra.png",
+      "referenceImage": "assets/album-sprites/source-sheets/starry-childhood.png",
+      "assets": [
+        {
+          "id": "stitched-daisy",
+          "title": "Вышитая ромашка",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a soft cream daisy applique with a mustard felt centre, embroidered olive stem and visible hand stitching"
+        },
+        {
+          "id": "felt-snowdrop",
+          "title": "Фетровый подснежник",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a handmade snowdrop with three drooping ivory felt bells and folded dusty-blue fabric leaves"
+        },
+        {
+          "id": "chalk-kite",
+          "title": "Воздушный змей мелом",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "an imperfect cream-chalk kite drawing with a short knotted tail and one muted-yellow accent"
+        },
+        {
+          "id": "navy-arch-paper",
+          "title": "Синяя арочная бумага",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a deep-blue fibrous paper panel with one broad arched top and a softly torn straight base"
+        },
+        {
+          "id": "denim-tail-ribbon",
+          "title": "Джинсовый хвостик",
+          "kind": "textile",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a tapered denim ribbon with a long forked end, pale stitching and a few loose woven threads"
+        },
+        {
+          "id": "mustard-flat-knot",
+          "title": "Горчичный узелок",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "a small flat knot of mustard grosgrain ribbon with two unequal broad tails and no bow loops"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Tactile denim, felt and milky chalk, muted navy, cream, butter yellow and small warm accents.\nExact row-major items:\n1. TOP row, column 1: a soft cream daisy applique with a mustard felt centre, embroidered olive stem and visible hand stitching.\n2. TOP row, column 2: a handmade snowdrop with three drooping ivory felt bells and folded dusty-blue fabric leaves.\n3. TOP row, column 3: an imperfect cream-chalk kite drawing with a short knotted tail and one muted-yellow accent.\n4. BOTTOM row, column 1: a deep-blue fibrous paper panel with one broad arched top and a softly torn straight base.\n5. BOTTOM row, column 2: a tapered denim ribbon with a long forked end, pale stitching and a few loose woven threads.\n6. BOTTOM row, column 3: a small flat knot of mustard grosgrain ribbon with two unequal broad tails and no bow loops.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels."
+    },
+    {
+      "id": "photo-box",
+      "title": "Коробка с фотографиями",
+      "file": "photo-box-extra.png",
+      "referenceImage": "assets/album-sprites/source-sheets/photo-box.png",
+      "assets": [
+        {
+          "id": "pressed-pansy",
+          "title": "Засушенная анютина глазка",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a carefully pressed pansy with faded violet and butter-yellow petals retaining delicate veins"
+        },
+        {
+          "id": "pressed-clover",
+          "title": "Луговой клевер",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a pressed pale-rose clover blossom with a short slender stem and three softly faded leaves"
+        },
+        {
+          "id": "pencil-bellows-camera",
+          "title": "Старый фотоаппарат",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a small sepia-pencil drawing of a vintage bellows camera with softly shaded folds and imperfect hand-drawn contours"
+        },
+        {
+          "id": "concertina-paper-strip",
+          "title": "Архивная гармошка",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a narrow concertina strip of three empty warm-cream archival panels with visible alternating folds"
+        },
+        {
+          "id": "inventory-ledger-card",
+          "title": "Учётная карточка",
+          "kind": "paper",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a small cream inventory slip with a clipped corner and several fine brown ledger boxes without writing"
+        },
+        {
+          "id": "cotton-slide-strap",
+          "title": "Хлопковая обвязка",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "a broad oatmeal cotton strap threaded through a small flat aged-brass slide buckle"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Dry archival paper, pressed flowers, tobacco pencil, oatmeal cotton and faded ivory.\nExact row-major items:\n1. TOP row, column 1: a carefully pressed pansy with faded violet and butter-yellow petals retaining delicate veins.\n2. TOP row, column 2: a pressed pale-rose clover blossom with a short slender stem and three softly faded leaves.\n3. TOP row, column 3: a small sepia-pencil drawing of a vintage bellows camera with softly shaded folds and imperfect hand-drawn contours.\n4. BOTTOM row, column 1: a narrow concertina strip of three empty warm-cream archival panels with visible alternating folds.\n5. BOTTOM row, column 2: a small cream inventory slip with a clipped corner and several fine brown ledger boxes without writing.\n6. BOTTOM row, column 3: a broad oatmeal cotton strap threaded through a small flat aged-brass slide buckle.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels."
+    },
+    {
+      "id": "letters-home",
+      "title": "Письма из дома",
+      "file": "letters-home-extra.png",
+      "referenceImage": "assets/album-sprites/source-sheets/letters-home.png",
+      "assets": [
+        {
+          "id": "watercolour-forgetmenot",
+          "title": "Акварельная незабудка",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a delicate spray of pale-blue forget-me-nots painted in soft watercolour with warm-green stems"
+        },
+        {
+          "id": "pressed-lavender",
+          "title": "Веточка лаванды",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a pressed lavender sprig with dusty-purple flower heads and a thin slightly curved brown-green stem"
+        },
+        {
+          "id": "sepia-quill",
+          "title": "Рисунок пера",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a small sepia-ink sketch of one feather quill with fine irregular hatching and a softly curved silhouette"
+        },
+        {
+          "id": "oval-embossed-note",
+          "title": "Овальная бумага с тиснением",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a blank ivory oval stationery card with a subtle embossed fern border and delicate deckled edges"
+        },
+        {
+          "id": "lace-corner-tie",
+          "title": "Кружевной уголок",
+          "kind": "textile",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a narrow cream cotton-lace ribbon folded into a right angle with visible transparent openwork and two short uneven ends"
+        },
+        {
+          "id": "silk-parcel-band",
+          "title": "Шёлковая обвязка",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "a closed rounded rectangular band of dusty-wine silk with flat overlapping ends and gentle fabric folds; fully transparent inside the band"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Fine watercolour and ink, cream stationery, sepia, dusty wine, dusty purple and linen.\nExact row-major items:\n1. TOP row, column 1: a delicate spray of pale-blue forget-me-nots painted in soft watercolour with warm-green stems.\n2. TOP row, column 2: a pressed lavender sprig with dusty-purple flower heads and a thin slightly curved brown-green stem.\n3. TOP row, column 3: a small sepia-ink sketch of one feather quill with fine irregular hatching and a softly curved silhouette.\n4. BOTTOM row, column 1: a blank ivory oval stationery card with a subtle embossed fern border and delicate deckled edges.\n5. BOTTOM row, column 2: a narrow cream cotton-lace ribbon folded into a right angle with visible transparent openwork and two short uneven ends.\n6. BOTTOM row, column 3: a closed rounded rectangular band of dusty-wine silk with flat overlapping ends and gentle fabric folds; fully transparent inside the band.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels."
+    },
+    {
+      "id": "travel-notes",
+      "title": "Путевые записки",
+      "file": "travel-notes-extra-v2.png",
+      "referenceImage": "assets/album-sprites/source-sheets/travel-notes.png",
+      "assets": [
+        {
+          "id": "paper-hibiscus",
+          "title": "Бумажный гибискус",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a muted-coral hibiscus made from thin textured paper with five broad petals and a cream projecting stamen"
+        },
+        {
+          "id": "pressed-statice",
+          "title": "Сухоцвет из поездки",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a small pressed statice sprig with papery pale-violet blossoms and branching straw-coloured stems"
+        },
+        {
+          "id": "pencil-camping-tent",
+          "title": "Походная палатка",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a warm graphite-and-ochre sketch of one small family camping tent with simple fabric folds and no surrounding landscape"
+        },
+        {
+          "id": "curled-receipt-paper",
+          "title": "Свёрнутая квитанция",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a blank cream receipt strip with fine ruled lines and a gently curled lower section; no numbers or writing"
+        },
+        {
+          "id": "shoreline-cut-paper",
+          "title": "Бумажный берег",
+          "kind": "paper",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "an asymmetrical sand-coloured paper panel shaped by one long scalloped shoreline edge and subtle mineral grain"
+        },
+        {
+          "id": "folded-canvas-webbing",
+          "title": "Походная тесьма",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "an olive canvas webbing strap folded into a compact angular zigzag and secured by one aged-copper rivet"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Crumpled kraft, muted sea blue, sand, olive canvas and rust-red, calm travel scrapbook.\nExact row-major items:\n1. TOP row, column 1: a muted-coral hibiscus made from thin textured paper with five broad petals and a cream projecting stamen.\n2. TOP row, column 2: a small pressed statice sprig with papery pale-violet blossoms and branching straw-coloured stems.\n3. TOP row, column 3: a warm graphite-and-ochre sketch of one small family camping tent with simple fabric folds and no surrounding landscape.\n4. BOTTOM row, column 1: a blank cream receipt strip with fine ruled lines and a gently curled lower section; no numbers or writing.\n5. BOTTOM row, column 2: an asymmetrical sand-coloured paper panel shaped by one long scalloped shoreline edge and subtle mineral grain.\n6. BOTTOM row, column 3: an olive canvas webbing strap folded into a compact angular zigzag and secured by one aged-copper rivet.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels.",
+      "refinements": [
+        {
+          "prompt": "Production cutout correction of this existing six-object craft sprite sheet. Only change the TOP RIGHT tent: shrink the entire tent WITH all guy ropes and all stakes by 25% around the center of its grid cell. Its left rope end is currently clipped at the cell's left boundary. Redraw the complete rope end and stake, then give the whole tent at least 55 pixels of transparent padding on every side inside its 512x512 cell. Preserve all other five objects.\nKeep the 3-column 2-row layout, exactly SIX complete original objects, same colors and handmade materials. All items completely contained in their cell with generous TRUE transparent gutters. Only material or ink should be visible. No added white outline, no shadows, no glowing edges, no blur, no backdrop or paper page. Background and holes are truly alpha-transparent. Landscape 3:2. No new items, captions or text.",
+          "referenceImage": "output/album-warm/sprite-expansion-2026-11-29/rejected/travel-notes-extra.png"
+        }
+      ]
+    },
+    {
+      "id": "calico-memory",
+      "title": "Ситцевая память",
+      "file": "calico-memory-extra.png",
+      "referenceImage": "assets/album-sprites/source-sheets/calico-memory.png",
+      "assets": [
+        {
+          "id": "embroidered-rose",
+          "title": "Вышитая роза",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a small cream rose embroidered with layered cotton stitches, sage leaves and a softly curved stem"
+        },
+        {
+          "id": "calico-hollyhock",
+          "title": "Ситцевая мальва",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a tall hollyhock applique assembled from dusty-rose calico blossoms and simple olive cloth leaves with visible stitching"
+        },
+        {
+          "id": "redwork-teapot",
+          "title": "Чайник красной нитью",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a simple redwork embroidery drawing of a round domestic teapot with uneven stitched contours, only the thread with no fabric background"
+        },
+        {
+          "id": "linen-paper-trapezoid",
+          "title": "Льняная бумажная заплатка",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a blank trapezoid of cream linen-fibre paper with softly frayed edges and a fine stitched perimeter"
+        },
+        {
+          "id": "crochet-scallop-edge",
+          "title": "Вязаная кайма",
+          "kind": "textile",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a short cream crochet edging with rounded scallops, visible yarn loops and one loose finishing thread"
+        },
+        {
+          "id": "frayed-selvedge-strip",
+          "title": "Тканевая кромка",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "a short woven cotton selvedge strip with muted multicoloured warp threads, one diagonal fold and uneven fringe"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Honest cotton embroidery and calico, dusty rose, cream, muted sage and soft ochre.\nExact row-major items:\n1. TOP row, column 1: a small cream rose embroidered with layered cotton stitches, sage leaves and a softly curved stem.\n2. TOP row, column 2: a tall hollyhock applique assembled from dusty-rose calico blossoms and simple olive cloth leaves with visible stitching.\n3. TOP row, column 3: a simple redwork embroidery drawing of a round domestic teapot with uneven stitched contours, only the thread with no fabric background.\n4. BOTTOM row, column 1: a blank trapezoid of cream linen-fibre paper with softly frayed edges and a fine stitched perimeter.\n5. BOTTOM row, column 2: a short cream crochet edging with rounded scallops, visible yarn loops and one loose finishing thread.\n6. BOTTOM row, column 3: a short woven cotton selvedge strip with muted multicoloured warp threads, one diagonal fold and uneven fringe.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels."
+    },
+    {
+      "id": "mothers-recipes",
+      "title": "Мамины рецепты",
+      "file": "mothers-recipes-extra-v2.png",
+      "referenceImage": "assets/album-sprites/source-sheets/mothers-recipes.png",
+      "assets": [
+        {
+          "id": "flowering-thyme",
+          "title": "Цветущий чабрец",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a small flowering thyme sprig with tiny dusty-lilac blossoms and rounded sage-green leaves"
+        },
+        {
+          "id": "chive-blossom",
+          "title": "Цветок лука",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a single soft-purple chive blossom with a fine papery spherical head and one slender green stem"
+        },
+        {
+          "id": "pencil-homemade-pie",
+          "title": "Домашний пирог",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a small sepia-pencil drawing of a homemade lattice pie with irregular hand-shaped pastry and gentle shading"
+        },
+        {
+          "id": "fluted-baking-round",
+          "title": "Пекарская бумага",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a flattened round of warm-brown baking parchment with fluted edges and faint natural grease marks"
+        },
+        {
+          "id": "pantry-bracket-label",
+          "title": "Этикетка для кладовой",
+          "kind": "paper",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a blank cream pantry label with deeply bracketed sides and a restrained hand-printed burgundy border"
+        },
+        {
+          "id": "apron-flat-tie",
+          "title": "Завязка фартука",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "two narrow faded-red cotton apron ties joined by one flat knot with short unequal ends and subtle flour dust"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Warm kitchen paper, sepia pencil, cream linen, muted red, herbal sage and honey wood.\nExact row-major items:\n1. TOP row, column 1: a small flowering thyme sprig with tiny dusty-lilac blossoms and rounded sage-green leaves.\n2. TOP row, column 2: a single soft-purple chive blossom with a fine papery spherical head and one slender green stem.\n3. TOP row, column 3: a small sepia-pencil drawing of a homemade lattice pie with irregular hand-shaped pastry and gentle shading.\n4. BOTTOM row, column 1: a flattened round of warm-brown baking parchment with fluted edges and faint natural grease marks.\n5. BOTTOM row, column 2: a blank cream pantry label with deeply bracketed sides and a restrained hand-printed burgundy border.\n6. BOTTOM row, column 3: two narrow faded-red cotton apron ties joined by one flat knot with short unequal ends and subtle flour dust.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels.",
+      "refinements": [
+        {
+          "prompt": "Production cutout correction of this existing six-object craft sprite sheet. Preserve all six objects and positions exactly. Remove ALL white-gray background, haze and shadows completely, everywhere outside tangible objects. The existing white translucent canvas must disappear. Actual alpha=0 in gutters, blank outer areas and behind the individual cutouts, NOT white pixels on a transparent file.\nKeep the 3-column 2-row layout, exactly SIX complete original objects, same colors and handmade materials. All items completely contained in their cell with generous TRUE transparent gutters. Only material or ink should be visible. No added white outline, no shadows, no glowing edges, no blur, no backdrop or paper page. Background and holes are truly alpha-transparent. Landscape 3:2. No new items, captions or text.",
+          "referenceImage": "output/album-warm/sprite-expansion-2026-11-29/rejected/mothers-recipes-extra.png"
+        }
+      ]
+    },
+    {
+      "id": "house-stories",
+      "title": "Дом с историями",
+      "file": "house-stories-extra-v2.png",
+      "referenceImage": "assets/album-sprites/source-sheets/house-stories.png",
+      "assets": [
+        {
+          "id": "paper-geranium",
+          "title": "Бумажная герань",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a paper-cut geranium cluster with dusty-pink florets and one broad scalloped dark-green leaf"
+        },
+        {
+          "id": "paper-nasturtium",
+          "title": "Настурция у окна",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a handmade paper nasturtium with a muted-orange trumpet flower and two round sage leaves"
+        },
+        {
+          "id": "pencil-rocking-chair",
+          "title": "Домашнее кресло",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a small warm-brown pencil sketch of an old wooden rocking chair with curved runners and softly worn contours"
+        },
+        {
+          "id": "faded-wallpaper-strip",
+          "title": "Полоска старых обоев",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a narrow vertical scrap of faded cream wallpaper with a quiet olive leaf pattern and an uneven torn lower edge"
+        },
+        {
+          "id": "curtain-ring-tie",
+          "title": "Подхват занавески",
+          "kind": "textile",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a short herringbone cotton curtain tie looped through one small aged-brass ring with softly folded ends"
+        },
+        {
+          "id": "jacquard-curtain-trim",
+          "title": "Жаккардовая кайма",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "a dusty-rose jacquard curtain trim with tiny woven leaves, a scalloped lower edge and short soft tassels"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Layered tactile paper architecture and old domestic cloth, cream, olive green, terracotta, dusty rose.\nExact row-major items:\n1. TOP row, column 1: a paper-cut geranium cluster with dusty-pink florets and one broad scalloped dark-green leaf.\n2. TOP row, column 2: a handmade paper nasturtium with a muted-orange trumpet flower and two round sage leaves.\n3. TOP row, column 3: a small warm-brown pencil sketch of an old wooden rocking chair with curved runners and softly worn contours.\n4. BOTTOM row, column 1: a narrow vertical scrap of faded cream wallpaper with a quiet olive leaf pattern and an uneven torn lower edge.\n5. BOTTOM row, column 2: a short herringbone cotton curtain tie looped through one small aged-brass ring with softly folded ends.\n6. BOTTOM row, column 3: a dusty-rose jacquard curtain trim with tiny woven leaves, a scalloped lower edge and short soft tassels.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels.",
+      "refinements": [
+        {
+          "prompt": "Production cutout correction of this existing six-object craft sprite sheet. Only change the BOTTOM RIGHT jacquard curtain trim: reduce its width and overall scale by 25% around its cell center, keeping all three tassels. It must not touch or intrude into the bottom middle ring-tie cell. Keep each item at least 45px from its cell boundaries. Preserve the five other objects and clear any remnants of the trim at the right edge of the bottom-middle cell.\nKeep the 3-column 2-row layout, exactly SIX complete original objects, same colors and handmade materials. All items completely contained in their cell with generous TRUE transparent gutters. Only material or ink should be visible. No added white outline, no shadows, no glowing edges, no blur, no backdrop or paper page. Background and holes are truly alpha-transparent. Landscape 3:2. No new items, captions or text.",
+          "referenceImage": "output/album-warm/sprite-expansion-2026-11-29/rejected/house-stories-extra.png"
+        }
+      ]
+    },
+    {
+      "id": "family-celebration",
+      "title": "Праздник для своих",
+      "file": "family-celebration-extra.png",
+      "referenceImage": "assets/album-sprites/source-sheets/family-celebration.png",
+      "assets": [
+        {
+          "id": "crepe-peony",
+          "title": "Пион из креповой бумаги",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a dusty-blush peony built from softly crinkled crepe-paper petals with an open warm-cream centre"
+        },
+        {
+          "id": "satin-dahlia",
+          "title": "Атласный георгин",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a handmade muted-burgundy dahlia assembled from narrow folded satin petals around a small ochre centre"
+        },
+        {
+          "id": "pencil-paper-crown",
+          "title": "Нарисованная корона",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a modest hand-drawn paper crown in warm ochre and muted red with uneven pencil lines and no lettering"
+        },
+        {
+          "id": "folded-place-card",
+          "title": "Праздничная карточка",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a blank peach-cream tent-fold place card shown slightly from above with a crisp fold and softly rounded corners"
+        },
+        {
+          "id": "lace-cake-band",
+          "title": "Бумажное кружево",
+          "kind": "paper",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a short curved cream paper cake band with a simple punched lace edge and a smooth blank centre"
+        },
+        {
+          "id": "woven-gift-ribbons",
+          "title": "Переплетение подарочных лент",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "three matte peach and wine grosgrain ribbons woven into a small square centre with four unequal flat tails"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Quiet handmade party paper and satin, peach, blush, cream, muted burgundy and ochre.\nExact row-major items:\n1. TOP row, column 1: a dusty-blush peony built from softly crinkled crepe-paper petals with an open warm-cream centre.\n2. TOP row, column 2: a handmade muted-burgundy dahlia assembled from narrow folded satin petals around a small ochre centre.\n3. TOP row, column 3: a modest hand-drawn paper crown in warm ochre and muted red with uneven pencil lines and no lettering.\n4. BOTTOM row, column 1: a blank peach-cream tent-fold place card shown slightly from above with a crisp fold and softly rounded corners.\n5. BOTTOM row, column 2: a short curved cream paper cake band with a simple punched lace edge and a smooth blank centre.\n6. BOTTOM row, column 3: three matte peach and wine grosgrain ribbons woven into a small square centre with four unequal flat tails.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels."
+    },
+    {
+      "id": "little-treasures",
+      "title": "Маленькие сокровища",
+      "file": "little-treasures-extra.png",
+      "referenceImage": "assets/album-sprites/source-sheets/little-treasures.png",
+      "assets": [
+        {
+          "id": "pressed-cosmos",
+          "title": "Засушенная космея",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a pressed dusty-pink cosmos flower with long separated petals, a small yellow centre and a delicate stem"
+        },
+        {
+          "id": "dried-strawflower",
+          "title": "Золотистый сухоцвет",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a small dried strawflower with tightly layered mustard papery petals and a short curved straw stem"
+        },
+        {
+          "id": "pencil-toy-sailboat",
+          "title": "Детский кораблик",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a childlike coloured-pencil drawing of a tiny red wooden toy sailboat with a cream sail and imperfect blue details"
+        },
+        {
+          "id": "notched-keepsake-bookmark",
+          "title": "Памятная закладка",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "a narrow cream paper bookmark with a diamond-notched lower end, a punched round hole and a faint ochre border"
+        },
+        {
+          "id": "woven-friendship-band",
+          "title": "Плетёный браслет",
+          "kind": "textile",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "a short handmade friendship band with an olive and faded-coral diamond weave and loose knotted thread ends"
+        },
+        {
+          "id": "cotton-ribbon-tassel",
+          "title": "Хлопковая кисточка",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "a tiny cotton-ribbon tassel with soft cream fringe and a small matte-bronze wrapped head"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Pressed flowers, childlike pencil drawing, worn cream cards, honey, olive and faded coral threads.\nExact row-major items:\n1. TOP row, column 1: a pressed dusty-pink cosmos flower with long separated petals, a small yellow centre and a delicate stem.\n2. TOP row, column 2: a small dried strawflower with tightly layered mustard papery petals and a short curved straw stem.\n3. TOP row, column 3: a childlike coloured-pencil drawing of a tiny red wooden toy sailboat with a cream sail and imperfect blue details.\n4. BOTTOM row, column 1: a narrow cream paper bookmark with a diamond-notched lower end, a punched round hole and a faint ochre border.\n5. BOTTOM row, column 2: a short handmade friendship band with an olive and faded-coral diamond weave and loose knotted thread ends.\n6. BOTTOM row, column 3: a tiny cotton-ribbon tassel with soft cream fringe and a small matte-bronze wrapped head.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels."
+    },
+    {
+      "id": "light-on-dark",
+      "title": "Светлое на тёмном",
+      "file": "light-on-dark-extra-v2.png",
+      "referenceImage": "assets/album-sprites/source-sheets/light-on-dark.png",
+      "assets": [
+        {
+          "id": "embossed-magnolia",
+          "title": "Светлая магнолия",
+          "kind": "flower",
+          "cell": 0,
+          "sheet": 1,
+          "prompt": "a warm-ivory magnolia rendered as a delicate embossed paper ornament with broad curved petals and a short bronze-coloured twig"
+        },
+        {
+          "id": "ivory-laceflower",
+          "title": "Кружевной полевой цветок",
+          "kind": "flower",
+          "cell": 1,
+          "sheet": 1,
+          "prompt": "a fine ivory-ink wild-carrot flower head with tiny clustered florets and a slender imperfect stem"
+        },
+        {
+          "id": "chalk-wall-clock",
+          "title": "Часы мелом",
+          "kind": "drawing",
+          "cell": 2,
+          "sheet": 1,
+          "prompt": "a small cream-charcoal sketch of a vintage pendulum wall clock with an unnumbered dial and softly irregular hand-drawn lines"
+        },
+        {
+          "id": "black-herringbone-paper",
+          "title": "Тёмная бумага ёлочкой",
+          "kind": "paper",
+          "cell": 3,
+          "sheet": 1,
+          "prompt": "an irregular charcoal-black cardstock panel with restrained embossed herringbone texture and softly bevelled edges"
+        },
+        {
+          "id": "cream-perforated-note",
+          "title": "Светлый перфорированный листок",
+          "kind": "paper",
+          "cell": 4,
+          "sheet": 1,
+          "prompt": "an elongated blank ivory note with clipped upper corners, a row of small punched holes and a subtly worn surface"
+        },
+        {
+          "id": "antique-gold-braid",
+          "title": "Тесьма старого золота",
+          "kind": "textile",
+          "cell": 5,
+          "sheet": 1,
+          "prompt": "a short muted-antique-gold woven braid with alternating diamond loops, soft thread texture and neatly cut unequal ends"
+        }
+      ],
+      "prompt": "Create a NEW premium reusable scrapbook SPRITE SHEET: exactly SIX separate items on a TRUE ALPHA-TRANSPARENT background, landscape 3:2, strict invisible THREE COLUMNS by TWO ROWS grid. Each item centered in its own equal cell, ROW MAJOR order, all visible material including loose threads and seeds confined to central 65% of its cell; generous transparent gutters and outer margins. No overlapping cells. This is a new extension to an existing pack. The attached image is ONLY a STYLE AND MATERIAL REFERENCE for consistency, do NOT repeat any of its existing six objects. Render ONLY the six newly specified objects below. Warm tactile family memory album, thoughtful handmade imperfections, restrained colors, real wax/ink/paper/cotton textures as specified, never plastic or glossy digital stickers. Mostly straight overhead with subtle tangible material thickness. Absolutely NO shadows on surrounding background, no diffuse glow, haze, backdrop, vignette, grid lines, captions or typography. Empty areas and interior holes truly alpha=0; not white painted fill, not baked checkerboard. Avoid stray pixels or dust outside tangible objects. Every object fully visible without clipping. No people, photographs, book, album page or surrounding scene.\nStyle and palette: Ivory material and delicate cream marks intended for dark chocolate cardstock; warm grey and muted old gold.\nExact row-major items:\n1. TOP row, column 1: a warm-ivory magnolia rendered as a delicate embossed paper ornament with broad curved petals and a short bronze-coloured twig.\n2. TOP row, column 2: a fine ivory-ink wild-carrot flower head with tiny clustered florets and a slender imperfect stem.\n3. TOP row, column 3: a small cream-charcoal sketch of a vintage pendulum wall clock with an unnumbered dial and softly irregular hand-drawn lines.\n4. BOTTOM row, column 1: an irregular charcoal-black cardstock panel with restrained embossed herringbone texture and softly bevelled edges.\n5. BOTTOM row, column 2: an elongated blank ivory note with clipped upper corners, a row of small punched holes and a subtly worn surface.\n6. BOTTOM row, column 3: a short muted-antique-gold woven braid with alternating diamond loops, soft thread texture and neatly cut unequal ends.\nSix objects only. Flat clean alpha background all the way to cell boundaries, no printed background or labels.",
+      "refinements": [
+        {
+          "prompt": "Production cutout correction of this existing six-object craft sprite sheet. Preserve all six objects and positions exactly. Remove ALL pale gray background veil, haze and shadows from outside tangible objects. All empty gutters and outer margin must be precisely alpha=0. Keep fine flower and braid edges intact.\nKeep the 3-column 2-row layout, exactly SIX complete original objects, same colors and handmade materials. All items completely contained in their cell with generous TRUE transparent gutters. Only material or ink should be visible. No added white outline, no shadows, no glowing edges, no blur, no backdrop or paper page. Background and holes are truly alpha-transparent. Landscape 3:2. No new items, captions or text.",
+          "referenceImage": "output/album-warm/sprite-expansion-2026-11-29/rejected/light-on-dark-extra.png"
+        }
+      ]
+    }
+  ]
+}

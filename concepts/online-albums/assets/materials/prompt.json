@@ -1,0 +1,9 @@
+{
+  "created": "2026-11-29",
+  "tool": "OpenAI built-in imagegen",
+  "purpose": "Reusable neutral woven linen UI material",
+  "prompt": "A seamlessly tileable neutral warm ivory woven linen fabric TEXTURE, pure material only, square1:1. Straight overhead macro scan of closely woven natural cotton-linen threads, tiny consistent warp and weft clearly visible with subtle honest fiber variation. Very light warm off-white cloth #eee9dd, restrained contrast, soft fine thread ridges and minute gaps, evenly lit diffuse frontal light. Designed as a quiet web UI material tile to tint with CSS: no folds, no crumpling, no dark shadows, no border, no seams, no loose objects, no embroidery motifs, no buttons, no paper, no text, no grid or checkerboard. All four edges must match seamlessly, no vignette, no change of light across the tile. Fine detailed natural tactile weaving, flat uniform repeat, matte not glossy. Opaque texture fills the entire canvas.",
+  "output": "linen-source.png",
+  "derivative": "linen.webp",
+  "notes": "Generated after inspection found no seamless textile in existing project assets. Other album images, sprites and local fonts are reused."
+}

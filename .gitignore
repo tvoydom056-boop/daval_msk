@@ -47,3 +47,15 @@ run_*.out
 # локальные копии тематических пробников и архив для скачивания
 /output/imagegen/collections-samples/
 /output/imagegen/collections-samples-36.zip
+
+# временные проверки, локальные генерации и независимый репозиторий аудита
+/output/album-warm/
+/output/publish-*/
+/open-antigravity-patcher-audit/
+**/.taste-skill/
+
+# локальные секреты и зависимости
+.env
+.env.*
+!.env.example
+node_modules/

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "branch": "site/unified-work",
+  "head": "5af1c8e43ac7c8182efcc88456fc01e7bf37e3b4",
+  "scope": "Local working-tree changes compared with the pre-task snapshot",
+  "sourceHashes": {
+    "index.html": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+    "album.css": "be40979cc1217b0a0b25609eb938d2854c1dc489e7fcc0c7c630c28a21bd11d9",
+    "stitched-ui.css": "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1",
+    "qa/check.mjs": "ab2edfb98aff24f9164c97672d2f39339dc7d59c0b33cc23fd78727b789ab129",
+    "qa/check_stitched.mjs": "b4a4d30a88c94ae189cbe96a078dca17b00076bf4ff4830742beddf9bf097b1c",
+    "prepare_materials.py": "705946a75c43b4da3dee6aa4d60be4edcdc55d7dab15045c85540fa807b98e83",
+    "materials-manifest.json": "9c87bf4ca3e33a9b41d8c74153cb1894ea7144c558cfdda11ed5d3ad45bf7024",
+    "assets/materials/prompt.json": "55dc2953c15af5675a84cd0e0437a005af3859d99b15961a92edf618baf7aa23"
+  },
+  "fullQa": {
+    "status": "PASS",
+    "checks": 40,
+    "statuses": {
+      "PASS": 40
+    },
+    "failures": [],
+    "consoleErrors": 0,
+    "warnings": 0,
+    "badResponses": 0,
+    "networkWrites": 0,
+    "websocketMessages": 0,
+    "storageWrites": 0,
+    "sourceHashes": 61,
+    "sourceHashesAfter": 61,
+    "extraSources": 9,
+    "extraSourcesUnchanged": true,
+    "screenshots": 81,
+    "browser": "158.0.4370.45",
+    "startedAt": "2026-11-28T22:26:59.549Z",
+    "finishedAt": "2026-11-28T22:29:44.052Z",
+    "heroReplayDurationMs": 3885,
+    "heroPeak": 3,
+    "productUnchangedFromBaseline": {
+      "app.js": true,
+      "albums.js": true,
+      "hero-moments.js": true,
+      "album-manifest.json": true
+    },
+    "artFilesUnchangedFromBaseline": 45,
+    "stitchedCssSha": "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1",
+    "albumCssSha": "be40979cc1217b0a0b25609eb938d2854c1dc489e7fcc0c7c630c28a21bd11d9",
+    "qaScriptSha": "ab2edfb98aff24f9164c97672d2f39339dc7d59c0b33cc23fd78727b789ab129",
+    "resultsSha": "fa11509430fb4cd27f1920cbce9d4052ae75d7c8a513d07f8974835a75fdfe15"
+  },
+  "compactQa": {
+    "status": "PASS",
+    "checks": 155,
+    "viewports": [
+      [
+        1440,
+        1300
+      ],
+      [
+        1440,
+        900
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        375,
+        812
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "cases": 15,
+    "changedSources": []
+  },
+  "interactionStates": {
+    "nextLinenHover": "3/3 PASS",
+    "disabledReplayHover": "3/3 PASS"
+  },
+  "material": {
+    "schemaVersion": 1,
+    "provenance": "OpenAI built-in imagegen",
+    "source": {
+      "path": "assets/materials/linen-source.png",
+      "sha256": "3d1eda07061c8422a41317db38650ccf9b6f173b565925dff83c8697a31a9a95",
+      "bytes": 3162801,
+      "width": 1254,
+      "height": 1254
+    },
+    "output": {
+      "path": "assets/materials/linen.webp",
+      "sha256": "3d243b98605d482b39ef8d49b43ac14056e820e22b602303f1eac35e117a1dae",
+      "bytes": 282926,
+      "width": 1254,
+      "height": 1254
+    }
+  },
+  "gate": {
+    "status": "OFF",
+    "reason": "no build active"
+  },
+  "published": false
+}

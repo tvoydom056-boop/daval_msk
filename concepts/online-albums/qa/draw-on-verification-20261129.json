@@ -1,0 +1,2514 @@
+{
+  "startedAt": "2026-11-28T22:09:11.080Z",
+  "finishedAt": "2026-11-28T22:11:50.351Z",
+  "head": null,
+  "status": "PASS",
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      820,
+      1180
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      521,
+      695
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      320,
+      740
+    ]
+  ],
+  "sourceHashes": {
+    "index.html": "74f971ea7b50828cc5c4119c4edbd943524a899d59e181bdb01066989e6f577d",
+    "styles.css": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582",
+    "app.js": "f4ee5e5f4a0b0d6c263a3c357cc85edccd7a425cdb5e73f477132c32808e881a",
+    "albums.js": "63ac70c713f5dd5b880befbfeb0dc1e3cda4cd9d8e0bab8308219bd3c19d4fbf",
+    "album.css": "33a5cd6964677ed4b7c8685e6b20090ae3cdfe329d7a9e4f4d5ebc1d0fcb0aaf",
+    "album-manifest.json": "2a7baf2f750331484e948fcaf6e91543377a350aaf5af86a390e04c4156fd340",
+    "prepare_albums.py": "f55a0c23c2d6506559e386e4d1008f6685a3c2c6385495b213ad7e6d972fc929",
+    "media-manifest.json": "5623b7a63793ca3e828938b64494cd028286a19c1b59c261d26ee94ef7491e56",
+    "prepare_media.py": "7f0c880c5c4d7d06ad249be62c99bf1b8a25909a47d573ab3982f68fcc17515e",
+    "README.md": "5d9f84f1138f1bcb8912549994aaaa66e2084d82b1c2da648cd4927e8753e9e2",
+    "qa/check.mjs": "42d7a057d639db501794e3566f7037a5eadf055996e450728a364e3b8e445750",
+    "../../assets/stories/mothers-recipe/story.json": "64e80fe9ce19468ca7e4d20ad72f68fcbeaa8cef82685dad8c49261b639d8d91",
+    "../../assets/stories/mothers-recipe/prompts.json": "c53c62c1a55985b35fc36d6cc46b94d08458c94809b0ea57bcf1980741f2fe06",
+    "assets/motion/motion.css": "948bfb7192c908934206ef5776ac28bdd8c3499483d7347cbb24e7b6fb5c6810",
+    "assets/motion/motion.js": "e4453f1ac91d81002c5a75dccc1263285267999a8bb2453278ab63232e7062cc",
+    "assets/moments/moments.js": "5c38a832b7e7b4e561c4336c75628e36915dab6f1b64ffa7af50b6b1f49766da",
+    "assets/moments/lib.js": "22c172166ded3c0ea70925e9a04c37baac291ca6fa9b5a0e4c487a52acf69220",
+    "assets/moments/picture-develops/moment.js": "dbb1d080df3b2ed139850f863ae3b5ac25d5191f1c1fb7092591bb6a404910c4",
+    "assets/moments/picture-develops/moment.css": "953f260d8501a9b3fb621cbd0dbf99512457ed41365bfe1c8d74814d5af6968e",
+    "assets/moments/picture-develops/meta.json": "445636c01360436d32edc284bedbb894200c6b6fd409b42e23afd937f03cdcad",
+    "prepare_decor.py": "9ad02096bf0fd4f7e9ba84e387e436cb731c7af5f41510eb946d6a6e2706bf2d",
+    "decor-manifest.json": "08c7037d589d4565157f75c9beafec87890a1f71b300440c47f9ff2d7471f94f",
+    "assets/decor/childhood.webp": "c0cc60b011163c8f1a6c523712ecefc6aacafebcfd8a6271bdc6af306e92013b",
+    "assets/decor/cutout-home.webp": "e24c13aba85911c133f03956d585968d9408e1acebf4067dbcea62388dd98b99",
+    "assets/decor/starry-childhood.webp": "b608310ad53425f1908bb1f8a5f6498bbf8d18f01d8b206aaf8029b028b3ee54",
+    "assets/decor/little-treasures.webp": "5a15195cc5a1aeb53448af86b5cf7bc0ddd2aac2b5f64bc77c50d1658b610fcd",
+    "hero-moments.js": "ce10e96cd9ebabbaba5696c69546666e268c18ad0ada234448f556f535a9aabd",
+    "hero-manifest.json": "f3d1dc41a2a59405b85f0eee6fdf5941f23758db1a4bd8f2545460448c56a109",
+    "assets/hero/night-clean.webp": "2dd4636df04be67e1ff1cbab348d739f4f3435cbcedd79d7a03a3161bae85f8c",
+    "assets/hero/night-clean-small.webp": "c970056faa36380d08580739144fdc6b94229efd780a655d946773a7b1a581d2",
+    "../../assets/album-sprites/png/starry-childhood/red-star.png": "cbc0d40da06bb320ced9796dad5e6b2cee10b0ffc5b9d97db9c3dc555b06399f",
+    "assets/albums/sunny/01.webp": "c72107a9fb06af7782eb3606f1c63ceea46c95dca703c93f9424c4f67c9b765e",
+    "assets/albums/sunny/01-small.webp": "b6b10c18720cae1b6cfa0fa0f71b47fe183da95f41112e44fd7cb7eaad854ade",
+    "assets/albums/sunny/02.webp": "4bf490fa24fa99a82dc487ffe3caea9dcd02de562ce50b8e9f5a860f4992c761",
+    "assets/albums/sunny/02-small.webp": "bf155aa181f60f9aa8f029642a51d2c14f858f0cdfaa553fccee0830d4a4415a",
+    "assets/albums/sunny/03.webp": "a78c8b3689f6ab1deff890041cb541046fa2982ea8a688856f804dc698b8747f",
+    "assets/albums/sunny/03-small.webp": "daab1ee555a00be3ab270a76286daf64ce4f55216c2baa1f3487f34326664e37",
+    "assets/albums/sunny/04.webp": "bd24422ec7ad4a682ca86ae8cbde986ebe7c4c4a8b948e7e5002cfa71377adf4",
+    "assets/albums/sunny/04-small.webp": "7ee360bc1ff7f468528e274facba005fd4ffc76b8ad5e210e40b98170d8b3a61",
+    "assets/albums/sunny/05.webp": "4a386ea351dc8a591d66612a9a6bf9da96037fa5d5211e8db7a83b2353697fff",
+    "assets/albums/sunny/05-small.webp": "c4d25701c45b8df7311fb2c278e0338b573ce255e9641403d514e4e3d12e72fe",
+    "assets/albums/home/01.webp": "66208aa860e72d3bf83ddade8ced769c1af36bc06030097140054d548f4206ae",
+    "assets/albums/home/01-small.webp": "60f5ead7ff377b9daddeef56d89d1787ef989f495f186cc562012a87472c8304",
+    "assets/albums/home/02.webp": "20e74970b7f67a6b8daf2954f7f274d988711ab69107482084285963e010b912",
+    "assets/albums/home/02-small.webp": "5f8cc4aaaa84fb53a66214a6ba83fcedf92c673c3776ca0a3bed44ed90bc7574",
+    "assets/albums/home/03.webp": "a2936ceacf71e91a43ab664a5f7bda55f7dcf966d1c04610f51d03a92f85d12b",
+    "assets/albums/home/03-small.webp": "addc282b6a5db7b138847e2a488d5a2af6ab02c765c4a93c7cd7095dbad2cb82",
+    "assets/albums/home/04.webp": "351368f21b2aed724037748c7500065e0885909e3f887b217f80d046d1747745",
+    "assets/albums/home/04-small.webp": "bff0d1d1fd99e744b90f3493eebba74b92fad4278bc5256aca6681377d0dd0ab",
+    "assets/albums/home/05.webp": "c72783caf94cce68c7d3dadde22d98a0932803e4fb5b4de01ed17d9a5adb028c",
+    "assets/albums/home/05-small.webp": "1c1246e95e2a563b45492731d9a5f1162270f48da2c0b892d8afe2724c93f595",
+    "assets/albums/night/01.webp": "73759521f5a50d543e08bc8b72b4ca5b6917835073f58cd47de108b2be2f094d",
+    "assets/albums/night/01-small.webp": "36a94eed68a173c2228c25178eeab575877d32f52eecf4c373741b309ea90f1a",
+    "assets/albums/night/02.webp": "52a0a304097032191d92ecc0b7bce4e271485f3dcc3cb49fa837052db7a4a09a",
+    "assets/albums/night/02-small.webp": "9a49fa29d235677f2f0f2395a9dd8b90f6e34d2d19ff59d2b3814314a1930aba",
+    "assets/albums/night/03.webp": "c3de13820c51c437f64f2d0f9e15002a10b581c3ad0f18f143bd0062f4b2fb1c",
+    "assets/albums/night/03-small.webp": "001bdddc62ab7fe68ab4c9c2e61aef23bef6f70b2e2ae320912aa938658b60ad",
+    "assets/albums/night/04.webp": "0ff10b1e151e8d352dacc7a15b50d7a62fdded7a502f46871ab7982b637c55c4",
+    "assets/albums/night/04-small.webp": "9b7c865595feac77590af720bcc04a857c59d294e9c3e0cab33a6f56758d74ee",
+    "assets/albums/night/05.webp": "1c94e6f6c3080eb22d4a41036fb4beb66c34cd3b3479157973591d597a64fc6e",
+    "assets/albums/night/05-small.webp": "171713782d1dac93a97d0d948f07cf087d7d9dff5311cbf960275b1b71e7ef26"
+  },
+  "scope": "Frozen animation preview before concurrent stitched UI edits. PASS does not cover those later live workspace changes.",
+  "sourceProvenance": {
+    "branch": "site/unified-work",
+    "head": "5af1c8e43ac7c8182efcc88456fc01e7bf37e3b4",
+    "workingChangesIncluded": true,
+    "snapshotHasGitMetadata": false,
+    "nativeHeadIsNullAsExpected": true,
+    "all61FixturesMatchPreConcurrentVersion": true
+  },
+  "checks": [
+    {
+      "name": "layout 1440x900",
+      "status": "PASS",
+      "durationMs": 1439
+    },
+    {
+      "name": "layout 1024x768",
+      "status": "PASS",
+      "durationMs": 901
+    },
+    {
+      "name": "layout 820x1180",
+      "status": "PASS",
+      "durationMs": 1057
+    },
+    {
+      "name": "layout 768x1024",
+      "status": "PASS",
+      "durationMs": 1058
+    },
+    {
+      "name": "layout 521x695",
+      "status": "PASS",
+      "durationMs": 1075
+    },
+    {
+      "name": "layout 390x844",
+      "status": "PASS",
+      "durationMs": 1033
+    },
+    {
+      "name": "layout 375x812",
+      "status": "PASS",
+      "durationMs": 1518
+    },
+    {
+      "name": "layout 320x740",
+      "status": "PASS",
+      "durationMs": 1015
+    },
+    {
+      "name": "three live themes change artwork, colours, selection and the current album",
+      "status": "PASS",
+      "durationMs": 2689
+    },
+    {
+      "name": "decorative CSS sprites decode, stay in their sections and leave text and controls clear",
+      "status": "PASS",
+      "durationMs": 6723
+    },
+    {
+      "name": "keyboard skip link bypasses navigation at 1440",
+      "status": "PASS",
+      "durationMs": 839
+    },
+    {
+      "name": "current navigation follows scrolling and links at 1440",
+      "status": "PASS",
+      "durationMs": 1010
+    },
+    {
+      "name": "keyboard skip link bypasses navigation at 390",
+      "status": "PASS",
+      "durationMs": 955
+    },
+    {
+      "name": "current navigation follows scrolling and links at 390",
+      "status": "PASS",
+      "durationMs": 1098
+    },
+    {
+      "name": "mobile menu: open, Escape and anchor close",
+      "status": "PASS",
+      "durationMs": 112
+    },
+    {
+      "name": "album sunny: all five pages, direct jumps, keyboard and focus at 1440",
+      "status": "PASS",
+      "durationMs": 9141
+    },
+    {
+      "name": "album home: all five pages, direct jumps, keyboard and focus at 1440",
+      "status": "PASS",
+      "durationMs": 9113
+    },
+    {
+      "name": "album night: all five pages, direct jumps, keyboard and focus at 1440",
+      "status": "PASS",
+      "durationMs": 9225
+    },
+    {
+      "name": "album sunny: all five pages, direct jumps, keyboard and focus at 375",
+      "status": "PASS",
+      "durationMs": 8834
+    },
+    {
+      "name": "album home: all five pages, direct jumps, keyboard and focus at 375",
+      "status": "PASS",
+      "durationMs": 8725
+    },
+    {
+      "name": "album night: all five pages, direct jumps, keyboard and focus at 375",
+      "status": "PASS",
+      "durationMs": 8749
+    },
+    {
+      "name": "all fifteen artworks, identities and stories are distinct and captured on desktop and mobile",
+      "status": "PASS",
+      "durationMs": 6
+    },
+    {
+      "name": "keyboard opens every exclusive FAQ answer and long text grows without clipping",
+      "status": "PASS",
+      "durationMs": 390
+    },
+    {
+      "name": "media slots show and hide their labels",
+      "status": "PASS",
+      "durationMs": 202
+    },
+    {
+      "name": "brief rejects empty and whitespace notes with an accessible error",
+      "status": "PASS",
+      "durationMs": 346
+    },
+    {
+      "name": "invalid notes and keyboard focus have sufficient contrast in light and night themes",
+      "status": "PASS",
+      "durationMs": 1741
+    },
+    {
+      "name": "brief renders HTML literally, stays local and downloads a text file",
+      "status": "PASS",
+      "durationMs": 401
+    },
+    {
+      "name": "theme and select changes preserve the draft and invalidate the prepared note",
+      "status": "PASS",
+      "durationMs": 699
+    },
+    {
+      "name": "exclusive FAQ and maximum brief stay contained at 1440",
+      "status": "PASS",
+      "durationMs": 1177
+    },
+    {
+      "name": "exclusive FAQ and maximum brief stay contained at 390",
+      "status": "PASS",
+      "durationMs": 1385
+    },
+    {
+      "name": "exclusive FAQ and maximum brief stay contained at 320",
+      "status": "PASS",
+      "durationMs": 1238
+    },
+    {
+      "name": "brief does not write browser storage",
+      "status": "PASS",
+      "durationMs": 2
+    },
+    {
+      "name": "sprite motion enters once, respects cooldown and cancels offscreen, hidden or reduced",
+      "status": "PASS",
+      "durationMs": 11498
+    },
+    {
+      "name": "hero lines draw, stars move finitely and replay/theme changes preserve the whole book",
+      "status": "PASS",
+      "durationMs": 25496
+    },
+    {
+      "name": "lower lines and drawings reveal on entry and become complete stills on cancellation or reduced motion",
+      "status": "PASS",
+      "durationMs": 12205
+    },
+    {
+      "name": "manual replay works with a trusted click on short desktop and a trusted tap on a phone",
+      "status": "PASS",
+      "durationMs": 20515
+    },
+    {
+      "name": "reduced motion keeps content and album controls usable",
+      "status": "PASS",
+      "durationMs": 1884
+    },
+    {
+      "name": "without JavaScript, photographs, text and native FAQ remain available",
+      "status": "PASS",
+      "durationMs": 1276
+    },
+    {
+      "name": "no network writes, failed resources or console errors",
+      "status": "PASS",
+      "durationMs": 0
+    },
+    {
+      "name": "tested source files stayed unchanged during the run",
+      "status": "PASS",
+      "durationMs": 11
+    }
+  ],
+  "screenshots": [
+    "previews/hero-1440.png",
+    "previews/hero-375.png",
+    "previews/full-375.png",
+    "previews/hero-theme-sunny-1440.png",
+    "previews/hero-theme-home-1440.png",
+    "previews/hero-theme-night-1440.png",
+    "previews/decor-details-sunny-1440.png",
+    "previews/decor-process-sunny-1440.png",
+    "previews/decor-start-sunny-1440.png",
+    "previews/decor-details-home-1440.png",
+    "previews/decor-process-home-1440.png",
+    "previews/decor-start-home-1440.png",
+    "previews/decor-details-night-1440.png",
+    "previews/decor-process-night-1440.png",
+    "previews/decor-start-night-1440.png",
+    "previews/decor-details-sunny-375.png",
+    "previews/decor-process-sunny-375.png",
+    "previews/decor-start-sunny-375.png",
+    "previews/decor-details-home-375.png",
+    "previews/decor-process-home-375.png",
+    "previews/decor-start-home-375.png",
+    "previews/decor-details-night-375.png",
+    "previews/decor-process-night-375.png",
+    "previews/decor-start-night-375.png",
+    "previews/reader-sunny-01-1440.png",
+    "previews/reader-sunny-02-1440.png",
+    "previews/reader-sunny-03-1440.png",
+    "previews/reader-sunny-04-1440.png",
+    "previews/reader-sunny-05-1440.png",
+    "previews/reader-home-01-1440.png",
+    "previews/reader-home-02-1440.png",
+    "previews/reader-home-03-1440.png",
+    "previews/reader-home-04-1440.png",
+    "previews/reader-home-05-1440.png",
+    "previews/reader-night-01-1440.png",
+    "previews/reader-night-02-1440.png",
+    "previews/reader-night-03-1440.png",
+    "previews/reader-night-04-1440.png",
+    "previews/reader-night-05-1440.png",
+    "previews/reader-sunny-01-375.png",
+    "previews/reader-zoom-sunny-375.png",
+    "previews/reader-sunny-02-375.png",
+    "previews/reader-sunny-03-375.png",
+    "previews/reader-sunny-04-375.png",
+    "previews/reader-sunny-05-375.png",
+    "previews/reader-home-01-375.png",
+    "previews/reader-zoom-home-375.png",
+    "previews/reader-home-02-375.png",
+    "previews/reader-home-03-375.png",
+    "previews/reader-home-04-375.png",
+    "previews/reader-home-05-375.png",
+    "previews/reader-night-01-375.png",
+    "previews/reader-zoom-night-375.png",
+    "previews/reader-night-02-375.png",
+    "previews/reader-night-03-375.png",
+    "previews/reader-night-04-375.png",
+    "previews/reader-night-05-375.png",
+    "previews/faq-long-answer-375.png",
+    "previews/invalid-focus-sunny-375.png",
+    "previews/invalid-focus-home-375.png",
+    "previews/invalid-focus-night-375.png",
+    "previews/expanded-closing-1440.png",
+    "previews/expanded-closing-390.png",
+    "previews/expanded-faq-390.png",
+    "previews/expanded-closing-320.png",
+    "previews/moment-night-0-1440.png",
+    "previews/moment-night-mid-1440.png",
+    "previews/moment-night-end-1440.png",
+    "previews/hero-moment-theme-sunny-1440.png",
+    "previews/hero-moment-theme-home-1440.png",
+    "previews/hero-moment-theme-night-1440.png",
+    "previews/hero-moment-theme-sunny-375.png",
+    "previews/hero-moment-theme-home-375.png",
+    "previews/hero-moment-theme-night-375.png",
+    "previews/manual-replay-1280-click-start.png",
+    "previews/manual-replay-1280-click-mid.png",
+    "previews/manual-replay-1280-click-end.png",
+    "previews/manual-replay-375-tap-start.png",
+    "previews/manual-replay-375-tap-mid.png",
+    "previews/manual-replay-375-tap-end.png",
+    "previews/no-js-375.png"
+  ],
+  "counts": {
+    "failures": 0,
+    "consoleErrors": 0,
+    "warnings": 0,
+    "badResponses": 0,
+    "networkWrites": 0,
+    "websocketMessages": 0,
+    "storageWrites": 0,
+    "verifiedImageAborts": 0
+  },
+  "spriteMotionEvidence": [
+    {
+      "phase": "first visible entry",
+      "details": [
+        {
+          "classes": "scrap-sprite sprite-pocket step-art",
+          "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+          "pointerEvents": "none",
+          "startedAt": 662.6000000000931,
+          "visibleRatio": 1,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "classes": "scrap-sprite sprite-home step-art",
+          "transform": "matrix(0.99863, 0.052336, -0.052336, 0.99863, 0, 0)",
+          "pointerEvents": "none",
+          "startedAt": 662.6000000000931,
+          "visibleRatio": 1,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "actual entry pose",
+      "pose": [
+        {
+          "rotate": "-0.103805deg",
+          "translate": "0px -0.230678px"
+        },
+        {
+          "rotate": "-0.103805deg",
+          "translate": "0px -0.230678px"
+        }
+      ]
+    },
+    {
+      "phase": "natural entry completion",
+      "outcomes": [
+        "finished",
+        "finished"
+      ]
+    },
+    {
+      "phase": "hover after cooldown",
+      "details": [
+        {
+          "classes": "scrap-sprite sprite-pocket step-art",
+          "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+          "pointerEvents": "none",
+          "startedAt": 4845.299999999814,
+          "visibleRatio": 1,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "dynamic reduced-motion cancellation",
+      "outcomes": [
+        "cancelled"
+      ]
+    },
+    {
+      "phase": "three visible process hosts",
+      "details": [
+        {
+          "classes": "scrap-sprite sprite-pocket step-art",
+          "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+          "pointerEvents": "none",
+          "startedAt": 649.5,
+          "visibleRatio": 1,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "classes": "scrap-sprite sprite-home step-art",
+          "transform": "matrix(0.99863, 0.052336, -0.052336, 0.99863, 0, 0)",
+          "pointerEvents": "none",
+          "startedAt": 649.6000000000931,
+          "visibleRatio": 1,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "real offscreen cancellation",
+      "outcomes": [
+        "cancelled",
+        "cancelled"
+      ]
+    },
+    {
+      "phase": "visible closing composition",
+      "details": [
+        {
+          "classes": "scrap-sprite sprite-spark start-spark",
+          "transform": "matrix(0.978148, 0.207912, -0.207912, 0.978148, 0, 0)",
+          "pointerEvents": "none",
+          "startedAt": 714.5,
+          "visibleRatio": 1,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "controlled document.hidden handler",
+      "outcomes": [
+        "cancelled"
+      ]
+    },
+    {
+      "phase": "hidden handler boundary",
+      "method": "Controlled document.hidden getter and visibilitychange event; not native background-tab evidence",
+      "nativeVisibility": {
+        "hidden": false,
+        "visibilityState": "visible"
+      }
+    },
+    {
+      "phase": "first visible entry of the previously pending process host",
+      "details": [
+        {
+          "classes": "scrap-sprite sprite-mood step-art",
+          "transform": "matrix(0.992546, -0.121869, 0.121869, 0.992546, 0, 0)",
+          "pointerEvents": "none",
+          "startedAt": 1097.2999999998137,
+          "visibleRatio": 1,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "natural deferred-host entry completion",
+      "outcomes": [
+        "finished"
+      ]
+    },
+    {
+      "phase": "hover remains available after re-entry",
+      "details": [
+        {
+          "classes": "scrap-sprite sprite-pocket step-art",
+          "transform": "matrix(0.996195, 0.0871557, -0.0871557, 0.996195, 0, 0)",
+          "pointerEvents": "none",
+          "startedAt": 5081.899999999907,
+          "visibleRatio": 1,
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "natural hover completion",
+      "outcomes": [
+        "finished"
+      ]
+    }
+  ],
+  "heroMomentEvidence": {
+    "served": [
+      {
+        "relative": "hero-moments.js",
+        "status": 200,
+        "bytes": 9951,
+        "sha256": "ce10e96cd9ebabbaba5696c69546666e268c18ad0ada234448f556f535a9aabd"
+      },
+      {
+        "relative": "hero-manifest.json",
+        "status": 200,
+        "bytes": 1201,
+        "sha256": "f3d1dc41a2a59405b85f0eee6fdf5941f23758db1a4bd8f2545460448c56a109"
+      },
+      {
+        "relative": "assets/hero/night-clean.webp",
+        "status": 200,
+        "bytes": 246778,
+        "sha256": "2dd4636df04be67e1ff1cbab348d739f4f3435cbcedd79d7a03a3161bae85f8c"
+      },
+      {
+        "relative": "assets/hero/night-clean-small.webp",
+        "status": 200,
+        "bytes": 37622,
+        "sha256": "c970056faa36380d08580739144fdc6b94229efd780a655d946773a7b1a581d2"
+      },
+      {
+        "relative": "../../assets/album-sprites/png/starry-childhood/red-star.png",
+        "status": 200,
+        "bytes": 187917,
+        "sha256": "cbc0d40da06bb320ced9796dad5e6b2cee10b0ffc5b9d97db9c3dc555b06399f"
+      }
+    ],
+    "start": {
+      "pending": 2,
+      "paths": [
+        {
+          "kind": "underline",
+          "length": 1,
+          "offset": 1
+        },
+        {
+          "kind": "underline",
+          "length": 1,
+          "offset": 1
+        },
+        {
+          "kind": "",
+          "length": 1,
+          "offset": 1
+        }
+      ],
+      "appearances": []
+    },
+    "middle": {
+      "pending": 0,
+      "paths": [
+        {
+          "kind": "underline",
+          "length": 1,
+          "offset": 0.957341
+        },
+        {
+          "kind": "underline",
+          "length": 1,
+          "offset": 0.957341
+        },
+        {
+          "kind": "",
+          "length": 1,
+          "offset": 0.674793
+        }
+      ],
+      "appearances": []
+    },
+    "starPose": [
+      {
+        "rotate": "-0.289326deg",
+        "translate": "0px -0.289326px"
+      },
+      {
+        "rotate": "none",
+        "translate": "none"
+      },
+      {
+        "rotate": "none",
+        "translate": "none"
+      }
+    ],
+    "replayDurationMs": 3865,
+    "end": {
+      "pending": 0,
+      "paths": [
+        {
+          "kind": "underline",
+          "length": 1,
+          "offset": 0
+        },
+        {
+          "kind": "underline",
+          "length": 1,
+          "offset": 0
+        },
+        {
+          "kind": "",
+          "length": 1,
+          "offset": 0
+        }
+      ],
+      "appearances": []
+    },
+    "placement": [
+      {
+        "tag": "image",
+        "hasPng": true,
+        "left": 564.3867110748505,
+        "top": 239.71557696657686,
+        "right": 672.6132889251495,
+        "bottom": 346.28442303342325,
+        "viewBox": "0 0 1536 1024",
+        "pointerEvents": "none"
+      },
+      {
+        "tag": "g",
+        "hasPng": false,
+        "left": 653.0000000000002,
+        "top": 381.00000000000006,
+        "right": 684.0000000000002,
+        "bottom": 415.00000000000006,
+        "viewBox": "0 0 1536 1024",
+        "pointerEvents": "none"
+      },
+      {
+        "tag": "image",
+        "hasPng": true,
+        "left": 652.3311184214617,
+        "top": 520.2211118535623,
+        "right": 713.6688815785383,
+        "bottom": 579.7788881464377,
+        "viewBox": "0 0 1536 1024",
+        "pointerEvents": "none"
+      }
+    ],
+    "themes": [
+      {
+        "theme": "sunny",
+        "width": 1440,
+        "source": "assets/albums/sunny/01.webp",
+        "visibleStars": 0,
+        "transitionBeforeIdle": {
+          "pending": [],
+          "wave": {
+            "top": 753.8873291015625,
+            "bottom": 788.1595458984375,
+            "left": 609.6945190429688,
+            "right": 731.798828125,
+            "onscreen": true,
+            "pending": false,
+            "offset": 0.994759
+          }
+        }
+      },
+      {
+        "theme": "home",
+        "width": 1440,
+        "source": "assets/albums/home/01.webp",
+        "visibleStars": 0,
+        "transitionBeforeIdle": {
+          "pending": [],
+          "wave": {
+            "top": 753.8873291015625,
+            "bottom": 788.1595458984375,
+            "left": 609.6945190429688,
+            "right": 731.798828125,
+            "onscreen": true,
+            "pending": false,
+            "offset": 0.996665
+          }
+        }
+      },
+      {
+        "theme": "night",
+        "width": 1440,
+        "source": "assets/hero/night-clean.webp",
+        "visibleStars": 3,
+        "transitionBeforeIdle": {
+          "pending": [
+            {
+              "top": 270.08599853515625,
+              "bottom": 282.10797119140625,
+              "left": 803.9506225585938,
+              "right": 906.7646484375,
+              "onscreen": true,
+              "pending": true,
+              "offset": 1
+            },
+            {
+              "top": 280.899169921875,
+              "bottom": 289.85015869140625,
+              "left": 826.944091796875,
+              "right": 897.8021240234375,
+              "onscreen": true,
+              "pending": true,
+              "offset": 1
+            }
+          ],
+          "wave": {
+            "top": 753.8873291015625,
+            "bottom": 788.1595458984375,
+            "left": 609.6945190429688,
+            "right": 731.798828125,
+            "onscreen": true,
+            "pending": false,
+            "offset": 0.994759
+          }
+        }
+      },
+      {
+        "theme": "sunny",
+        "width": 375,
+        "source": "assets/albums/sunny/01-small.webp",
+        "visibleStars": 0,
+        "transitionBeforeIdle": {
+          "pending": [],
+          "wave": {
+            "top": 874.681396484375,
+            "bottom": 896.7147827148438,
+            "left": 24,
+            "right": 102.5,
+            "onscreen": false,
+            "pending": false,
+            "offset": 0
+          }
+        }
+      },
+      {
+        "theme": "home",
+        "width": 375,
+        "source": "assets/albums/home/01-small.webp",
+        "visibleStars": 0,
+        "transitionBeforeIdle": {
+          "pending": [],
+          "wave": {
+            "top": 874.681396484375,
+            "bottom": 896.7147827148438,
+            "left": 24,
+            "right": 102.5,
+            "onscreen": false,
+            "pending": false,
+            "offset": 0
+          }
+        }
+      },
+      {
+        "theme": "night",
+        "width": 375,
+        "source": "assets/hero/night-clean-small.webp",
+        "visibleStars": 3,
+        "transitionBeforeIdle": {
+          "pending": [
+            {
+              "top": 648.2039794921875,
+              "bottom": 653.1309814453125,
+              "left": 118.91242218017578,
+              "right": 161.04920959472656,
+              "onscreen": true,
+              "pending": true,
+              "offset": 1
+            },
+            {
+              "top": 652.6355590820312,
+              "bottom": 656.3040161132812,
+              "left": 128.3359375,
+              "right": 157.37608337402344,
+              "onscreen": true,
+              "pending": true,
+              "offset": 1
+            }
+          ],
+          "wave": {
+            "top": 874.681396484375,
+            "bottom": 896.7147827148438,
+            "left": 24,
+            "right": 102.5,
+            "onscreen": false,
+            "pending": false,
+            "offset": 0
+          }
+        }
+      }
+    ],
+    "budget": {
+      "peak": 3,
+      "kinds": [
+        "paper-draw",
+        "paper-star",
+        "decor-sway"
+      ],
+      "timings": [
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "decor-sway",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1100,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-0.9deg",
+              "translate": "0px -2px"
+            },
+            {
+              "rotate": "0.5deg",
+              "translate": "0px -0.8px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-draw",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1600,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {},
+            {}
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        },
+        {
+          "id": "paper-star",
+          "timing": {
+            "delay": 0,
+            "direction": "normal",
+            "duration": 1800,
+            "easing": "ease-in-out",
+            "endDelay": 0,
+            "fill": "none",
+            "iterationStart": 0,
+            "iterations": 1
+          },
+          "frames": [
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            },
+            {
+              "rotate": "-3deg",
+              "translate": "0px -3px"
+            },
+            {
+              "rotate": "1.5deg",
+              "translate": "0px -1px"
+            },
+            {
+              "rotate": "0deg",
+              "translate": "0px"
+            }
+          ]
+        }
+      ],
+      "starMovement": 2.93739
+    }
+  },
+  "lowerMomentEvidence": [
+    {
+      "scene": "details",
+      "id": "paper-appear",
+      "middle": {
+        "pending": 0,
+        "paths": [
+          {
+            "kind": "",
+            "length": 1,
+            "offset": 0.992413
+          }
+        ],
+        "appearances": [
+          {
+            "opacity": 0.180011,
+            "clip": "inset(0px 81.9989% 0px 0px)"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "step",
+      "id": "paper-draw",
+      "middle": {
+        "pending": 1,
+        "paths": [
+          {
+            "kind": "",
+            "length": 1,
+            "offset": 0.950878
+          },
+          {
+            "kind": "",
+            "length": 1,
+            "offset": 1
+          },
+          {
+            "kind": "",
+            "length": 1,
+            "offset": 0.968918
+          }
+        ],
+        "appearances": [
+          {
+            "opacity": 0.113936,
+            "clip": "inset(0px 88.6064% 0px 0px)"
+          }
+        ]
+      }
+    },
+    {
+      "scene": "faq",
+      "id": "paper-draw",
+      "middle": {
+        "pending": 0,
+        "paths": [
+          {
+            "kind": "",
+            "length": 1,
+            "offset": 0.950838
+          }
+        ],
+        "appearances": []
+      }
+    },
+    {
+      "scene": "start",
+      "id": "paper-appear",
+      "middle": {
+        "pending": 0,
+        "paths": [],
+        "appearances": [
+          {
+            "opacity": 0.205055,
+            "clip": "inset(0px 79.4945% 0px 0px)"
+          }
+        ]
+      }
+    }
+  ],
+  "manualReplayEvidence": [
+    {
+      "touch": false,
+      "before": {
+        "offset": 0,
+        "top": 390.5279541015625,
+        "bottom": 424.8001708984375,
+        "left": 543.4288940429688,
+        "right": 665.533203125,
+        "viewport": [
+          1280,
+          720
+        ],
+        "heroVisibleRatio": 0.7275171795637885,
+        "now": 6330.100000000093
+      },
+      "start": {
+        "offset": 1,
+        "top": 390.5279541015625,
+        "bottom": 424.8001708984375,
+        "left": 543.4288940429688,
+        "right": 665.533203125,
+        "viewport": [
+          1280,
+          720
+        ],
+        "heroVisibleRatio": 0.7275171795637885,
+        "now": 6362
+      },
+      "middle": {
+        "offset": 0.847866,
+        "top": 390.5279541015625,
+        "bottom": 424.8001708984375,
+        "left": 543.4288940429688,
+        "right": 665.533203125,
+        "viewport": [
+          1280,
+          720
+        ],
+        "heroVisibleRatio": 0.7275171795637885,
+        "now": 6806.800000000279
+      },
+      "end": {
+        "offset": 0,
+        "top": 390.5279541015625,
+        "bottom": 424.8001708984375,
+        "left": 543.4288940429688,
+        "right": 665.533203125,
+        "viewport": [
+          1280,
+          720
+        ],
+        "heroVisibleRatio": 0.7275171795637885,
+        "now": 9974.600000000093
+      },
+      "gesture": {
+        "pointer": {
+          "trusted": true,
+          "type": "mouse"
+        },
+        "click": {
+          "trusted": true,
+          "time": 6356.800000000279
+        }
+      },
+      "durationMs": 3617.7999999998137,
+      "budget": {
+        "peak": 3,
+        "kinds": [
+          "paper-draw",
+          "paper-star"
+        ],
+        "timings": [
+          {
+            "id": "paper-draw",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1600,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {},
+              {}
+            ]
+          },
+          {
+            "id": "paper-draw",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1600,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {},
+              {}
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-draw",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1600,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {},
+              {}
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          }
+        ],
+        "starMovement": 2.93739
+      }
+    },
+    {
+      "touch": true,
+      "before": {
+        "offset": 0,
+        "top": 417.681396484375,
+        "bottom": 439.71478271484375,
+        "left": 24,
+        "right": 102.5,
+        "viewport": [
+          375,
+          812
+        ],
+        "heroVisibleRatio": 1,
+        "now": 6251.700000000186
+      },
+      "start": {
+        "offset": 1,
+        "top": 417.681396484375,
+        "bottom": 439.71478271484375,
+        "left": 24,
+        "right": 102.5,
+        "viewport": [
+          375,
+          812
+        ],
+        "heroVisibleRatio": 1,
+        "now": 6298.399999999907
+      },
+      "middle": {
+        "offset": 0.901815,
+        "top": 417.681396484375,
+        "bottom": 439.71478271484375,
+        "left": 24,
+        "right": 102.5,
+        "viewport": [
+          375,
+          812
+        ],
+        "heroVisibleRatio": 1,
+        "now": 6670.799999999814
+      },
+      "end": {
+        "offset": 0,
+        "top": 417.681396484375,
+        "bottom": 439.71478271484375,
+        "left": 24,
+        "right": 102.5,
+        "viewport": [
+          375,
+          812
+        ],
+        "heroVisibleRatio": 1,
+        "now": 10129.799999999814
+      },
+      "gesture": {
+        "pointer": {
+          "trusted": true,
+          "type": "touch"
+        },
+        "click": {
+          "trusted": true,
+          "time": 6294.799999999814
+        }
+      },
+      "durationMs": 3835,
+      "budget": {
+        "peak": 3,
+        "kinds": [
+          "paper-draw",
+          "paper-star"
+        ],
+        "timings": [
+          {
+            "id": "paper-draw",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1600,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {},
+              {}
+            ]
+          },
+          {
+            "id": "paper-draw",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1600,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {},
+              {}
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-draw",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1600,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {},
+              {}
+            ]
+          },
+          {
+            "id": "paper-draw",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1600,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {},
+              {}
+            ]
+          },
+          {
+            "id": "paper-draw",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1600,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {},
+              {}
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          },
+          {
+            "id": "paper-star",
+            "timing": {
+              "delay": 0,
+              "direction": "normal",
+              "duration": 1800,
+              "easing": "ease-in-out",
+              "endDelay": 0,
+              "fill": "none",
+              "iterationStart": 0,
+              "iterations": 1
+            },
+            "frames": [
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              },
+              {
+                "rotate": "-3deg",
+                "translate": "0px -3px"
+              },
+              {
+                "rotate": "1.5deg",
+                "translate": "0px -1px"
+              },
+              {
+                "rotate": "0deg",
+                "translate": "0px"
+              }
+            ]
+          }
+        ],
+        "starMovement": 2.93739
+      }
+    }
+  ],
+  "iabEvidence": {
+    "localUrl": "http://127.0.0.1:8795/concepts/online-albums/#home",
+    "theme": "night",
+    "viewport": [
+      1326,
+      1253
+    ],
+    "waveObservedOffset": "0.891944px",
+    "finalWaveOffset": "0px",
+    "finalPending": 0,
+    "consoleWarningsAndErrors": 0,
+    "deliverableMarked": true
+  },
+  "privateArtifacts": "Full results and screenshots retained locally outside repository; personal paths omitted.",
+  "hiddenBoundary": "Controlled hidden getter and visibilitychange event; native OS backgrounding not tested."
+}

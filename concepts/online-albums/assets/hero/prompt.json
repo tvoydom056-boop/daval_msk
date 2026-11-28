@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-29",
+  "tool": "OpenAI built-in imagegen",
+  "use_case": "precise-object-edit",
+  "source": "../albums/originals/reference/night-01.png",
+  "output": "night-clean.png",
+  "scope": "Hero only; original reader illustration preserved.",
+  "prompt": "Use case: precise-object-edit. Edit target: the supplied existing fictional family open-book scrapbook artwork, 1536x1024 landscape 3:2. Create a clean animation background plate, not a redesign. Keep the exact composition, camera, size, book silhouette, fabric binding, blue paper texture and all text, all photographs and all faces completely unchanged.\nRemove ONLY these four small decorative regions from the LEFT page, and fill each seamlessly with matching undisturbed blue paper grain:\n(1) both short cream chalk underline strokes beneath the handwritten heading, within native pixel rectangle x452..655,y169..218; preserve every letter of “Под одним небом” just above.\n(2) the upper red five-point paper star at x580..657,y255..331, including its small shadow.\n(3) the cream four-point sparkle at x653..684,y381..415.\n(4) the lower red paper star at x657..709,y524..576, including its small shadow.\nThese elements will be restored as real animated browser layers. Leave every other star, dot, dashed constellation line, photograph, child silhouette, moon, handwritten caption, page edge, centre gutter and background exactly as in the edit target. Do not change identities, anatomy, expressions, skin, clothing, lettering or any other feature. No additions, no recolouring, no cropping, no new text, no watermark, no blank placeholders. Both complete outside book edges and all original photographs remain in the frame. Output the same 3:2 image with these four small areas clean."
+}

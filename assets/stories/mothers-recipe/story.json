@@ -1,0 +1,193 @@
+{
+  "story_id": "mothers-recipe",
+  "title": "Мамин рецепт",
+  "fictional": true,
+  "ai_generated": true,
+  "generation_tool": "OpenAI built-in image_gen",
+  "character_ids": [
+    "grandmother",
+    "granddaughter"
+  ],
+  "characters": [
+    {
+      "id": "grandmother",
+      "description": "Вымышленная бабушка с короткими седыми волосами, в светлом вязаном кардигане."
+    },
+    {
+      "id": "granddaughter",
+      "description": "Вымышленная взрослая внучка с тёмной косой, в приглушённой синей рубашке."
+    }
+  ],
+  "continuity": "Те же лица, одежда, кухня и зелёные кружки; первая фотография использована как reference последующих.",
+  "prompts": "assets/stories/mothers-recipe/prompts.json",
+  "frames": [
+    {
+      "order": 1,
+      "frame_id": "01-cooking",
+      "role": "cover",
+      "character_ids": [
+        "grandmother",
+        "granddaughter"
+      ],
+      "raw": {
+        "file": "assets/stories/mothers-recipe/01-cooking.png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2539651,
+        "sha256": "1b525318dfa2f4203e4531452db3c43a3b3363eb33a4cf04cfb8d9de26ccb677"
+      },
+      "derivatives": [
+        {
+          "file": "assets/stories/mothers-recipe/01-cooking.webp",
+          "width": 1000,
+          "height": 667,
+          "bytes": 97282,
+          "sha256": "1aa36b6cef26618a0d5824711f17d937819394c7903d90c5981b74d12261f428"
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-cooking.webp",
+          "width": 1000,
+          "height": 667,
+          "bytes": 97282,
+          "sha256": "1aa36b6cef26618a0d5824711f17d937819394c7903d90c5981b74d12261f428"
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-cooking-small.webp",
+          "width": 420,
+          "height": 280,
+          "bytes": 21632,
+          "sha256": "4d7837eaa1994745adad24799bd42188ac54694c181af19716f4b44f7868caa7"
+        }
+      ],
+      "intended_slots": [
+        "concepts/online-albums/: family reader page 1"
+      ]
+    },
+    {
+      "order": 2,
+      "frame_id": "02-grandmother",
+      "role": "portrait",
+      "character_ids": [
+        "grandmother"
+      ],
+      "raw": {
+        "file": "assets/stories/mothers-recipe/02-grandmother.png",
+        "width": 1122,
+        "height": 1402,
+        "bytes": 2519916,
+        "sha256": "4b1677b74c39fe046e2dbcfc1056177042a57ac01dc3bb36d1b94d8d3e05d91a"
+      },
+      "derivatives": [
+        {
+          "file": "assets/stories/mothers-recipe/02-grandmother.webp",
+          "width": 1000,
+          "height": 1250,
+          "bytes": 159772,
+          "sha256": "e86ac7c116e73ac92f834f5358360d85796fb4602b0f12b4def4a78d8defee64"
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-grandmother.webp",
+          "width": 1000,
+          "height": 1250,
+          "bytes": 159772,
+          "sha256": "e86ac7c116e73ac92f834f5358360d85796fb4602b0f12b4def4a78d8defee64"
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-grandmother-small.webp",
+          "width": 420,
+          "height": 525,
+          "bytes": 35100,
+          "sha256": "34b34ec53405628a8cb32727bf6cc18eea0bb39fcc832f72e824f980facfa433"
+        }
+      ],
+      "intended_slots": [
+        "concepts/online-albums/: family reader page 2",
+        "concepts/online-albums/: family card cover"
+      ]
+    },
+    {
+      "order": 3,
+      "frame_id": "03-hands-and-recipe",
+      "role": "detail",
+      "character_ids": [
+        "grandmother",
+        "granddaughter"
+      ],
+      "raw": {
+        "file": "assets/stories/mothers-recipe/03-hands-and-recipe.png",
+        "width": 1254,
+        "height": 1254,
+        "bytes": 2416808,
+        "sha256": "ae293af71b1852b86dfc4cb64d641112cc0a9dce59be249e02500d8538125dfc"
+      },
+      "derivatives": [
+        {
+          "file": "assets/stories/mothers-recipe/03-hands-and-recipe.webp",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 122370,
+          "sha256": "75a428856ead151fe56319815cb41d07a40375293eed64efc68b12649c81f2b0"
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-hands.webp",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 122370,
+          "sha256": "75a428856ead151fe56319815cb41d07a40375293eed64efc68b12649c81f2b0"
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-hands-small.webp",
+          "width": 420,
+          "height": 420,
+          "bytes": 29462,
+          "sha256": "9e0e73d8bdb129786d8fe5ece32932f8725e522e878fdeb4063ffb313bb07597"
+        }
+      ],
+      "intended_slots": [
+        "concepts/online-albums/: family reader page 3"
+      ]
+    },
+    {
+      "order": 4,
+      "frame_id": "04-tea-and-album",
+      "role": "closing",
+      "character_ids": [
+        "grandmother",
+        "granddaughter"
+      ],
+      "raw": {
+        "file": "assets/stories/mothers-recipe/04-tea-and-album.png",
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2648134,
+        "sha256": "211c967860ff7d9043a45f350d0a5afdd80fdf6557c7ee57f1eb3121b52734ca"
+      },
+      "derivatives": [
+        {
+          "file": "assets/stories/mothers-recipe/04-tea-and-album.webp",
+          "width": 1000,
+          "height": 667,
+          "bytes": 106144,
+          "sha256": "6b01b5ada30b60b868b66fc0c76b34a7f8387e3b890b1799c910cbac5b713a78"
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-tea.webp",
+          "width": 1000,
+          "height": 667,
+          "bytes": 106144,
+          "sha256": "6b01b5ada30b60b868b66fc0c76b34a7f8387e3b890b1799c910cbac5b713a78"
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-tea-small.webp",
+          "width": 420,
+          "height": 280,
+          "bytes": 22508,
+          "sha256": "0f56fc515c6c9291d444987b2a3b66470aa984337ab0742a237b839bbaf07a73"
+        }
+      ],
+      "intended_slots": [
+        "concepts/online-albums/: family reader page 4"
+      ]
+    }
+  ]
+}

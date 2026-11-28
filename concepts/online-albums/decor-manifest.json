@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "provenance": "Existing project design sprites; fictional craft artwork. No new image generation or source metadata changes.",
+  "source_paths_relative_to": "repository-root",
+  "output_paths_relative_to": "concepts/online-albums",
+  "encoding": {
+    "format": "WebP",
+    "quality": 88,
+    "method": 6,
+    "resize": false,
+    "crop": false,
+    "matte": false
+  },
+  "grid": {
+    "columns": 3,
+    "rows": 2,
+    "cell_width": 512,
+    "cell_height": 512,
+    "order": "row-major"
+  },
+  "sheets": [
+    {
+      "id": "childhood",
+      "source": "assets/album-sprites/source-sheets/childhood.png",
+      "source_sha256": "0b196d17772c95ef311cfd187f65930789b71b9045914c9948777605f2fcbda4",
+      "source_bytes": 2113774,
+      "file": "assets/decor/childhood.webp",
+      "sha256": "c0cc60b011163c8f1a6c523712ecefc6aacafebcfd8a6271bdc6af306e92013b",
+      "bytes": 380760,
+      "width": 1536,
+      "height": 1024,
+      "alpha_sha256": "d8d8d3dbfe1acf0a10851759721fc26efc1fc888859fc68edeaaee4d174421e4",
+      "alpha_preserved": true
+    },
+    {
+      "id": "cutout-home",
+      "source": "assets/album-sprites/source-sheets/cutout-home.png",
+      "source_sha256": "94751d357fda4ac614f28f852dad1df5d6cb8cf7871d62d3c32c820ca0861d63",
+      "source_bytes": 2244717,
+      "file": "assets/decor/cutout-home.webp",
+      "sha256": "e24c13aba85911c133f03956d585968d9408e1acebf4067dbcea62388dd98b99",
+      "bytes": 331190,
+      "width": 1536,
+      "height": 1024,
+      "alpha_sha256": "61274fa2186337e11080240d8ec4979ec098d578fe2e93ea8e7dbc5ca9f6ef1a",
+      "alpha_preserved": true
+    },
+    {
+      "id": "starry-childhood",
+      "source": "assets/album-sprites/source-sheets/starry-childhood.png",
+      "source_sha256": "3368fea9657ab0d531690cc163bf2b755214ad4a8097600e6c80d652591df606",
+      "source_bytes": 1891293,
+      "file": "assets/decor/starry-childhood.webp",
+      "sha256": "b608310ad53425f1908bb1f8a5f6498bbf8d18f01d8b206aaf8029b028b3ee54",
+      "bytes": 221896,
+      "width": 1536,
+      "height": 1024,
+      "alpha_sha256": "b2bbd7415a54c7688e02c8e50e18afc3c3e9fe1f0eb3b4640e273773b1c71290",
+      "alpha_preserved": true
+    },
+    {
+      "id": "little-treasures",
+      "source": "assets/album-sprites/source-sheets/little-treasures.png",
+      "source_sha256": "4948dc26c52f45a3bc216bd74bd77569ba75d4ace6836c9d07f7b1a5a9e643cf",
+      "source_bytes": 2120151,
+      "file": "assets/decor/little-treasures.webp",
+      "sha256": "5a15195cc5a1aeb53448af86b5cf7bc0ddd2aac2b5f64bc77c50d1658b610fcd",
+      "bytes": 258144,
+      "width": 1536,
+      "height": 1024,
+      "alpha_sha256": "8fec712fa1dabc1d795b7ed3c34a2aea77cd02a4bafa8c55b4bccdf390c540d2",
+      "alpha_preserved": true
+    }
+  ]
+}

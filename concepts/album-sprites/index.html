@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru" data-preview="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Библиотека прозрачных PNG для семейных альбомов. Просмотр предметов и скачивание отдельных изображений или наборов.">
+  <meta name="theme-color" content="#f7f3ea">
+  <title>Спрайты для альбомов</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./library.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к библиотеке</a>
+  <header class="page-header wrap">
+    <a class="back-link" href="../">Все материалы</a>
+    <p class="eyebrow">Детали семейной книги</p>
+    <h1>Спрайты для альбомов</h1>
+    <p class="intro">Рисунки, бумажные мелочи и вещи с историей. Рассмотрите детали на разных фонах и заберите их в свой альбом.</p>
+  </header>
+
+  <main class="wrap" id="main" tabindex="-1">
+    <p class="loading-state" id="loading" role="status">Собираем библиотеку...</p>
+    <section class="message-panel" id="load-error" role="alert" hidden>
+      <h2>Библиотека не загрузилась</h2>
+      <p id="load-error-text">Проверьте соединение и попробуйте ещё раз.</p>
+      <button id="retry" type="button">Попробовать снова</button>
+    </section>
+
+    <div id="library" hidden>
+      <section class="sets-section" aria-labelledby="sets-heading">
+        <div class="section-heading"><h2 id="sets-heading">Выберите набор</h2><p id="library-total"></p></div>
+        <div class="set-tabs" id="set-tabs" role="group" aria-label="Наборы спрайтов"></div>
+      </section>
+
+      <section class="selected-set" aria-labelledby="selected-title">
+        <div class="set-copy">
+          <p class="eyebrow" id="selected-count"></p>
+          <h2 id="selected-title"></h2>
+          <p id="selected-description"></p>
+          <ul class="palette" id="palette" aria-label="Палитра набора"></ul>
+        </div>
+        <a class="button button-primary pack-link" id="download-pack" download>Скачать набор ZIP</a>
+      </section>
+
+      <section class="browse-section" aria-labelledby="browse-heading">
+        <h2 class="visually-hidden" id="browse-heading">Предметы библиотеки</h2>
+        <div class="browse-tools">
+          <div class="search-field">
+            <label for="search">Поиск по всем наборам</label>
+            <input id="search" type="search" placeholder="Например, цветок или карандаш" aria-describedby="search-help" autocomplete="off">
+            <p class="field-help" id="search-help"></p>
+          </div>
+          <fieldset class="background-controls">
+            <legend>Фон просмотра</legend>
+            <div class="background-buttons">
+              <button type="button" data-background="light" aria-pressed="true">Молочный</button>
+              <button type="button" data-background="dark" aria-pressed="false">Тёмный</button>
+              <button type="button" data-background="checker" aria-pressed="false">Клетка</button>
+            </div>
+          </fieldset>
+        </div>
+        <p class="result-count" id="result-count" role="status" aria-live="polite"></p>
+        <div class="sprite-grid" id="sprite-grid"></div>
+        <div class="message-panel empty-state" id="empty-state" hidden>
+          <h3 id="empty-title">Ничего не найдено</h3>
+          <p id="empty-description">Попробуйте другое название или тег.</p>
+          <button id="clear-search" type="button">Очистить поиск</button>
+        </div>
+      </section>
+    </div>
+    <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer class="page-footer wrap"><p>В PNG сохраняется прозрачный фон. Молочный цвет, тёмный фон и клетка нужны только для просмотра.</p></footer>
+
+  <dialog id="asset-dialog" aria-labelledby="detail-title">
+    <div class="dialog-heading">
+      <div><p class="eyebrow" id="detail-set"></p><h2 id="detail-title"></h2></div>
+      <form method="dialog"><button class="close-button" autofocus>Закрыть</button></form>
+    </div>
+    <div class="detail-preview preview-surface"><img id="detail-image" alt=""><p class="image-error" id="detail-image-error" hidden>Не удалось загрузить изображение.</p></div>
+    <p class="detail-meta" id="detail-meta"></p>
+    <div class="detail-actions"><a class="button button-primary" id="detail-download" download>Скачать PNG</a><button id="detail-copy" type="button">Скопировать путь</button></div>
+    <div class="path-fallback" id="path-fallback" hidden>
+      <label for="project-path">Путь для ручного копирования</label>
+      <input id="project-path" type="text" readonly spellcheck="false">
+      <p class="field-help">Выделите путь и скопируйте его через меню или сочетанием клавиш.</p>
+    </div>
+    <p class="copy-status" id="detail-status" role="status" aria-live="polite"></p>
+  </dialog>
+</body>
+</html>

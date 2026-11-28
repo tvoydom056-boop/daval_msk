@@ -1,0 +1,1136 @@
+{
+  "version": 1,
+  "generator": "concepts/online-albums/prepare_media.py",
+  "pillow_version": "12.3.0",
+  "provenance": "Existing project AI illustrations; people and archive scenes are fictional demonstrations.",
+  "photos": [
+    {
+      "name": "first-steps",
+      "source": "assets/collections/photo-concepts-20/originals/pc010.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/first-steps.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 171496,
+          "sha256": "a14c79287813e54ed4b5f7ff19d24b0917817bb775a9b7d3ceea3d7802a460b4",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/first-steps-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 420,
+          "bytes": 34072,
+          "sha256": "cd6da69ef31918f4836e746ce68b26a33167417d86340ed6fac63d1e247599bf",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "family-album",
+      "source": "research/letopis-visuals-2026-11-28/generated/letopis-23-mother-daughter-album.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/family-album.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 750,
+          "bytes": 139548,
+          "sha256": "55311f2b6546b65007749b4d08a6300589f3b49edfdda6f02107e4be093bb44f",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/family-album-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 315,
+          "bytes": 26014,
+          "sha256": "7da250f3a796bd27708f34b99aacca94ba461b4587042b5801191e4eec932864",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "generations",
+      "source": "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/generations.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 750,
+          "bytes": 158214,
+          "sha256": "9eb983c141153d1dc2a7647f130f9937e6fd74b400ab07b17e5c4883a099a160",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/generations-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 315,
+          "bytes": 26026,
+          "sha256": "21f3dc070ee2b594d30303e13a1aaacedf4fb0bdeead0fd9a2958606994fb40b",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "summer-table",
+      "source": "research/letopis-visuals-2026-11-28/generated/letopis-32-summer-dacha-table.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/summer-table.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 563,
+          "bytes": 129446,
+          "sha256": "fd63e132453a7c86166d8fae9c06bfb82861c10526eb509b3dbe2e120226d12e",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/summer-table-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 236,
+          "bytes": 28196,
+          "sha256": "c27f0c02f57f081c33eb871c88c25e8d356c3d1c41a68956dfcef317459a9dc8",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "train",
+      "source": "research/letopis-visuals-2026-11-28/generated/letopis-33-train-window-journey.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/train.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 667,
+          "bytes": 77466,
+          "sha256": "4245a3230d7187abd638c9f725b15581bb5c00700e186bc8bdcf9dcc6b3de0ba",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/train-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 280,
+          "bytes": 14752,
+          "sha256": "cb7e84ec8a5b9b54e5448bb4f3d2bc98f7b05082f51b9eee276f2c54868ad98f",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "seaside",
+      "source": "research/letopis-visuals-2026-11-28/generated/letopis-34-seaside-couple-snapshot.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/seaside.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 667,
+          "bytes": 87130,
+          "sha256": "d3d44d08d97f5f6fbfc2038b54cd0bae1eaf0946307f0806d459fb68a4c8a79c",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/seaside-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 280,
+          "bytes": 19552,
+          "sha256": "c3637b258fce2b05e7ca8adb3adead658980a6ef796deab9eb4036745f6f59b3",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "courtyard",
+      "source": "research/letopis-visuals-2026-11-28/generated/letopis-40-childhood-courtyard.png",
+      "source_width": 1672,
+      "source_height": 941,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/courtyard.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 563,
+          "bytes": 159768,
+          "sha256": "48c896d61b0c3f1b93b96b42cefd80b5e4ea443ff9f5ab958f84f6d8efbbf3a8",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/courtyard-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 236,
+          "bytes": 26032,
+          "sha256": "b7de6ecb04634b4e4eed5a23cc37049913fc921a4890d9a2b5717c9708bdd70d",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wedding",
+      "source": "research/letopis-visuals-2026-11-28/generated/letopis-43-parents-wedding-memory.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/wedding.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 750,
+          "bytes": 72070,
+          "sha256": "161f66f5a9a2f4ee137abb58fda5acacd3bc23857c46c0eef232f7891fa14101",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/wedding-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 315,
+          "bytes": 16786,
+          "sha256": "c785986b8370fc235f10751f4df1a72a07f63a9bf81770407c79d7d07019130b",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "grandfather",
+      "source": "research/letopis-life-details-2026-11-28/generated/letopis-113-grandfather-storytime.png",
+      "source_width": 1448,
+      "source_height": 1086,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/grandfather.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 750,
+          "bytes": 110536,
+          "sha256": "b1cd739b59eee1ef9e810de0b497e9a07de24392669a95f39509d9d0880527d9",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/grandfather-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 315,
+          "bytes": 22642,
+          "sha256": "1b2e19d7e9ae3a5218a9cb3274b579a05a72d0db88ee9744392505862f99b8b2",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "recipe-cooking",
+      "source": "assets/stories/mothers-recipe/01-cooking.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/recipe-cooking.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 667,
+          "bytes": 97282,
+          "sha256": "1aa36b6cef26618a0d5824711f17d937819394c7903d90c5981b74d12261f428",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-cooking-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 280,
+          "bytes": 21632,
+          "sha256": "4d7837eaa1994745adad24799bd42188ac54694c181af19716f4b44f7868caa7",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "recipe-grandmother",
+      "source": "assets/stories/mothers-recipe/02-grandmother.png",
+      "source_width": 1122,
+      "source_height": 1402,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/recipe-grandmother.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 1250,
+          "bytes": 159772,
+          "sha256": "e86ac7c116e73ac92f834f5358360d85796fb4602b0f12b4def4a78d8defee64",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-grandmother-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 525,
+          "bytes": 35100,
+          "sha256": "34b34ec53405628a8cb32727bf6cc18eea0bb39fcc832f72e824f980facfa433",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "recipe-hands",
+      "source": "assets/stories/mothers-recipe/03-hands-and-recipe.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/recipe-hands.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 122370,
+          "sha256": "75a428856ead151fe56319815cb41d07a40375293eed64efc68b12649c81f2b0",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-hands-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 420,
+          "bytes": 29462,
+          "sha256": "9e0e73d8bdb129786d8fe5ece32932f8725e522e878fdeb4063ffb313bb07597",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "name": "recipe-tea",
+      "source": "assets/stories/mothers-recipe/04-tea-and-album.png",
+      "source_width": 1536,
+      "source_height": 1024,
+      "outputs": [
+        {
+          "file": "concepts/online-albums/assets/images/recipe-tea.webp",
+          "format": "WEBP",
+          "width": 1000,
+          "height": 667,
+          "bytes": 106144,
+          "sha256": "6b01b5ada30b60b868b66fc0c76b34a7f8387e3b890b1799c910cbac5b713a78",
+          "quality": 84,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        },
+        {
+          "file": "concepts/online-albums/assets/images/recipe-tea-small.webp",
+          "format": "WEBP",
+          "width": 420,
+          "height": 280,
+          "bytes": 22508,
+          "sha256": "0f56fc515c6c9291d444987b2a3b66470aa984337ab0742a237b839bbaf07a73",
+          "quality": 80,
+          "alpha": false,
+          "alpha_extrema": [
+            255,
+            255
+          ]
+        }
+      ]
+    }
+  ],
+  "sprites": [
+    {
+      "name": "tape",
+      "source": "assets/collections/family-archive/png/18-torn-masking-tape-strip.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        19,
+        1236,
+        1254
+      ],
+      "source_crop_bbox": [
+        94,
+        393,
+        1171,
+        863
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        33,
+        15
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/tape.webp",
+        "format": "WEBP",
+        "width": 640,
+        "height": 280,
+        "bytes": 33716,
+        "sha256": "87471eb89b440fd2ae1fa3b92cb31c757f22575950076fd1a7b959c47d33ce39",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "ticket",
+      "source": "assets/collections/travel/png/06-blank-railway-ticket.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        38,
+        1234,
+        1245
+      ],
+      "source_crop_bbox": [
+        91,
+        371,
+        1163,
+        882
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        33,
+        16
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/ticket.webp",
+        "format": "WEBP",
+        "width": 640,
+        "height": 305,
+        "bytes": 52702,
+        "sha256": "0d2837265a4da53b539dcc0931114a3ad7478f444b158c246a845536bcbb35d0",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "apple-blossom",
+      "source": "assets/collections/plants/png/03-apple-blossom-twig.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        9,
+        1238,
+        1254
+      ],
+      "source_crop_bbox": [
+        56,
+        104,
+        1162,
+        1174
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        34,
+        33
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/apple-blossom.webp",
+        "format": "WEBP",
+        "width": 640,
+        "height": 619,
+        "bytes": 87602,
+        "sha256": "b1d697abad893818010f4aa0b40ea6a4e1f6086b10eddd15231fd4eb4380c674",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "lily",
+      "source": "assets/collections/plants/png/07-lily-of-the-valley-stem.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        39,
+        31,
+        1182,
+        1254
+      ],
+      "source_crop_bbox": [
+        358,
+        54,
+        755,
+        1214
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        12,
+        35
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/lily.webp",
+        "format": "WEBP",
+        "width": 219,
+        "height": 640,
+        "bytes": 34792,
+        "sha256": "dcfc4e28937f0bb4c21819655ddfa67d630bb08b78117f92883d26f0182656c8",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "letters",
+      "source": "assets/collections/family-archive/png/03-tied-letters.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        55,
+        1208,
+        1254
+      ],
+      "source_crop_bbox": [
+        68,
+        222,
+        1176,
+        1053
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        34,
+        25
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/letters.webp",
+        "format": "WEBP",
+        "width": 640,
+        "height": 479,
+        "bytes": 50264,
+        "sha256": "cbe39cb7504a77415b44b48f16874f63e56f09597ba76f77c498f31ba4d332af",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "letters-wide",
+      "source": "assets/collections/family-archive/png/03-tied-letters.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        55,
+        1208,
+        1254
+      ],
+      "source_crop_bbox": [
+        68,
+        222,
+        1176,
+        1053
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        34,
+        25
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/letters-wide.webp",
+        "format": "WEBP",
+        "width": 1000,
+        "height": 749,
+        "bytes": 106730,
+        "sha256": "a390a23e964025f89f31005429cdde6ad84299107714daa4feab68d8ed08eb4e",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "envelope",
+      "source": "assets/collections/family-archive/png/02-open-envelope.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        47,
+        1168,
+        1254
+      ],
+      "source_crop_bbox": [
+        130,
+        89,
+        1116,
+        1156
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        30,
+        33
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/envelope.webp",
+        "format": "WEBP",
+        "width": 591,
+        "height": 640,
+        "bytes": 45640,
+        "sha256": "eaa7a232cc3c1933003af2faeef19b27efa749f3108b943062524d26b588aa66",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "postcard",
+      "source": "assets/collections/family-archive/png/06-blank-postcard.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        25,
+        32,
+        1192,
+        1168
+      ],
+      "source_crop_bbox": [
+        55,
+        230,
+        1191,
+        1015
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        35,
+        24
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/postcard.webp",
+        "format": "WEBP",
+        "width": 640,
+        "height": 442,
+        "bytes": 36388,
+        "sha256": "bc49a78da8f262ce97a66e1338c5806fa13eaec5d5b28c8bc224a5ae63ab1530",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "tape-ui",
+      "source": "assets/collections/family-archive/png/18-torn-masking-tape-strip.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        19,
+        1236,
+        1254
+      ],
+      "source_crop_bbox": [
+        94,
+        393,
+        1171,
+        863
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        33,
+        15
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/tape-ui.webp",
+        "format": "WEBP",
+        "width": 160,
+        "height": 70,
+        "bytes": 4174,
+        "sha256": "b2f7c7122cb0c3c3c6c5e67c4f7c5d2983554e49810ee553a50c02f6292412d1",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "ticket-ui",
+      "source": "assets/collections/travel/png/06-blank-railway-ticket.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        38,
+        1234,
+        1245
+      ],
+      "source_crop_bbox": [
+        91,
+        371,
+        1163,
+        882
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        33,
+        16
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/ticket-ui.webp",
+        "format": "WEBP",
+        "width": 256,
+        "height": 122,
+        "bytes": 8662,
+        "sha256": "7533da37ebb4d970019de7b64cdd1d029c847918e9b207cb0b1972c2266d79be",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "apple-blossom-ui",
+      "source": "assets/collections/plants/png/03-apple-blossom-twig.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        9,
+        1238,
+        1254
+      ],
+      "source_crop_bbox": [
+        56,
+        104,
+        1162,
+        1174
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        34,
+        33
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/apple-blossom-ui.webp",
+        "format": "WEBP",
+        "width": 256,
+        "height": 248,
+        "bytes": 20826,
+        "sha256": "6a8950372c6867a145148b8e3b68c2d7793b236ddd5dbcc4d00005542f188ca2",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "lily-ui",
+      "source": "assets/collections/plants/png/07-lily-of-the-valley-stem.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        39,
+        31,
+        1182,
+        1254
+      ],
+      "source_crop_bbox": [
+        358,
+        54,
+        755,
+        1214
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        12,
+        35
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/lily-ui.webp",
+        "format": "WEBP",
+        "width": 88,
+        "height": 256,
+        "bytes": 9658,
+        "sha256": "11cd771919dce60186bfe96ac52689ce546fae4764b03b5fd5518f204a09f257",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "letters-ui",
+      "source": "assets/collections/family-archive/png/03-tied-letters.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        55,
+        1208,
+        1254
+      ],
+      "source_crop_bbox": [
+        68,
+        222,
+        1176,
+        1053
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        34,
+        25
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/letters-ui.webp",
+        "format": "WEBP",
+        "width": 192,
+        "height": 144,
+        "bytes": 9236,
+        "sha256": "03268ca91cd86869cac11224bd4269578a333fa6717773308e149ebcdd2a65cf",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "name": "envelope-ui",
+      "source": "assets/collections/family-archive/png/02-open-envelope.png",
+      "source_width": 1254,
+      "source_height": 1254,
+      "source_alpha_bbox": [
+        0,
+        47,
+        1168,
+        1254
+      ],
+      "source_crop_bbox": [
+        130,
+        89,
+        1116,
+        1156
+      ],
+      "crop_alpha_threshold": 4,
+      "padding_fraction": 0.03,
+      "padding_source_pixels": [
+        30,
+        33
+      ],
+      "output": {
+        "file": "concepts/online-albums/assets/sprites/envelope-ui.webp",
+        "format": "WEBP",
+        "width": 406,
+        "height": 440,
+        "bytes": 23662,
+        "sha256": "8137e6b789cee1cf1fd80a2d90fb35d376a5d5646c2feda80bc18609df3911c6",
+        "quality": 88,
+        "alpha": true,
+        "alpha_extrema": [
+          0,
+          255
+        ]
+      }
+    }
+  ],
+  "source_checks": [
+    {
+      "file": "assets/collections/photo-concepts-20/originals/pc010.png",
+      "sha256_before": "e95e4f2176dbf5a7a018a820ff1405514dc86347f109783956ece955a0aaa24c",
+      "sha256_after": "e95e4f2176dbf5a7a018a820ff1405514dc86347f109783956ece955a0aaa24c",
+      "unchanged": true
+    },
+    {
+      "file": "research/letopis-visuals-2026-11-28/generated/letopis-23-mother-daughter-album.png",
+      "sha256_before": "8b492230b2fb269d7f41061049bf99354494bde220f6c39c67cdc48f3d2a8cf5",
+      "sha256_after": "8b492230b2fb269d7f41061049bf99354494bde220f6c39c67cdc48f3d2a8cf5",
+      "unchanged": true
+    },
+    {
+      "file": "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png",
+      "sha256_before": "63a5251c0ec8f53f4be49105fa6e057853f4deddd2bc1c19baee8d353e56ddcf",
+      "sha256_after": "63a5251c0ec8f53f4be49105fa6e057853f4deddd2bc1c19baee8d353e56ddcf",
+      "unchanged": true
+    },
+    {
+      "file": "research/letopis-visuals-2026-11-28/generated/letopis-32-summer-dacha-table.png",
+      "sha256_before": "2f0183c2e6944c3070f9f0e78a1082e5c9be4ff216788959f066ed0b87b57d10",
+      "sha256_after": "2f0183c2e6944c3070f9f0e78a1082e5c9be4ff216788959f066ed0b87b57d10",
+      "unchanged": true
+    },
+    {
+      "file": "research/letopis-visuals-2026-11-28/generated/letopis-33-train-window-journey.png",
+      "sha256_before": "8c8910939c43702b3b74b30ef20f93d037314cbbb26f9260ef5c8c7d3278cab6",
+      "sha256_after": "8c8910939c43702b3b74b30ef20f93d037314cbbb26f9260ef5c8c7d3278cab6",
+      "unchanged": true
+    },
+    {
+      "file": "research/letopis-visuals-2026-11-28/generated/letopis-34-seaside-couple-snapshot.png",
+      "sha256_before": "797f270cf7be04f327302dd00f1bfe8088ee4a2dc03f9c01bfe7754d9cdc5825",
+      "sha256_after": "797f270cf7be04f327302dd00f1bfe8088ee4a2dc03f9c01bfe7754d9cdc5825",
+      "unchanged": true
+    },
+    {
+      "file": "research/letopis-visuals-2026-11-28/generated/letopis-40-childhood-courtyard.png",
+      "sha256_before": "d5e017e467af317b7315b8c82365c15be1bfa1deed07a0272b4f13c9a1bb6cd5",
+      "sha256_after": "d5e017e467af317b7315b8c82365c15be1bfa1deed07a0272b4f13c9a1bb6cd5",
+      "unchanged": true
+    },
+    {
+      "file": "research/letopis-visuals-2026-11-28/generated/letopis-43-parents-wedding-memory.png",
+      "sha256_before": "c55de6c951d371b50e75fa97b312d93419148ac9d8fcfd898cb09babd6ebfc31",
+      "sha256_after": "c55de6c951d371b50e75fa97b312d93419148ac9d8fcfd898cb09babd6ebfc31",
+      "unchanged": true
+    },
+    {
+      "file": "research/letopis-life-details-2026-11-28/generated/letopis-113-grandfather-storytime.png",
+      "sha256_before": "ddbb01a7849e2a33511ede613788058f48e3c3dacc4c0a6875d65acacbc0dbc4",
+      "sha256_after": "ddbb01a7849e2a33511ede613788058f48e3c3dacc4c0a6875d65acacbc0dbc4",
+      "unchanged": true
+    },
+    {
+      "file": "assets/stories/mothers-recipe/01-cooking.png",
+      "sha256_before": "1b525318dfa2f4203e4531452db3c43a3b3363eb33a4cf04cfb8d9de26ccb677",
+      "sha256_after": "1b525318dfa2f4203e4531452db3c43a3b3363eb33a4cf04cfb8d9de26ccb677",
+      "unchanged": true
+    },
+    {
+      "file": "assets/stories/mothers-recipe/02-grandmother.png",
+      "sha256_before": "4b1677b74c39fe046e2dbcfc1056177042a57ac01dc3bb36d1b94d8d3e05d91a",
+      "sha256_after": "4b1677b74c39fe046e2dbcfc1056177042a57ac01dc3bb36d1b94d8d3e05d91a",
+      "unchanged": true
+    },
+    {
+      "file": "assets/stories/mothers-recipe/03-hands-and-recipe.png",
+      "sha256_before": "ae293af71b1852b86dfc4cb64d641112cc0a9dce59be249e02500d8538125dfc",
+      "sha256_after": "ae293af71b1852b86dfc4cb64d641112cc0a9dce59be249e02500d8538125dfc",
+      "unchanged": true
+    },
+    {
+      "file": "assets/stories/mothers-recipe/04-tea-and-album.png",
+      "sha256_before": "211c967860ff7d9043a45f350d0a5afdd80fdf6557c7ee57f1eb3121b52734ca",
+      "sha256_after": "211c967860ff7d9043a45f350d0a5afdd80fdf6557c7ee57f1eb3121b52734ca",
+      "unchanged": true
+    },
+    {
+      "file": "assets/collections/family-archive/png/18-torn-masking-tape-strip.png",
+      "sha256_before": "ec436d855e42af36202308ee8c2894f15d3c46c733d4cd171845c3a7d91dac46",
+      "sha256_after": "ec436d855e42af36202308ee8c2894f15d3c46c733d4cd171845c3a7d91dac46",
+      "unchanged": true
+    },
+    {
+      "file": "assets/collections/travel/png/06-blank-railway-ticket.png",
+      "sha256_before": "35768d4192c52bf55dfa5f867d2aea79e7558e38a204f7bdb6b4adb252de6258",
+      "sha256_after": "35768d4192c52bf55dfa5f867d2aea79e7558e38a204f7bdb6b4adb252de6258",
+      "unchanged": true
+    },
+    {
+      "file": "assets/collections/plants/png/03-apple-blossom-twig.png",
+      "sha256_before": "882df11cbf72f7098684318d19c2418fdb8b479ff9f0bd1d36c4a029506e03cd",
+      "sha256_after": "882df11cbf72f7098684318d19c2418fdb8b479ff9f0bd1d36c4a029506e03cd",
+      "unchanged": true
+    },
+    {
+      "file": "assets/collections/plants/png/07-lily-of-the-valley-stem.png",
+      "sha256_before": "d13ebff688bf775833d44bc531985b02065bfabb16beac615e7d529ab2a94d34",
+      "sha256_after": "d13ebff688bf775833d44bc531985b02065bfabb16beac615e7d529ab2a94d34",
+      "unchanged": true
+    },
+    {
+      "file": "assets/collections/family-archive/png/03-tied-letters.png",
+      "sha256_before": "c26ff50c28805f27942a5e5828daef2fb33908df08b574daf9bbb3233fa05f24",
+      "sha256_after": "c26ff50c28805f27942a5e5828daef2fb33908df08b574daf9bbb3233fa05f24",
+      "unchanged": true
+    },
+    {
+      "file": "assets/collections/family-archive/png/02-open-envelope.png",
+      "sha256_before": "1b074f7b093c83c6eb1df20ac2b2522b3cc6038864f2e3d90900bc01bc1b426d",
+      "sha256_after": "1b074f7b093c83c6eb1df20ac2b2522b3cc6038864f2e3d90900bc01bc1b426d",
+      "unchanged": true
+    },
+    {
+      "file": "assets/collections/family-archive/png/06-blank-postcard.png",
+      "sha256_before": "54c25e55cd62325afde85d43f131a847de328514fa04f109f9ba738fe0e4422e",
+      "sha256_after": "54c25e55cd62325afde85d43f131a847de328514fa04f109f9ba738fe0e4422e",
+      "unchanged": true
+    }
+  ],
+  "totals": {
+    "files": 40,
+    "bytes": 2438068
+  }
+}

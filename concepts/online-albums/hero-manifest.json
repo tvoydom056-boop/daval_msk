@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "scope": "Night hero only; original fifteen reader pages unchanged.",
+  "source": "assets/hero/night-clean.png",
+  "source_sha256": "b48c9ac70317d5639910bc372c4210dcc11f0159ac6c30e64b9a202443669e6d",
+  "size": [
+    1536,
+    1024
+  ],
+  "outputs": [
+    {
+      "file": "assets/hero/night-clean.webp",
+      "width": 1440,
+      "height": 960,
+      "bytes": 246778,
+      "sha256": "2dd4636df04be67e1ff1cbab348d739f4f3435cbcedd79d7a03a3161bae85f8c"
+    },
+    {
+      "file": "assets/hero/night-clean-small.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 37622,
+      "sha256": "c970056faa36380d08580739144fdc6b94229efd780a655d946773a7b1a581d2"
+    }
+  ],
+  "prompt": "assets/hero/prompt.json",
+  "overlay": {
+    "coordinate_system": [
+      1536,
+      1024
+    ],
+    "red_star_source": "../../assets/album-sprites/png/starry-childhood/red-star.png",
+    "red_star_centres": [
+      [
+        618.5,
+        293
+      ],
+      [
+        683,
+        550
+      ]
+    ],
+    "cream_star_centre": [
+      668.5,
+      398
+    ],
+    "underline_region": [
+      452,
+      169,
+      655,
+      218
+    ]
+  }
+}

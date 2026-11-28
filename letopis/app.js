@@ -415,20 +415,15 @@
     slotsToggle.style.visibility = dock.hidden ? 'hidden' : '';
   }
 
-  /* Демонстрационная шкала голоса, как в v1. Звук не подменяется. */
+  /* Статичная иллюстрация места для семейной записи. */
   const wave = $('#wave'), ctx = wave.getContext('2d');
   const bars = Array.from({ length: 72 }, (_, i) => .15 + .75 * Math.abs(Math.sin(i * .55) * Math.cos(i * .17 + 1)));
-  let playing = false, audioTime = 0;
-  const formatTime = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
   function drawWave() {
     const w = wave.clientWidth, h = 64, dpr = devicePixelRatio || 1;
     if (wave.width !== w * dpr || wave.height !== h * dpr) { wave.width = w * dpr; wave.height = h * dpr; }
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h);
-    bars.forEach((b, i) => { ctx.fillStyle = i / bars.length < audioTime / 42 ? '#c9894a' : '#c8bbab'; const bh = Math.max(3, b * h); ctx.fillRect(i * w / bars.length + 1, (h - bh) / 2, Math.max(1.5, w / bars.length - 3), bh); });
-    $('#playTime').textContent = `${formatTime(audioTime)} / 0:42`;
+    bars.forEach((b, i) => { ctx.fillStyle = '#c8bbab'; const bh = Math.max(3, b * h); ctx.fillRect(i * w / bars.length + 1, (h - bh) / 2, Math.max(1.5, w / bars.length - 3), bh); });
   }
-  $('#playBtn').addEventListener('click', () => { playing = !playing; $('#playBtn').textContent = playing ? 'Пауза' : 'Слушать'; });
-  visibility.observe($('.player'));
 
   let scrollDirty = true, resizeTimer;
   addEventListener('scroll', () => { scrollDirty = true; }, { passive: true });
@@ -512,10 +507,6 @@
         inkVisible = true;
       });
       if (inkVisible && !reduced && now - lastInk > 125) { $('#inkNoise').setAttribute('seed', String(Math.floor(now / 125) % 11)); lastInk = now; }
-      if (playing && visible.has($('.player'))) {
-        audioTime = Math.min(42, audioTime + dt / 1000); drawWave();
-        if (audioTime >= 42) { playing = false; audioTime = 0; $('#playBtn').textContent = 'Слушать'; }
-      }
       if (scrollDirty) {
         const inServices = $('.archive-services').getBoundingClientRect().top < 70;
         const onPaper = panels.some(p => { const r = p.el.getBoundingClientRect(); return r.top < 70 && r.bottom > 70; }) || $$('.chapter-quote').some(el => { const r = el.getBoundingClientRect(); return r.top < 70 && r.bottom > 70; });

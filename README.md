@@ -64,6 +64,8 @@ python -m http.server 8765
 | Аудиопилот и альбом | [Инструкция](v3/letopis-voice/README.md) |
 | Самостоятельный scrapbook | [Альбом](letopis-scrapbook/index.html) |
 | Пять концептов «Повода» | [Концепты](concepts/povod-calm-five/index.html) |
+| Три бумажных мира: альбомы по 5 страниц | [Концепция](concepts/online-albums/index.html), [запуск и ограничения](concepts/online-albums/README.md) |
+| Спрайты для 12 стилистик альбомов и общий набор | [159 PNG и 13 ZIP](assets/album-sprites/README.md), [библиотека и запуск](concepts/album-sprites/README.md) |
 | GIF-вариант «Летописи» | [Сохранённый вариант](prototypes/letopis-photo-animation/letopis/index.html) |
 | Прежний редизайн «Повода» | [Вариант](prototypes/povod-redesign/povod/index.html) |
 | Незавершённый вариант из stash | [Исходники](prototypes/povod-growth-stash/SOURCE.md) |

@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-29",
+  "mode": "OpenAI built-in imagegen",
+  "status": "concept",
+  "fictional_people": true,
+  "scope": "Five new single-spread visual album concepts; existing three live albums unchanged.",
+  "search_note": "Pinterest queries returned no results; own project references used.",
+  "entries": [
+    {
+      "id": "cyanotype-summer",
+      "file": "01-cyanotype-summer.png",
+      "title": "Отпечатки лета",
+      "direction": "Цианотипия и ботанические отпечатки",
+      "prompt": "Use case: product-mockup. Create ONE brand-new photorealistic tactile handmade family photo album, open to a single two-page spread, landscape 3:2, ideally 1536x1024. Input image 1 is the user's screenshot, a reference for the warm handmade album family, not a UI to reproduce. Input image 2 is our own album reference, for physical construction, paper realism and lighting only. These are references, NOT edit targets. Do not reproduce their faces, existing titles or composition. Invent new fictional people and memories, with consistent natural faces within this one spread. Natural candid FAMILY PHOTOGRAPHS must remain the main content, taking around half the page area, not paintings or cartoon people. Make this a distinctly new material/design family. Show the entire real open book, all corners, page thickness, visible central sewn gutter, cloth cover rim and soft tabletop shadow; book fills around 92% of width, neutral warm pale tabletop. Overhead product photography with slight perspective and soft daylight. Visibly real paper fibres, tiny handmade imperfections and plausible glue/contact shadows. One coherent craft system, thoughtful asymmetry, readable large photographs, no decoration over faces. No website UI, no cards grid, no hands holding book, no watermark, no brand, no extra captions or tiny gibberish. Exact Russian title and short caption specified below, legible artist handwriting or hand-printed type.\n\nMaterial direction: authentic CYANOTYPE, deep Prussian-blue cotton rag paper with white negative fern and meadow-grass sunprints, deckled ivory photo mounts and a little translucent tissue. NOT a night-sky album: absolutely no moon or stars. Palette indigo/white with small moss-green botanical accents. Four natural-colour candid family photos of parents and two children spending a summer afternoon outdoors, gardening and picnicking. Keep the photos in natural colours, do not cyanotype the people. Compose a loose cluster of three small pinned photos on one page and one generous family portrait on the other; cyanotype plants extend through clear paper margins and frame the photographs. Large exact title \"Отпечатки лета\" in white handwritten ink. One small cream paper caption \"Здесь мы росли\". Warm human craft, artistic printmaking, not a generic blue scrapbook.",
+      "references": [
+        {
+          "role": "user screenshot style reference",
+          "source": "user attachment; not stored as a project asset"
+        },
+        {
+          "role": "project material and book-construction reference",
+          "file": "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+        }
+      ]
+    },
+    {
+      "id": "kirigami-small-world",
+      "file": "02-kirigami-small-world.png",
+      "title": "Маленький большой мир",
+      "direction": "Киригами и объёмный бумажный мир",
+      "prompt": "Use case: product-mockup. Create ONE brand-new photorealistic tactile handmade family photo album, open to a single two-page spread, landscape 3:2, ideally 1536x1024. Input image 1 is the user's screenshot, a reference for the warm handmade album family, not a UI to reproduce. Input image 2 is our own album reference, for physical construction, paper realism and lighting only. These are references, NOT edit targets. Do not reproduce their faces, existing titles or composition. Invent new fictional people and memories, with consistent natural faces within this one spread. Natural candid FAMILY PHOTOGRAPHS must remain the main content, taking around half the page area, not paintings or cartoon people. Make this a distinctly new material/design family. Show the entire real open book, all corners, page thickness, visible central sewn gutter, cloth cover rim and soft tabletop shadow; book fills around 92% of width, neutral warm pale tabletop. Overhead product photography with slight perspective and soft daylight. Visibly real paper fibres, tiny handmade imperfections and plausible glue/contact shadows. One coherent craft system, thoughtful asymmetry, readable large photographs, no decoration over faces. No website UI, no cards grid, no hands holding book, no watermark, no brand, no extra captions or tiny gibberish. Exact Russian title and short caption specified below, legible artist handwriting or hand-printed type.\n\nMaterial direction: a genuinely handmade KIRIGAMI POP-UP photo album. Cream pages, folded peach/apricot, sage and pale teal cardstock. A low sculptural pop-up paper house and two folded trees rise from the central gutter; believable hinges, tabs, scored folds and shadows. Several photographic cards are mounted like opening paper windows, but humans remain ordinary flat photographs, NOT standing cutout figures. Three or four natural photos of a fictional family with a preschool child moving into a sunny home, playing in the garden and building a blanket fort. One photo large enough to read clearly. Show a slightly oblique overhead view that reveals the small 3D paper construction while keeping the entire book visible. Exact handwritten title \"Маленький большой мир\" on a broad cream strip. One paper note \"Дом начинается с нас\". Rich surprising paper engineering, tactile and warm; avoid merely drawing a flat house or copying the reference's flat torn-paper house.",
+      "references": [
+        {
+          "role": "user screenshot style reference",
+          "source": "user attachment; not stored as a project asset"
+        },
+        {
+          "role": "project material and book-construction reference",
+          "file": "output/album-warm/design-studies-2026-11-28/45-coloured-paper-home.png"
+        }
+      ]
+    },
+    {
+      "id": "linocut-warm-days",
+      "file": "03-linocut-warm-days.png",
+      "title": "Дни, которые греют",
+      "direction": "Линогравюра, штампы и тёплая графика",
+      "prompt": "Use case: product-mockup. Create ONE brand-new photorealistic tactile handmade family photo album, open to a single two-page spread, landscape 3:2, ideally 1536x1024. Input image 1 is the user's screenshot, a reference for the warm handmade album family, not a UI to reproduce. Input image 2 is our own album reference, for physical construction, paper realism and lighting only. These are references, NOT edit targets. Do not reproduce their faces, existing titles or composition. Invent new fictional people and memories, with consistent natural faces within this one spread. Natural candid FAMILY PHOTOGRAPHS must remain the main content, taking around half the page area, not paintings or cartoon people. Make this a distinctly new material/design family. Show the entire real open book, all corners, page thickness, visible central sewn gutter, cloth cover rim and soft tabletop shadow; book fills around 92% of width, neutral warm pale tabletop. Overhead product photography with slight perspective and soft daylight. Visibly real paper fibres, tiny handmade imperfections and plausible glue/contact shadows. One coherent craft system, thoughtful asymmetry, readable large photographs, no decoration over faces. No website UI, no cards grid, no hands holding book, no watermark, no brand, no extra captions or tiny gibberish. Exact Russian title and short caption specified below, legible artist handwriting or hand-printed type.\n\nMaterial direction: bold handmade LINOCUT PRINTING on thick warm ivory paper, matte coral/vermilion and charcoal black ink, carved grooves, imperfect ink coverage and slight print misregistration. A joyful contemporary folk-art family album, clearly distinct from beige torn-paper collage. Use striking hand-carved sun, small birds, leaves and an irregular border as one consistent graphic vocabulary, restrained enough to leave faces clear. One large oval-mounted family photograph and three differently sized rectangular candid photographs: a fictional multigenerational family at a weekend picnic and around an outdoor table. Photos stay realistic and naturally coloured. Strong clear composition and generous blocks of visible paper; no busy patchwork, no generic stickers. Exact title \"Дни, которые греют\" in beautiful uneven hand-printed Cyrillic lettering. Small handwritten caption \"Вместе теплее\". Photographed real ink and paper relief, not a flat vector poster.",
+      "references": [
+        {
+          "role": "user screenshot style reference",
+          "source": "user attachment; not stored as a project asset"
+        },
+        {
+          "role": "project material and book-construction reference",
+          "file": "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+        }
+      ]
+    },
+    {
+      "id": "quilling-paper-tenderness",
+      "file": "04-quilling-paper-tenderness.png",
+      "title": "Нежность из бумаги",
+      "direction": "Квиллинг и пастельные бумажные завитки",
+      "prompt": "Use case: product-mockup. Create ONE brand-new photorealistic tactile handmade family photo album, open to a single two-page spread, landscape 3:2, ideally 1536x1024. Input image 1 is the user's screenshot, a reference for the warm handmade album family, not a UI to reproduce. Input image 2 is our own album reference, for physical construction, paper realism and lighting only. These are references, NOT edit targets. Do not reproduce their faces, existing titles or composition. Invent new fictional people and memories, with consistent natural faces within this one spread. Natural candid FAMILY PHOTOGRAPHS must remain the main content, taking around half the page area, not paintings or cartoon people. Make this a distinctly new material/design family. Show the entire real open book, all corners, page thickness, visible central sewn gutter, cloth cover rim and soft tabletop shadow; book fills around 92% of width, neutral warm pale tabletop. Overhead product photography with slight perspective and soft daylight. Visibly real paper fibres, tiny handmade imperfections and plausible glue/contact shadows. One coherent craft system, thoughtful asymmetry, readable large photographs, no decoration over faces. No website UI, no cards grid, no hands holding book, no watermark, no brand, no extra captions or tiny gibberish. Exact Russian title and short caption specified below, legible artist handwriting or hand-printed type.\n\nMaterial direction: delicate but visibly three-dimensional QUILLING made of narrow rolled paper strips. Fine exposed strip edges, small spirals, loose petals and curved stems casting tiny realistic shadows on cream cotton pages. Palette lavender, pistachio, pale peach, a little butter yellow, no glitter and no plastic. Quilling forms a few graceful connected flowers and arcs around three large photographic frames; do not cover the photos or fill every margin with flowers. A tender fictional family album featuring a mother and young daughter embracing, father and daughter reading, and a candid little family celebration. Photographs natural, intimate, warm and readable, not oversmoothed. One generous oval portrait opposite two irregular paper-mounted photos, unbalanced in an intentional handcrafted way. Exact pencil-lettered title \"Нежность из бумаги\". Small caption on a soft paper label \"Так много в маленьком\". A believable artisan book, not a wedding greeting card or generic floral decoration.",
+      "references": [
+        {
+          "role": "user screenshot style reference",
+          "source": "user attachment; not stored as a project asset"
+        },
+        {
+          "role": "project material and book-construction reference",
+          "file": "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+        }
+      ]
+    },
+    {
+      "id": "pearl-light-moments",
+      "file": "05-pearl-light-moments.png",
+      "title": "Светлые мгновения",
+      "direction": "Перламутровая бумага, тиснение и фольга",
+      "prompt": "Use case: product-mockup. Create ONE brand-new photorealistic tactile handmade family photo album, open to a single two-page spread, landscape 3:2, ideally 1536x1024. Input image 1 is the user's screenshot, a reference for the warm handmade album family, not a UI to reproduce. Input image 2 is our own album reference, for physical construction, paper realism and lighting only. These are references, NOT edit targets. Do not reproduce their faces, existing titles or composition. Invent new fictional people and memories, with consistent natural faces within this one spread. Natural candid FAMILY PHOTOGRAPHS must remain the main content, taking around half the page area, not paintings or cartoon people. Make this a distinctly new material/design family. Show the entire real open book, all corners, page thickness, visible central sewn gutter, cloth cover rim and soft tabletop shadow; book fills around 92% of width, neutral warm pale tabletop. Overhead product photography with slight perspective and soft daylight. Visibly real paper fibres, tiny handmade imperfections and plausible glue/contact shadows. One coherent craft system, thoughtful asymmetry, readable large photographs, no decoration over faces. No website UI, no cards grid, no hands holding book, no watermark, no brand, no extra captions or tiny gibberish. Exact Russian title and short caption specified below, legible artist handwriting or hand-printed type.\n\nMaterial direction: a luminous artisan album made from PEARLESCENT IVORY PAPER, subtle blind-embossed botanical lines, small champagne-foil details and translucent handmade vellum pockets. Keep it warm, irregular and personal rather than formal minimalism. The pearl sheen appears only where real soft daylight grazes paper; foil delicate, never mirror chrome, no glitter, no CGI gloss. Cream, blush and warm silver/champagne palette. Three generous natural-colour family photographs: an older couple laughing with grown children on a porch, a warm grandmother/grandchild portrait, and a small candid family meal. One large photo on one page and two overlapping photo pockets with a visibly lifted translucent flap on the other; tissue reveals the image beneath without obscuring faces. A few handmade paper tabs, a tiny pressed petal and embossed texture enrich the margins. Exact warm-grey handwritten title \"Светлые мгновения\". One small paper caption \"То, что остаётся с нами\". Show actual thickness, binding and contact shadows, not a flat invitation design.",
+      "references": [
+        {
+          "role": "user screenshot style reference",
+          "source": "user attachment; not stored as a project asset"
+        },
+        {
+          "role": "project material and book-construction reference",
+          "file": "output/album-warm/design-studies-2026-11-28/52-memories-under-vellum.png"
+        }
+      ]
+    }
+  ]
+}

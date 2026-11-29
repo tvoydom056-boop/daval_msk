@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-29",
+  "complete": true,
+  "reviewed": 30,
+  "expected": 30,
+  "status": "PASS",
+  "method": "Individual full PNG inspection plus complete contact-sheet comparison. Composition, photo scale/count, mounting and material were assessed visually; SHA identifies reviewed bytes, not originality.",
+  "reviewScope": {
+    "root": "All30 PNGs individually and final root-contact30.jpg; IAB1440/375, gallery/filter/notes/zoom/reset",
+    "independent": "atmosphere_concepts inspected20 native PNGs; pinterest_archive_editorial inspected the other10 native PNGs. Final30 also compared on contact30-v2.png. Three revised originals rechecked.",
+    "userApproval": false,
+    "technicalQAIsSeparate": true
+  },
+  "contactSheets": [
+    "output/album-warm/individual-art-20261129/root-contact30.jpg",
+    "output/album-warm/style-art-30-2026-11-29/art-review/contact-30-v2.png"
+  ],
+  "sceneCountDistribution": {
+    "1": 4,
+    "2": 12,
+    "3": 10,
+    "4": 4
+  },
+  "comparisons": [
+    {
+      "ids": [
+        "first-stitches",
+        "evening-kite"
+      ],
+      "axes": [
+        "Объятие против движения бегущего ребёнка",
+        "Вышитое дерево с круглыми снимками против ромба воздушного змея",
+        "Плотная стёганая поверхность против открытого синего поля с натянутой нитью"
+      ],
+      "reviewer": "independent GPT art review"
+    },
+    {
+      "ids": [
+        "striped-summer",
+        "family-date-ribbon"
+      ],
+      "axes": [
+        "Отдельные диагональные фотоостровки против непрерывной складной фотоленты",
+        "Лоскутная ткань и кружево против рваной бумажной гармошки",
+        "Разные круглые и фигурные окна против последовательности четырёх прямоугольных сцен"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "threads-of-generations",
+        "lace-sunday"
+      ],
+      "axes": [
+        "Сцена объятий в кресле против чтения у лампы",
+        "Крупный вязаный манжет справа против отдёрнутой кружевной занавески слева",
+        "Три сцены против двух"
+      ],
+      "reviewer": "independent GPT art review"
+    },
+    {
+      "ids": [
+        "lucky-loop",
+        "apple-pie-day"
+      ],
+      "axes": [
+        "Главная семейная сцена справа против главной сцены слева",
+        "Объёмный фартук против кухонного пергамента",
+        "Вертикальный ряд миниатюр против крупных пищевых и ручных деталей"
+      ],
+      "reviewer": "independent GPT art review"
+    },
+    {
+      "ids": [
+        "photo-reverse",
+        "warm-evening-guests"
+      ],
+      "axes": [
+        "Доминирует старый свадебный отпечаток против большого современного портрета пары",
+        "Загнутый уголок фотографии против раскрывающегося тиснёного медальона",
+        "Кремовая архивная бумага против сливового бархата с золотой нитью"
+      ],
+      "reviewer": "independent GPT art review"
+    },
+    {
+      "ids": [
+        "letter-between-years",
+        "inventory-of-precious"
+      ],
+      "axes": [
+        "Плоское письмо и конверт против объёмного предметного ящика",
+        "Единственный совместный снимок против двух временных слоёв",
+        "Доминанта пустой исписанной бумаги против набора часов, ключа и фотографии"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "dark-velvet",
+        "family-date-ribbon"
+      ],
+      "axes": [
+        "Крупный левый кадр и изогнутая плёнка справа против единой диагональной гармошки",
+        "Бархат и светопроницаемая плёнка против матовой рваной бумаги",
+        "Разная иерархия масштабов против равноправной цепочки кадров"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "good-round-day",
+        "summer-pockets"
+      ],
+      "axes": [
+        "Несколько бумажных грядок с тремя сценами против одной крупной сцены",
+        "Объёмные вырезанные растения против прозрачного листа кальки",
+        "Диагональный многослойный коллаж против большого отгибаемого полупрозрачного листа"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "sunny-windowsill",
+        "dacha-calendar"
+      ],
+      "axes": [
+        "Вертикальный фасад дома против плана участка",
+        "Фото внутри двери и окна против фото среди грядок и дорожек",
+        "Три фотографические сцены против двух"
+      ],
+      "reviewer": "independent GPT art review"
+    },
+    {
+      "ids": [
+        "summer-pockets",
+        "summer-herbs"
+      ],
+      "axes": [
+        "Полупрозрачная калька над общей садовой сценой против макроснимка ладоней",
+        "Гербарий под листом против стебля, выходящего из фотографии",
+        "Одна фотографическая сцена против двух"
+      ],
+      "reviewer": "independent GPT art review"
+    },
+    {
+      "ids": [
+        "shore-between-pages",
+        "together-again"
+      ],
+      "axes": [
+        "Горизонтальная береговая панорама против нижней диагональной семейной сцены",
+        "Ростовая вырезка стоящей пары против сидящей группы на пледе",
+        "Акварельная волна и калька-карман против клетчатой ткани и бумажного плетения"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "train-windows",
+        "linen-suitcase"
+      ],
+      "axes": [
+        "Большая сцена у поездного окна против двух левых снимков под ремнями",
+        "Складная пейзажная полоса против огромной багажной бирки",
+        "Сетчатый билетный карман против перекрещённых льняных лент"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "open-air-morning",
+        "paper-weekend"
+      ],
+      "axes": [
+        "Крафтовая палатка с одной семейной сценой против театра с семейной сценой и ростовой вырезкой",
+        "Крупный план шнуровки справа против фигуры ребёнка с картонным домом",
+        "Два фотографических сюжета против трёх"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "road-home",
+        "dacha-calendar"
+      ],
+      "axes": [
+        "Одна длинная извилистая дорога против миниатюрного плана участка",
+        "Полноразмерное домашнее крыльцо справа против садового стола с ягодами",
+        "Пейзажные бумажные слои против множества рельефных грядок"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "paper-weekend",
+        "celebration-in-folds"
+      ],
+      "axes": [
+        "Театральная сцена с кулисами против складчатого бумажного торта",
+        "Ростовая вырезка ребёнка справа против второй большой семейной фотографии",
+        "Три фотографические сцены против двух"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "notebook-moments",
+        "quiet-denim"
+      ],
+      "axes": [
+        "Рисование за столом против сравнения роста в разные годы",
+        "Фото в крыше карандашного дома против двух ростовых вырезок у мерной ленты",
+        "Тетрадная бумага против денима и тканевой ленты"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "yellow-thread",
+        "summer-herbs"
+      ],
+      "axes": [
+        "Крупные босые ноги справа против ладоней с ромашками слева",
+        "Следы в акварельной воде против засушенных цветочных стеблей",
+        "Один макрокадр против макрокадра и малого портрета"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    },
+    {
+      "ids": [
+        "our-long-table",
+        "together-again"
+      ],
+      "axes": [
+        "Единый горизонтальный стол на двух листах против семейной группы справа с малым кадром слева",
+        "Одна панорамная фотография против двух сцен",
+        "Льняная скатерть с вышивкой против свободных складок клетчатого пикникового пледа"
+      ],
+      "reviewer": "root contact-sheet comparison"
+    }
+  ],
+  "nonBlockingNotes": [
+    {
+      "id": "our-long-table",
+      "note": "The embroidered panoramic title crosses the fold; mobile half-view splits that wide inscription. The complete HTML title and whole-spread overview remain available; no face crosses the gutter."
+    }
+  ],
+  "entries": [
+    {
+      "id": "first-stitches",
+      "title": "Мамины объятия",
+      "family": "fabric",
+      "source": "originals/first-stitches.png",
+      "sha256": "aba669361d48412ece12674047173d1dd8aef65797a3753be80d54ef0f228ca3",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Стёганый голубой хлопок и кремовые вышитые листья",
+      "observedComposition": "Крупная вырезка объятия слева и два круга на ветвях справа",
+      "observedSummary": "Большое объятие и маленькие семейные сцены на ветвях вышитого дерева. Стёганый голубой хлопок и мягкий кремовый лён.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "evening-kite"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png",
+        "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "striped-summer",
+      "title": "Лоскутное лето",
+      "family": "fabric",
+      "source": "originals/striped-summer.png",
+      "sha256": "fa5e591b314422b8b52a04227c76fb1a8d1fd27b36571766d5e3b5eaadb3117e",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 4,
+      "observedMaterial": "Клетчатые лоскуты, кружево, терракотовый и песочный хлопок",
+      "observedComposition": "Диагональные тканевые островки разных форм",
+      "observedSummary": "Семейные моменты собраны из лоскутов по диагонали. Кружево, клетка и цветные швы соединяют страницы.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "family-date-ribbon"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "acceptedRevision": {
+        "source": "revisions/striped-summer-v2.png",
+        "reason": "Move complete portrait away from central gutter; preserve composition and material",
+        "independentlyReviewed": true
+      }
+    },
+    {
+      "id": "threads-of-generations",
+      "title": "Тёплые рукава",
+      "family": "fabric",
+      "source": "originals/threads-of-generations.png",
+      "sha256": "4cd651bfe382e0645eb06118705c4139473644e8ef496581d6bf8f6e806fd548",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Кремовая вязка, синий клетчатый плед, пряжа",
+      "observedComposition": "Гигантский вязаный манжет служит правым фотоокном",
+      "observedSummary": "Вязаный рукав становится рамкой для фотографии. Рядом бабушка с внучкой и руки, которые помнят любимые узоры.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "lace-sunday"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "lucky-loop",
+      "title": "Фартук из лета",
+      "family": "fabric",
+      "source": "originals/lucky-loop.png",
+      "sha256": "54707120a54b6b89aa37968bbb63a8c4b5fd3d62757bdb26f649e16558c1e3e6",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 4,
+      "observedMaterial": "Льняной фартук, джинсовый карман, красная тесьма",
+      "observedComposition": "Фартук с широкой сценой справа и вертикальная полоса трёх фото слева",
+      "observedSummary": "Страница в форме домашнего фартука и небольшая полоса кухонных воспоминаний. Пуговицы и клетчатый ситец вместо строгих рамок.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "apple-pie-day"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "lace-sunday",
+      "title": "За занавеской",
+      "family": "fabric",
+      "source": "originals/lace-sunday.png",
+      "sha256": "2f67044ebbbdc11d1a6c7a21fd2998ce41822b5a3ab6751468a25caf024c1d7c",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Кружево, тёмно-синий тканевый лист, кремовая нить",
+      "observedComposition": "Отдёрнутая занавеска открывает большую сцену чтения",
+      "observedSummary": "Кружевная занавеска открывает тихую сцену чтения. На второй странице остаются свет, слова и маленькая подробность.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "threads-of-generations"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/night-05.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "photo-reverse",
+      "title": "Секрет оборота",
+      "family": "archive",
+      "source": "originals/photo-reverse.png",
+      "sha256": "9f6f4118dc6807f1232ea20f93908ee27bb8b0a193b97b5b690ea9cee27184ac",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Старая фотобумага, рваный кремовый картон, коричневый переплёт",
+      "observedComposition": "Огромный старый отпечаток с отогнутым уголком напротив современного снимка",
+      "observedSummary": "У старой фотографии есть ещё одна сторона. Приподнятый уголок открывает оборот, а рядом семья снова рассматривает этот снимок.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "warm-evening-guests"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "letter-between-years",
+      "title": "Письмо живёт",
+      "family": "archive",
+      "source": "originals/letter-between-years.png",
+      "sha256": "972f563177da24052f745e45bbcbc0a011231d723fa9957ca80452a42093cc62",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 1,
+      "observedMaterial": "Сложенная бумага письма, большой конверт, бордовая лента",
+      "observedComposition": "Почти пустой разворот письма слева и одно фото в конверте справа",
+      "observedSummary": "Развёрнутое письмо занимает почти целую страницу. В конверте напротив хранится фотография тех, кто читает его вместе.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "inventory-of-precious"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "inventory-of-precious",
+      "title": "Дедушкин ящик",
+      "family": "archive",
+      "source": "originals/inventory-of-precious.png",
+      "sha256": "14450c0a8ce509b3304ac269363c5f54a6b7d5dd2c1971ba57731df4e731a46a",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Тонкий деревянно-картонный ящик, латунь, архивный картон",
+      "observedComposition": "Неглубокий предметный ящик слева напротив широкой мастерской",
+      "observedSummary": "Неглубокий ящик с часами, ключом и старым отпечатком. Напротив большая фотография дедушкиной мастерской.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "letter-between-years"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "dark-velvet",
+      "title": "Кино на бархате",
+      "family": "archive",
+      "source": "originals/dark-velvet.png",
+      "sha256": "f7a80851f25d85bc62f9475fae50ceeb2dd93b2998eca23d3675be5dd91dd746",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 4,
+      "observedMaterial": "Угольный бархат и полупрозрачная светящаяся плёнка",
+      "observedComposition": "Крупная сцена слева и выгнутая плёнка с тремя кадрами справа",
+      "observedSummary": "Тёмные бархатные страницы и светящаяся изогнутая киноплёнка. Семейная встреча выглядит как кадр домашнего кино.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "family-date-ribbon"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "family-date-ribbon",
+      "title": "Лента возвращений",
+      "family": "archive",
+      "source": "originals/family-date-ribbon.png",
+      "sha256": "6c115f2208b160ea9825d9001072e37b1625d6061c8f169ca9da55c0bb5a0586",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 4,
+      "observedMaterial": "Рваная складчатая бумага, кружево, синий и кремовый картон",
+      "observedComposition": "Непрерывная диагональная фотогармошка через обе страницы",
+      "observedSummary": "Одна бумажная гармошка проходит через весь разворот. Четыре воспоминания складываются в длинную историю возвращений.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "striped-summer",
+        "dark-velvet"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "good-round-day",
+      "title": "Сад из бумаги",
+      "family": "garden",
+      "source": "originals/good-round-day.png",
+      "sha256": "260b0ac52c3beb2a8deb272c3bc349cf9c89443f027a560cc043f0533245f920",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Рваная растительная бумага и объёмные цветочные лепестки",
+      "observedComposition": "Диагональные бумажные грядки вплетают три сцены в один сад",
+      "observedSummary": "Рваная бумага образует цветущие грядки. Снимки вплетены в сад из бумажных стеблей, листьев и лепестков.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "summer-pockets"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "sunny-windowsill",
+      "title": "Дом под яблоней",
+      "family": "garden",
+      "source": "originals/sunny-windowsill.png",
+      "sha256": "4f8ac8104db2018677fc8e583abb16bc8510b34506be6b5155c68dd63d409ce2",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Рельефный фасад из охристой и терракотовой бумаги, бумажные листья",
+      "observedComposition": "Дом с фото в двери и окне слева и большая яблоневая сцена справа",
+      "observedSummary": "Бумажный дом со ставнями хранит портреты в окне и двери. Рядом большая история семейного дня под яблоней.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "dacha-calendar"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png",
+        "concepts/online-albums/assets/albums/originals/reference/home-01.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "summer-pockets",
+      "title": "Сад сквозь кальку",
+      "family": "garden",
+      "source": "originals/summer-pockets.png",
+      "sha256": "28e7b17e9f810fd1c6b8bdd9748ee6bef2c4f2d554d9a85dfb71c2f18b27e4f3",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 1,
+      "observedMaterial": "Полупрозрачная калька, гербарий и кремовая хлопковая бумага",
+      "observedComposition": "Одна большая садовая сцена под отогнутым листом гербария",
+      "observedSummary": "Большая садовая фотография и полупрозрачный лист гербария. Сквозь загнутую кальку видны настоящие очертания лета.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "good-round-day",
+        "summer-herbs"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "dacha-calendar",
+      "title": "Шесть соток",
+      "family": "garden",
+      "source": "originals/dacha-calendar.png",
+      "sha256": "dd087a16f18b5f3d458cdab129a14232125ea05978ca4d6cd48caf68bd7c4b51",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Бумажные дорожки, объёмные грядки, зелёный картон",
+      "observedComposition": "Миниатюрный план участка с фотоокном напротив семейного сбора ягод",
+      "observedSummary": "Дачный участок превращается в объёмный бумажный план. Дорожки ведут от маленького фотоокна к семейному сбору ягод.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "sunny-windowsill",
+        "road-home"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "summer-herbs",
+      "title": "Ладони с ромашками",
+      "family": "garden",
+      "source": "originals/summer-herbs.png",
+      "sha256": "75df63bf604040bae0f14c4e38dc3e5eca3f47e846679491f87576e61a98e924",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Кремовая бумага, засушенные ромашки и растительные контуры",
+      "observedComposition": "Макро ладоней слева соединяется со стеблями справа, над ними малый портрет",
+      "observedSummary": "Крупный кадр ладоней с ромашками переходит в засушенные стебли на бумаге. Один маленький портрет дополняет эту простую историю.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "summer-pockets",
+        "yellow-thread"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "shore-between-pages",
+      "title": "Наше море",
+      "family": "travel",
+      "source": "originals/shore-between-pages.png",
+      "sha256": "b39d04547cbcc3fcd0823f979127dc5cbcfc5bef18266947e7930209f9900660",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Акварельная вода, рваная бумажная волна, калька-конверт",
+      "observedComposition": "Горизонт моря проходит через разворот с ростовой вырезкой пары справа",
+      "observedSummary": "Море проходит через обе страницы. Рваная волна, прозрачный карман и ростовая вырезка пары сохраняют простор берега.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "together-again"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "train-windows",
+      "title": "Плацкартное лето",
+      "family": "travel",
+      "source": "originals/train-windows.png",
+      "sha256": "cf0ef0a290c0c5ad63388858dcabcd47442700c52b6b15bfdd2b77f29a881ab6",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Полосатая бумага, сложенная панорама, сетчатый билетный карман",
+      "observedComposition": "Сцена у окна поезда слева и пейзажная гармошка справа",
+      "observedSummary": "Большой снимок у окна поезда и пейзажная полоска, сложенная гармошкой. Билет остаётся в маленьком сетчатом кармане.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "linen-suitcase"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/night-05.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "open-air-morning",
+      "title": "Палатка из крафта",
+      "family": "travel",
+      "source": "originals/open-air-morning.png",
+      "sha256": "f66889e5a3fdab94e6f6488047a1122a4645feb788491a05459ae722b241ba40",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Крафт палатки, шпагат, зелёная тесьма с пряжкой",
+      "observedComposition": "Объёмная палатка открывает семью слева напротив макро шнуровки",
+      "observedSummary": "Крафтовая палатка раскрывается над семейной сценой. Напротив крупный кадр шнуровки ботинка и первые сборы в дорогу.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "paper-weekend"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "linen-suitcase",
+      "title": "Чемодан с чердака",
+      "family": "travel",
+      "source": "originals/linen-suitcase.png",
+      "sha256": "765ce96b072d9e78a5c5d1439eb0629cac3018e793afe17ab4f7b58c4f22c34f",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Льняные ремни, потёртая бумага, багажная бирка",
+      "observedComposition": "Перекрещённые ремни удерживают левые фото, правая сцена внутри огромной бирки",
+      "observedSummary": "Перекрещённые ремни удерживают фотографии отъезда. Большая багажная бирка напротив становится рамкой для прибытия.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "train-windows"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "road-home",
+      "title": "Поворот к дому",
+      "family": "travel",
+      "source": "originals/road-home.png",
+      "sha256": "f1e90e2f7e726a10afa370e18fc63ff0d2972629b4213f7ebba1a775e752e901",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Слоёные контуры земли, бумажная дорога и домашний переплёт",
+      "observedComposition": "Извилистая дорога слева приходит к ступеням большой сцены встречи справа",
+      "observedSummary": "Извилистая бумажная дорога поднимается над страницей и приводит к домашним ступеням. Встреча становится концом путешествия.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "dacha-calendar"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "paper-weekend",
+      "title": "Бумажный театр",
+      "family": "childhood",
+      "source": "originals/paper-weekend.png",
+      "sha256": "fdb0624182b5e3a2abba3d5819d2a29b047a5c53fb389cd4964c0edc971f82c3",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Многослойные бумажные кулисы, занавес и вырезки",
+      "observedComposition": "Театральная сцена с семьёй слева и ростовой вырезкой ребёнка справа",
+      "observedSummary": "Бумажные кулисы превращают разворот в домашний театр. Большая семейная сцена соседствует с ростовой вырезкой ребёнка.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "open-air-morning",
+        "celebration-in-folds"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "acceptedRevision": {
+        "source": "revisions/paper-weekend-v2.png",
+        "reason": "Move complete portrait away from central gutter; preserve composition and material",
+        "independentlyReviewed": true
+      }
+    },
+    {
+      "id": "notebook-moments",
+      "title": "Первый карандаш",
+      "family": "childhood",
+      "source": "originals/notebook-moments.png",
+      "sha256": "18cc0ffc6e14005a47e45d55cef4416320c77b48d89572aebc5381d6049a0a14",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Тетрадная бумага, восковой карандаш, прошитый ярлык",
+      "observedComposition": "Рисующая рука переходит в карандашный дом, маленький снимок находится под крышей",
+      "observedSummary": "Карандашная линия выходит из фотографии и достраивает дом на соседней странице. В его крыше спрятан ещё один семейный кадр.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "quiet-denim"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "evening-kite",
+      "title": "Змей над двором",
+      "family": "childhood",
+      "source": "originals/evening-kite.png",
+      "sha256": "0eee2601dd9806a021fe00518d39a67d153612af1eb3e843a2a8277f8dca0df4",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "pinterest_archive_editorial individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Синий холст, кремовая нить, жёлтая лента",
+      "observedComposition": "Бегущая вырезка слева соединена нитью с ромбовидным фото-змеем справа",
+      "observedSummary": "Ростовая вырезка ребёнка и воздушный змей с семейной фотографией. Одна ниточка соединяет бег, ветер и синее небо.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "first-stitches"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "quiet-denim",
+      "title": "Вырос на ладонь",
+      "family": "childhood",
+      "source": "originals/quiet-denim.png",
+      "sha256": "fa3f58507c271c121a2fc44f3136083d81597ef7b5a6f5079afc241b73b03206",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Синий деним, тканевая мерная лента, бумажные вырезки",
+      "observedComposition": "Большое объятие слева напротив двух ростовых фигур разного возраста",
+      "observedSummary": "Тканевая мерная лента хранит маленькие прибавки в росте. Рядом папа с ребёнком и две ростовые фотографии разных лет.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "notebook-moments"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "yellow-thread",
+      "title": "Первые следы",
+      "family": "childhood",
+      "source": "originals/yellow-thread.png",
+      "sha256": "6f242999f45adf0d2b8f5d11e6eed6afd6b94a16e9501a5a2fa9f1b420ce6eb2",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 1,
+      "observedMaterial": "Голубая акварель, следы краски, светлая рваная бумага",
+      "observedComposition": "Один крупный кадр босых ног справа и цепочка отпечатков слева",
+      "observedSummary": "Один крупный кадр босых ног в луже. Акварельная вода и цепочка следов оставляют вокруг него много воздуха.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "summer-herbs"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "apple-pie-day",
+      "title": "Пирог для всех",
+      "family": "celebrations",
+      "source": "originals/apple-pie-day.png",
+      "sha256": "aa7bacc304f5fe330d7ee6061882063cc5cdf6f24c925a4bd12a3646dc49a68b",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Кухонный пергамент, красная клетчатая ткань, рваные края",
+      "observedComposition": "Большая сцена замешивания слева напротив пирога и макро скалки",
+      "observedSummary": "Пергамент, замешанное тесто и пирог на всю семью. Большая кухонная сцена дополнена кадром рук со скалкой.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "lucky-loop"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "our-long-table",
+      "title": "Наш длинный стол",
+      "family": "celebrations",
+      "source": "originals/our-long-table.png",
+      "sha256": "3f30c52f896b0c9a36fb2e49bc3c0f4f8becd669bbf24c9baee65628ee8670dc",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 1,
+      "observedMaterial": "Льняная скатерть и рельефная кремовая вышивка",
+      "observedComposition": "Единая широкая панорама стола на двух страницах без отдельных фоторамок",
+      "observedSummary": "Одна широкая фотография собирает семью за длинным столом. Скатерть на снимке продолжается настоящим льняным краем страницы.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "together-again"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "celebration-in-folds",
+      "title": "Бумажный праздник",
+      "family": "celebrations",
+      "source": "originals/celebration-in-folds.png",
+      "sha256": "631d37a9690d4ccacc588b25dbe83f91b849a55cbb06e8a2654a3a9b8ec4f9ad",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Персиковая рваная бумага, тканевый бант, бумажные складки",
+      "observedComposition": "Объёмный складчатый торт внизу справа перед второй семейной сценой",
+      "observedSummary": "Объёмный торт сложен из бумаги прямо на странице. Слева свечи на настоящем пироге, справа смех после заветного желания.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "paper-weekend"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "warm-evening-guests",
+      "title": "Золотая годовщина",
+      "family": "celebrations",
+      "source": "originals/warm-evening-guests.png",
+      "sha256": "72b28dde6d6970764e4923b4e20bb9c0f151bba86d43b51b88dfb4f36845046c",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 3,
+      "observedMaterial": "Сливовый бархат, тиснёный бумажный медальон, золотая нить",
+      "observedComposition": "Открывающийся свадебный медальон слева и крупная пожилая пара справа",
+      "observedSummary": "Свадебный портрет в раскрытом бумажном медальоне и та же близость много лет спустя. Сливовый бархат соединён золотой нитью.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "photo-reverse"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+      ],
+      "acceptedRevision": null
+    },
+    {
+      "id": "together-again",
+      "title": "На одном пледе",
+      "family": "celebrations",
+      "source": "originals/together-again.png",
+      "sha256": "cf49dad7519960fb17d301cb84ec01df8f48ce0d37c401e6a9a2452e9a94bb43",
+      "status": "PASS",
+      "reviewers": [
+        "root individual PNG inspection",
+        "atmosphere_concepts individual PNG inspection"
+      ],
+      "observedPhotoScenes": 2,
+      "observedMaterial": "Красный клетчатый плед, бумажное плетение, акварельные цветы",
+      "observedComposition": "Большая семейная сцена справа выходит пледом налево, малое фото находится вверху слева",
+      "observedSummary": "Клетчатый плед выходит из семейной фотографии на бумагу. Небольшой кадр с ромашкой и акварельные цветы дополняют пикник.",
+      "visualChecks": {
+        "titleReadable": true,
+        "completeBookVisible": true,
+        "noObviousFaceOrAnatomyDefect": true,
+        "noFaceBisectedByGutter": true
+      },
+      "comparisons": [
+        "shore-between-pages",
+        "our-long-table"
+      ],
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+      ],
+      "acceptedRevision": {
+        "source": "revisions/together-again-v2.png",
+        "reason": "Move complete portrait away from central gutter; preserve composition and material",
+        "independentlyReviewed": true
+      }
+    }
+  ]
+}

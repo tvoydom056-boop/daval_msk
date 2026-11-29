@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "albumId": "photo-reverse",
+  "entries": [
+    {
+      "id": "photo-reverse--02",
+      "albumId": "photo-reverse",
+      "page": 2,
+      "title": "В руках у внука",
+      "note": "Большая деталь рук со старым снимком и маленький портрет бабушки.",
+      "alt": "Разворот «В руках у внука»: большая деталь рук со старым снимком и маленький портрет бабушки.",
+      "source": "originals/photo-reverse--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/photo-reverse.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTWO rectangular photos: enormous close-up of child's hands holding an old family print on RIGHT, modest present-day portrait of a thoughtful grandmother LEFT. Same aged cream photo paper and brown binding. New main print does NOT curl at corner; title upperLEFT, old photo edge is tactile, no unreadable paragraphs.\n\nNEW PAGE TITLE: 'В руках у внука'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "photo-reverse--03",
+      "albumId": "photo-reverse",
+      "page": 3,
+      "title": "То самое место",
+      "note": "Два снимка одного места в разные годы, аккуратно разведённые по страницам.",
+      "alt": "Разворот «То самое место»: два снимка одного места в разные годы, аккуратно разведённые по страницам.",
+      "source": "originals/photo-reverse--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/photo-reverse.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTWO equal rectangular photographs of the same plain family home garden gate in old black-white film LEFT and present muted color RIGHT. Offset their vertical positions. Each image wholly on its leaf, no face near seam. Title upperLEFT. One tiny pencil date line, photo corners and plenty archival paper, no giant fold.\n\nNEW PAGE TITLE: 'То самое место'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "photo-reverse--04",
+      "albumId": "photo-reverse",
+      "page": 4,
+      "title": "Подпись карандашом",
+      "note": "Оборот старого отпечатка становится главным предметом страницы.",
+      "alt": "Разворот «Подпись карандашом»: оборот старого отпечатка становится главным предметом страницы.",
+      "source": "originals/photo-reverse--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/photo-reverse.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nLEFT: oversized loose photographic print turned REVERSE-side up with a very short pencil date '1989', almost no text. RIGHT: ONE modest rectangular scene of adult and child examining photographs at table, thoughtful quiet faces. Title upperRIGHT. Show both thin paper layers as physical objects, aged cream paper, not extra portrait montage.\n\nNEW PAGE TITLE: 'Подпись карандашом'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "photo-reverse--05",
+      "albumId": "photo-reverse",
+      "page": 5,
+      "title": "Снова вместе",
+      "note": "Небольшая свадебная фотография и большой современный семейный портрет.",
+      "alt": "Разворот «Снова вместе»: небольшая свадебная фотография и большой современный семейный портрет.",
+      "source": "originals/photo-reverse--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/photo-reverse.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTiny archival rectangular wedding print upperLEFT; dominant large rectangular present-day three-generation portrait on RIGHT, ordinary closed lips, relaxed gazes not posed grins. Title lowerLEFT. Invert original past-dominant scale: most visual weight is now present on right. Two photographs, aged paper corners, quiet empty left field.\n\nNEW PAGE TITLE: 'Снова вместе'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    }
+  ]
+}

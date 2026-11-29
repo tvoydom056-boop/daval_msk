@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "albumId": "notebook-moments",
+  "entries": [
+    {
+      "id": "notebook-moments--02",
+      "albumId": "notebook-moments",
+      "page": 2,
+      "title": "Цветные ладошки",
+      "note": "Макро рисунка слева и два небольших снимка справа связываются синими карандашными линиями.",
+      "alt": "Тетрадный разворот: слева крупный снимок рук с восковыми мелками, справа две прямоугольные фотографии ребёнка за рисованием и цветных карандашей.",
+      "source": "originals/notebook-moments--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/notebook-moments.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Cream ruled notebook paper, faint blue horizontal lines and red margin line, cream linen title tabs with rust thread, blue wax-crayon scribbles and a rust cloth binding. Preserve the exact notebook/book from Image1.\nLEFT one large horizontal rectangular macro photograph of a child's hands making blue crayon marks on ordinary paper. RIGHT two smaller separated rectangular prints, upper one a quiet parent and child drawing together, lower one a close detail of coloured pencils. THREE distinct photographic scenes. No cutout house or triangular photo opening; make loose blue crayon lines weave around the rectangular photos and leave open ruled paper at the gutter.\nONLY exact Russian page title: “Цветные ладошки”. Put it in one or two short lines on the upper RIGHT leaf, modest readable lettering that matches the reference ink/thread, entirely within x900..1380. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "229f87ec0a21df21bf8d0e09831cbf76c41147c5386b0dc51c52668eaf4ccee6",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/notebook-moments--02-v1.png",
+          "reason": "Distinct macro composition",
+          "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET. Change ONLY the contents of the large LEFT rectangular photograph, keeping its exact paper frame and all the rest of this finished notebook-book image unchanged. Replace the existing large face/torso portrait with a genuine close-up MACRO PHOTO of a young child's TWO hands drawing a blue wax-crayon line on cream paper. One hand naturally grips the blue crayon and the other rests on the paper; show cream knitted sleeve cuffs. No head, no face, no torso anywhere in this left photo. This must clearly be a hands-detail chapter, not another version of the original child's large face. Keep both right photographs, the exact title “Цветные ладошки”, all thread lettering, blue scribbles, book camera/binding/gutter/table/lighting/textures unchanged. Only the left photograph changes. Exact same1536x1024 whole-book frame.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "id": "notebook-moments--03",
+      "albumId": "notebook-moments",
+      "page": 3,
+      "title": "Первый самолёт",
+      "note": "Фигурная фотография ребёнка с бумажным самолётом и один прямоугольный кадр складывания.",
+      "alt": "На тетрадных листах справа ростовая фотовырезка ребёнка с бумажным самолётом, слева фотография рук, складывающих бумагу; синий след мелка соединяет страницы.",
+      "source": "originals/notebook-moments--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/notebook-moments.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Cream ruled notebook paper, faint blue horizontal lines and red margin line, cream linen title tabs with rust thread, blue wax-crayon scribbles and a rust cloth binding. Preserve the exact notebook/book from Image1.\nRIGHT one full-body printed-photo cutout of the fictional child holding a small folded paper aeroplane, looking down attentively, entire head at x1090..1280. LEFT one ordinary landscape rectangular photograph showing adult and child hands folding a paper plane, no heads. TWO photo scenes only. A restrained blue crayon flight trail crosses the otherwise quiet center. No house drawing and no extra little photographs.\nONLY exact Russian page title: “Первый самолёт”. Put it in one or two short lines on the upper LEFT leaf, modest readable lettering that matches the reference ink/thread, entirely within x160..650. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 2,
+      "sourceSha256": "9f065481ce5a37db6bb52dfc1c3912f7b00ec8578c745aaa3e0a874bf45e89f6",
+      "review": {
+        "actualPhotoSceneCount": 2,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    },
+    {
+      "id": "notebook-moments--04",
+      "albumId": "notebook-moments",
+      "page": 4,
+      "title": "Рисуем дождь",
+      "note": "Одна панорамная фотография рисования у окна и редкие синие штрихи дождя.",
+      "alt": "Тетрадная книга с одной широкой прямоугольной фотографией мамы и ребёнка за рисованием у дождливого окна; середина занята оконным светом.",
+      "source": "originals/notebook-moments--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/notebook-moments.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Cream ruled notebook paper, faint blue horizontal lines and red margin line, cream linen title tabs with rust thread, blue wax-crayon scribbles and a rust cloth binding. Preserve the exact notebook/book from Image1.\nONE panoramic rectangular photograph across the lower two-thirds of both leaves. Parent and child quietly paint at a rain-speckled window, both heads entirely in the RIGHT area x1000..1350; LEFT portion of the image shows only window, a plant and the drawing table. Center x708..828 is empty room/window background with no heads, hair or hands. Upper paper band has sparse blue crayon raindrop marks, not a photo grid or a drawn house.\nONLY exact Russian page title: “Рисуем дождь”. Put it in one or two short lines on the upper LEFT leaf, modest readable lettering that matches the reference ink/thread, entirely within x160..650. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 1,
+      "sourceSha256": "b1142fab72cf10dbd37f201fa93e217f27c9ebdb70c260b341b9e2c1dcbaeaaf",
+      "review": {
+        "actualPhotoSceneCount": 1,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/notebook-moments--04-v1.png",
+          "reason": "Complete hair inside photograph",
+          "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET. One surgical correction ONLY inside the panoramic photograph: zoom out the mother-and-child group on the RIGHT by about12% and position them slightly lower, so the mother's complete crown, bun and every hair contour have at least40px of visible photographic background above them before the upper photo-paper edge. Keep the child and mother entirely to the RIGHT of x900; keep their calm closed lips, realistic anatomy and warm expressions. Preserve the panoramic window/plant/table scene, blue rain drawings, exact title “Рисуем дождь”, notebook lines, embroidery, paper borders, book binding, gutter x768, lighting and every other region unchanged. No new characters or new text. Same1536x1024 complete book; do not crop or alter its outer frame.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "id": "notebook-moments--05",
+      "albumId": "notebook-moments",
+      "page": 5,
+      "title": "Наши находки",
+      "note": "Два небольших снимка находок на левом листе и большой карандашный лист на правом.",
+      "alt": "Тетрадный альбом: слева две прямоугольные фотографии ребёнка с осенним листом и маленькой руки с шишкой, справа свободный лист с большим синим контуром растения.",
+      "source": "originals/notebook-moments--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/notebook-moments.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Cream ruled notebook paper, faint blue horizontal lines and red margin line, cream linen title tabs with rust thread, blue wax-crayon scribbles and a rust cloth binding. Preserve the exact notebook/book from Image1.\nLEFT two modest ordinary rectangular prints arranged with a small overlap: a quiet child examining a leaf, and a macro hand holding a pinecone. RIGHT mostly empty ruled paper with one large blue crayon botanical outline and two small real paper leaf scraps. TWO photo scenes only. A small rust stitched linen tab anchors the photos. Different from the big portrait and roof-shaped aperture of Image1. Do not add a third portrait or a gallery grid.\nONLY exact Russian page title: “Наши находки”. Put it in one or two short lines on the upper RIGHT leaf, modest readable lettering that matches the reference ink/thread, entirely within x900..1380. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 2,
+      "sourceSha256": "7918b6d4ee87548521fd7e842403e1b59d7999da995702468087dddbe2c71d11",
+      "review": {
+        "actualPhotoSceneCount": 2,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/notebook-moments--05-v1.png",
+          "reason": "Complete hair inside photograph",
+          "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET. Change only the contents of the upper LEFT rectangular photograph: zoom out the child's portrait by about20% and shift the child down enough that the ENTIRE head, crown, hair and every curl fit comfortably inside the photograph with at least40px of photographic background above the highest hair. Keep the child quietly looking at the same leaf, lips closed, natural hands. Keep the photo's exact outer paper frame and position. Preserve the lower pinecone-hand photograph, the large blue botanical drawing, exact heading “Наши находки”, notebook lines, thread, paper leaves, all book/camera/binding/gutter/table geometry and every other region unchanged. Do not crop the image or create additional photos. Same complete1536x1024 book.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
+    }
+  ]
+}

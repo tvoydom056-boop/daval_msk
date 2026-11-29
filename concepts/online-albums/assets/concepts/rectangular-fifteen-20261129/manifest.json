@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "status": "concept-candidates",
+  "mode": "OpenAI built-in imagegen",
+  "fictional_people": true,
+  "all_photos_rectangular": true,
+  "scope": "15 new single-spread visual concepts. Previous images and live websites unchanged.",
+  "source_branch": "site/album-art-redesign",
+  "source_head": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "reference_paths_relative_to": "repository_root",
+  "completed": 15,
+  "entries": [
+    {
+      "id": "cork-nearby",
+      "file": "01-cork-nearby.png",
+      "title": "Держать рядом",
+      "direction": "Пробка и памятная доска",
+      "prompt_file": "prompts.json",
+      "prompt_id": "cork-nearby",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/05-pearl-light-moments.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3614521,
+      "sha256": "a08d03f94c637753acc06a78711b2140d8433a6e481359121d465bc12d53b549",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "generation_output_id": "exec-01e220d8-b95f-40a2-854a-c6bc6493a69f.png"
+    },
+    {
+      "id": "saddle-leather",
+      "file": "02-saddle-leather.png",
+      "title": "Переплёт времени",
+      "direction": "Седельная кожа и медные детали",
+      "prompt_file": "prompts.json",
+      "prompt_id": "saddle-leather",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/02-kirigami-small-world.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3401111,
+      "sha256": "ad7a39cc1daccce4631de598d6b9cff657cc68c9777c92f47b8fabfbe1f8330c",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "generation_output_id": "exec-9b73cca6-7c19-4600-992a-865981efc47f.png"
+    },
+    {
+      "id": "woven-days",
+      "file": "03-woven-days.png",
+      "title": "Переплетение дней",
+      "direction": "Плетение из цветных бумажных полос",
+      "prompt_file": "prompts.json",
+      "prompt_id": "woven-days",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/05-pearl-light-moments.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3308330,
+      "sha256": "179874eac92cd512ca1d65b5b461c061707ff7b4ff35bcfed753ca4541f50b4b",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "generation_output_id": "exec-8137f39a-8a38-4828-b7aa-38f17ab18819.png"
+    },
+    {
+      "id": "sashiko-stitches",
+      "file": "04-sashiko-stitches.png",
+      "title": "Стежок за стежком",
+      "direction": "Сашико на ткани индиго",
+      "prompt_file": "prompts.json",
+      "prompt_id": "sashiko-stitches",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/01-cyanotype-summer.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3600654,
+      "sha256": "fe3285e30cce32ec7e428de926535a7c5f2878c308b8348cf5fdbd380ef360cf",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "generation_output_id": "exec-288f709b-8549-418c-a291-5dbdef5a6a95.png"
+    },
+    {
+      "id": "felt-warmth",
+      "file": "05-felt-warmth.png",
+      "title": "Тепло в ладонях",
+      "direction": "Игольное валяние и мягкая шерсть",
+      "prompt_file": "prompts.json",
+      "prompt_id": "felt-warmth",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/05-pearl-light-moments.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3284969,
+      "sha256": "9d4dd616d8edaf4ab4abee26aabef861086a1e16736604007be0b84883996e32",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "generation_output_id": "exec-839ffa9b-5c95-429a-ad59-cbcc5a1bdbc2.png"
+    },
+    {
+      "id": "wooden-chapters",
+      "file": "06-wooden-chapters.png",
+      "title": "Дерево наших дней",
+      "direction": "Светлый шпон и деревянная инкрустация",
+      "prompt_file": "prompts.json",
+      "prompt_id": "wooden-chapters",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/02-kirigami-small-world.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3131341,
+      "sha256": "ecc500b7243fdcae4d41b2ac7d805a7edc40a9905c10832575e1e8742918ad14",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-64c91bf9-c7f8-40bc-9ad0-0ad01da8ddde.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "family-blueprint",
+      "file": "07-family-blueprint.png",
+      "title": "По нашему плану",
+      "direction": "Семейный чертёж и калька",
+      "prompt_file": "prompts.json",
+      "prompt_id": "family-blueprint",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/01-cyanotype-summer.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3205439,
+      "sha256": "be8f9f61fd9bca31b346cf53d172ddc8e612c82cfd126505aa29c1400aca59b3",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-45183ac8-76d9-4c90-81de-1cf2a7008b8b.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "colour-year",
+      "file": "08-colour-year.png",
+      "title": "Цвета нашего года",
+      "direction": "Палитра из бумажных цветовых образцов",
+      "prompt_file": "prompts.json",
+      "prompt_id": "colour-year",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/05-pearl-light-moments.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3417195,
+      "sha256": "0aedfb42447ec5fdeadf06d0801c0773c784e9ea2d6fa92191b745b6873517d9",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-b339ed86-1043-448a-8d67-9f7b70d41ad3.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "marbled-time",
+      "file": "09-marbled-time.png",
+      "title": "Течение времени",
+      "direction": "Мраморная бумага суминагаси",
+      "prompt_file": "prompts.json",
+      "prompt_id": "marbled-time",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/05-pearl-light-moments.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3346561,
+      "sha256": "e4b3905697b62db5c2bb0605658588b200e2c695bdf95abb00fdf700a51e16db",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-f9aba328-3dc9-4b60-98e3-7e85c0dd18a0.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "corrugated-small-things",
+      "file": "10-corrugated-small-things.png",
+      "title": "Из маленьких вещей",
+      "direction": "Гофрокартон и упаковочная бумага",
+      "prompt_file": "prompts.json",
+      "prompt_id": "corrugated-small-things",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/02-kirigami-small-world.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3266039,
+      "sha256": "d6eafeeafe49dd9e8b8442091f3896a1dfc940247abf8daa71ad76f2c1482dd8",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-f6111f13-f939-4b78-9484-7ab61a854a96.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "sweet-days",
+      "file": "11-sweet-days.png",
+      "title": "Сладкие дни",
+      "direction": "Мозаика из ярких фантиков",
+      "prompt_file": "prompts.json",
+      "prompt_id": "sweet-days",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/01-cyanotype-summer.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3233794,
+      "sha256": "fc73d9a733dac4a78984ef3540f542d0cfb30ef1ad66f52329d84b7287c8f334",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-0a24e6dc-ddb4-455f-b738-9d355ceb7c60.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "outdoor-memories",
+      "file": "12-outdoor-memories.png",
+      "title": "Наши маленькие походы",
+      "direction": "Неопрен и текстильные стропы",
+      "prompt_file": "prompts.json",
+      "prompt_id": "outdoor-memories",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/01-cyanotype-summer.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3303518,
+      "sha256": "fff2b9e7583e9f4cb8de1656d53900f122fe16d8ea73397bc3fd47ab7e9023d3",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-e6d314ab-9d28-44fd-ae7f-4b3c13654d69.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "family-zine",
+      "file": "13-family-zine.png",
+      "title": "Наши громкие дни",
+      "direction": "Трафаретный семейный зин",
+      "prompt_file": "prompts.json",
+      "prompt_id": "family-zine",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/01-cyanotype-summer.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3304921,
+      "sha256": "963c2b89b542aeff6a52816798940ba2ed68add37019ca96feb13fab3e54dafa",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-edffa8b5-286d-4973-abe0-8a57a61f745c.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "acetate-windows",
+      "file": "14-acetate-windows.png",
+      "title": "Солнечные окошки",
+      "direction": "Цветной прозрачный ацетат",
+      "prompt_file": "prompts.json",
+      "prompt_id": "acetate-windows",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/05-pearl-light-moments.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3082204,
+      "sha256": "1a03ca44484c7b6690045edd86ad3da0e2355e07fac704bfadc3629cc64e08f8",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-ace64a45-1385-41d5-9756-548638ffb86a.png",
+      "independent_visual_review": "PASS"
+    },
+    {
+      "id": "mosaic-moments",
+      "file": "15-mosaic-moments.png",
+      "title": "Собрано из мгновений",
+      "direction": "Геометрическая мозаика в полях",
+      "prompt_file": "prompts.json",
+      "prompt_id": "mosaic-moments",
+      "status": "ready",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/new-five-20261129/02-kirigami-small-world.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3267519,
+      "sha256": "10b1a4736f76d2f3855589c70615f3caa63e7b12091177e4b3caa49e9bcd70a3",
+      "all_photos_rectangular": true,
+      "root_visual_review": "PASS",
+      "generation_output_id": "exec-c13049be-4d33-47f2-acc6-da51b64422e6.png",
+      "independent_visual_review": "PASS"
+    }
+  ],
+  "workspace_branch_at_finish": "site/album-art-redesign",
+  "workspace_head_at_finish": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "verification": {
+    "png_decode": "15/15 PASS",
+    "dimensions": "15/15 at1536x1024",
+    "unique_sha256": 15,
+    "references_and_links": "PASS",
+    "photo_shape_method": "Visual inspection of every primary and secondary photo by root and independent GPT; not inferred from hashes.",
+    "all_photos_rectangular": "15/15 PASS",
+    "legible_titles_and_complete_books": "15/15 PASS",
+    "obvious_face_or_hand_defects": "None observed in visual review.",
+    "scope": "Static generated concepts; website code was not changed by this task."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "albumId": "paper-weekend",
+  "entries": [
+    {
+      "id": "paper-weekend--02",
+      "albumId": "paper-weekend",
+      "page": 2,
+      "title": "Город на ковре",
+      "note": "Большая сцена строительства на правом листе и фигурная фотография ребёнка среди бумажных домиков слева. Тот же крафтовый театр с терракотовыми кулисами.",
+      "alt": "Крафтовый альбом с красными тканевыми кулисами: справа прямоугольная фотография ребёнка с деревянным городом на ковре, слева его ростовая фотовырезка и бумажная улица.",
+      "source": "originals/paper-weekend--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/paper-weekend.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: A second chapter of this exact warm kraft-paper toy-theatre book. Material identity: layered buff/tan torn paper, dusty rust-red woven curtain fabric, small olive paper foliage, stitched or folded paper edges; same dark rust binding and beige tabletop. Do NOT duplicate the reference two-arched stage layout. LEFT leaf: a simple crafted paper street of two low houses along the lower edge and one full-body PRINTED-PHOTO cutout of the fictional curly-haired child standing with a small wooden toy house, looking down attentively, lips closed. This cutout is fully contained in the left outer half x150..600 and y390..850. Keep generous unfilled cream paper around it. RIGHT leaf: one large ordinary rectangular print mounted with two quiet paper tabs, showing this child calmly building a low wooden-block city on the rug, with a parent sitting nearby; all complete heads including hair wholly within x900..1380. This is an entirely new photographic scene, not the source photo. Restrained curtain fold only at the far right border. Only TWO photographic scenes in total: one figurative child cutout and one rectangular scene. Title handwritten dark brown on the upper LEFT leaf, exactly “Город на ковре”. No additional text. No circular photo apertures. All mouths relaxed and closed, no teeth. Keep the center seam and a60px zone on either side free of heads and essential text.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "sourceSha256": "36414a40ae2ce0998fa90f1ab1042d82891f67657ed1a53cdb5dbf662358f526",
+      "review": {
+        "actualPhotoSceneCount": 2,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    },
+    {
+      "id": "paper-weekend--03",
+      "albumId": "paper-weekend",
+      "page": 3,
+      "title": "Сказка перед сном",
+      "note": "Одна широкая вечерняя фотография под бумажным пологом. Спокойный разворот с большим свободным полем и мягкими складками тех же кулис.",
+      "alt": "Крафтовая театральная книга: одна широкая прямоугольная вечерняя фотография семьи за чтением, бумажный полог и терракотовые складки по краям; лица расположены по сторонам от сгиба.",
+      "source": "originals/paper-weekend--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/paper-weekend.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: A quiet night-time interlude in the SAME rust-bound buff kraft-paper theatre album. Preserve outer book geometry, cream layered paper, a little coarse rust-red fabric and olive paper accents. Use ONE panoramic ordinary rectangular photograph as the whole main composition, positioned horizontally across the lower two-thirds of BOTH leaves with a straight paper-photo edge, NOT two photo windows, NOT a photo grid. The calm fictional family is reading a story under a simple blanket tent in a warmly lit living room: parent and young child sit together in the LEFT part of the photo x180..590, while another parent sits quietly with a toy at the RIGHT x1000..1370. All mouths closed and expressions attentive; no laughing. The middle x708..828 shows only blanket/room background, absolutely no heads, hair or hands. A single folded kraft-paper canopy above the photo evokes a theatre roof; a loose rust curtain fold at each far outer edge. A broad quiet cream-paper band above the photograph gives breathing room. Place the only exact Russian heading “Сказка перед сном” on the upper LEFT leaf, fully left of x690. No other printed writing. This is one photographic scene spanning the gutter, not separate photographs, and not the reference family playing with blocks. Keep every complete head and hair60px or more away from the gutter.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "sourceSha256": "5fcbb11e1b265cfd57c7f62c7204fa01d7afcf24ba2ed17fd0ff3d75090a58c4",
+      "review": {
+        "actualPhotoSceneCount": 1,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/paper-weekend--03-v1.png",
+          "reason": "Title was less than60px from the gutter",
+          "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET, a finished1536x1024 book spread. Make ONE surgical change only: reduce the existing handwritten Russian title on the upper LEFT leaf to about80% of its present lettering size, retaining exactly the words “Сказка перед сном”, the same brown ink and handwriting style. Keep all letters within x180..650 and y150..255; the last letter must end at x650 or earlier, leaving at least118px clear before the center spine at x768. Keep the paper label shape, underline, book cover, binding, camera, all photographs, faces, hands, toys, texture, lighting, shadows and every other region unchanged. Do not add any words, do not rewrite the artwork, do not change the family scene. Preserve the full book and exact3:2 frame.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "id": "paper-weekend--04",
+      "albumId": "paper-weekend",
+      "page": 4,
+      "title": "Маленькие сценки",
+      "note": "Фигурная фотография маленького рассказчика слева и две небольшие прямоугольные сценки справа. Бумажные ступени заменяют большие арочные окна.",
+      "alt": "В открытом крафтовом альбоме слева ростовая фотовырезка ребёнка с простой тканевой куклой на бумажной ступеньке, справа две прямоугольные фотографии домашнего спектакля.",
+      "source": "originals/paper-weekend--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/paper-weekend.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Same exact tactile kraft-paper theatre album, rust-red woven curtain scraps and olive/brown torn paper, same top-down book/camera. Make a THREE-photo-scene composition with an airy handmade stepped stage, clearly different from the reference two large archways and from the panoramic chapter. LEFT leaf: one full-body printed-photo cutout of the curly-haired child, standing quietly with a simple soft hand puppet, facing slightly inward but with the entire head/hair at x220..520. Set the figure on a low folded PAPER step; a small folded paper tree beside the outer edge. LEFT page heading at top in calm brown handwriting, exactly “Маленькие сценки”, wholly within x130..650. RIGHT leaf: TWO modest rectangular prints, separated by ample cream paper, offset vertically rather than a uniform grid. Upper print shows a close view of small hands gently manipulating the puppet, no heads; lower print shows both fictional parents seated on a sofa watching attentively with small closed-lip smiles, all their heads inside x970..1360. Mount prints with narrow raw-paper corner tabs, not circular frames. Keep decorative red fabric at far outer edges, not a curtain covering faces. Only these three photographic scenes. No extra captions, no lettering on toys, no icons or UI. Keep x708..828 free of heads/hair and essential text.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "sourceSha256": "2042b588829f8edc65e9ecba8cc016bff20c82cb1c25ef37d7b44d1cb208c0ad",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/paper-weekend--04-v1.png",
+          "reason": "Title was less than60px from the gutter",
+          "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET, a finished1536x1024 book spread. Make ONE surgical change only: reduce the existing handwritten Russian title on the upper LEFT leaf to about80% of its present lettering size, retaining exactly the words “Маленькие сценки”, the same brown ink and handwriting style. Keep all letters within x180..650 and y150..255; the last letter must end at x650 or earlier, leaving at least118px clear before the center spine at x768. Keep the paper label shape, underline, book cover, binding, camera, all photographs, faces, hands, toys, texture, lighting, shadows and every other region unchanged. Do not add any words, do not rewrite the artwork, do not change the family scene. Preserve the full book and exact3:2 frame.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "id": "paper-weekend--05",
+      "albumId": "paper-weekend",
+      "page": 5,
+      "title": "Тихий антракт",
+      "note": "Завершение театральной истории: коробка кукол, небольшой кадр рук и спокойная фотография семьи за чаем. Много свободной бумаги между деталями.",
+      "alt": "Крафтовая книга с терракотовыми тканевыми деталями: слева бумажная коробка с театральными игрушками и маленький снимок рук, справа небольшая прямоугольная фотография семьи за чаем.",
+      "source": "originals/paper-weekend--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/paper-weekend.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Closing quiet chapter of this SAME rust-bound kraft-paper toy-theatre scrapbook. Do not repeat large theatre arches or a large left-person/right-person composition. Let cream raw paper be the dominant breathing space, with restrained rust-red textile and olive paper details. LEFT leaf: a shallow dimensional paper tray in the lower-left area holds a folded miniature red stage curtain and two small simple handmade theatre toys, all physical paper/textile objects. Above it, one SMALL rectangular photographic detail of adult and child hands carefully placing a wooden toy in a box. RIGHT leaf: one medium landscape rectangular printed photograph centered in the lower-right area, depicting the calm fictional child and parent at a domestic tea table after play, closed lips, no visible teeth; every complete head/hair within x960..1350. Keep a broad blank cream-paper area across the middle and no faces near x768. A loose red cloth ribbon can connect the tray and photo across the lower gutter. Only TWO photographic scenes: hands detail and tea-table photograph. Put the exact single handwritten heading “Тихий антракт” at upper RIGHT, completely within x900..1370. No extra captions or paragraphs. Keep all photo frames rectangular, book edges intact, same camera and table margins as the reference.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "sourceSha256": "e90dce08551f3c1cfc27bf28f616e1e9f59eed54d8ca0c62135b992ad9b7fcfb",
+      "review": {
+        "actualPhotoSceneCount": 2,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "title": "Летопись: предметы двора и домашней памяти",
+  "date": "2026-11-29",
+  "status": "10 separate transparent PNG sprite references; 6 generated and 4 reused",
+  "count": 10,
+  "generated_count": 6,
+  "reused_count": 4,
+  "background": "transparent",
+  "source_catalog": "../catalog.json",
+  "prompt_file": "prompts.json",
+  "items": [
+    {
+      "id": "c231",
+      "category": "letopis-retro-sprites",
+      "name": "Пятиэтажка",
+      "file": "png/01-five-storey-house-v2.png",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 2747081,
+      "sha256": "100535c70f92830eaefa97723518a0a6542704b409558b36d74b4d6e54ec0e84",
+      "number": 1,
+      "archive_file": "01-five-storey-house-v2.png",
+      "provenance": {
+        "mode": "generated",
+        "generator": "built-in image_gen",
+        "date": "2026-11-29",
+        "prompt_file": "prompts.json",
+        "prompt_job": 1,
+        "edit_prompt_file": "house-iteration.json"
+      }
+    },
+    {
+      "id": "c232",
+      "category": "letopis-retro-sprites",
+      "name": "Красный трамвай",
+      "file": "png/02-red-tram.png",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1536400,
+      "sha256": "d4a96796d212b42fe27cf6dd468b187907e04e26cb7cf6994114b4eabc8f9277",
+      "number": 2,
+      "archive_file": "02-red-tram.png",
+      "provenance": {
+        "mode": "generated",
+        "generator": "built-in image_gen",
+        "date": "2026-11-29",
+        "prompt_file": "prompts.json",
+        "prompt_job": 2
+      }
+    },
+    {
+      "id": "c233",
+      "category": "letopis-retro-sprites",
+      "name": "Газетный киоск",
+      "file": "png/03-press-kiosk.png",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 2016654,
+      "sha256": "381c0306b22d6167b7015584aa03a38930aa11f4f7524a395abd1b51b92c3dd7",
+      "number": 3,
+      "archive_file": "03-press-kiosk.png",
+      "provenance": {
+        "mode": "generated",
+        "generator": "built-in image_gen",
+        "date": "2026-11-29",
+        "prompt_file": "prompts.json",
+        "prompt_job": 3
+      }
+    },
+    {
+      "id": "c234",
+      "category": "letopis-retro-sprites",
+      "name": "Магазин «Продукты»",
+      "file": "png/04-grocery-shop.png",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1852306,
+      "sha256": "563bc5e47f4a5ad964f9713d328ab80a556a7936cd60f099ed13949daf65fce2",
+      "number": 4,
+      "archive_file": "04-grocery-shop.png",
+      "provenance": {
+        "mode": "generated",
+        "generator": "built-in image_gen",
+        "date": "2026-11-29",
+        "prompt_file": "prompts.json",
+        "prompt_job": 4
+      }
+    },
+    {
+      "id": "c235",
+      "category": "letopis-retro-sprites",
+      "name": "Автомат газводы",
+      "file": "png/05-soda-machine.png",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1373208,
+      "sha256": "5c6a744037ab397ba61ab640f2b4cec7ec1b8c82621985e94c07b7ee9ea7cbc4",
+      "number": 5,
+      "archive_file": "05-soda-machine.png",
+      "provenance": {
+        "mode": "generated",
+        "generator": "built-in image_gen",
+        "date": "2026-11-29",
+        "prompt_file": "prompts.json",
+        "prompt_job": 5
+      }
+    },
+    {
+      "id": "c236",
+      "category": "letopis-retro-sprites",
+      "name": "Дворовая скамейка",
+      "file": "png/06-courtyard-bench.png",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1351111,
+      "sha256": "f7f0e4107b6f9d94f09a40a7d7838b2b04527e07cc46f090a2049ad68febcc40",
+      "number": 6,
+      "archive_file": "06-courtyard-bench.png",
+      "provenance": {
+        "mode": "generated",
+        "generator": "built-in image_gen",
+        "date": "2026-11-29",
+        "prompt_file": "prompts.json",
+        "prompt_job": 6
+      }
+    },
+    {
+      "id": "c099",
+      "category": "everyday-history",
+      "name": "Дисковый телефон",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1580813,
+      "sha256": "411634c895d3da171e9ad6a45d3e416d26ed7438b38a1e2bfe04d783d00a551d",
+      "number": 7,
+      "file": "../everyday-history/png/01-rotary-telephone.png",
+      "archive_file": "07-rotary-telephone.png",
+      "provenance": {
+        "mode": "reuse",
+        "source_catalog": "../catalog.json",
+        "source_id": "c099",
+        "physical_duplicate_in_library": false
+      }
+    },
+    {
+      "id": "c100",
+      "category": "everyday-history",
+      "name": "Транзисторный радиоприёмник",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 2244304,
+      "sha256": "87b493bf38b81bbe8195606312d627598524615cb2c53d1299fa4e87d48f7dc2",
+      "number": 8,
+      "file": "../everyday-history/png/02-transistor-radio.png",
+      "archive_file": "08-transistor-radio.png",
+      "provenance": {
+        "mode": "reuse",
+        "source_catalog": "../catalog.json",
+        "source_id": "c100",
+        "physical_duplicate_in_library": false
+      }
+    },
+    {
+      "id": "c105",
+      "category": "everyday-history",
+      "name": "Эмалированная кружка",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1146564,
+      "sha256": "45c15639ed1c144bdb938e1ff54c854907fe604b4108c051b7a9f7fd3cfb9d6f",
+      "number": 9,
+      "file": "../everyday-history/png/07-enamel-mug.png",
+      "archive_file": "09-enamel-mug.png",
+      "provenance": {
+        "mode": "reuse",
+        "source_catalog": "../catalog.json",
+        "source_id": "c105",
+        "physical_duplicate_in_library": false
+      }
+    },
+    {
+      "id": "c106",
+      "category": "everyday-history",
+      "name": "Катушечный магнитофон",
+      "kind": "object",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 2273286,
+      "sha256": "151faf87478f936718fa7747a0be63133f7cb82a696f523f15fa3b5302d3a313",
+      "number": 10,
+      "file": "../everyday-history/png/08-reel-to-reel-recorder.png",
+      "archive_file": "10-reel-to-reel-recorder.png",
+      "provenance": {
+        "mode": "reuse",
+        "source_catalog": "../catalog.json",
+        "source_id": "c106",
+        "physical_duplicate_in_library": false
+      }
+    }
+  ]
+}

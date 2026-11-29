@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-29",
+  "branch": "site/album-art-redesign",
+  "head": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "scope": "Current local working tree; 30 individually generated whole-art spreads and gallery integration, no publication",
+  "status": "PASS",
+  "checks": 88,
+  "conceptCount": 30,
+  "families": [
+    {
+      "id": "fabric",
+      "count": 5
+    },
+    {
+      "id": "archive",
+      "count": 5
+    },
+    {
+      "id": "garden",
+      "count": 5
+    },
+    {
+      "id": "travel",
+      "count": 5
+    },
+    {
+      "id": "childhood",
+      "count": 5
+    },
+    {
+      "id": "celebrations",
+      "count": 5
+    }
+  ],
+  "openings": {
+    "375": 30,
+    "1440": 30
+  },
+  "mobileZooms": 30,
+  "screenshots": 92,
+  "viewports": [
+    [
+      320,
+      740
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "browser": "158.0.4370.45",
+  "sourceHashes": {
+    "concepts/online-albums/styles/qa/check_atlas.mjs": "9fd0806023e79dad304949b377765450e13d1c8bf3a011f31851ef0aa85430c5",
+    "concepts/online-albums/styles/assets-manifest.json": "a3deb4f51da1bbcc23897492ed3d7115020e943c0c20ca4968f9949966e6ced8",
+    "concepts/online-albums/styles/atlas.css": "41567374847213d4602e74a1c8d9ee97056bf57d1e9727fca37ac9d3fc646633",
+    "concepts/online-albums/styles/atlas.js": "e7bf9016bd077021040dca9086e8b078f57f112168a76bbc42701cee2627ed9b",
+    "concepts/online-albums/styles/book.css": "9fecbf481b9c0ba18b694de91b04e8357987f2192a7a2023dfe1d444db8148c8",
+    "concepts/online-albums/styles/concepts.js": "3c65a0b237f22b867d4793305acc6d60bc1f162df25004c3327b080469a5a467",
+    "concepts/online-albums/styles/index.html": "415c0d7d3fe52ea76b97f30bde458ac16750b51b57370f53bc012abe3bf27995",
+    "concepts/online-albums/styles/prepare_manifest.py": "d10bce02b0afe776021713e5edf02452e323933a56d618e6f57353450002f708",
+    "concepts/online-albums/styles/assets/art-20261129/prompts.json": "13e5b50cd582ac1547380ba2e369a35db9557a3e9689a26a17e8ca71e304a862",
+    "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png": "aba669361d48412ece12674047173d1dd8aef65797a3753be80d54ef0f228ca3",
+    "concepts/online-albums/styles/assets/art-20261129/full/first-stitches.webp": "9e87f760967fc5371bf433c48dca31058acb5dd559ca337d8c9bdc231ba3b47b",
+    "concepts/online-albums/styles/assets/art-20261129/small/first-stitches.webp": "d6209432f9897b9f7ec6087b7cc85c6e8a0233d00288dfd7f39ff4231290e107",
+    "concepts/online-albums/styles/assets/art-20261129/originals/striped-summer.png": "fa5e591b314422b8b52a04227c76fb1a8d1fd27b36571766d5e3b5eaadb3117e",
+    "concepts/online-albums/styles/assets/art-20261129/full/striped-summer.webp": "49d287197857b882ce87ab0e15cd44342b1b335b776dab781052ed67c88360c8",
+    "concepts/online-albums/styles/assets/art-20261129/small/striped-summer.webp": "38b072817e694ba91bda1f09cdd0e44fa2135bb9a64fa3d667d023c74f921cc9",
+    "concepts/online-albums/styles/assets/art-20261129/originals/threads-of-generations.png": "4cd651bfe382e0645eb06118705c4139473644e8ef496581d6bf8f6e806fd548",
+    "concepts/online-albums/styles/assets/art-20261129/full/threads-of-generations.webp": "fd4ef6e58761f142cba97e996178fa2f58f5dade76f2488429caaf2e8d32f2f0",
+    "concepts/online-albums/styles/assets/art-20261129/small/threads-of-generations.webp": "a3bb10d1139cc898c29736324ea8c77826fe50662aad15df049834f1227cb0c8",
+    "concepts/online-albums/styles/assets/art-20261129/originals/lucky-loop.png": "54707120a54b6b89aa37968bbb63a8c4b5fd3d62757bdb26f649e16558c1e3e6",
+    "concepts/online-albums/styles/assets/art-20261129/full/lucky-loop.webp": "acd415267b97c76d8262dd7a0b542dc90e0066e6fee021decb6297bd257253f7",
+    "concepts/online-albums/styles/assets/art-20261129/small/lucky-loop.webp": "06ce208a725e5753b3b6d0b519d2b9d79e0c5f6f93ec23159ba36794f06a6f99",
+    "concepts/online-albums/styles/assets/art-20261129/originals/lace-sunday.png": "2f67044ebbbdc11d1a6c7a21fd2998ce41822b5a3ab6751468a25caf024c1d7c",
+    "concepts/online-albums/styles/assets/art-20261129/full/lace-sunday.webp": "f52ac5804dfa908fe3565d61540ef7cd84edb9fc848c5fde53c2d39c5a1cd79c",
+    "concepts/online-albums/styles/assets/art-20261129/small/lace-sunday.webp": "36919c922933b8be0d344b62f15ba0ac693e07fe8aa5ba58204597dd3844f7c2",
+    "concepts/online-albums/styles/assets/art-20261129/originals/photo-reverse.png": "9f6f4118dc6807f1232ea20f93908ee27bb8b0a193b97b5b690ea9cee27184ac",
+    "concepts/online-albums/styles/assets/art-20261129/full/photo-reverse.webp": "ce66099546a53d04f60cba6b23d362ecc12ab4e06ca1d04282995dd43add83a1",
+    "concepts/online-albums/styles/assets/art-20261129/small/photo-reverse.webp": "4e5eefb26a889c606ccd30a367800b0787b14adefaa3ba533d58a78953d58154",
+    "concepts/online-albums/styles/assets/art-20261129/originals/letter-between-years.png": "972f563177da24052f745e45bbcbc0a011231d723fa9957ca80452a42093cc62",
+    "concepts/online-albums/styles/assets/art-20261129/full/letter-between-years.webp": "425abbd10c868b2154a92a4a9f9af1971f254143c2109ff8ad6639b0ac1f43e6",
+    "concepts/online-albums/styles/assets/art-20261129/small/letter-between-years.webp": "84b16aa409512f2148ddba6ac84a25b2624237dc79769a87f0523b16a89ca653",
+    "concepts/online-albums/styles/assets/art-20261129/originals/inventory-of-precious.png": "14450c0a8ce509b3304ac269363c5f54a6b7d5dd2c1971ba57731df4e731a46a",
+    "concepts/online-albums/styles/assets/art-20261129/full/inventory-of-precious.webp": "1c047326b9d3f3490b0ad0fc8c95cf4f02f9d8b2837418c9674aff4a1e8e597a",
+    "concepts/online-albums/styles/assets/art-20261129/small/inventory-of-precious.webp": "df81ab70d85199f1e714416b83ade1b204b944cef1505cd084dcc805ba2fa470",
+    "concepts/online-albums/styles/assets/art-20261129/originals/dark-velvet.png": "f7a80851f25d85bc62f9475fae50ceeb2dd93b2998eca23d3675be5dd91dd746",
+    "concepts/online-albums/styles/assets/art-20261129/full/dark-velvet.webp": "cd391d5bad4753a42fc94aa47a75555a59f32e53316e14bf1c7de236a22815c3",
+    "concepts/online-albums/styles/assets/art-20261129/small/dark-velvet.webp": "df54346f03304100862d67c70167c816b74b69e8c569a049cd8249a122646d41",
+    "concepts/online-albums/styles/assets/art-20261129/originals/family-date-ribbon.png": "6c115f2208b160ea9825d9001072e37b1625d6061c8f169ca9da55c0bb5a0586",
+    "concepts/online-albums/styles/assets/art-20261129/full/family-date-ribbon.webp": "cc6021dbdbddf1e79fb6d95995b5046c7483c98bf60cafa0eb0b7dbe4d608397",
+    "concepts/online-albums/styles/assets/art-20261129/small/family-date-ribbon.webp": "4ff5e7ce45e650404402d271a710c4c227552bedd0d7244ce5c106bc8c1deeb6",
+    "concepts/online-albums/styles/assets/art-20261129/originals/good-round-day.png": "260b0ac52c3beb2a8deb272c3bc349cf9c89443f027a560cc043f0533245f920",
+    "concepts/online-albums/styles/assets/art-20261129/full/good-round-day.webp": "8b74a72815d9d707f388448cc5da88c4aeb101fb763a3fcc87ef246162d1192f",
+    "concepts/online-albums/styles/assets/art-20261129/small/good-round-day.webp": "94f29166c7b65f87f646978407cf2b7cb68bac1b0ffc3cad459c1066c76126f6",
+    "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png": "4f8ac8104db2018677fc8e583abb16bc8510b34506be6b5155c68dd63d409ce2",
+    "concepts/online-albums/styles/assets/art-20261129/full/sunny-windowsill.webp": "58c422f9383c446674a33ffe775a501087162454fc966544de4912c6c2fba7f7",
+    "concepts/online-albums/styles/assets/art-20261129/small/sunny-windowsill.webp": "8f625b6e9bb5e73f19c55dee09afadf72e74b5770b075b8777ded6e0f56d61bb",
+    "concepts/online-albums/styles/assets/art-20261129/originals/summer-pockets.png": "28e7b17e9f810fd1c6b8bdd9748ee6bef2c4f2d554d9a85dfb71c2f18b27e4f3",
+    "concepts/online-albums/styles/assets/art-20261129/full/summer-pockets.webp": "10607c6715f35ee856e5e175e94e71366c56741a619f44e2aa1e2f425bbdf1aa",
+    "concepts/online-albums/styles/assets/art-20261129/small/summer-pockets.webp": "057eccd60065f76085482c5965f760c59ba80e99022c52514bbbc029a8230701",
+    "concepts/online-albums/styles/assets/art-20261129/originals/dacha-calendar.png": "dd087a16f18b5f3d458cdab129a14232125ea05978ca4d6cd48caf68bd7c4b51",
+    "concepts/online-albums/styles/assets/art-20261129/full/dacha-calendar.webp": "db469af404e1ecbe3a55f5f9a6fee2fe6a7467d6bc0126ea2d40a3e6cce923de",
+    "concepts/online-albums/styles/assets/art-20261129/small/dacha-calendar.webp": "d2b63b88681fd7c0a29131415a7d925e84cfd920a9c1bcb21cc40fee8da30a6b",
+    "concepts/online-albums/styles/assets/art-20261129/originals/summer-herbs.png": "75df63bf604040bae0f14c4e38dc3e5eca3f47e846679491f87576e61a98e924",
+    "concepts/online-albums/styles/assets/art-20261129/full/summer-herbs.webp": "3f7d7ed6fb7d10f1c4dded989aa674c0c8b1c8856d1340fcc0faaf4a18708f31",
+    "concepts/online-albums/styles/assets/art-20261129/small/summer-herbs.webp": "90242dd5b902d716b8b042c22403b8df1c9c89b7b44059cc5e7b382d08098f31",
+    "concepts/online-albums/styles/assets/art-20261129/originals/shore-between-pages.png": "b39d04547cbcc3fcd0823f979127dc5cbcfc5bef18266947e7930209f9900660",
+    "concepts/online-albums/styles/assets/art-20261129/full/shore-between-pages.webp": "b01cf8efa6496b95ff62b8ee10f47f422204c491de3cc18797ae431d6c983a74",
+    "concepts/online-albums/styles/assets/art-20261129/small/shore-between-pages.webp": "1886322193ea915a2830d687a0b1fc30df445ce7499f39ef00cf2ace14a848a3",
+    "concepts/online-albums/styles/assets/art-20261129/originals/train-windows.png": "cf0ef0a290c0c5ad63388858dcabcd47442700c52b6b15bfdd2b77f29a881ab6",
+    "concepts/online-albums/styles/assets/art-20261129/full/train-windows.webp": "85697e1cd913fb7432c5d50618d2b37df550f6171ee3ffbf6b8c90a1c177e156",
+    "concepts/online-albums/styles/assets/art-20261129/small/train-windows.webp": "60d15debdcae0982e9866a03bab4761b7e3ccf10d527d1387300dc1a63fb3022",
+    "concepts/online-albums/styles/assets/art-20261129/originals/open-air-morning.png": "f66889e5a3fdab94e6f6488047a1122a4645feb788491a05459ae722b241ba40",
+    "concepts/online-albums/styles/assets/art-20261129/full/open-air-morning.webp": "6768161b62835edb195e655952f49707cacec01769a7385044c73ad23de7b01d",
+    "concepts/online-albums/styles/assets/art-20261129/small/open-air-morning.webp": "11c4318f400327516997d7b643a587731a1753ddea362cdc464bdb69b21e0a16",
+    "concepts/online-albums/styles/assets/art-20261129/originals/linen-suitcase.png": "765ce96b072d9e78a5c5d1439eb0629cac3018e793afe17ab4f7b58c4f22c34f",
+    "concepts/online-albums/styles/assets/art-20261129/full/linen-suitcase.webp": "260699af2c6723542cc9a62c47155c27ca79734fc28d4e0670b5bd982a7d7a32",
+    "concepts/online-albums/styles/assets/art-20261129/small/linen-suitcase.webp": "290810940467257937c3c7299fe75cf22705be77446e5c1a8495d0134af96327",
+    "concepts/online-albums/styles/assets/art-20261129/originals/road-home.png": "f1e90e2f7e726a10afa370e18fc63ff0d2972629b4213f7ebba1a775e752e901",
+    "concepts/online-albums/styles/assets/art-20261129/full/road-home.webp": "5cb3522a6d692659d6f7cb8a2ec348c4a99728728b57d4ad70112e869a65a60c",
+    "concepts/online-albums/styles/assets/art-20261129/small/road-home.webp": "22827b3d8f52a0c0110a78db255de9dc88cc54d25b93054b832f173df9c6257c",
+    "concepts/online-albums/styles/assets/art-20261129/originals/paper-weekend.png": "fdb0624182b5e3a2abba3d5819d2a29b047a5c53fb389cd4964c0edc971f82c3",
+    "concepts/online-albums/styles/assets/art-20261129/full/paper-weekend.webp": "3ac02f9bef5487cc276f3be34647d80ea5b9030fa187752a36261ee5bb4a35a6",
+    "concepts/online-albums/styles/assets/art-20261129/small/paper-weekend.webp": "64162ad6ce71e3fc4f745502b76ad33e1f03d72920b209906aea5610db5c8aca",
+    "concepts/online-albums/styles/assets/art-20261129/originals/notebook-moments.png": "18cc0ffc6e14005a47e45d55cef4416320c77b48d89572aebc5381d6049a0a14",
+    "concepts/online-albums/styles/assets/art-20261129/full/notebook-moments.webp": "2b8af669a8c72136c318aaaaf4af94f8006d2b95ac312c0d0c0632b68a05b12b",
+    "concepts/online-albums/styles/assets/art-20261129/small/notebook-moments.webp": "8cdcca34fbd60fa5f93b469f7e02e330d534e95296aac444782fb087e8d7fbf7",
+    "concepts/online-albums/styles/assets/art-20261129/originals/evening-kite.png": "0eee2601dd9806a021fe00518d39a67d153612af1eb3e843a2a8277f8dca0df4",
+    "concepts/online-albums/styles/assets/art-20261129/full/evening-kite.webp": "6cbbe98fb69f619ae0392831828e711bf17b50393e9758eecf17c3f282094212",
+    "concepts/online-albums/styles/assets/art-20261129/small/evening-kite.webp": "392c8ceb21793cfe4c5f0788ab15275734bdb3f80f872c4ff48120d9dd3c9a6b",
+    "concepts/online-albums/styles/assets/art-20261129/originals/quiet-denim.png": "fa3f58507c271c121a2fc44f3136083d81597ef7b5a6f5079afc241b73b03206",
+    "concepts/online-albums/styles/assets/art-20261129/full/quiet-denim.webp": "4c1e3bb9e6b8328ea6452d61708f02f62a03bf336254ac3635b2a4bc18187b82",
+    "concepts/online-albums/styles/assets/art-20261129/small/quiet-denim.webp": "ed6d3244a6de6f2b0d380e54fa9b45547e609e0cefc0d92449f5f2ece30ccdf1",
+    "concepts/online-albums/styles/assets/art-20261129/originals/yellow-thread.png": "6f242999f45adf0d2b8f5d11e6eed6afd6b94a16e9501a5a2fa9f1b420ce6eb2",
+    "concepts/online-albums/styles/assets/art-20261129/full/yellow-thread.webp": "343f2e07eeba33275cff922daec2406c240170d88f149418ac355198dae4f099",
+    "concepts/online-albums/styles/assets/art-20261129/small/yellow-thread.webp": "22a6ba3a9d3e09f57d90448ca3726284ee19f0f093098ffa82d9324d71f5d4c2",
+    "concepts/online-albums/styles/assets/art-20261129/originals/apple-pie-day.png": "aa7bacc304f5fe330d7ee6061882063cc5cdf6f24c925a4bd12a3646dc49a68b",
+    "concepts/online-albums/styles/assets/art-20261129/full/apple-pie-day.webp": "e9f5bde116cb0a25b6f3917910587f6214d8851d3f3d58e593de06e84d6b69dc",
+    "concepts/online-albums/styles/assets/art-20261129/small/apple-pie-day.webp": "abcd59022503680c65b721a84b57694b1e05dd95642c116c1445297ea207884f",
+    "concepts/online-albums/styles/assets/art-20261129/originals/our-long-table.png": "3f30c52f896b0c9a36fb2e49bc3c0f4f8becd669bbf24c9baee65628ee8670dc",
+    "concepts/online-albums/styles/assets/art-20261129/full/our-long-table.webp": "115c91a2210283e0115eb6a86f01ac55903fda5f7092e2a48f9039525d335985",
+    "concepts/online-albums/styles/assets/art-20261129/small/our-long-table.webp": "528b543e6c6a2094ab803b70ea099ab017fad340affacea3a24aef8206a95c19",
+    "concepts/online-albums/styles/assets/art-20261129/originals/celebration-in-folds.png": "631d37a9690d4ccacc588b25dbe83f91b849a55cbb06e8a2654a3a9b8ec4f9ad",
+    "concepts/online-albums/styles/assets/art-20261129/full/celebration-in-folds.webp": "09af4b3c3cf4b6bde151fbf06c90a4a69befedff2c8edd18cad13ebfe8527250",
+    "concepts/online-albums/styles/assets/art-20261129/small/celebration-in-folds.webp": "8cb7d497a76262757707d09fd5e2403e96d17971fdcf8be689fa895f18bae518",
+    "concepts/online-albums/styles/assets/art-20261129/originals/warm-evening-guests.png": "72b28dde6d6970764e4923b4e20bb9c0f151bba86d43b51b88dfb4f36845046c",
+    "concepts/online-albums/styles/assets/art-20261129/full/warm-evening-guests.webp": "a1638c15a77a86aa49c87c63aa375024e1d2ed05fcdcbd7141319704026928a5",
+    "concepts/online-albums/styles/assets/art-20261129/small/warm-evening-guests.webp": "ba00ab1f4a7cf24b38e3f65f3fe5435f007bcbdb8a4575979be3de752f61849f",
+    "concepts/online-albums/styles/assets/art-20261129/originals/together-again.png": "cf49dad7519960fb17d301cb84ec01df8f48ce0d37c401e6a9a2452e9a94bb43",
+    "concepts/online-albums/styles/assets/art-20261129/full/together-again.webp": "2f940774c3af97ad9328d6d0afa7a792623c0e1f83ac4dc80e51e5fbe153d8e0",
+    "concepts/online-albums/styles/assets/art-20261129/small/together-again.webp": "8dea9d5faf863207cc01b554a980f3a69832a963440ac8ea277035c1cb712cc3"
+  },
+  "technicalResult": {
+    "path": "output/album-warm/individual-art-20261129/qa-final/results.json",
+    "sha256": "5bf545ae66052a387b093220d0a61706b9aad5980bf1d67ea001f2de8131e031",
+    "visualReview": "NOT_PERFORMED_BY_TECHNICAL_RUNNER"
+  },
+  "baseline": {
+    "path": "output/album-warm/individual-art-20261129/baseline.json",
+    "sha256": "5ccdde83c365716a8f54a80dbe3db7eeb8413a58774e5ac3851ef927049b0d67",
+    "protectedFiles": 50,
+    "unchanged": true
+  },
+  "visualReview": {
+    "path": "../assets/art-20261129/visual-review.json",
+    "status": "PASS_BY_GPT_VISUAL_INSPECTION",
+    "userApproval": false,
+    "sha256": "a3d05100c7c1568c364b3dab0158b31e7e75cf2d1b61f3b8b3b74854f0e42eba",
+    "reviewed": 30
+  },
+  "limitations": [
+    "One spread per concept; prev/next changes concepts, not pages within each",
+    "No upload editor or physical page-turn animation",
+    "Print/PDF and unrelated product builds not tested",
+    "Jev requirements coverage unresolved; outline not approved",
+    "Taste gate OFF"
+  ]
+}

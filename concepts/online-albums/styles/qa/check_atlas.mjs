@@ -28,13 +28,13 @@ url.hash = '';
 const output = path.resolve(args.output || path.join(repositoryRoot, 'output/album-warm/style-atlas-30-2026-11-29/qa'));
 const baselinePath = path.resolve(args.baseline || path.join(repositoryRoot, 'output/album-warm/style-atlas-30-2026-11-29/baseline.json'));
 const familyIds = ['fabric', 'archive', 'garden', 'travel', 'childhood', 'celebrations'];
-const layoutIds = ['portrait', 'gallery', 'pocket', 'editorial', 'window', 'quilt', 'botanical', 'postcard', 'panorama', 'recipe', 'constellation', 'celebration'];
 const sizes = [[320, 740], [375, 812], [768, 1024], [1024, 768], [1440, 900]];
 const results = {
   startedAt: new Date().toISOString(), url: url.href, viewports: sizes,
   checks: [], failures: [], consoleErrors: [], warnings: [], badResponses: [], failedRequests: [],
   abortedImages: [], verifiedImageAborts: [], externalRequests: [], networkWrites: [], webSockets: [], storageWrites: [],
   sourceHashes: {}, sourceHashesAfter: {}, screenshots: [], openings: { 1440: [], 375: [] },
+  visualReview: { status: 'NOT_PERFORMED', scope: 'All thirty artworks require individual and side-by-side human review; technical PASS and hashes do not establish visual diversity.' },
 };
 await fs.mkdir(path.join(output, 'previews'), { recursive: true });
 try {
@@ -136,155 +136,168 @@ async function layout(page) {
   return state;
 }
 
-async function decode(book) {
-  const images = await book.locator('img').evaluateAll(images => Promise.all(images.map(async image => {
+
+let concepts, families, manifest, baseline, artworks;
+
+async function decode(figure) {
+  const images = await figure.locator('img').evaluateAll(images => Promise.all(images.map(async image => {
     await image.decode();
     return { src: image.currentSrc || image.src, width: image.naturalWidth, height: image.naturalHeight };
   })));
-  assert(images.length && images.every(image => image.width > 0 && image.height > 0), 'Book has an undecoded image');
+  assert(images.length === 1 && images.every(image => image.width > 0 && image.height > 0), 'Artwork must contain one decoded whole-spread image');
 }
 
-async function bookState(book) {
-  return book.evaluate(book => {
-    const rect = element => { const value = element.getBoundingClientRect(); return { left: value.left, right: value.right, top: value.top, bottom: value.bottom, width: value.width, height: value.height }; };
-    const visible = element => element.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true });
-    const errors = [];
-    const alphaCache = window.__atlasQAAlphaCache ||= {};
-    const linear = element => {
-      let matrix = new DOMMatrix();
-      for (let node = element; node; node = node.parentElement) {
-        const style = getComputedStyle(node);
-        let own = new DOMMatrix();
-        if (style.rotate !== 'none') {
-          if (!/^-?[\d.]+deg$/.test(style.rotate)) throw new Error('Unsupported 3D rotation in clipping proof');
-          own = own.rotate(parseFloat(style.rotate));
-        }
-        if (style.scale !== 'none') {
-          const values = style.scale.split(/\s+/).map(Number);
-          own = own.scale(values[0], values[1] ?? values[0]);
-        }
-        if (style.transform !== 'none') own = own.multiply(new DOMMatrix(style.transform));
-        if (!own.is2D) throw new Error('Unsupported perspective in clipping proof');
-        own.e = 0; own.f = 0;
-        matrix = own.multiply(matrix);
-      }
-      return matrix;
+async function artworkState(figure) {
+  return figure.evaluate(async figure => {
+    const rect = element => {
+      const box = element.getBoundingClientRect();
+      return { left: box.left, right: box.right, top: box.top, bottom: box.bottom, width: box.width, height: box.height };
     };
-    const frame = element => {
-      const style = getComputedStyle(element);
-      const border = ['Left', 'Top', 'Right', 'Bottom'].map(side => parseFloat(style['border' + side + 'Width']) || 0);
-      const padding = ['Left', 'Top', 'Right', 'Bottom'].map(side => parseFloat(style['padding' + side]) || 0);
-      const contentWidth = parseFloat(style.width), contentHeight = parseFloat(style.height);
-      const width = style.boxSizing === 'border-box' ? contentWidth : contentWidth + border[0] + border[2] + padding[0] + padding[2];
-      const height = style.boxSizing === 'border-box' ? contentHeight : contentHeight + border[1] + border[3] + padding[1] + padding[3];
-      const matrix = linear(element), box = element.getBoundingClientRect();
-      const corners = [[0, 0], [width, 0], [width, height], [0, height]].map(([x, y]) => matrix.transformPoint({ x, y }));
-      return { style, width, height, border, padding, matrix, origin: { x: box.left - Math.min(...corners.map(p => p.x)), y: box.top - Math.min(...corners.map(p => p.y)) } };
+    const image = figure.querySelector('img.whole-spread-art');
+    if (!image) throw new Error('Whole-spread artwork image is absent');
+    const source = image.currentSrc || image.src;
+    const bitmapSizes = window.__atlasQABitmapSizes ||= {};
+    if (!bitmapSizes[source]) {
+      const response = await fetch(source);
+      if (!response.ok) throw new Error('Cannot decode registered artwork bitmap: ' + source);
+      const bitmap = await createImageBitmap(await response.blob());
+      bitmapSizes[source] = { width: bitmap.width, height: bitmap.height };
+      bitmap.close();
+    }
+    // Width-descriptor srcset can density-correct naturalWidth; verify the actual decoded bitmap.
+    const pixels = bitmapSizes[source];
+    const style = getComputedStyle(image), box = rect(image);
+    const padding = ['Left', 'Top', 'Right', 'Bottom'].map(side => (parseFloat(style['border' + side + 'Width']) || 0) + (parseFloat(style['padding' + side]) || 0));
+    const content = { left: box.left + padding[0], top: box.top + padding[1], width: box.width - padding[0] - padding[2], height: box.height - padding[1] - padding[3] };
+    const scale = Math.min(content.width / pixels.width, content.height / pixels.height);
+    const paintedWidth = pixels.width * scale, paintedHeight = pixels.height * scale;
+    const position = style.objectPosition.split(/\s+/);
+    if (position.length !== 2 || position.some(part => !/^[\d.]+%$/.test(part))) throw new Error('Contain proof requires percentage object-position');
+    const painted = { left: content.left + (content.width - paintedWidth) * parseFloat(position[0]) / 100, top: content.top + (content.height - paintedHeight) * parseFloat(position[1]) / 100, width: paintedWidth, height: paintedHeight };
+    painted.right = painted.left + painted.width; painted.bottom = painted.top + painted.height;
+    const clips = [];
+    for (let node = image.parentElement; node && !node.matches('dialog'); node = node.parentElement) {
+      const own = getComputedStyle(node), area = node.getBoundingClientRect();
+      const clip = { selector: node.id || node.className || node.tagName, x: /hidden|clip|auto|scroll/.test(own.overflowX), y: /hidden|clip|auto|scroll/.test(own.overflowY), left: area.left + node.clientLeft, top: area.top + node.clientTop };
+      clip.right = clip.left + node.clientWidth; clip.bottom = clip.top + node.clientHeight;
+      if (clip.x || clip.y) clips.push(clip);
+    }
+    return {
+      id: figure.dataset.artwork, imageCount: figure.querySelectorAll('img').length,
+      src: source, width: pixels.width, height: pixels.height, naturalWidth: image.naturalWidth, naturalHeight: image.naturalHeight,
+      fallbackSrc: image.src, sizes: image.sizes,
+      candidates: image.srcset.split(',').filter(value => value.trim()).map(value => { const [src, descriptor] = value.trim().split(/\s+/); return [new URL(src, document.baseURI).href, descriptor]; }),
+      alt: image.alt, loading: image.loading, fit: style.objectFit, position: style.objectPosition,
+      imageBox: box, figure: rect(figure), painted, clips,
+      forbidden: figure.querySelectorAll('.album-book,.page-leaf,.page-heading,.page-note,.photo-slot,.book-decor').length,
+      visible: image.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }),
     };
-    const toScreen = (data, points) => points.map(([x, y]) => { const point = data.matrix.transformPoint({ x, y }); return { x: point.x + data.origin.x, y: point.y + data.origin.y }; });
-    const clipping = (image, points) => {
-      for (let node = image.parentElement; node; node = node.parentElement) {
-        const data = frame(node);
-        const inverse = data.matrix.inverse();
-        const local = points.map(point => inverse.transformPoint({ x: point.x - data.origin.x, y: point.y - data.origin.y }));
-        const clipX = node === book || /(hidden|clip|auto|scroll)/.test(data.style.overflowX);
-        const clipY = node === book || /(hidden|clip|auto|scroll)/.test(data.style.overflowY);
-        if (clipX && local.some(point => point.x < data.border[0] - 2 || point.x > data.width - data.border[2] + 2)) errors.push('Image clipped horizontally by ' + node.className);
-        if (clipY && local.some(point => point.y < data.border[1] - 2 || point.y > data.height - data.border[3] + 2)) errors.push('Image clipped vertically by ' + node.className);
-        if (node === book) break;
-      }
-    };
-    const photos = [...book.querySelectorAll('.album-photo img')].map(image => {
-      const data = frame(image), style = data.style;
-      const box = rect(image);
-      if (!visible(image) || box.width <= 1 || box.height <= 1) errors.push('Photo is hidden or has no size');
-      if (!['cover', 'contain'].includes(style.objectFit)) errors.push('Photo has an unsupported object-fit: ' + style.objectFit);
-      if (!image.alt.trim()) errors.push('Photo has no meaningful alt');
-      clipping(image, toScreen(data, [[0, 0], [data.width, 0], [data.width, data.height], [0, data.height]]));
-      const caption = image.closest('.album-photo')?.querySelector('figcaption');
-      if (!caption || !visible(caption) || !caption.textContent.trim()) errors.push('Photo caption is missing or hidden');
-      if (caption && (caption.scrollWidth > caption.clientWidth + 1 || caption.scrollHeight > caption.clientHeight + 1)) errors.push('Photo caption is truncated');
-      return { src: image.currentSrc || image.src, box, alt: image.alt, caption: caption?.textContent.trim(), fit: style.objectFit, position: style.objectPosition, transform: style.transform, rotate: style.rotate };
-    });
-    const decor = [...book.querySelectorAll('.book-decor')].map(image => {
-      if (!(image instanceof HTMLImageElement)) throw new Error('.book-decor must be an img');
-      const src = image.currentSrc || image.src, data = frame(image), style = data.style;
-      if (!visible(image) || image.getBoundingClientRect().width <= 1) errors.push('Decoration is hidden or has no size');
-      if (style.objectFit !== 'contain' || style.clipPath !== 'none' || style.maskImage !== 'none') errors.push('Decoration is cropped or masked');
-      if (image.alt !== '' || image.getAttribute('aria-hidden') !== 'true') errors.push('Decoration is not hidden from assistive technology');
-      if (!alphaCache[src]) {
-        const canvas = document.createElement('canvas'); canvas.width = image.naturalWidth; canvas.height = image.naturalHeight;
-        const context = canvas.getContext('2d', { willReadFrequently: true }); context.drawImage(image, 0, 0);
-        const pixels = context.getImageData(0, 0, canvas.width, canvas.height).data;
-        let left = canvas.width, top = canvas.height, right = 0, bottom = 0, transparent = 0, solid = 0;
-        for (let y = 0; y < canvas.height; y++) for (let x = 0; x < canvas.width; x++) {
-          const alpha = pixels[(y * canvas.width + x) * 4 + 3];
-          if (!alpha) transparent++;
-          if (alpha >= 16) { left = Math.min(left, x); top = Math.min(top, y); right = Math.max(right, x + 1); bottom = Math.max(bottom, y + 1); solid++; }
-        }
-        alphaCache[src] = { left, top, right, bottom, transparent, solid, pixels: canvas.width * canvas.height };
-      }
-      const alpha = alphaCache[src];
-      if (alpha.transparent < alpha.pixels * .01 || alpha.solid < 64) errors.push('Decoration has no meaningful transparent alpha');
-      const contentWidth = data.width - data.border[0] - data.border[2] - data.padding[0] - data.padding[2];
-      const contentHeight = data.height - data.border[1] - data.border[3] - data.padding[1] - data.padding[3];
-      const scale = Math.min(contentWidth / image.naturalWidth, contentHeight / image.naturalHeight);
-      const positions = style.objectPosition.split(/\s+/);
-      if (positions.length !== 2 || positions.some(value => !value.endsWith('%'))) throw new Error('Decoration needs percentage object-position for alpha proof');
-      const x = data.border[0] + data.padding[0] + (contentWidth - image.naturalWidth * scale) * parseFloat(positions[0]) / 100;
-      const y = data.border[1] + data.padding[1] + (contentHeight - image.naturalHeight * scale) * parseFloat(positions[1]) / 100;
-      clipping(image, toScreen(data, [[x + alpha.left * scale, y + alpha.top * scale], [x + alpha.right * scale, y + alpha.top * scale], [x + alpha.right * scale, y + alpha.bottom * scale], [x + alpha.left * scale, y + alpha.bottom * scale]]));
-      return { src, box: rect(image), alpha, transform: style.transform, rotate: style.rotate };
-    });
-    return { layout: book.dataset.layout, material: book.dataset.material, box: rect(book), leaves: [...book.querySelectorAll('.page-leaf')].map(rect), photos, decor, errors, text: book.textContent.replace(/\s+/g, ' ').trim() };
   });
 }
 
-let concepts, families, manifest, baseline, photoAssets, spriteAssets;
-function validateBook(state, concept, preview, width) {
-  assert(state.layout === concept.layout && state.material === concept.material, 'Book layout/material does not match ' + concept.id);
-  assert(state.leaves.length === 2 && state.box.width > 0 && state.box.height > 0, 'Book does not have two real leaves: ' + concept.id);
-  assert(!state.errors.length, 'Book clipping/alpha/content errors in ' + concept.id + ': ' + JSON.stringify(state.errors));
-  assert(state.photos.length === concept.photos.length && state.decor.length === concept.decor.length, 'Book has the wrong photo/decor count: ' + concept.id);
-  const allowedPhotos = concept.photos.map(photo => {
-    const asset = photoAssets.get(photo.id);
-    return preview ? [sourceUrl(asset.src), sourceUrl(asset.thumbnail.src)] : [sourceUrl(asset.src)];
-  });
-  const remaining = state.photos.map(photo => photo.src);
-  for (const allowed of allowedPhotos) {
-    const index = remaining.findIndex(src => allowed.includes(src));
-    assert(index >= 0, 'Book substitutes a photograph: ' + concept.id);
-    remaining.splice(index, 1);
+function validateArtwork(state, concept, preview) {
+  const record = artworks.get(concept.id);
+  const asset = preview ? [record.small, record.full].find(item => sourceUrl(item.src) === state.src) : record.full;
+  assert(state.id === concept.id && state.imageCount === 1, 'Artwork is duplicated or has the wrong identity: ' + concept.id);
+  assert(asset && state.src === sourceUrl(asset.src), 'Artwork uses an unregistered ' + (preview ? 'responsive preview' : 'full image') + ': ' + concept.id + ' / ' + state.src);
+  if (preview) {
+    assert(state.fallbackSrc === sourceUrl(record.small.src) && state.sizes.trim(), 'Responsive preview omits its thumbnail fallback or sizes');
+    same(multiset(state.candidates.map(item => item.join(' '))), multiset([[sourceUrl(record.small.src), '600w'], [sourceUrl(record.full.src), '1440w']].map(item => item.join(' '))), 'Preview srcset differs from its two registered derivatives');
   }
-  same(multiset(state.decor.map(item => item.src)), multiset(concept.decor.map(item => sourceUrl(spriteAssets.get(item.pack + '/' + item.id).src))), 'Book substitutes decorative PNGs: ' + concept.id);
-  for (const photo of concept.photos) assert(state.text.includes(photo.caption.replace(/\s+/g, ' ').trim()), 'Book omits a data caption: ' + concept.id);
-  if (!preview && width < 700) {
-    assert(state.leaves[1].top >= state.leaves[0].bottom - 2, 'Mobile reader leaves are not vertically stacked: ' + concept.id);
-    assert(Math.abs(state.leaves[0].left - state.leaves[1].left) <= 3, 'Mobile reader leaves have different alignment');
+  assert(state.width === asset.width && state.height === asset.height, 'Decoded artwork dimensions differ from the manifest: ' + concept.id);
+  assert(state.fit === 'contain' && state.visible && state.painted.width > 0 && state.painted.height > 0, 'Whole artwork is hidden, cropped or empty: ' + concept.id);
+  assert(state.alt === concept.artwork.alt && state.alt.trim().length >= 20, 'Artwork omits its meaningful concept description: ' + concept.id);
+  assert(state.loading === (preview ? 'lazy' : 'eager'), 'Artwork has the wrong loading priority: ' + concept.id);
+  assert(state.forbidden === 0, 'Fake page/photo/decor overlays remain inside the complete raster');
+  const p = state.painted, f = state.figure;
+  assert(p.left >= f.left - 1 && p.right <= f.right + 1 && p.top >= f.top - 1 && p.bottom <= f.bottom + 1, 'Whole artwork escapes its figure: ' + concept.id);
+  for (const clip of state.clips) {
+    assert(!clip.x || (p.left >= clip.left - 2 && p.right <= clip.right + 2), 'Raster is horizontally clipped by ' + clip.selector + ': ' + concept.id);
+    // Card thumbnails can be below the viewport, but local overflow must never crop the bitmap.
+    if (clip.selector !== 'reader-stage') assert(!clip.y || (p.top >= clip.top - 2 && p.bottom <= clip.bottom + 2), 'Raster is vertically clipped by ' + clip.selector + ': ' + concept.id);
   }
 }
 
 async function readerState(page, concept, width) {
   const dialog = page.locator('#concept-reader');
   await dialog.waitFor({ state: 'visible' });
-  const modal = await dialog.evaluate(element => ({ native: element instanceof HTMLDialogElement && element.open && element.matches(':modal'), label: (element.getAttribute('aria-labelledby') || '').split(/\s+/).map(id => document.getElementById(id)?.textContent.trim()).filter(Boolean).join(' '), box: { left: element.getBoundingClientRect().left, right: element.getBoundingClientRect().right, top: element.getBoundingClientRect().top, bottom: element.getBoundingClientRect().bottom }, horizontal: element.scrollWidth > element.clientWidth + 1 }));
+  const figure = page.locator('#reader-stage figure.album-artwork');
+  await page.waitForFunction(id => document.querySelector('#reader-stage figure.album-artwork')?.dataset.artwork === id, concept.id);
+  assert(await figure.count() === 1, 'Reader omits or duplicates the whole artwork');
+  await decode(figure);
+  const state = await artworkState(figure);
+  validateArtwork(state, concept, false);
+  const modal = await dialog.evaluate(element => {
+    const rect = node => { const r = node.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom, width: r.width, height: r.height }; };
+    const stage = element.querySelector('#reader-stage'), s = rect(stage);
+    return {
+      native: element instanceof HTMLDialogElement && element.open && element.matches(':modal'),
+      label: (element.getAttribute('aria-labelledby') || '').split(/\s+/).map(id => document.getElementById(id)?.textContent.trim()).filter(Boolean).join(' '),
+      box: rect(element), viewport: { width: innerWidth, height: innerHeight },
+      stage: { ...s, left: s.left + stage.clientLeft, top: s.top + stage.clientTop, right: s.left + stage.clientLeft + stage.clientWidth, bottom: s.top + stage.clientTop + stage.clientHeight },
+      horizontal: element.scrollWidth > element.clientWidth + 1 || stage.scrollWidth > stage.clientWidth + 1,
+      scrollTop: stage.scrollTop, zoomed: stage.classList.contains('zoomed'),
+      oldOverlays: stage.querySelectorAll('.album-book,.page-leaf,.page-heading,.page-note,.photo-slot,.book-decor').length,
+      focusedInside: element.contains(document.activeElement),
+    };
+  });
   assert(modal.native && modal.label.includes(concept.title), 'Reader is not a labelled native dialog for ' + concept.id);
-  assert(modal.box.left >= -1 && modal.box.right <= width + 1 && !modal.horizontal, 'Reader escapes horizontally: ' + concept.id);
-  const books = page.locator('#reader-stage .album-book');
-  assert(await books.count() === 1, 'Reader duplicates or omits its album book');
-  await decode(books);
-  const state = await bookState(books);
-  validateBook(state, concept, false, width);
+  assert(modal.box.left >= -1 && modal.box.right <= width + 1 && modal.box.top >= -1 && modal.box.bottom <= modal.viewport.height + 1 && !modal.horizontal, 'Reader escapes the viewport: ' + concept.id);
+  assert(!modal.zoomed && modal.scrollTop <= 1, 'Opening/changing a concept did not reset zoom and scroll');
+  assert(!modal.oldOverlays && modal.focusedInside, 'Reader retains fake overlays or did not receive focus');
+  const p = state.painted, s = modal.stage;
+  assert(p.left >= s.left - 2 && p.right <= s.right + 2 && p.top >= s.top - 2 && p.bottom <= s.bottom + 2, 'Initial reader does not display the complete spread inside its stage: ' + concept.id);
   const position = (await page.locator('#concept-position').innerText()).match(/\d+/g)?.map(Number);
-  same(position, [concepts.findIndex(item => item.id === concept.id) + 1, 30], 'Reader position is wrong');
-  assert(new URL(page.url()).searchParams.get('album') === concept.id, 'Opening did not set the album query');
   const index = concepts.findIndex(item => item.id === concept.id);
+  same(position, [index + 1, 30], 'Reader position is wrong');
+  assert(new URL(page.url()).searchParams.get('album') === concept.id, 'Opening did not set the album query');
   assert(await page.locator('[data-prev-concept]').isDisabled() === (index === 0), 'Wrong previous disabled state');
   assert(await page.locator('[data-next-concept]').isDisabled() === (index === 29), 'Wrong next disabled state');
-  const focusedInside = await dialog.evaluate(element => element.contains(document.activeElement));
-  assert(focusedInside, 'Reader did not receive keyboard focus');
+  const zoom = page.locator('[data-zoom-artwork]');
+  assert(await zoom.count() === 1, 'Reader needs exactly one zoom control');
+  assert(await zoom.isVisible() === (width < 700), 'Zoom control has the wrong responsive visibility');
+  if (width < 700) assert(await zoom.getAttribute('aria-expanded') === 'false', 'Initial zoom control is not collapsed');
   await layout(page);
   return { ...state, modal, position };
+}
+
+async function zoomState(page, concept) {
+  const toggle = page.locator('[data-zoom-artwork]');
+  const before = (await page.locator('#concept-position').innerText()).trim();
+  assert(await toggle.isVisible(), 'Mobile page enlargement control is hidden');
+  const controlled = await toggle.getAttribute('aria-controls');
+  assert(controlled && await page.locator('#' + controlled).count() === 1, 'Enlargement has no valid aria-controls target');
+  await toggle.click();
+  await page.waitForFunction(() => document.querySelector('#reader-stage').classList.contains('zoomed'));
+  assert(await toggle.getAttribute('aria-expanded') === 'true', 'Zoom control does not expose its expanded state');
+  await page.locator('#reader-stage .art-leaf img').evaluateAll(images => Promise.all(images.map(image => image.decode())));
+  const state = await page.locator('#reader-stage').evaluate(stage => {
+    const rect = node => { const b = node.getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom, width: b.width, height: b.height }; };
+    return {
+      box: rect(stage), clientWidth: stage.clientWidth, scrollWidth: stage.scrollWidth, scrollHeight: stage.scrollHeight,
+      leaves: [...stage.querySelectorAll('.art-leaf')].map(leaf => {
+        const image = leaf.querySelector('img'), style = getComputedStyle(leaf);
+        return { side: leaf.classList.contains('left') ? 'left' : leaf.classList.contains('right') ? 'right' : '', ...rect(leaf), visible: leaf.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }), clip: style.overflowX, imageCount: leaf.querySelectorAll('img').length, image: image && { ...rect(image), src: image.currentSrc || image.src, alt: image.alt, naturalWidth: image.naturalWidth, naturalHeight: image.naturalHeight } };
+      }),
+    };
+  });
+  const full = artworks.get(concept.id).full;
+  same(state.leaves.map(leaf => leaf.side), ['left', 'right'], 'Zoom must expose the left and right half in reading order');
+  assert(state.scrollWidth <= state.clientWidth + 1, 'Page enlargement makes the stage overflow horizontally');
+  for (const leaf of state.leaves) {
+    assert(leaf.visible && leaf.width >= state.clientWidth * .85 && /hidden|clip/.test(leaf.clip), 'Enlarged half is hidden, too small or does not clip its other half');
+    assert(leaf.left >= state.box.left - 1 && leaf.right <= state.box.right + 1, 'Enlarged page escapes its stage');
+    assert(Math.abs(leaf.width / leaf.height - full.width / (2 * full.height)) < .012, 'Enlarged page has a stretched aspect ratio');
+    const image = leaf.image;
+    assert(leaf.imageCount === 1 && image.src === sourceUrl(full.src) && image.naturalWidth === full.width && image.naturalHeight === full.height && image.alt === '', 'Enlarged page substitutes its source or repeats accessible content');
+    assert(Math.abs(image.right - image.left - leaf.width * 2) <= 2 && Math.abs(image.bottom - image.top - leaf.height) <= 2, 'Half-page image is stretched or not exactly double-width');
+    assert(Math.abs(image.top - leaf.top) <= 2, 'Half-page image is vertically displaced');
+    assert(Math.abs((leaf.side === 'left' ? image.left - leaf.left : image.right - leaf.right)) <= 2, 'Zoom shows the wrong half of the spread');
+  }
+  assert(state.leaves[1].top >= state.leaves[0].bottom - 1 && Math.abs(state.leaves[0].left - state.leaves[1].left) <= 2, 'Mobile enlarged pages are not vertically stacked');
+  assert((await page.locator('#concept-position').innerText()).trim() === before && new URL(page.url()).searchParams.get('album') === concept.id, 'Zoom incorrectly counts pages as new concepts');
+  await layout(page);
+  return state;
 }
 
 async function closeReader(page, opener) {
@@ -292,40 +305,35 @@ async function closeReader(page, opener) {
   await page.locator('#concept-reader').waitFor({ state: 'hidden' });
   await page.waitForFunction(() => !new URL(location.href).searchParams.has('album'));
   assert(await opener.evaluate(element => element === document.activeElement), 'Escape did not restore focus to the exact opener');
-  assert(!new URL(page.url()).searchParams.has('album'), 'Closing leaves a stale album query');
 }
 
-async function captureReader(page, concept, width, height) {
-  const needed = await page.locator('#concept-reader').evaluate(dialog => {
-    const book = dialog.querySelector('.album-book').getBoundingClientRect();
+async function captureReader(page, concept, width, height, zoomed = false) {
+  const needed = zoomed ? await page.locator('#concept-reader').evaluate(dialog => {
     const stage = dialog.querySelector('#reader-stage');
-    return Math.ceil(book.height + dialog.getBoundingClientRect().height - stage.clientHeight + 80);
-  });
+    return Math.ceil(stage.scrollHeight + dialog.getBoundingClientRect().height - stage.clientHeight + 60);
+  }) : height;
   const captureHeight = Math.max(height, needed);
   assert(captureHeight <= 6000, 'Reader needs an unreasonable capture height: ' + concept.id);
   try {
     if (captureHeight !== height) await page.setViewportSize({ width, height: captureHeight });
     await page.locator('#reader-stage').evaluate(stage => { stage.scrollTop = 0; });
-    const fits = await page.locator('#reader-stage .album-book').evaluate(book => {
-      const b = book.getBoundingClientRect(), s = book.closest('#reader-stage').getBoundingClientRect();
-      return b.top >= s.top - 1 && b.bottom <= s.bottom + 1;
-    });
-    assert(fits, 'Capture would show only a clipped part of the book: ' + concept.id);
-    const filename = `reader-${concept.id}-${width}.png`;
+    const complete = await page.locator('#reader-stage').evaluate((stage, zoomed) => {
+      const box = stage.getBoundingClientRect();
+      const top = box.top + stage.clientTop, left = box.left + stage.clientLeft;
+      const targets = [...stage.querySelectorAll(zoomed ? '.art-leaf' : 'figure.album-artwork')];
+      return targets.length === (zoomed ? 2 : 1) && targets.every(target => {
+        const rect = target.getBoundingClientRect();
+        return rect.top >= top - 2 && rect.bottom <= top + stage.clientHeight + 2 && rect.left >= left - 2 && rect.right <= left + stage.clientWidth + 2;
+      });
+    }, zoomed);
+    assert(complete, 'Screenshot would omit part of the complete spread or its enlarged leaves: ' + concept.id);
+    const filename = 'reader-' + concept.id + '-' + width + (zoomed ? '-zoom' : '') + '.png';
     await page.screenshot({ path: path.join(output, 'previews', filename), animations: 'disabled', caret: 'hide' });
-    results.screenshots.push({ path: 'previews/' + filename, concept: concept.id, viewport: { width, height: captureHeight }, testedViewport: { width, height } });
+    results.screenshots.push({ path: 'previews/' + filename, concept: concept.id, zoomed, viewport: { width, height: captureHeight }, testedViewport: { width, height } });
     return filename;
   } finally {
     if (captureHeight !== height) await page.setViewportSize({ width, height });
   }
-}
-
-function signatures(state) {
-  const book = state.box;
-  const boxes = items => items.map(({ box }) => [box.left - book.left, box.top - book.top, box.width, box.height].map((value, index) => Math.round(value / (index % 2 ? book.height : book.width) * 100)));
-  const geometry = JSON.stringify({ photos: boxes(state.photos), decor: boxes(state.decor) });
-  const full = JSON.stringify({ geometry, material: state.material, photos: state.photos.map(photo => [photo.src, photo.position]), decor: state.decor.map(item => item.src) });
-  return { geometry, full };
 }
 
 let browser, context;
@@ -333,44 +341,67 @@ try {
   const dataSource = await fs.readFile(path.join(atlasRoot, 'concepts.js'));
   ({ concepts, families } = await import('data:text/javascript;base64,' + dataSource.toString('base64')));
   manifest = JSON.parse(await fs.readFile(path.join(atlasRoot, 'assets-manifest.json'), 'utf8'));
-  baseline = JSON.parse(await fs.readFile(baselinePath, 'utf8'));
-  photoAssets = new Map(manifest.photos.map(photo => [photo.id, photo]));
-  spriteAssets = new Map(manifest.sprites.map(sprite => [sprite.pack + '/' + sprite.id, sprite]));
-  const dataOK = await check('data registers thirty original concepts, six families and twelve layouts', async () => {
+  const baselineSource = await fs.readFile(baselinePath);
+  baseline = JSON.parse(baselineSource.toString('utf8'));
+  const dataOK = await check('complete registry has thirty individually registered artworks and six families of five', async () => {
     assert(Array.isArray(concepts) && concepts.length === 30 && new Set(concepts.map(item => item.id)).size === 30 && new Set(concepts.map(item => item.title)).size === 30, 'Expected thirty unique IDs and titles');
     same(multiset(families.map(item => item.id)), multiset(familyIds), 'Wrong family registry');
     for (const family of familyIds) assert(concepts.filter(item => item.family === family).length === 5, 'Family must contain five concepts: ' + family);
-    same(multiset([...new Set(concepts.map(item => item.layout))]), multiset(layoutIds), 'Expected twelve supported layout families');
-    for (const item of concepts) {
-      assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.id) && item.title && item.material && item.note, 'Incomplete concept: ' + item.id);
-      assert(item.photos.length >= 3 && item.photos.length <= 5 && item.decor.length >= 2 && item.decor.length <= 4, 'Wrong asset count: ' + item.id);
-      for (const photo of item.photos) assert(photoAssets.has(photo.id) && photo.caption?.trim(), 'Unknown or uncaptioned photograph: ' + item.id);
-      for (const sprite of item.decor) assert(spriteAssets.has(sprite.pack + '/' + sprite.id), 'Unknown decorative PNG: ' + item.id);
-      for (const key of ['cover', 'left', 'right', 'ink', 'accent', 'thread']) assert(/^#[\da-f]{6}$/i.test(item[key]), 'Invalid palette field ' + key + ': ' + item.id);
+    assert(manifest.schemaVersion === 2 && manifest.mode === 'complete' && manifest.complete === true && manifest.expectedCount === 30 && manifest.readyCount === 30 && Array.isArray(manifest.missing) && manifest.missing.length === 0, 'Full acceptance requires a complete schema2 manifest; partial output is not a PASS');
+    assert(Array.isArray(manifest.artworks) && manifest.artworks.length === 30, 'Manifest must register thirty raster artworks');
+    same(multiset(manifest.families.map(item => item.id)), multiset(familyIds), 'Manifest has the wrong family registry');
+    for (const family of manifest.families) assert(family.count === 5 && family.readyCount === 5, 'Manifest family is incomplete: ' + family.id);
+    same(multiset(manifest.artworks.map(item => item.id)), multiset(concepts.map(item => item.id)), 'Artwork registry IDs differ from concepts.js');
+    artworks = new Map(manifest.artworks.map(item => [item.id, item]));
+    const paths = [];
+    for (const concept of concepts) {
+      const art = artworks.get(concept.id);
+      assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(concept.id) && concept.title && concept.note && concept.artwork?.alt?.trim().length >= 20, 'Incomplete raster concept: ' + concept.id);
+      assert(art.title === concept.title && art.family === concept.family, 'Manifest identity differs from concept data: ' + concept.id);
+      for (const kind of ['source', 'full', 'small']) {
+        const asset = art[kind];
+        localFile(asset.projectPath);
+        assert(asset.width > 0 && asset.height > 0 && asset.bytes > 0 && /^[a-f0-9]{64}$/.test(asset.sha256), 'Invalid artwork metadata: ' + concept.id + '/' + kind);
+        assert(Math.abs(asset.width / asset.height - 1.5) < .001, 'Whole spread source or derivative is not 3:2');
+        assert(sourceUrl(asset.src) === new URL(asset.projectPath, new URL('../../../', url)).href, 'Page-relative and project paths disagree');
+        assert(asset.src.startsWith('assets/art-20261129/' + (kind === 'source' ? 'originals/' : kind + '/')) && asset.src.endsWith('/' + concept.id + (kind === 'source' ? '.png' : '.webp')), 'Unexpected artwork path');
+        paths.push(asset.projectPath);
+      }
+      same([art.full.width, art.full.height, art.small.width, art.small.height], [1440, 960, 600, 400], 'Wrong derivative dimensions');
+      same([concept.artwork.full, concept.artwork.small, concept.artwork.width, concept.artwork.height], [art.full.src, art.small.src, art.full.width, art.full.height], 'Concept artwork references differ from its manifest');
+      assert(art.provenance?.fictional_people === true && art.provenance.tool && art.provenance.promptRef?.projectPath && art.provenance.promptRef.entryId && art.provenance.promptRef.entrySha256, 'Artwork provenance is incomplete');
+      localFile(art.provenance.promptRef.projectPath);
+      for (const reference of art.provenance.references || []) localFile(reference);
     }
-    results.dataSummary = { concepts: concepts.length, families: families.map(family => ({ id: family.id, count: concepts.filter(item => item.family === family.id).length })), layouts: layoutIds, materials: [...new Set(concepts.map(item => item.material))] };
+    assert(new Set(paths).size === 90, 'Artwork file paths are reused across concepts');
+    assert(new Set(manifest.artworks.map(art => art.full.sha256)).size === 30, 'An identical bitmap file is registered under multiple concept IDs; this is an asset integrity check, not a visual diversity assessment');
+    results.dataSummary = { concepts: 30, families: families.map(family => ({ id: family.id, count: concepts.filter(item => item.family === family.id).length })), artworks: 30, assets: paths.length };
     return results.dataSummary;
   });
-  assert(dataOK, 'Data contract failed; the UI cannot be evaluated reliably');
+  assert(dataOK, 'Raster data contract failed; do not evaluate a partial or stale UI as complete');
 
   const files = new Set([relative(fileURLToPath(import.meta.url))]);
   for (const entry of await fs.readdir(atlasRoot, { withFileTypes: true })) if (entry.isFile() && /\.(html|css|js|json|py)$/.test(entry.name)) files.add(relative(path.join(atlasRoot, entry.name)));
   assert(Array.isArray(manifest.sources) && manifest.sources.length, 'Asset manifest has no source whitelist');
-  const registered = new Map([...manifest.sources, ...manifest.photos, ...manifest.photos.map(photo => photo.thumbnail), ...manifest.sprites].map(entry => [entry.projectPath, entry]));
-  await check('selected asset and data bytes match the source manifest', async () => {
+  const registered = new Map([...manifest.sources, ...manifest.artworks.flatMap(art => [art.source, art.full, art.small])].map(entry => [entry.projectPath, entry]));
+  await check('registered artwork bytes and metadata match the current source files', async () => {
     for (const entry of registered.values()) {
       const raw = await fs.readFile(localFile(entry.projectPath));
       assert(raw.length === entry.bytes && sha(raw) === entry.sha256, 'Registered asset changed: ' + entry.projectPath);
+      if (entry.projectPath.endsWith('.png') && entry.width && entry.height) assert(raw.length >= 24 && raw.subarray(0, 8).equals(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10])) && raw.readUInt32BE(16) === entry.width && raw.readUInt32BE(20) === entry.height, 'Original PNG dimensions differ from the manifest: ' + entry.projectPath);
     }
-    return { files: registered.size };
+    return { files: registered.size, note: 'Hashes establish integrity, not visual diversity.' };
   });
   for (const entry of registered.values()) files.add(entry.projectPath);
   for (const name of files) results.sourceHashes[name] = sha(await fs.readFile(localFile(name)));
   await check('imported concept data is the exact source version captured for the run', async () => assert(sha(dataSource) === results.sourceHashes[relative(path.join(atlasRoot, 'concepts.js'))], 'Concept data changed during setup'));
   await check('old fifty protected sources match the captured baseline', async () => {
-    assert(baseline.schemaVersion === 1 && baseline.protectedFiles.length === 50, 'Incomplete old-source baseline');
-    for (const entry of baseline.protectedFiles) assert(sha(await fs.readFile(localFile(entry.path))) === entry.sha256, 'Old protected source changed: ' + entry.path);
-    results.baselineSnapshot = { path: relative(baselinePath), sha256: sha(await fs.readFile(baselinePath)), capturedAt: baseline.capturedAt, protectedFiles: baseline.protectedFiles, indexHtml: { ...baseline.indexHtml, currentSha256: sha(await fs.readFile(localFile(baseline.indexHtml.path))), changeAllowed: 'Navigation link only; reviewed separately against the source diff' } };
+    assert(baseline.schemaVersion === 1 && baseline.protectedFiles.length === 50 && new Set(baseline.protectedFiles.map(item => item.path)).size === 50, 'Incomplete old-source baseline');
+    for (const entry of baseline.protectedFiles) {
+      const raw = await fs.readFile(localFile(entry.path));
+      assert(raw.length === entry.bytes && sha(raw) === entry.sha256, 'Old protected source changed: ' + entry.path);
+    }
+    results.baselineSnapshot = { path: relative(baselinePath), sha256: sha(baselineSource), capturedAt: baseline.capturedAt, protectedFiles: baseline.protectedFiles, indexHtml: { ...baseline.indexHtml, currentSha256: sha(await fs.readFile(localFile(baseline.indexHtml.path))), changeAllowed: 'Navigation only; review its source diff separately' } };
     return { files: baseline.protectedFiles.length, indexHtmlChangeAllowed: true };
   });
 
@@ -379,31 +410,28 @@ try {
   context = await newContext(browser);
   const page = await context.newPage();
   const navigations = track(page, 'atlas');
-  await check('cold page exposes thirty complete cards with real two-leaf books', async () => {
+  await check('cold page exposes thirty complete cards with whole-raster thumbnails', async () => {
     await load(page);
     const cards = page.locator('.concept-card[data-concept]');
     assert(await cards.count() === 30, 'Cold page does not have thirty cards');
     same(multiset(await cards.evaluateAll(items => items.map(item => item.dataset.concept))), multiset(concepts.map(item => item.id)), 'Card IDs differ from concepts.js');
-    const state = [];
     for (const concept of concepts) {
       const card = page.locator('.concept-card[data-concept="' + concept.id + '"]');
       assert((await card.locator('h2').innerText()).trim() === concept.title, 'Wrong card heading: ' + concept.id);
       const button = card.locator('button[data-open-concept="' + concept.id + '"]');
       assert(await button.count() === 1 && await button.locator('button,a,input,select,textarea').count() === 0, 'Preview has missing or nested interactive controls');
+      assert(await button.locator('.album-book,.page-leaf,.page-heading,.page-note,.photo-slot,.book-decor').count() === 0, 'Preview retains fake page/photo/decor overlays');
       await card.scrollIntoViewIfNeeded();
-      const book = button.locator('.album-book');
-      assert(await book.count() === 1, 'Preview substitutes an image for its HTML book');
-      await decode(book);
-      const bookData = await bookState(book);
-      validateBook(bookData, concept, true, 1440);
-      state.push({ id: concept.id, photos: bookData.photos.length, decor: bookData.decor.length });
+      const figure = button.locator('figure.album-artwork');
+      assert(await figure.count() === 1, 'Preview needs one complete raster figure');
+      await decode(figure);
+      validateArtwork(await artworkState(figure), concept, true);
     }
     await page.evaluate(() => scrollTo(0, 0));
     await page.screenshot({ path: path.join(output, 'previews/grid-1440.png'), fullPage: true, animations: 'disabled' });
     results.screenshots.push({ path: 'previews/grid-1440.png', viewport: { width: 1440, height: 900 }, fullPage: true });
-    return state;
+    return { thumbnails: 30 };
   });
-
   for (const family of ['all', ...familyIds]) await check('filter ' + family + ' shows the exact registered concepts', async () => {
     const controls = page.locator('[data-filter="' + family + '"]');
     assert(await controls.count() === 1, 'Missing or duplicate filter');
@@ -425,6 +453,7 @@ try {
     return layout(page);
   });
 
+
   for (const [width, height] of [[1440, 900], [375, 812]]) {
     await page.setViewportSize({ width, height });
     for (const concept of concepts) await check('reader ' + concept.id + ' at ' + width, async () => {
@@ -434,27 +463,44 @@ try {
         await opener.click();
         const state = await readerState(page, concept, width);
         const filename = await captureReader(page, concept, width, height);
-        assert(navigations() === navigationCount, 'Opening a concept reloads/navigates the document');
+        let enlargement = null, zoomFilename = null;
+        if (width < 700) {
+          enlargement = await zoomState(page, concept);
+          zoomFilename = await captureReader(page, concept, width, height, true);
+          await page.locator('[data-zoom-artwork]').click();
+          await readerState(page, concept, width);
+        }
+        assert(navigations() === navigationCount, 'Opening/enlarging a concept navigates the document');
         await closeReader(page, opener);
-        const record = { id: concept.id, filename, layout: state.layout, material: state.material, signatures: signatures(state), photos: state.photos, decor: state.decor.map(item => ({ src: item.src, alpha: item.alpha })), leaves: state.leaves };
-        results.openings[width].push(record);
-        return { id: concept.id, photos: state.photos.length, decor: state.decor.length, position: state.position, filename };
+        results.openings[width].push({ id: concept.id, filename, src: state.src, dimensions: [state.width, state.height], painted: state.painted, position: state.position, enlargement, zoomFilename });
+        return { id: concept.id, position: state.position, filename, zoomFilename };
       } finally {
-        if (!page.isClosed() && await page.locator('#concept-reader').evaluate(dialog => dialog.open)) await page.locator('#concept-reader').evaluate(dialog => dialog.close());
+        if (!page.isClosed() && await page.locator('#concept-reader').evaluate(dialog => dialog.open)) {
+          await page.locator('#concept-reader').evaluate(dialog => dialog.close());
+          await page.waitForFunction(() => !new URL(location.href).searchParams.has('album'));
+        }
       }
     });
   }
-  await check('thirty full DOM signatures and at least twelve real geometric compositions', async () => {
-    for (const width of [1440, 375]) assert(results.openings[width].length === 30, 'Not every concept was successfully opened at ' + width);
-    const entries = results.openings[1440];
-    const geometry = new Set(entries.map(item => item.signatures.geometry));
-    const full = new Set(entries.map(item => item.signatures.full));
-    assert(geometry.size >= 12, 'Fewer than twelve actual compositions; layout names alone do not count');
-    assert(full.size === 30, 'Concepts repeat the same geometry, material and assets');
-    results.compositions = { geometry: geometry.size, full: full.size, entries: entries.map(item => ({ id: item.id, ...item.signatures })) };
-    return { geometry: geometry.size, full: full.size };
+  await check('all thirty registered artworks were really opened at both requested sizes', async () => {
+    for (const width of [1440, 375]) same(multiset(results.openings[width].map(item => item.id)), multiset(concepts.map(item => item.id)), 'Not all artworks opened successfully at ' + width);
+    return { desktop: results.openings[1440].length, mobile: results.openings[375].length, mobileEnlargements: results.openings[375].filter(item => item.enlargement).length, visualDiversity: 'Requires separate human review; not assessed by this check.' };
   });
-
+  await check('changing a concept resets mobile enlargement and scroll without adding page numbers', async () => {
+    await page.setViewportSize({ width: 375, height: 812 });
+    const opener = page.locator('button[data-open-concept="' + concepts[0].id + '"]');
+    await opener.click(); await readerState(page, concepts[0], 375);
+    await zoomState(page, concepts[0]);
+    const scrolled = await page.locator('#reader-stage').evaluate(stage => {
+      stage.scrollTop = stage.scrollHeight;
+      return { top: stage.scrollTop, available: stage.scrollHeight - stage.clientHeight };
+    });
+    assert(scrolled.available > 20 && scrolled.top > 20, 'Zoom reset scenario did not actually scroll enlarged pages');
+    await page.locator('[data-next-concept]').click();
+    await readerState(page, concepts[1], 375);
+    await closeReader(page, opener);
+    return scrolled;
+  });
   await check('reader keyboard, end states and focus work without page navigation', async () => {
     await page.setViewportSize({ width: 1440, height: 900 });
     const first = page.locator('button[data-open-concept="' + concepts[0].id + '"]');
@@ -505,25 +551,21 @@ try {
     await layout(page);
   });
 
-  await check('served UI and registered images match the exact current files', async () => {
-    const records = new Map();
-    for (const asset of [...manifest.photos, ...manifest.sprites]) {
-      records.set(sourceUrl(asset.src), asset);
-      if (asset.thumbnail) records.set(sourceUrl(asset.thumbnail.src), asset.thumbnail);
-    }
+
+  await check('served UI and all registered artwork files match the current manifest', async () => {
+    const records = new Map(manifest.artworks.flatMap(art => [art.source, art.full, art.small]).map(asset => [sourceUrl(asset.src), asset]));
     for (const [address, entry] of records) {
       const response = await context.request.get(address);
-      assert(response.status() === 200, 'Asset does not return 200: ' + address);
+      assert(response.status() === 200, 'Artwork does not return 200: ' + address);
       const raw = await response.body();
-      assert(raw.length === entry.bytes && sha(raw) === entry.sha256, 'Served asset differs from the registry: ' + address);
+      assert(raw.length === entry.bytes && sha(raw) === entry.sha256, 'Served artwork differs from its registry: ' + address);
     }
-    for (const name of ['index.html', 'atlas.css', 'book.css', 'atlas.js', 'concepts.js']) {
+    for (const name of ['index.html', 'atlas.css', 'book.css', 'atlas.js', 'concepts.js', 'assets-manifest.json']) {
       const response = await context.request.get(sourceUrl(name));
       assert(response.status() === 200 && sha(await response.body()) === results.sourceHashes[relative(path.join(atlasRoot, name))], 'Served atlas code is stale: ' + name);
     }
-    return { assets: records.size, servedSources: 5 };
+    return { artworkFiles: records.size, servedSources: 6 };
   });
-
   const reducedContext = await newContext(browser, { viewport: { width: 375, height: 812 }, reducedMotion: 'reduce', hasTouch: true, isMobile: true });
   try {
     const reduced = await reducedContext.newPage(); track(reduced, 'reduced-motion');
@@ -531,6 +573,7 @@ try {
       await load(reduced);
       const opener = reduced.locator('button[data-open-concept="' + concepts[0].id + '"]');
       await opener.click(); await readerState(reduced, concepts[0], 375);
+      await zoomState(reduced, concepts[0]);
       await reduced.locator('[data-next-concept]').click(); await readerState(reduced, concepts[1], 375);
       const moving = await reduced.evaluate(() => document.getAnimations().filter(animation => { const timing = animation.effect?.getComputedTiming(); return (animation.playState === 'running' || animation.pending) && (timing?.iterations === Infinity || Number(timing?.duration) > 50); }).length);
       assert(moving === 0, 'Motion remains active under reduced motion');
@@ -594,8 +637,9 @@ try {
     });
   } finally { await mainContext.close(); }
 
+
   await check('no external requests, writes, broken resources or console warnings', async () => {
-    const assets = new Map([...manifest.photos, ...manifest.sprites].flatMap(asset => [[sourceUrl(asset.src), asset], ...(asset.thumbnail ? [[sourceUrl(asset.thumbnail.src), asset.thumbnail]] : [])]));
+    const assets = new Map(manifest.artworks.flatMap(art => [art.source, art.full, art.small]).map(asset => [sourceUrl(asset.src), asset]));
     const serverRoot = new URL('../../../', url);
     for (const entry of baseline.protectedFiles) assets.set(new URL(entry.path, serverRoot).href, entry);
     for (const address of new Set(results.abortedImages.map(item => item.url))) {
@@ -608,21 +652,22 @@ try {
     for (const key of ['consoleErrors', 'warnings', 'badResponses', 'failedRequests', 'externalRequests', 'networkWrites', 'webSockets', 'storageWrites']) assert(!results[key].length, key + ': ' + JSON.stringify(results[key]));
   });
   await check('tested new sources and all fifty old protected files stayed unchanged', async () => {
+    results.baselineSnapshot.sha256After = sha(await fs.readFile(baselinePath));
+    assert(results.baselineSnapshot.sha256After === results.baselineSnapshot.sha256, 'Captured baseline file changed during QA');
     for (const [name, before] of Object.entries(results.sourceHashes)) {
       const current = sha(await fs.readFile(localFile(name))); results.sourceHashesAfter[name] = current;
       assert(current === before, 'Tested source changed during QA: ' + name);
     }
-    for (const entry of baseline.protectedFiles) assert(sha(await fs.readFile(localFile(entry.path))) === entry.sha256, 'Old protected source changed during QA: ' + entry.path);
+    for (const entry of baseline.protectedFiles) {
+      const raw = await fs.readFile(localFile(entry.path));
+      assert(raw.length === entry.bytes && sha(raw) === entry.sha256, 'Old protected source changed during QA: ' + entry.path);
+    }
   });
-
-  const chosen = [];
-  for (const family of familyIds) chosen.push(concepts.find(item => item.family === family));
-  while (chosen.length < 10) {
-    const layouts = new Set(chosen.map(item => item.layout)), materials = new Set(chosen.map(item => item.material));
-    const remaining = concepts.filter(item => !chosen.includes(item)).sort((a, b) => (Number(!layouts.has(b.layout)) * 2 + Number(!materials.has(b.material))) - (Number(!layouts.has(a.layout)) * 2 + Number(!materials.has(a.material))));
-    chosen.push(remaining[0]);
-  }
-  results.visualReviewCandidates = chosen.map((item, index) => ({ id: item.id, title: item.title, family: item.family, layout: item.layout, material: item.material, path: `previews/reader-${item.id}-${index % 2 ? 375 : 1440}.png` }));
+  results.visualReviewCandidates = concepts.map(item => ({
+    id: item.id, title: item.title, family: item.family, status: 'PENDING_HUMAN_REVIEW',
+    desktop: 'previews/reader-' + item.id + '-1440.png', mobile: 'previews/reader-' + item.id + '-375.png', mobileZoom: 'previews/reader-' + item.id + '-375-zoom.png',
+    criteria: ['material', 'macro-composition', 'photo-count-and-scale', 'mounting-and-cutouts', 'nearest-similar-concept', 'text-faces-anatomy-book-edges'],
+  }));
 } catch (error) {
   results.failures.push({ name: 'setup or navigation', status: 'FAIL', error: error.message });
   console.error('FAIL setup or navigation: ' + error.message);
@@ -631,7 +676,8 @@ try {
   await browser?.close();
   results.finishedAt = new Date().toISOString();
   results.status = results.failures.length ? 'FAIL' : 'PASS';
+  results.scope = 'Technical and functional acceptance only; visual originality requires review of all thirty artworks.';
   await fs.writeFile(path.join(output, 'results.json'), JSON.stringify(results, null, 2));
 }
-console.log(JSON.stringify({ status: results.status, checks: results.checks.length, failures: results.failures.length, openings: Object.fromEntries(Object.entries(results.openings).map(([width, values]) => [width, values.length])), output }));
+console.log(JSON.stringify({ status: results.status, checks: results.checks.length, failures: results.failures.length, openings: Object.fromEntries(Object.entries(results.openings).map(([width, values]) => [width, values.length])), visualReview: results.visualReview.status, output }));
 if (results.failures.length) process.exitCode = 1;

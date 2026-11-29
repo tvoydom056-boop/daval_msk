@@ -1,11 +1,12 @@
-"""Register existing photo and sprite assets referenced by the 30-style atlas."""
+"""Prepare whole-spread artwork without cropping, repainting or changing originals."""
 
 import argparse
 from collections import Counter
 import hashlib
+import io
 import json
-import os
 from pathlib import Path, PurePosixPath
+import re
 import subprocess
 
 from PIL import Image
@@ -14,181 +15,168 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parents[2]
 CONCEPTS = ROOT / "concepts.js"
+ART = ROOT / "assets/art-20261129"
+PROMPTS = ART / "prompts.json"
 OUTPUT = ROOT / "assets-manifest.json"
-MEDIA = REPO / "concepts/online-albums/media-manifest.json"
-SPRITES = REPO / "assets/album-sprites/manifest.json"
 FAMILIES = {"fabric", "archive", "garden", "travel", "childhood", "celebrations"}
-LAYOUTS = {
-    "portrait", "gallery", "pocket", "editorial", "window", "quilt",
-    "botanical", "postcard", "panorama", "recipe", "constellation", "celebration",
-}
-MATERIALS = {"linen", "gingham", "kraft", "archive", "botanical", "blue", "notebook", "felt", "velvet"}
+SIZES = [("full", (1440, 960), 86), ("small", (600, 400), 80)]
 
 
-def project_path(value):
-    if not isinstance(value, str) or "\\" in value:
-        raise ValueError("Asset paths must be relative POSIX paths")
-    relative = PurePosixPath(value)
-    if relative.is_absolute() or ".." in relative.parts or ":" in value:
-        raise ValueError(f"Unsafe project path: {value}")
-    resolved = (REPO / relative).resolve(strict=True)
-    if not resolved.is_relative_to(REPO) or not resolved.is_file():
-        raise ValueError(f"Asset must be a file inside the repository: {value}")
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def inside_repo(path):
+    resolved = path.resolve()
+    if not resolved.is_relative_to(REPO):
+        raise ValueError("Asset path or symlink escapes the repository")
     return resolved
 
 
-def describe(path):
-    data = path.read_bytes()
-    return {
-        "projectPath": path.relative_to(REPO).as_posix(),
-        "bytes": len(data),
-        "sha256": hashlib.sha256(data).hexdigest(),
-    }
+def project_file(value):
+    if not isinstance(value, str) or "\\" in value or ":" in value:
+        raise ValueError("References must use relative project paths")
+    relative = PurePosixPath(value)
+    if relative.is_absolute() or ".." in relative.parts:
+        raise ValueError("Reference escapes the repository")
+    path = inside_repo(REPO / relative)
+    if not path.is_file():
+        raise ValueError(f"Missing reference: {value}")
+    return path
 
 
-def describe_image(registered, key):
-    path = project_path(registered[key])
-    result = describe(path)
-    for field in ["bytes", "sha256"]:
-        if result[field] != registered[field]:
-            raise ValueError(f"Registered {field} mismatch: {registered[key]}")
-    with Image.open(path) as image:
-        image.load()
-        if image.size != (registered["width"], registered["height"]):
-            raise ValueError(f"Registered dimensions mismatch: {registered[key]}")
-        result.update(width=image.width, height=image.height)
-    result["src"] = Path(os.path.relpath(path, ROOT)).as_posix()
-    return result
+def describe(path, data=None, size=None):
+    path = inside_repo(path)
+    data = path.read_bytes() if data is None else data
+    record = {"projectPath": path.relative_to(REPO).as_posix(), "bytes": len(data), "sha256": digest(data)}
+    if size is not None:
+        record.update(src=path.relative_to(ROOT).as_posix(), width=size[0], height=size[1])
+    return record
+
+
+def write_changed(path, data):
+    expected = path.absolute()
+    path = inside_repo(path)
+    if path != expected:
+        raise ValueError("Output symlinks are not supported")
+    if path.is_file() and path.read_bytes() == data:
+        return
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + ".tmp")
+    if inside_repo(temporary) != temporary:
+        raise ValueError("Temporary output symlinks are not supported")
+    temporary.write_bytes(data)
+    temporary.replace(path)
 
 
 def load_concepts(node):
-    if not CONCEPTS.is_file():
-        raise ValueError("concepts.js is not available yet; create the atlas data before preparing its manifest")
     script = """
 import { pathToFileURL } from 'node:url';
 const { families, concepts } = await import(pathToFileURL(process.argv[1]).href);
 process.stdout.write(JSON.stringify({ families, concepts }));
 """
     process = subprocess.run(
-        [node, "--input-type=module", "--eval", script, str(CONCEPTS)],
+        [node, "--input-type=module", "--eval", script, str(inside_repo(CONCEPTS))],
         check=False, capture_output=True, text=True, encoding="utf-8", cwd=REPO,
     )
     if process.returncode:
         raise ValueError("Could not import concepts.js with Node:\n" + process.stderr.strip())
-    try:
-        return json.loads(process.stdout)
-    except json.JSONDecodeError as error:
-        raise ValueError("concepts.js must export JSON-serializable families and concepts without console output") from error
+    data = json.loads(process.stdout)
+    families, concepts = data["families"], data["concepts"]
+    if len(families) != 6 or {item["id"] for item in families} != FAMILIES:
+        raise ValueError("Expected the existing six families")
+    if len(concepts) != 30 or len({item["id"] for item in concepts}) != 30:
+        raise ValueError("Expected exactly 30 unique concept IDs")
+    if Counter(item["family"] for item in concepts) != Counter({family: 5 for family in FAMILIES}):
+        raise ValueError("Expected five concepts per family")
+    if any(not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", item["id"]) for item in concepts):
+        raise ValueError("Concept IDs must be safe filename slugs")
+    return families, concepts
 
 
-def build_manifest(data):
-    families = data.get("families")
-    concepts = data.get("concepts")
-    if not isinstance(families, list) or len(families) != 6:
-        raise ValueError("Expected exactly six families")
-    family_ids = [family["id"] for family in families]
-    if len(set(family_ids)) != 6 or set(family_ids) != FAMILIES:
-        raise ValueError("Family IDs must be fabric/archive/garden/travel/childhood/celebrations")
-    if not isinstance(concepts, list) or len(concepts) != 30:
-        raise ValueError("Expected exactly 30 concepts")
-    ids = [concept["id"] for concept in concepts]
-    if any(not isinstance(value, str) or not value.strip() for value in ids) or len(set(ids)) != 30:
-        raise ValueError("Concept IDs must be nonempty and unique")
-    counts = Counter(concept["family"] for concept in concepts)
-    if counts != Counter({family: 5 for family in FAMILIES}):
-        raise ValueError("Expected exactly five concepts in each of the six families")
-
-    media = json.loads(MEDIA.read_text(encoding="utf-8"))
-    registry = json.loads(SPRITES.read_text(encoding="utf-8"))
-    photos = {photo["name"]: photo for photo in media["photos"]}
-    sprite_index = {}
-    for pack in registry["styles"] + [registry["common"]]:
-        for asset in pack["assets"]:
-            pair = (pack["id"], asset["id"])
-            if pair in sprite_index:
-                raise ValueError(f"Duplicate sprite registry entry: {pair}")
-            expected = f"assets/album-sprites/png/{pair[0]}/{pair[1]}.png"
-            if asset["projectPath"] != expected:
-                raise ValueError(f"Unexpected registered sprite path: {asset['projectPath']}")
-            sprite_index[pair] = (pack, asset)
-    if len(sprite_index) != 159:
-        raise ValueError("Expected the existing registry to contain exactly 159 sprites")
-
-    used_photos = set()
-    used_sprites = set()
-    references = []
-    for concept in concepts:
-        label = concept["id"]
-        if concept["layout"] not in LAYOUTS or concept["material"] not in MATERIALS:
-            raise ValueError(f"Unknown layout or material in {label}")
-        photo_refs = concept.get("photos")
-        decor_refs = concept.get("decor")
-        if not isinstance(photo_refs, list) or not 3 <= len(photo_refs) <= 5:
-            raise ValueError(f"Expected 3-5 photos in {label}")
-        if not isinstance(decor_refs, list) or not 2 <= len(decor_refs) <= 4:
-            raise ValueError(f"Expected 2-4 decor objects in {label}")
-        for photo in photo_refs:
-            if photo["id"] not in photos:
-                raise ValueError(f"Unknown photo {photo['id']} in {label}")
-            used_photos.add(photo["id"])
-        for decor in decor_refs:
-            pair = (decor["pack"], decor["id"])
-            if pair not in sprite_index:
-                raise ValueError(f"Unknown sprite {pair} in {label}")
-            used_sprites.add(pair)
-        references.append({
-            "id": label, "family": concept["family"],
-            "layout": concept["layout"], "material": concept["material"],
-            "photos": [photo["id"] for photo in photo_refs],
-            "decor": [{"pack": decor["pack"], "id": decor["id"]} for decor in decor_refs],
-        })
-
-    photo_assets = []
-    for photo_id in sorted(used_photos):
-        photo = photos[photo_id]
-        outputs = {item["file"]: item for item in photo["outputs"]}
-        prefix = f"concepts/online-albums/assets/images/{photo_id}"
-        full = describe_image(outputs[prefix + ".webp"], "file")
-        thumbnail = describe_image(outputs[prefix + "-small.webp"], "file")
-        full.update(
-            id=photo_id, thumbnail=thumbnail,
-            provenance={"source": photo["source"], "description": media["provenance"]},
-        )
-        if PurePosixPath(photo["source"]).is_absolute() or ":" in photo["source"] or "\\" in photo["source"]:
-            raise ValueError(f"Photo provenance must use a relative project path: {photo_id}")
-        photo_assets.append(full)
-
-    sprite_assets = []
-    for pair in sorted(used_sprites):
-        pack, registered = sprite_index[pair]
-        asset = describe_image(registered, "projectPath")
-        provenance = {"registry": "assets/album-sprites/manifest.json", "generatedDate": registry["generatedDate"]}
-        if "sourceConcept" in pack:
-            provenance["sourceConcept"] = pack["sourceConcept"]
-        asset.update(pack=pair[0], id=pair[1], provenance=provenance)
-        sprite_assets.append(asset)
-
+def prepare_image(concept, entry):
+    source = inside_repo(ART / entry["source"])
+    source_bytes = source.read_bytes()
+    with Image.open(io.BytesIO(source_bytes)) as image:
+        image.load()
+        if image.format != "PNG" or image.mode not in {"RGB", "RGBA"}:
+            raise ValueError(f"Expected an RGB/RGBA PNG: {concept['id']}")
+        if image.width * 2 != image.height * 3:
+            raise ValueError(f"Expected an exact whole 3:2 spread: {concept['id']}, got {image.size}")
+        source_record = describe(source, source_bytes, image.size)
+        outputs = {}
+        for folder, size, quality in SIZES:
+            encoded = io.BytesIO()
+            image.resize(size, Image.Resampling.LANCZOS).save(encoded, "WEBP", quality=quality, method=6)
+            data = encoded.getvalue()
+            with Image.open(io.BytesIO(data)) as decoded:
+                decoded.load()
+                if decoded.format != "WEBP" or decoded.size != size:
+                    raise ValueError(f"Invalid encoded {folder} image: {concept['id']}")
+            path = ART / folder / (concept["id"] + ".webp")
+            write_changed(path, data)
+            outputs[folder] = describe(path, data, size)
+    if digest(source.read_bytes()) != source_record["sha256"]:
+        raise ValueError(f"Source changed during preparation: {concept['id']}")
+    canonical_entry = json.dumps(entry, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return {
-        "schemaVersion": 1,
-        "generator": "concepts/online-albums/styles/prepare_manifest.py",
-        "sources": [describe(path) for path in [CONCEPTS, MEDIA, SPRITES]],
-        "families": [{"id": family["id"], "title": family["title"], "count": counts[family["id"]]} for family in families],
-        "concepts": references,
-        "photos": photo_assets,
-        "sprites": sprite_assets,
+        "id": concept["id"], "title": entry["title"], "family": concept["family"],
+        "source": source_record, **outputs,
+        "provenance": {
+            "tool": entry["tool"], "fictional_people": True, "references": entry["references"],
+            "promptRef": {"projectPath": PROMPTS.relative_to(REPO).as_posix(), "entryId": concept["id"], "entrySha256": digest(canonical_entry)},
+        },
+    }
+
+
+def prepare(node="node", partial=False):
+    sources = [describe(path) for path in [CONCEPTS, PROMPTS]]
+    families, concepts = load_concepts(node)
+    prompts = json.loads(PROMPTS.read_text(encoding="utf-8"))
+    entries = {}
+    ids = {concept["id"] for concept in concepts}
+    for entry in prompts["entries"]:
+        identity = entry["id"]
+        if identity not in ids or identity in entries:
+            raise ValueError(f"Unknown or duplicate prompt ID: {identity}")
+        if entry["source"] != f"originals/{identity}.png":
+            raise ValueError(f"Unexpected source path for {identity}")
+        if not all(isinstance(entry.get(key), str) and entry[key].strip() for key in ["title", "prompt", "tool"]):
+            raise ValueError(f"Missing prompt provenance: {identity}")
+        if entry.get("fictional_people") is not True or not isinstance(entry["references"], list):
+            raise ValueError(f"Invalid fictional people/reference provenance: {identity}")
+        for reference in entry["references"]:
+            project_file(reference)
+        entries[identity] = entry
+    missing = [concept["id"] for concept in concepts if concept["id"] not in entries or not inside_repo(ART / f"originals/{concept['id']}.png").is_file()]
+    if missing and not partial:
+        raise ValueError(f"Expected all 30 originals with prompt entries; missing {len(missing)}: {', '.join(missing)}. Use --partial only for an explicit preview build.")
+    artworks = [prepare_image(concept, entries[concept["id"]]) for concept in concepts if concept["id"] not in missing]
+    if len({art["source"]["sha256"] for art in artworks}) != len(artworks):
+        raise ValueError("Two concept IDs use identical source PNGs")
+    if [describe(path) for path in [CONCEPTS, PROMPTS]] != sources:
+        raise ValueError("Concepts or prompts changed during preparation; rerun the build")
+    ready = Counter(art["family"] for art in artworks)
+    return {
+        "schemaVersion": 2, "mode": "partial" if missing else "complete", "complete": not missing,
+        "expectedCount": 30, "readyCount": len(artworks), "missing": missing,
+        "generator": "concepts/online-albums/styles/prepare_manifest.py", "sources": sources,
+        "families": [{"id": family["id"], "title": family["title"], "count": 5, "readyCount": ready[family["id"]]} for family in families],
+        "artworks": artworks,
     }
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--node", default="node", help="Node executable used to import concepts.js")
+    parser.add_argument("--node", default="node", help="Node executable used to import concept IDs and families")
+    parser.add_argument("--partial", action="store_true", help="Prepare only available PNG/prompt pairs and mark the manifest incomplete")
     args = parser.parse_args()
     try:
-        manifest = build_manifest(load_concepts(args.node))
+        manifest = prepare(args.node, args.partial)
+        write_changed(OUTPUT, (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
     except (ValueError, KeyError, TypeError, OSError) as error:
-        parser.exit(1, f"Cannot prepare atlas assets: {error}\n")
-    OUTPUT.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Prepared 30 concepts, 6 families, {len(manifest['photos'])} photos and {len(manifest['sprites'])} sprites")
+        parser.exit(1, f"Cannot prepare artwork: {error}\n")
+    print(f"Prepared {manifest['readyCount']}/30 whole artworks; mode={manifest['mode']}; {manifest['readyCount'] * 2} WebP outputs; originals unchanged")
 
 
 if __name__ == "__main__":

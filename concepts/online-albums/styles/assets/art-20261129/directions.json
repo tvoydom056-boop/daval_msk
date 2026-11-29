@@ -1,0 +1,574 @@
+{
+  "records": [
+    {
+      "id": "first-stitches",
+      "title": "Мамины объятия",
+      "family": "fabric",
+      "material": "Washed blue cotton, ivory scalloped linen, green wool felt, raised cream embroidery.",
+      "palette": [
+        "dusty blue #8EAAC2",
+        "warm cream #F3E6CF",
+        "sage green #A8B79A"
+      ],
+      "composition": "One large photographic mother-and-toddler cutout fills the left scalloped cloth opening. On the right, a handmade felt tree carries two small round family photographs beneath its soft canopy. Keep the figures intimately scaled and the blue textile ground visible around the paper-free fabric construction.",
+      "gesture": "Raised stitched branches and layered felt connect the small portraits to the large embrace.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-01.png",
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "avoidSibling": "Avoid rectangular mats and literal family-tree diagrams."
+    },
+    {
+      "id": "striped-summer",
+      "title": "Лоскутное лето",
+      "family": "fabric",
+      "material": "Irregular calico islands, brushed cotton backing, exposed batting and frayed selvedges.",
+      "palette": [
+        "oat cream #F4E9D6",
+        "faded ochre #CBA66C",
+        "dusty rose #C58C83"
+      ],
+      "composition": "Build a diagonal patchwork river across both pages. Four photographic scenes of one family at a summer picnic occupy irregular cloth islands: one broad garden scene low left, two small close details near the gutter, and one upright laughing scene high right. Cloth bridges, rather than photograph borders, establish the layout.",
+      "gesture": "Unequal padded fabric islands lift at their edges and reveal a soft cotton underlayer.",
+      "photoCount": 4,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png",
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+      ],
+      "avoidSibling": "Avoid felt-tree portraits and square quilt grids."
+    },
+    {
+      "id": "threads-of-generations",
+      "title": "Тёплые рукава",
+      "family": "fabric",
+      "material": "Cream hand knitting, biscuit linen, a faded blue wool cuff and soft paper edging.",
+      "palette": [
+        "biscuit #E7D2B1",
+        "wool ivory #F1E5D0",
+        "faded denim #556E83"
+      ],
+      "composition": "An oversized photographic grandmother and granddaughter sit together in a paper armchair on the outer left. The right page contains a large knitted sleeve cuff, turned back to reveal a smaller family photograph; a tiny hands-and-knitting close-up sits beside its loose yarn. Keep the seated figures complete, with comfortable space above their heads.",
+      "gesture": "A real-looking knitted cuff becomes a photographic aperture and its yarn curls across the empty page.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png",
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "avoidSibling": "Avoid benches, felt trees and equal panels."
+    },
+    {
+      "id": "lucky-loop",
+      "title": "Фартук из лета",
+      "family": "fabric",
+      "material": "Natural linen apron, brick-red cotton ties, soft denim labels and stitched hems.",
+      "palette": [
+        "natural linen #E9DBC0",
+        "washed denim #7592A5",
+        "brick #A76045"
+      ],
+      "composition": "The right page is a life-size folded linen apron construction with one kitchen scene visible fully above its broad pocket. On the left, three small documentary photographs of floury hands, a child tasting dough, and a finished pie hang from an unequal vertical label strip. The apron, not a portrait, controls the silhouette.",
+      "gesture": "An apron hem, turned cloth pocket and trailing ties form the actual page architecture.",
+      "photoCount": 4,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "avoidSibling": "Avoid envelopes and photographs hidden behind pockets."
+    },
+    {
+      "id": "lace-sunday",
+      "title": "За занавеской",
+      "family": "fabric",
+      "material": "Soft ivory lace, loose linen folds, blue cotton binding and subtle embroidery.",
+      "palette": [
+        "ivory #EFE4CF",
+        "slate blue #728A98",
+        "warm honey #BE9B66"
+      ],
+      "composition": "A lace curtain is drawn aside over the left page, revealing one generous photographic reading scene with grandmother and child under a warm lamp. The right page remains mostly tactile linen: a smaller close photograph of their hands resting on the book sits low, below a loose embroidered title and a single fabric blossom.",
+      "gesture": "The curtain has believable folded depth and its shadow falls on the page, never on a face.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/night-05.png",
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "avoidSibling": "Avoid house windows and lace-frame photo grids."
+    },
+    {
+      "id": "photo-reverse",
+      "title": "Секрет оборота",
+      "family": "archive",
+      "material": "Warm silver-gelatin print paper, tobacco album stock, curled corners and pale adhesive.",
+      "palette": [
+        "tobacco #B59473",
+        "aged cream #EDE0C7",
+        "soft graphite #444641"
+      ],
+      "composition": "A large old wedding photograph occupies the left page, with its outer lower corner visibly lifted to expose the pale handwritten reverse underneath. On the right, one small contemporary photograph shows family hands examining the same print. A large paper shadow and the nearly blank photographic back replace the usual collection of framed portraits.",
+      "gesture": "A turned photographic corner makes front and reverse readable as two physical surfaces.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "concepts/online-albums/assets/albums/originals/generated/sunny-05.png"
+      ],
+      "avoidSibling": "Avoid flat galleries and invented archival microtext."
+    },
+    {
+      "id": "letter-between-years",
+      "title": "Письмо живёт",
+      "family": "archive",
+      "material": "Folded ivory writing paper, a softly opened envelope, ink traces and thin burgundy ribbon.",
+      "palette": [
+        "warm white #F3E8D4",
+        "soft ink #635447",
+        "burgundy #8C4F4B"
+      ],
+      "composition": "The entire left page is a large opened letter with two broad folded wings and a quiet handwritten title in its clear centre. On the right, a single photographic domestic scene shows two generations reading a letter together by a window. Its lower paper edge slips beneath one envelope flap, while every face remains completely uncovered.",
+      "gesture": "The letter itself is the main sculptural object; one folded wing casts a long shallow shadow.",
+      "photoCount": 1,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "concepts/online-albums/assets/albums/originals/generated/sunny-05.png"
+      ],
+      "avoidSibling": "Avoid postcard stacks and miniature letter paragraphs."
+    },
+    {
+      "id": "inventory-of-precious",
+      "title": "Дедушкин ящик",
+      "family": "archive",
+      "material": "Thin kraft drawer construction, old cotton lining, wood-grain paper and dull brass details.",
+      "palette": [
+        "warm kraft #BA9E73",
+        "faded sage #849074",
+        "chalk cream #F4E9D2"
+      ],
+      "composition": "A shallow cardboard drawer insert sits partly pulled open on the left page, holding a key, a paper watch silhouette, one small old photograph and a folded cloth scrap. A broad unframed workshop scene fills the lower right, showing grandfather and child repairing a wooden toy. Keep the drawer attached unmistakably to the book page.",
+      "gesture": "Layered cardboard compartments create a miniature drawer with real paper thickness and a stitched pull tab.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png",
+        "concepts/online-albums/assets/albums/originals/generated/home-04.png"
+      ],
+      "avoidSibling": "Avoid external boxes, dashboards and oversized faces."
+    },
+    {
+      "id": "dark-velvet",
+      "title": "Кино на бархате",
+      "family": "archive",
+      "material": "Matte black flocked paper, translucent contact-proof film and warm ivory print margins.",
+      "palette": [
+        "charcoal #363B44",
+        "ivory #EBDDC2",
+        "muted amber #BE9858"
+      ],
+      "composition": "A large softly backlit photographic contact print on the left shows a whole family gathering rather than a close portrait. On the right, three small documentary frames form one bent contact strip, descending along the outer edge and turning across the bottom. The dark flocked ground stays broad and quiet between the two photographic objects.",
+      "gesture": "One bent translucent proof strip and a warm light-table impression replace ordinary pasted frames.",
+      "photoCount": 4,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "concepts/online-albums/assets/albums/originals/reference/night-01.png"
+      ],
+      "avoidSibling": "Avoid lockets, cameos and giant isolated heads."
+    },
+    {
+      "id": "family-date-ribbon",
+      "title": "Лента возвращений",
+      "family": "archive",
+      "material": "Faded cream accordion paper, linen hinges, muted blue archival backing and red pencil traces.",
+      "palette": [
+        "yellowed paper #DCC8A4",
+        "faded blue #6D8493",
+        "linen cream #F0E5D0"
+      ],
+      "composition": "A long photographic accordion runs diagonally across the lower two-thirds of both pages. Four scenes of the same family move from a young couple arriving home to a later gathering at that doorway. Folds sit only in generous spaces between the photographic scenes; the title occupies a small quiet field at upper left.",
+      "gesture": "Alternating raised and resting accordion folds make time physically traverse the open book.",
+      "photoCount": 4,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "concepts/online-albums/assets/albums/originals/generated/night-04.png"
+      ],
+      "avoidSibling": "Avoid numbered timelines and faces crossing folds."
+    },
+    {
+      "id": "good-round-day",
+      "title": "Сад из бумаги",
+      "family": "garden",
+      "material": "Hand-tinted heavy cotton paper, layered cut leaves, terracotta seed paper and soft pencil.",
+      "palette": [
+        "apple green #A3B587",
+        "dry ochre #C8AC70",
+        "warm ivory #F0E6CD"
+      ],
+      "composition": "Create a paper garden theatre: layered stems and flower beds rise on the left around two modest photographic cutouts of grandmother and child tending seedlings. A wide watering scene opens low on the right through an irregular gap in the paper planting; one tiny seed-in-the-hand detail is tucked near the outer edge.",
+      "gesture": "Parallel folded paper garden beds give the photographic characters a shared handmade landscape.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png",
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "avoidSibling": "Avoid tree portraits, house facades and grids."
+    },
+    {
+      "id": "sunny-windowsill",
+      "title": "Дом под яблоней",
+      "family": "garden",
+      "material": "Weathered cream cut paper, apple-green foliage, pale terracotta stock and a linen spine.",
+      "palette": [
+        "weathered cream #EAE1CA",
+        "apple green #A7B986",
+        "soft terracotta #BA8064"
+      ],
+      "composition": "A dimensional cut-paper house facade fills the left page. Three photographic openings, formed by windows and an open doorway, show candid members of one family without cutting their faces. The right page holds one large lively family garden scene under an apple tree. Small paper branches link the house silhouette to the real garden.",
+      "gesture": "Open shutters, a folded doorway and layered foliage give the facade believable shallow paper depth.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png",
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+      ],
+      "avoidSibling": "Avoid album cards and tiny house stickers."
+    },
+    {
+      "id": "summer-pockets",
+      "title": "Сад сквозь кальку",
+      "family": "garden",
+      "material": "Leaf-shaped vellum, rough herbarium paper, pressed stems and muted watercolour.",
+      "palette": [
+        "vellum cream #EDE0BE",
+        "sage #A1AD83",
+        "soft olive #6F7B54"
+      ],
+      "composition": "One large photographic scene of a child and grandmother gathering flowers fills the upper left through a loose painted opening. On the right, an enormous leaf-shaped vellum sheet has been turned partly back, revealing pressed garden plants and watercolour impressions underneath. The translucent leaf stretches toward the gutter but never passes over a face.",
+      "gesture": "A turned translucent leaf reveals overlapping botanical silhouettes rather than storing extra photographs.",
+      "photoCount": 1,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/sunny-05.png",
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+      ],
+      "avoidSibling": "Avoid rectangular pockets and botanical photo grids."
+    },
+    {
+      "id": "dacha-calendar",
+      "title": "Шесть соток",
+      "family": "garden",
+      "material": "Earthy handmade paper, irregular green garden-bed cutouts, seed-packet paper and graphite.",
+      "palette": [
+        "earth brown #AA8964",
+        "leaf green #82956F",
+        "cream #EEE3CD"
+      ],
+      "composition": "An affectionate hand-drawn allotment plan occupies the left page: uneven paper vegetable beds, a tiny shed and one small photographic family watering scene sit inside its paths. On the right, one generous berry-sorting scene shows several generations around a garden table. Paper berry shapes escape the photograph and scatter only into the lower margin.",
+      "gesture": "A raised paper garden plan grows directly into a real photographic family activity.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png",
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+      ],
+      "avoidSibling": "Avoid travel maps and seasonal calendar grids."
+    },
+    {
+      "id": "summer-herbs",
+      "title": "Ладони с ромашками",
+      "family": "garden",
+      "material": "Pressed daisies, fibrous ivory paper, faint botanical pencil and a butter-yellow wash.",
+      "palette": [
+        "petal ivory #F4EAD3",
+        "marigold #CFB16F",
+        "leaf grey #91A17A"
+      ],
+      "composition": "An unusually large photographic close-up of a child holding daisies enters from the lower left, with no face required in that detail. Its photographed stems continue into real pressed stems on the paper. On the upper right, one smaller candid photograph shows grandmother and child smelling the flowers together, surrounded by only a few incomplete botanical pencil studies.",
+      "gesture": "Photographic flower stems become a pressed physical specimen across the page.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-02.png",
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+      ],
+      "avoidSibling": "Avoid hero faces and flower-shaped portrait frames."
+    },
+    {
+      "id": "shore-between-pages",
+      "title": "Наше море",
+      "family": "travel",
+      "material": "Sun-bleached aquamarine art paper, deckled watercolour waves and a sea-glass paper pocket.",
+      "palette": [
+        "washed aquamarine #8DB5B7",
+        "warm ivory #F0E4CC",
+        "sand #D2BA91"
+      ],
+      "composition": "A giant photographic cutout of a couple stands on the right, integrated into a broad irregular watercolour paper wave. On the left, one panoramic seascape has a white deckled edge, with a translucent sea-glass-coloured pocket holding small paper beach keepsakes below. The wave establishes the whole spread rather than merely decorating picture corners.",
+      "gesture": "Layered painted paper waves cradle the full photographic figures and connect them to the shore.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png",
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "avoidSibling": "Avoid stars, travel grids and framed portraits."
+    },
+    {
+      "id": "train-windows",
+      "title": "Плацкартное лето",
+      "family": "travel",
+      "material": "Faded striped cotton, thin landscape accordion paper, cream net pocket and ticket stock.",
+      "palette": [
+        "warm cloth #D1BEA0",
+        "faded sage #9BA998",
+        "old blue #6C8898"
+      ],
+      "composition": "A broad photographic train-compartment scene fills most of the left page, showing a mother and child beside the window and its little table. On the right, one continuous landscape photograph unrolls as a long folded strip through changing fields. A small real-looking net pocket below holds an unlettered ticket and a cloth tag, never a photograph.",
+      "gesture": "A photographic landscape scroll echoes the passing view while a woven compartment pocket anchors the scene.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/night-05.png",
+        "concepts/online-albums/assets/albums/originals/generated/home-04.png"
+      ],
+      "avoidSibling": "Avoid portrait windows, moons and postcard collages."
+    },
+    {
+      "id": "open-air-morning",
+      "title": "Палатка из крафта",
+      "family": "travel",
+      "material": "Crinkled kraft origami, canvas binding, dry grasses and a dark green cotton tab.",
+      "palette": [
+        "canvas ochre #B9A27D",
+        "forest green #6B8067",
+        "paper cream #EEE0C6"
+      ],
+      "composition": "A large triangular kraft tent fills the left page, its two folded flaps opened enough to reveal one complete family camping scene. The right page contains a large intimate photographic detail of hands lacing a walking boot, with dry grasses and one canvas strap beside it. Keep the tent faces comfortably inside the opening and the folds outside them.",
+      "gesture": "The origami tent is the photographic doorway; its asymmetric flaps cast distinct paper shadows.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/sunny-05.png",
+        "concepts/online-albums/assets/albums/originals/generated/home-04.png"
+      ],
+      "avoidSibling": "Avoid houses, pictogram maps and extra portraits."
+    },
+    {
+      "id": "linen-suitcase",
+      "title": "Чемодан с чердака",
+      "family": "travel",
+      "material": "Caramel travel-card paper, aged linen packing cloth, woven luggage straps and frayed tags.",
+      "palette": [
+        "caramel #BB8F5E",
+        "dusty denim #718B9A",
+        "linen #E9D9BA"
+      ],
+      "composition": "A large loose packing sheet opens across the left page under two crossed woven straps, holding one broad departure photograph and a tiny photograph of hands fastening luggage. On the right, a single large photographic arrival scene sits inside an oversized luggage-tag-shaped insert. Folded cloth and the irregular tag silhouette create unequal masses without any portrait cutout.",
+      "gesture": "Actual-looking woven straps pass through punched paper slots and hold the packing insert in place.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "avoidSibling": "Avoid portrait pockets, external suitcases and silhouettes."
+    },
+    {
+      "id": "road-home",
+      "title": "Поворот к дому",
+      "family": "travel",
+      "material": "Layered road-shaped kraft, weathered blue paper, shallow embossed paths and brick-red cotton.",
+      "palette": [
+        "weathered blue #8FA6AD",
+        "warm kraft #CCB594",
+        "brick red #A56C55"
+      ],
+      "composition": "A large relief paper road winds through the left page toward one small photograph of a familiar home. At the gutter the road becomes a folded paper doorstep. On the right, a broad candid family homecoming scene is integrated into this threshold, with no separate frame. Leave every face well away from the book fold and paper steps.",
+      "gesture": "A continuous raised paper path changes scale and becomes the doorstep of the photographic scene.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png",
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "avoidSibling": "Avoid garden maps, dashboards and taped-photo trios."
+    },
+    {
+      "id": "paper-weekend",
+      "title": "Бумажный театр",
+      "family": "childhood",
+      "material": "Folded biscuit card, sage paper stage wings, muted brick-red curtains and white cut edges.",
+      "palette": [
+        "biscuit #E4CDB0",
+        "sage #9DAA8A",
+        "brick #B57660"
+      ],
+      "composition": "Three shallow parallel paper stage wings make a playroom theatre across the spread. One modest photographic family group builds blocks on the left stage; a separate child cutout carries a cardboard house on the right stage. A small close photograph of hands balancing a wooden block sits on the outer upper margin, not in another scene window.",
+      "gesture": "Folded stage floors and paper wings place photographic people inside one shared miniature theatre.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png",
+        "concepts/online-albums/assets/albums/originals/generated/sunny-04.png"
+      ],
+      "avoidSibling": "Avoid house facades, hero portraits and mats."
+    },
+    {
+      "id": "notebook-moments",
+      "title": "Первый карандаш",
+      "family": "childhood",
+      "material": "Cream school notebook paper, blue crayon wax, terracotta pencil and one pale green paper insert.",
+      "palette": [
+        "notebook cream #F1E8D0",
+        "crayon blue #6E94AC",
+        "terracotta #B37453"
+      ],
+      "composition": "One large photographic close-up of a toddler drawing enters from the lower left, keeping the small hand and crayon fully visible. The blue crayon line continues out of the photograph and becomes an oversized child-drawn house across the right page. A much smaller candid photograph of the parents watching is integrated high inside the drawn roof space.",
+      "gesture": "A real photographic drawing gesture becomes the drawn architecture of the rest of the spread.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-02.png",
+        "concepts/online-albums/assets/albums/originals/generated/sunny-04.png"
+      ],
+      "avoidSibling": "Avoid lined galleries, portrait rulers and trees."
+    },
+    {
+      "id": "evening-kite",
+      "title": "Змей над двором",
+      "family": "childhood",
+      "material": "Soft indigo cotton paper, folded cream kite paper, ochre fabric tail and visible thread.",
+      "palette": [
+        "soft indigo #557691",
+        "warm cream #F1E4C9",
+        "ochre #CDA65B"
+      ],
+      "composition": "A large full-body photographic cutout of a running child occupies the lower left, with a believable long ribbon in the hand. The upper right carries one oversized folded paper kite containing a small family photograph composed safely inside its diamond opening. A tiny running-feet detail lies near the lower outer right; the thread links actions, never faces.",
+      "gesture": "One taut stitched kite string changes a static spread into a scene of movement and play.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/night-03.png",
+        "concepts/online-albums/assets/albums/originals/generated/night-04.png"
+      ],
+      "avoidSibling": "Avoid moons, felt trees and rectangular constellations."
+    },
+    {
+      "id": "quiet-denim",
+      "title": "Вырос на ладонь",
+      "family": "childhood",
+      "material": "Washed denim, cream cotton measuring tape, muted yellow felt and paper-edged photo cutouts.",
+      "palette": [
+        "washed denim #7595AC",
+        "cotton cream #F2E7D2",
+        "muted yellow #D3AE62"
+      ],
+      "composition": "A large complete photographic father-and-child cutout stands on the left, with generous space above both heads. On the right, two smaller full-body photographic versions of the same fictional child stand beside one tall cloth measuring strip at visibly different heights. Their feet share a paper baseline, while no body touches the centre fold.",
+      "gesture": "Three deliberately different human scales turn a soft cloth height mark into a family growth story.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/night-03.png",
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "avoidSibling": "Avoid cropped heads, timelines and duplicate poses."
+    },
+    {
+      "id": "yellow-thread",
+      "title": "Первые следы",
+      "family": "childhood",
+      "material": "Absorbent watercolour paper, soft cotton wash, tiny stitched yellow marks and wax-pencil footprints.",
+      "palette": [
+        "warm white #F4E9D2",
+        "puddle blue #9BB8BF",
+        "soft yellow #D7BC70"
+      ],
+      "composition": "One large photographic detail of small bare feet stepping in a shallow summer puddle occupies the lower right through an irregular painted opening. Across the left page, a trail of childlike stamped footprints grows from tiny to larger marks and loops around a big handwritten title. Watery blue washes merge with the photograph, without showing a face.",
+      "gesture": "A photographic footstep continues as physical-looking wet paper impressions and small stitched marks.",
+      "photoCount": 1,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-02.png",
+        "concepts/online-albums/assets/albums/originals/generated/sunny-05.png"
+      ],
+      "avoidSibling": "Avoid baby portraits, cloud cameos and galleries."
+    },
+    {
+      "id": "apple-pie-day",
+      "title": "Пирог для всех",
+      "family": "celebrations",
+      "material": "Crinkled baking parchment, apple-red cotton towel, flour-white card and warm kraft.",
+      "palette": [
+        "flour white #F2E8D2",
+        "apple red #AF6251",
+        "warm kraft #C6AA7B"
+      ],
+      "composition": "A broad candid photograph of grandmother and child kneading dough fills the left through a loose baking-paper opening. On the right, a large photographic still life of the finished pie merges into a crinkled parchment sheet; a separate close photograph of floury hands and a rolling pin enters from the bottom. The food and shared task dominate, not portraits.",
+      "gesture": "Crumpled baking parchment physically continues the photographed kitchen work onto the book page.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "concepts/online-albums/assets/albums/originals/generated/home-04.png"
+      ],
+      "avoidSibling": "Avoid portrait cooks and recipe-card photo grids."
+    },
+    {
+      "id": "our-long-table",
+      "title": "Наш длинный стол",
+      "family": "celebrations",
+      "material": "Faded linen tablecloth, warm cotton art paper, subtle gingham hem and one pressed white flower.",
+      "palette": [
+        "linen #E7D8BD",
+        "sage #94A18A",
+        "warm cream #F4E7CE"
+      ],
+      "composition": "One continuous panoramic photographic summer meal occupies the lower two-thirds of both pages, with the table crossing the gutter and all family faces placed away from it. Above, a physical folded linen tablecloth corner and one pressed flower share the title field. Let the photographic tablecloth gradually merge into the real-looking cloth, without any extra snapshots.",
+      "gesture": "One uninterrupted family-table panorama turns the entire spread into a shared place to sit.",
+      "photoCount": 1,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-04.png",
+        "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+      ],
+      "avoidSibling": "Avoid empty tables, cameos and split panels."
+    },
+    {
+      "id": "celebration-in-folds",
+      "title": "Бумажный праздник",
+      "family": "celebrations",
+      "material": "Peach concertina card, warm ivory paper cake folds, dull gold paper and cotton ribbon.",
+      "palette": [
+        "soft peach #D7A38A",
+        "warm ivory #F1E4CC",
+        "dull gold #BE9A5F"
+      ],
+      "composition": "A shallow pop-up paper birthday cake rises over the right page, with one modest photographic family group arranged around its folded paper table. On the left, one generous candid photograph shows a child blowing candles while adults lean close. Keep the folded cake a crafted book object, with its base attached to the page and its candles entirely paper.",
+      "gesture": "Radial cake folds turn a family gathering into a dimensional paper scene.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/generated/home-05.png",
+        "concepts/online-albums/assets/albums/originals/generated/sunny-04.png"
+      ],
+      "avoidSibling": "Avoid portrait rosettes, houses and external cakes."
+    },
+    {
+      "id": "warm-evening-guests",
+      "title": "Золотая годовщина",
+      "family": "celebrations",
+      "material": "Deep plum velvet paper, softly embossed champagne card, fine gold thread and pale photographic edges.",
+      "palette": [
+        "deep plum #5A454D",
+        "champagne #E9D8B7",
+        "old gold #B99A5A"
+      ],
+      "composition": "An opened paper locket on the left holds one small complete monochrome wedding photograph, surrounded by broad embossed flaps. A large photographic cutout of the same fictional couple many years later sits together on the right, holding hands. A small close photograph of their joined hands rests above the outer edge, connected by a single fine golden thread.",
+      "gesture": "The open embossed locket links a past wedding to the large present-day embrace.",
+      "photoCount": 3,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+      ],
+      "avoidSibling": "Avoid contact strips, memorials and gold-frame pairs."
+    },
+    {
+      "id": "together-again",
+      "title": "На одном пледе",
+      "family": "celebrations",
+      "material": "Warm gingham picnic cloth, woven-paper basket strips, oatmeal cotton and soft pale grass paper.",
+      "palette": [
+        "oat cream #EBDFC5",
+        "muted berry #B97C72",
+        "faded grass #9FAE86"
+      ],
+      "composition": "A large folded picnic blanket occupies the lower left and flows into one wide photographic scene of a family sharing food on the grass across the right page. On the upper left, one small candid photograph shows a child offering a flower to an older relative. A narrow woven-paper picnic flap anchors the blanket corner, without becoming another photo pocket.",
+      "gesture": "The photographed picnic cloth becomes real-looking folded gingham across the book surface.",
+      "photoCount": 2,
+      "referencePaths": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-03.png",
+        "concepts/online-albums/assets/albums/originals/generated/home-04.png"
+      ],
+      "avoidSibling": "Avoid cameos, table panoramas and patchwork islands."
+    }
+  ]
+}

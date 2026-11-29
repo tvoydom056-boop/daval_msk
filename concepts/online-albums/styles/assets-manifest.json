@@ -1,21 +1,736 @@
 {
-  "schemaVersion": 1,
-  "generator": "concepts/online-albums/styles/prepare_manifest.py",
+  "schemaVersion": 3,
+  "mode": "partial",
+  "complete": false,
+  "expectedAlbumCount": 35,
+  "expectedSpreadCount": 175,
+  "availableAlbumCount": 30,
+  "readyAlbumCount": 1,
+  "readySpreadCount": 34,
+  "missing": [
+    {
+      "albumId": "striped-summer",
+      "page": 2,
+      "id": "striped-summer--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "striped-summer",
+      "page": 3,
+      "id": "striped-summer--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "striped-summer",
+      "page": 4,
+      "id": "striped-summer--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "striped-summer",
+      "page": 5,
+      "id": "striped-summer--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "threads-of-generations",
+      "page": 2,
+      "id": "threads-of-generations--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "threads-of-generations",
+      "page": 3,
+      "id": "threads-of-generations--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "threads-of-generations",
+      "page": 4,
+      "id": "threads-of-generations--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "threads-of-generations",
+      "page": 5,
+      "id": "threads-of-generations--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "lucky-loop",
+      "page": 2,
+      "id": "lucky-loop--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "lucky-loop",
+      "page": 3,
+      "id": "lucky-loop--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "lucky-loop",
+      "page": 4,
+      "id": "lucky-loop--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "lucky-loop",
+      "page": 5,
+      "id": "lucky-loop--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "lace-sunday",
+      "page": 2,
+      "id": "lace-sunday--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "lace-sunday",
+      "page": 3,
+      "id": "lace-sunday--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "lace-sunday",
+      "page": 4,
+      "id": "lace-sunday--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "lace-sunday",
+      "page": 5,
+      "id": "lace-sunday--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "photo-reverse",
+      "page": 2,
+      "id": "photo-reverse--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "photo-reverse",
+      "page": 3,
+      "id": "photo-reverse--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "photo-reverse",
+      "page": 4,
+      "id": "photo-reverse--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "photo-reverse",
+      "page": 5,
+      "id": "photo-reverse--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "letter-between-years",
+      "page": 2,
+      "id": "letter-between-years--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "letter-between-years",
+      "page": 3,
+      "id": "letter-between-years--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "letter-between-years",
+      "page": 4,
+      "id": "letter-between-years--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "letter-between-years",
+      "page": 5,
+      "id": "letter-between-years--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "inventory-of-precious",
+      "page": 2,
+      "id": "inventory-of-precious--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "inventory-of-precious",
+      "page": 3,
+      "id": "inventory-of-precious--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "inventory-of-precious",
+      "page": 4,
+      "id": "inventory-of-precious--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "inventory-of-precious",
+      "page": 5,
+      "id": "inventory-of-precious--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "dark-velvet",
+      "page": 2,
+      "id": "dark-velvet--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "dark-velvet",
+      "page": 3,
+      "id": "dark-velvet--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "dark-velvet",
+      "page": 4,
+      "id": "dark-velvet--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "dark-velvet",
+      "page": 5,
+      "id": "dark-velvet--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "family-date-ribbon",
+      "page": 2,
+      "id": "family-date-ribbon--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "family-date-ribbon",
+      "page": 3,
+      "id": "family-date-ribbon--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "family-date-ribbon",
+      "page": 4,
+      "id": "family-date-ribbon--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "family-date-ribbon",
+      "page": 5,
+      "id": "family-date-ribbon--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "good-round-day",
+      "page": 2,
+      "id": "good-round-day--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "good-round-day",
+      "page": 3,
+      "id": "good-round-day--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "good-round-day",
+      "page": 4,
+      "id": "good-round-day--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "good-round-day",
+      "page": 5,
+      "id": "good-round-day--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "sunny-windowsill",
+      "page": 2,
+      "id": "sunny-windowsill--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "sunny-windowsill",
+      "page": 3,
+      "id": "sunny-windowsill--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "sunny-windowsill",
+      "page": 4,
+      "id": "sunny-windowsill--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "sunny-windowsill",
+      "page": 5,
+      "id": "sunny-windowsill--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "summer-pockets",
+      "page": 2,
+      "id": "summer-pockets--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "summer-pockets",
+      "page": 3,
+      "id": "summer-pockets--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "summer-pockets",
+      "page": 4,
+      "id": "summer-pockets--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "summer-pockets",
+      "page": 5,
+      "id": "summer-pockets--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "dacha-calendar",
+      "page": 2,
+      "id": "dacha-calendar--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "dacha-calendar",
+      "page": 3,
+      "id": "dacha-calendar--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "dacha-calendar",
+      "page": 4,
+      "id": "dacha-calendar--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "dacha-calendar",
+      "page": 5,
+      "id": "dacha-calendar--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "summer-herbs",
+      "page": 2,
+      "id": "summer-herbs--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "summer-herbs",
+      "page": 3,
+      "id": "summer-herbs--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "summer-herbs",
+      "page": 4,
+      "id": "summer-herbs--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "summer-herbs",
+      "page": 5,
+      "id": "summer-herbs--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "shore-between-pages",
+      "page": 2,
+      "id": "shore-between-pages--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "shore-between-pages",
+      "page": 3,
+      "id": "shore-between-pages--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "shore-between-pages",
+      "page": 4,
+      "id": "shore-between-pages--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "shore-between-pages",
+      "page": 5,
+      "id": "shore-between-pages--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "train-windows",
+      "page": 2,
+      "id": "train-windows--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "train-windows",
+      "page": 3,
+      "id": "train-windows--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "train-windows",
+      "page": 4,
+      "id": "train-windows--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "train-windows",
+      "page": 5,
+      "id": "train-windows--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "open-air-morning",
+      "page": 2,
+      "id": "open-air-morning--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "open-air-morning",
+      "page": 3,
+      "id": "open-air-morning--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "open-air-morning",
+      "page": 4,
+      "id": "open-air-morning--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "open-air-morning",
+      "page": 5,
+      "id": "open-air-morning--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "linen-suitcase",
+      "page": 2,
+      "id": "linen-suitcase--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "linen-suitcase",
+      "page": 3,
+      "id": "linen-suitcase--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "linen-suitcase",
+      "page": 4,
+      "id": "linen-suitcase--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "linen-suitcase",
+      "page": 5,
+      "id": "linen-suitcase--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "road-home",
+      "page": 2,
+      "id": "road-home--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "road-home",
+      "page": 3,
+      "id": "road-home--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "road-home",
+      "page": 4,
+      "id": "road-home--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "road-home",
+      "page": 5,
+      "id": "road-home--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "paper-weekend",
+      "page": 2,
+      "id": "paper-weekend--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "paper-weekend",
+      "page": 3,
+      "id": "paper-weekend--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "paper-weekend",
+      "page": 4,
+      "id": "paper-weekend--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "paper-weekend",
+      "page": 5,
+      "id": "paper-weekend--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "notebook-moments",
+      "page": 2,
+      "id": "notebook-moments--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "notebook-moments",
+      "page": 3,
+      "id": "notebook-moments--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "notebook-moments",
+      "page": 4,
+      "id": "notebook-moments--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "notebook-moments",
+      "page": 5,
+      "id": "notebook-moments--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "evening-kite",
+      "page": 2,
+      "id": "evening-kite--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "evening-kite",
+      "page": 3,
+      "id": "evening-kite--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "evening-kite",
+      "page": 4,
+      "id": "evening-kite--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "evening-kite",
+      "page": 5,
+      "id": "evening-kite--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "quiet-denim",
+      "page": 2,
+      "id": "quiet-denim--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "quiet-denim",
+      "page": 3,
+      "id": "quiet-denim--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "quiet-denim",
+      "page": 4,
+      "id": "quiet-denim--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "quiet-denim",
+      "page": 5,
+      "id": "quiet-denim--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "yellow-thread",
+      "page": 2,
+      "id": "yellow-thread--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "yellow-thread",
+      "page": 3,
+      "id": "yellow-thread--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "yellow-thread",
+      "page": 4,
+      "id": "yellow-thread--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "yellow-thread",
+      "page": 5,
+      "id": "yellow-thread--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "apple-pie-day",
+      "page": 2,
+      "id": "apple-pie-day--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "apple-pie-day",
+      "page": 3,
+      "id": "apple-pie-day--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "apple-pie-day",
+      "page": 4,
+      "id": "apple-pie-day--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "apple-pie-day",
+      "page": 5,
+      "id": "apple-pie-day--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "our-long-table",
+      "page": 2,
+      "id": "our-long-table--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "our-long-table",
+      "page": 3,
+      "id": "our-long-table--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "our-long-table",
+      "page": 4,
+      "id": "our-long-table--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "our-long-table",
+      "page": 5,
+      "id": "our-long-table--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "celebration-in-folds",
+      "page": 2,
+      "id": "celebration-in-folds--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "celebration-in-folds",
+      "page": 3,
+      "id": "celebration-in-folds--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "celebration-in-folds",
+      "page": 4,
+      "id": "celebration-in-folds--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "celebration-in-folds",
+      "page": 5,
+      "id": "celebration-in-folds--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "warm-evening-guests",
+      "page": 2,
+      "id": "warm-evening-guests--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "warm-evening-guests",
+      "page": 3,
+      "id": "warm-evening-guests--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "warm-evening-guests",
+      "page": 4,
+      "id": "warm-evening-guests--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "warm-evening-guests",
+      "page": 5,
+      "id": "warm-evening-guests--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "together-again",
+      "page": 2,
+      "id": "together-again--02",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "together-again",
+      "page": 3,
+      "id": "together-again--03",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "together-again",
+      "page": 4,
+      "id": "together-again--04",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": "together-again",
+      "page": 5,
+      "id": "together-again--05",
+      "reason": "missing-prompt"
+    },
+    {
+      "albumId": null,
+      "page": null,
+      "reason": "missing5 new album metadata records"
+    }
+  ],
+  "generator": "concepts/online-albums/styles/prepare_books.py",
   "sources": [
     {
       "projectPath": "concepts/online-albums/styles/concepts.js",
-      "bytes": 38095,
-      "sha256": "ef1d4af35666e2c1a16ffcfbb27795530b475c35f7be0269e5c3e838422fc829"
+      "bytes": 29494,
+      "sha256": "65642d3da52a7214f70d94f2200c986fd25521b244403ef3eb8083eba1c797fd"
     },
     {
-      "projectPath": "concepts/online-albums/media-manifest.json",
-      "bytes": 33309,
-      "sha256": "5623b7a63793ca3e828938b64494cd028286a19c1b59c261d26ee94ef7491e56"
+      "projectPath": "concepts/online-albums/styles/assets/art-20261129/accepted-spreads.json",
+      "bytes": 51125,
+      "sha256": "244f5afb1d09613e9afcd857ec3fb9b2b22ad68a8bd2c45bd90fece8b86ae633"
     },
     {
-      "projectPath": "assets/album-sprites/manifest.json",
-      "bytes": 89556,
-      "sha256": "15252add16f0365d5a0bea42ac66e3d0887dccd410667fc44ce2d3aa938917e9"
+      "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json",
+      "bytes": 13408,
+      "sha256": "dffe7b1cf6999d07aaccbaec161462353cc9c36d3d2d2c331fbc2d1501e6b6e7"
+    },
+    {
+      "projectPath": "concepts/online-albums/styles/book-pages.js",
+      "bytes": 26741,
+      "sha256": "bcd486979482292d4fae6100d18172c564762ef8a644d6b8418d9fa5e7cc922d"
     }
   ],
   "families": [
@@ -48,2272 +763,1811 @@
       "id": "celebrations",
       "title": "Праздник для своих",
       "count": 5
+    },
+    {
+      "id": "retro",
+      "title": "СССР и 90-е",
+      "count": 0
     }
   ],
-  "concepts": [
+  "albums": [
     {
       "id": "first-stitches",
+      "title": "Мамины объятия",
       "family": "fabric",
-      "layout": "portrait",
-      "material": "linen",
-      "photos": [
-        "first-steps",
-        "grandfather",
-        "family-album",
-        "generations"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 5,
+      "spreads": [
         {
-          "pack": "calico-memory",
-          "id": "cotton-bow"
+          "id": "first-stitches--01",
+          "albumId": "first-stitches",
+          "page": 1,
+          "title": "Мамины объятия",
+          "note": "Большое объятие и маленькие семейные сцены на ветвях вышитого дерева. Стёганый голубой хлопок и мягкий кремовый лён.",
+          "alt": "Голубой тканевый альбом: слева мама обнимает малыша, справа два круглых семейных снимка на вышитом дереве.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png",
+            "bytes": 3769322,
+            "sha256": "aba669361d48412ece12674047173d1dd8aef65797a3753be80d54ef0f228ca3",
+            "src": "assets/art-20261129/originals/first-stitches.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/first-stitches.webp",
+            "bytes": 424332,
+            "sha256": "9e87f760967fc5371bf433c48dca31058acb5dd559ca337d8c9bdc231ba3b47b",
+            "src": "assets/art-20261129/full/first-stitches.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/first-stitches.webp",
+            "bytes": 56454,
+            "sha256": "d6209432f9897b9f7ec6087b7cc85c6e8a0233d00288dfd7f39ff4231290e107",
+            "src": "assets/art-20261129/small/first-stitches.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/night-02.png",
+              "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "first-stitches",
+              "entrySha256": "83487dadfd8a00f8850a4fd69fe8ad28abe89ed375c1f9d0817a3cb5d914846a"
+            }
+          }
         },
         {
-          "pack": "childhood",
-          "id": "wax-tulips"
+          "id": "first-stitches--02",
+          "albumId": "first-stitches",
+          "page": 2,
+          "title": "Тихое утро",
+          "note": "Большая утренняя сцена в светлом тканевом окне и маленький кадр детских ладоней.",
+          "alt": "Голубой стёганый альбом: справа мама спокойно кормит малыша у окна, слева маленькая прямоугольная фотография ладоней.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png",
+            "bytes": 3483865,
+            "sha256": "62dfd1b23f7fafa77a746131b4ae3886595c921a892594b8f5c4907c058ffc90",
+            "src": "assets/book-pages-20261129/originals/first-stitches--02.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--02.webp",
+            "bytes": 368274,
+            "sha256": "9b66da901a3d36c41806e3a06bfb67d0280137701ebfae16d76a149f6de26cd3",
+            "src": "assets/book-pages-20261129/full/first-stitches--02.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--02.webp",
+            "bytes": 47372,
+            "sha256": "d99ee8140760e2de519ec6bfd44c233733c48dbc4a3760408d7bdeb5d69a7997",
+            "src": "assets/book-pages-20261129/small/first-stitches--02.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json",
+              "entryId": "first-stitches--02",
+              "entrySha256": "9e7ea486706f261b4519fd36fed370336d517cbc5d5c612599f1faf00751df55"
+            }
+          }
         },
         {
-          "pack": "calico-memory",
-          "id": "wood-button"
+          "id": "first-stitches--03",
+          "albumId": "first-stitches",
+          "page": 3,
+          "title": "На ручках",
+          "note": "Один тихий снимок на кремовом льняном лоскуте, вокруг которого остаётся синий хлопок.",
+          "alt": "Стёганый голубой разворот с одной большой прямоугольной фотографией мамы с сонным ребёнком слева и свободным тканевым полем справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png",
+            "bytes": 3625470,
+            "sha256": "398945df9087d19c1f74f48d2589a3a8f4f0638267f50bf96d9b8af4aeba27e7",
+            "src": "assets/book-pages-20261129/originals/first-stitches--03.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--03.webp",
+            "bytes": 371720,
+            "sha256": "933f14267cbd53ab619fa6ec89bdddcbdbc94a3c8b980cb1ea8010a8c5ad477a",
+            "src": "assets/book-pages-20261129/full/first-stitches--03.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--03.webp",
+            "bytes": 44634,
+            "sha256": "41337c00cfdbf1194dc64e96b4f1c029095c7faf38128c67bef2d539c2abf10b",
+            "src": "assets/book-pages-20261129/small/first-stitches--03.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json",
+              "entryId": "first-stitches--03",
+              "entrySha256": "37cd4da764e2893a06c57f18ccacf4a0245b98b768a7eed9484bde8ebb736704"
+            }
+          }
+        },
+        {
+          "id": "first-stitches--04",
+          "albumId": "first-stitches",
+          "page": 4,
+          "title": "Рядом с папой",
+          "note": "Три домашних наблюдения разного масштаба: пол, ладони и большой спокойный кадр рядом с папой.",
+          "alt": "Голубой тканевый альбом с крупной фотографией папы и ребёнка за игрой справа и двумя узкими бытовыми снимками слева.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png",
+            "bytes": 3422352,
+            "sha256": "8ef9111a941b2eaf51afb667b72286c03d174c6fa488d7c15a18e37cb55e4f01",
+            "src": "assets/book-pages-20261129/originals/first-stitches--04.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--04.webp",
+            "bytes": 354536,
+            "sha256": "cd1af785e844a3fb984b3fc7233630b75daa0f1393d9663be98f599f318efdaa",
+            "src": "assets/book-pages-20261129/full/first-stitches--04.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--04.webp",
+            "bytes": 47916,
+            "sha256": "4277806a6893708c742a904f762d46f210e9c10a1ded10ab311887597eb97a35",
+            "src": "assets/book-pages-20261129/small/first-stitches--04.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json",
+              "entryId": "first-stitches--04",
+              "entrySha256": "96a68db8b5589f8b3185c1a860120c922c98ccb8f567dde7fcc843509bfb5602"
+            }
+          }
+        },
+        {
+          "id": "first-stitches--05",
+          "albumId": "first-stitches",
+          "page": 5,
+          "title": "Пока ты спишь",
+          "note": "Тихая последняя страница: спящий ребёнок и несколько светлых стежков на голубой ткани.",
+          "alt": "Спокойный голубой тканевый альбом: справа одна прямоугольная фотография спящего малыша, слева вышитая надпись и маленькая луна.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png",
+            "bytes": 3721627,
+            "sha256": "69749b7021c6d56ffbb95977d7e1a090b76fea052b3332c445caf331431cde22",
+            "src": "assets/book-pages-20261129/originals/first-stitches--05.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--05.webp",
+            "bytes": 374422,
+            "sha256": "a8433d37acfdeb302d7d0d5540382d05fb5d3d907c04149ced4633658401bbb6",
+            "src": "assets/book-pages-20261129/full/first-stitches--05.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--05.webp",
+            "bytes": 33826,
+            "sha256": "18cecc099c9a6a56e44732e2418bd90e5c060462a639a6bbcf8ac053a958d9fd",
+            "src": "assets/book-pages-20261129/small/first-stitches--05.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json",
+              "entryId": "first-stitches--05",
+              "entrySha256": "ac758621286e685c5c40dea213f539a459e919633725cfee6de5eb260f09ee87"
+            }
+          }
         }
       ]
     },
     {
       "id": "striped-summer",
+      "title": "Лоскутное лето",
       "family": "fabric",
-      "layout": "quilt",
-      "material": "gingham",
-      "photos": [
-        "summer-table",
-        "generations",
-        "seaside",
-        "recipe-tea",
-        "courtyard"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "calico-memory",
-          "id": "frayed-selvedge-strip"
-        },
-        {
-          "pack": "calico-memory",
-          "id": "calico-hollyhock"
-        },
-        {
-          "pack": "starry-childhood",
-          "id": "mustard-flat-knot"
+          "id": "striped-summer--01",
+          "albumId": "striped-summer",
+          "page": 1,
+          "title": "Лоскутное лето",
+          "note": "Семейные моменты собраны из лоскутов по диагонали. Кружево, клетка и цветные швы соединяют страницы.",
+          "alt": "Лоскутный разворот с четырьмя семейными сценами, круглыми и неровными тканевыми окнами, кружевом и вышитыми цветами.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/striped-summer.png",
+            "bytes": 3333748,
+            "sha256": "fa5e591b314422b8b52a04227c76fb1a8d1fd27b36571766d5e3b5eaadb3117e",
+            "src": "assets/art-20261129/originals/striped-summer.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/striped-summer.webp",
+            "bytes": 357042,
+            "sha256": "49d287197857b882ce87ab0e15cd44342b1b335b776dab781052ed67c88360c8",
+            "src": "assets/art-20261129/full/striped-summer.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/striped-summer.webp",
+            "bytes": 55522,
+            "sha256": "38b072817e694ba91bda1f09cdd0e44fa2135bb9a64fa3d667d023c74f921cc9",
+            "src": "assets/art-20261129/small/striped-summer.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "striped-summer",
+              "entrySha256": "5df24c7ea7601b5b100aa29ef729a72169fac30e7dc3e73068a69a6b6fea3d58"
+            }
+          }
         }
       ]
     },
     {
       "id": "threads-of-generations",
+      "title": "Тёплые рукава",
       "family": "fabric",
-      "layout": "editorial",
-      "material": "linen",
-      "photos": [
-        "generations",
-        "wedding",
-        "family-album"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "calico-memory",
-          "id": "stitch"
-        },
-        {
-          "pack": "little-treasures",
-          "id": "pearl-button"
-        },
-        {
-          "pack": "letters-home",
-          "id": "linen-ribbon"
+          "id": "threads-of-generations--01",
+          "albumId": "threads-of-generations",
+          "page": 1,
+          "title": "Тёплые рукава",
+          "note": "Вязаный рукав становится рамкой для фотографии. Рядом бабушка с внучкой и руки, которые помнят любимые узоры.",
+          "alt": "Альбом с фотографией бабушки и внучки, большим вязаным манжетом вокруг семейной сцены и небольшим снимком вязания.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/threads-of-generations.png",
+            "bytes": 3573098,
+            "sha256": "4cd651bfe382e0645eb06118705c4139473644e8ef496581d6bf8f6e806fd548",
+            "src": "assets/art-20261129/originals/threads-of-generations.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/threads-of-generations.webp",
+            "bytes": 376422,
+            "sha256": "fd4ef6e58761f142cba97e996178fa2f58f5dade76f2488429caaf2e8d32f2f0",
+            "src": "assets/art-20261129/full/threads-of-generations.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/threads-of-generations.webp",
+            "bytes": 51154,
+            "sha256": "a3bb10d1139cc898c29736324ea8c77826fe50662aad15df049834f1227cb0c8",
+            "src": "assets/art-20261129/small/threads-of-generations.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "threads-of-generations",
+              "entrySha256": "a6abeed46e878709728c9ae7a3dc8fdef5da56c669362b99088eb85eddaccc9c"
+            }
+          }
         }
       ]
     },
     {
       "id": "lucky-loop",
+      "title": "Фартук из лета",
       "family": "fabric",
-      "layout": "pocket",
-      "material": "felt",
-      "photos": [
-        "first-steps",
-        "grandfather",
-        "recipe-grandmother",
-        "family-album"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "childhood",
-          "id": "cotton-sewn-loop"
-        },
-        {
-          "pack": "little-treasures",
-          "id": "notched-keepsake-bookmark"
-        },
-        {
-          "pack": "calico-memory",
-          "id": "fabric-heart"
+          "id": "lucky-loop--01",
+          "albumId": "lucky-loop",
+          "page": 1,
+          "title": "Фартук из лета",
+          "note": "Страница в форме домашнего фартука и небольшая полоса кухонных воспоминаний. Пуговицы и клетчатый ситец вместо строгих рамок.",
+          "alt": "Тканевый альбом: справа семейная кухонная фотография внутри большого фартука, слева три небольшие фотографии.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/lucky-loop.png",
+            "bytes": 3741267,
+            "sha256": "54707120a54b6b89aa37968bbb63a8c4b5fd3d62757bdb26f649e16558c1e3e6",
+            "src": "assets/art-20261129/originals/lucky-loop.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/lucky-loop.webp",
+            "bytes": 419396,
+            "sha256": "acd415267b97c76d8262dd7a0b542dc90e0066e6fee021decb6297bd257253f7",
+            "src": "assets/art-20261129/full/lucky-loop.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/lucky-loop.webp",
+            "bytes": 56272,
+            "sha256": "06ce208a725e5753b3b6d0b519d2b9d79e0c5f6f93ec23159ba36794f06a6f99",
+            "src": "assets/art-20261129/small/lucky-loop.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "lucky-loop",
+              "entrySha256": "e58343b802b752ac50d6bf24dc64e9e8e1f0a771521c98f9b82110125d5f6c8f"
+            }
+          }
         }
       ]
     },
     {
       "id": "lace-sunday",
+      "title": "За занавеской",
       "family": "fabric",
-      "layout": "window",
-      "material": "linen",
-      "photos": [
-        "recipe-tea",
-        "recipe-grandmother",
-        "summer-table"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "calico-memory",
-          "id": "crochet-scallop-edge"
-        },
-        {
-          "pack": "letters-home",
-          "id": "watercolour-forgetmenot"
-        },
-        {
-          "pack": "common",
-          "id": "button"
+          "id": "lace-sunday--01",
+          "albumId": "lace-sunday",
+          "page": 1,
+          "title": "За занавеской",
+          "note": "Кружевная занавеска открывает тихую сцену чтения. На второй странице остаются свет, слова и маленькая подробность.",
+          "alt": "Кремовый разворот с объёмной кружевной занавеской, фотографией чтения бабушки с ребёнком и небольшим снимком рук.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/lace-sunday.png",
+            "bytes": 3739580,
+            "sha256": "2f67044ebbbdc11d1a6c7a21fd2998ce41822b5a3ab6751468a25caf024c1d7c",
+            "src": "assets/art-20261129/originals/lace-sunday.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/lace-sunday.webp",
+            "bytes": 419094,
+            "sha256": "f52ac5804dfa908fe3565d61540ef7cd84edb9fc848c5fde53c2d39c5a1cd79c",
+            "src": "assets/art-20261129/full/lace-sunday.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/lace-sunday.webp",
+            "bytes": 56352,
+            "sha256": "36919c922933b8be0d344b62f15ba0ac693e07fe8aa5ba58204597dd3844f7c2",
+            "src": "assets/art-20261129/small/lace-sunday.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/generated/night-05.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "lace-sunday",
+              "entrySha256": "2bd51445acb7164d948c07b64fed25d129c55cca261b86042035bd7ee96274cd"
+            }
+          }
         }
       ]
     },
     {
       "id": "photo-reverse",
+      "title": "Секрет оборота",
       "family": "archive",
-      "layout": "gallery",
-      "material": "archive",
-      "photos": [
-        "wedding",
-        "seaside",
-        "generations",
-        "family-album"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "photo-box",
-          "id": "date-card"
-        },
-        {
-          "pack": "photo-box",
-          "id": "pencil-bellows-camera"
-        },
-        {
-          "pack": "photo-box",
-          "id": "pressed-pansy"
+          "id": "photo-reverse--01",
+          "albumId": "photo-reverse",
+          "page": 1,
+          "title": "Секрет оборота",
+          "note": "У старой фотографии есть ещё одна сторона. Приподнятый уголок открывает оборот, а рядом семья снова рассматривает этот снимок.",
+          "alt": "Архивный альбом с большой свадебной фотографией и отогнутым уголком слева, современной семейной сценой справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/photo-reverse.png",
+            "bytes": 3262417,
+            "sha256": "9f6f4118dc6807f1232ea20f93908ee27bb8b0a193b97b5b690ea9cee27184ac",
+            "src": "assets/art-20261129/originals/photo-reverse.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/photo-reverse.webp",
+            "bytes": 305370,
+            "sha256": "ce66099546a53d04f60cba6b23d362ecc12ab4e06ca1d04282995dd43add83a1",
+            "src": "assets/art-20261129/full/photo-reverse.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/photo-reverse.webp",
+            "bytes": 40230,
+            "sha256": "4e5eefb26a889c606ccd30a367800b0787b14adefaa3ba533d58a78953d58154",
+            "src": "assets/art-20261129/small/photo-reverse.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "photo-reverse",
+              "entrySha256": "5c4f57c0afffc40cb5058a895d2f47c574c1c6e38428c805698e5e8b13235e73"
+            }
+          }
         }
       ]
     },
     {
       "id": "letter-between-years",
+      "title": "Письмо живёт",
       "family": "archive",
-      "layout": "postcard",
-      "material": "kraft",
-      "photos": [
-        "family-album",
-        "train",
-        "seaside"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "letters-home",
-          "id": "folded-letter"
-        },
-        {
-          "pack": "letters-home",
-          "id": "sepia-quill"
-        },
-        {
-          "pack": "letters-home",
-          "id": "pressed-lavender"
-        },
-        {
-          "pack": "letters-home",
-          "id": "wax-seal"
+          "id": "letter-between-years--01",
+          "albumId": "letter-between-years",
+          "page": 1,
+          "title": "Письмо живёт",
+          "note": "Развёрнутое письмо занимает почти целую страницу. В конверте напротив хранится фотография тех, кто читает его вместе.",
+          "alt": "Бумажный альбом с большим раскрытым письмом слева и фотографией двух поколений, читающих письмо, в конверте справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/letter-between-years.png",
+            "bytes": 3161556,
+            "sha256": "972f563177da24052f745e45bbcbc0a011231d723fa9957ca80452a42093cc62",
+            "src": "assets/art-20261129/originals/letter-between-years.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/letter-between-years.webp",
+            "bytes": 270702,
+            "sha256": "425abbd10c868b2154a92a4a9f9af1971f254143c2109ff8ad6639b0ac1f43e6",
+            "src": "assets/art-20261129/full/letter-between-years.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/letter-between-years.webp",
+            "bytes": 37594,
+            "sha256": "84b16aa409512f2148ddba6ac84a25b2624237dc79769a87f0523b16a89ca653",
+            "src": "assets/art-20261129/small/letter-between-years.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "letter-between-years",
+              "entrySha256": "2926c8e6f1356095f78782f910665d1dbd8dd282a9e51aaa75dd0e410d8d8f0d"
+            }
+          }
         }
       ]
     },
     {
       "id": "inventory-of-precious",
+      "title": "Дедушкин ящик",
       "family": "archive",
-      "layout": "editorial",
-      "material": "archive",
-      "photos": [
-        "generations",
-        "courtyard",
-        "grandfather",
-        "wedding"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "little-treasures",
-          "id": "key"
-        },
-        {
-          "pack": "photo-box",
-          "id": "archive-tab"
-        },
-        {
-          "pack": "little-treasures",
-          "id": "paperclip"
-        },
-        {
-          "pack": "little-treasures",
-          "id": "pearl-button"
+          "id": "inventory-of-precious--01",
+          "albumId": "inventory-of-precious",
+          "page": 1,
+          "title": "Дедушкин ящик",
+          "note": "Неглубокий ящик с часами, ключом и старым отпечатком. Напротив большая фотография дедушкиной мастерской.",
+          "alt": "Разворот с объёмным картонным ящиком для памятных вещей слева и фотографией дедушки с ребёнком в мастерской справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/inventory-of-precious.png",
+            "bytes": 3560831,
+            "sha256": "14450c0a8ce509b3304ac269363c5f54a6b7d5dd2c1971ba57731df4e731a46a",
+            "src": "assets/art-20261129/originals/inventory-of-precious.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/inventory-of-precious.webp",
+            "bytes": 375476,
+            "sha256": "1c047326b9d3f3490b0ad0fc8c95cf4f02f9d8b2837418c9674aff4a1e8e597a",
+            "src": "assets/art-20261129/full/inventory-of-precious.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/inventory-of-precious.webp",
+            "bytes": 49642,
+            "sha256": "df81ab70d85199f1e714416b83ade1b204b944cef1505cd084dcc805ba2fa470",
+            "src": "assets/art-20261129/small/inventory-of-precious.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "inventory-of-precious",
+              "entrySha256": "16d25aa877cb05cd2f3e87530aa2261a7d73cb874dc78a5047fd2d63d59b8b3c"
+            }
+          }
         }
       ]
     },
     {
       "id": "dark-velvet",
+      "title": "Кино на бархате",
       "family": "archive",
-      "layout": "portrait",
-      "material": "velvet",
-      "photos": [
-        "recipe-grandmother",
-        "wedding",
-        "generations"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "light-on-dark",
-          "id": "antique-gold-braid"
-        },
-        {
-          "pack": "light-on-dark",
-          "id": "embossed-magnolia"
-        },
-        {
-          "pack": "light-on-dark",
-          "id": "brass-clamp"
+          "id": "dark-velvet--01",
+          "albumId": "dark-velvet",
+          "page": 1,
+          "title": "Кино на бархате",
+          "note": "Тёмные бархатные страницы и светящаяся изогнутая киноплёнка. Семейная встреча выглядит как кадр домашнего кино.",
+          "alt": "Тёмный бархатный альбом с большой семейной сценой слева и изогнутой полупрозрачной полосой кадров справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/dark-velvet.png",
+            "bytes": 3187384,
+            "sha256": "f7a80851f25d85bc62f9475fae50ceeb2dd93b2998eca23d3675be5dd91dd746",
+            "src": "assets/art-20261129/originals/dark-velvet.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/dark-velvet.webp",
+            "bytes": 295900,
+            "sha256": "cd391d5bad4753a42fc94aa47a75555a59f32e53316e14bf1c7de236a22815c3",
+            "src": "assets/art-20261129/full/dark-velvet.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/dark-velvet.webp",
+            "bytes": 45878,
+            "sha256": "df54346f03304100862d67c70167c816b74b69e8c569a049cd8249a122646d41",
+            "src": "assets/art-20261129/small/dark-velvet.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "dark-velvet",
+              "entrySha256": "61b70a9a8d547da5c46c106f363349d9d1bad126ab16a3f765fa7f928c7a633e"
+            }
+          }
         }
       ]
     },
     {
       "id": "family-date-ribbon",
+      "title": "Лента возвращений",
       "family": "archive",
-      "layout": "panorama",
-      "material": "archive",
-      "photos": [
-        "generations",
-        "wedding",
-        "seaside",
-        "first-steps",
-        "family-album"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "photo-box",
-          "id": "concertina-paper-strip"
-        },
-        {
-          "pack": "photo-box",
-          "id": "pressed-clover"
-        },
-        {
-          "pack": "photo-box",
-          "id": "cotton-slide-strap"
+          "id": "family-date-ribbon--01",
+          "albumId": "family-date-ribbon",
+          "page": 1,
+          "title": "Лента возвращений",
+          "note": "Одна бумажная гармошка проходит через весь разворот. Четыре воспоминания складываются в длинную историю возвращений.",
+          "alt": "Семейный альбом с диагональной объёмной бумажной гармошкой, соединяющей четыре фотографии на двух страницах.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/family-date-ribbon.png",
+            "bytes": 3381037,
+            "sha256": "6c115f2208b160ea9825d9001072e37b1625d6061c8f169ca9da55c0bb5a0586",
+            "src": "assets/art-20261129/originals/family-date-ribbon.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/family-date-ribbon.webp",
+            "bytes": 340484,
+            "sha256": "cc6021dbdbddf1e79fb6d95995b5046c7483c98bf60cafa0eb0b7dbe4d608397",
+            "src": "assets/art-20261129/full/family-date-ribbon.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/family-date-ribbon.webp",
+            "bytes": 46706,
+            "sha256": "4ff5e7ce45e650404402d271a710c4c227552bedd0d7244ce5c106bc8c1deeb6",
+            "src": "assets/art-20261129/small/family-date-ribbon.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "family-date-ribbon",
+              "entrySha256": "9e562d4fbae8ff8ed183b034ace597efb01c9b63d7da254e3c16dd8f51aae33b"
+            }
+          }
         }
       ]
     },
     {
       "id": "good-round-day",
+      "title": "Сад из бумаги",
       "family": "garden",
-      "layout": "botanical",
-      "material": "linen",
-      "photos": [
-        "summer-table",
-        "generations",
-        "recipe-tea",
-        "courtyard"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "cutout-home",
-          "id": "half-round-doily"
-        },
-        {
-          "pack": "little-treasures",
-          "id": "pressed-cosmos"
-        },
-        {
-          "pack": "little-treasures",
-          "id": "dried-strawflower"
+          "id": "good-round-day--01",
+          "albumId": "good-round-day",
+          "page": 1,
+          "title": "Сад из бумаги",
+          "note": "Рваная бумага образует цветущие грядки. Снимки вплетены в сад из бумажных стеблей, листьев и лепестков.",
+          "alt": "Садовый разворот с диагональными слоями рваной бумаги, объёмными растениями и тремя фотографическими сценами.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/good-round-day.png",
+            "bytes": 3276678,
+            "sha256": "260b0ac52c3beb2a8deb272c3bc349cf9c89443f027a560cc043f0533245f920",
+            "src": "assets/art-20261129/originals/good-round-day.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/good-round-day.webp",
+            "bytes": 326732,
+            "sha256": "8b74a72815d9d707f388448cc5da88c4aeb101fb763a3fcc87ef246162d1192f",
+            "src": "assets/art-20261129/full/good-round-day.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/good-round-day.webp",
+            "bytes": 47990,
+            "sha256": "94f29166c7b65f87f646978407cf2b7cb68bac1b0ffc3cad459c1066c76126f6",
+            "src": "assets/art-20261129/small/good-round-day.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "good-round-day",
+              "entrySha256": "f9c6b02841744ca37cc5009227b24a0c66bf6b92e6dc6e253eebf3cbd5179f0a"
+            }
+          }
         }
       ]
     },
     {
       "id": "sunny-windowsill",
+      "title": "Дом под яблоней",
       "family": "garden",
-      "layout": "window",
-      "material": "botanical",
-      "photos": [
-        "courtyard",
-        "recipe-grandmother",
-        "family-album"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "cutout-home",
-          "id": "paper-cat"
-        },
-        {
-          "pack": "house-stories",
-          "id": "paper-geranium"
-        },
-        {
-          "pack": "house-stories",
-          "id": "curtain-ring-tie"
+          "id": "sunny-windowsill--01",
+          "albumId": "sunny-windowsill",
+          "page": 1,
+          "title": "Дом под яблоней",
+          "note": "Бумажный дом со ставнями хранит портреты в окне и двери. Рядом большая история семейного дня под яблоней.",
+          "alt": "Альбом с объёмным бумажным фасадом дома и фотографиями в окне и двери слева, семейным сбором яблок справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png",
+            "bytes": 3474937,
+            "sha256": "4f8ac8104db2018677fc8e583abb16bc8510b34506be6b5155c68dd63d409ce2",
+            "src": "assets/art-20261129/originals/sunny-windowsill.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/sunny-windowsill.webp",
+            "bytes": 373080,
+            "sha256": "58c422f9383c446674a33ffe775a501087162454fc966544de4912c6c2fba7f7",
+            "src": "assets/art-20261129/full/sunny-windowsill.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/sunny-windowsill.webp",
+            "bytes": 60738,
+            "sha256": "8f625b6e9bb5e73f19c55dee09afadf72e74b5770b075b8777ded6e0f56d61bb",
+            "src": "assets/art-20261129/small/sunny-windowsill.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/generated/home-05.png",
+              "concepts/online-albums/assets/albums/originals/reference/home-01.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "sunny-windowsill",
+              "entrySha256": "54ea3144933d0e3efc036115a198e9bf1eb5c47214b18b9049b841e1632daca7"
+            }
+          }
         }
       ]
     },
     {
       "id": "summer-pockets",
+      "title": "Сад сквозь кальку",
       "family": "garden",
-      "layout": "pocket",
-      "material": "kraft",
-      "photos": [
-        "summer-table",
-        "courtyard",
-        "first-steps",
-        "seaside"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "little-treasures",
-          "id": "glassine-pocket"
-        },
-        {
-          "pack": "little-treasures",
-          "id": "notched-keepsake-bookmark"
-        },
-        {
-          "pack": "photo-box",
-          "id": "pressed-clover"
+          "id": "summer-pockets--01",
+          "albumId": "summer-pockets",
+          "page": 1,
+          "title": "Сад сквозь кальку",
+          "note": "Большая садовая фотография и полупрозрачный лист гербария. Сквозь загнутую кальку видны настоящие очертания лета.",
+          "alt": "Ботанический альбом с фотографией бабушки и ребёнка среди цветов слева и большим отогнутым листом кальки с гербарием справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/summer-pockets.png",
+            "bytes": 3185773,
+            "sha256": "28e7b17e9f810fd1c6b8bdd9748ee6bef2c4f2d554d9a85dfb71c2f18b27e4f3",
+            "src": "assets/art-20261129/originals/summer-pockets.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/summer-pockets.webp",
+            "bytes": 297792,
+            "sha256": "10607c6715f35ee856e5e175e94e71366c56741a619f44e2aa1e2f425bbdf1aa",
+            "src": "assets/art-20261129/full/summer-pockets.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/summer-pockets.webp",
+            "bytes": 44190,
+            "sha256": "057eccd60065f76085482c5965f760c59ba80e99022c52514bbbc029a8230701",
+            "src": "assets/art-20261129/small/summer-pockets.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "summer-pockets",
+              "entrySha256": "8786d39dae3f0a5f117698cca8874b45942622c9cb7e89ae8d691b412b7d5a06"
+            }
+          }
         }
       ]
     },
     {
       "id": "dacha-calendar",
+      "title": "Шесть соток",
       "family": "garden",
-      "layout": "gallery",
-      "material": "botanical",
-      "photos": [
-        "summer-table",
-        "recipe-tea",
-        "generations",
-        "courtyard",
-        "recipe-grandmother"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "calico-memory",
-          "id": "calico-hollyhock"
-        },
-        {
-          "pack": "little-treasures",
-          "id": "cotton-ribbon-tassel"
-        },
-        {
-          "pack": "house-stories",
-          "id": "paper-nasturtium"
+          "id": "dacha-calendar--01",
+          "albumId": "dacha-calendar",
+          "page": 1,
+          "title": "Шесть соток",
+          "note": "Дачный участок превращается в объёмный бумажный план. Дорожки ведут от маленького фотоокна к семейному сбору ягод.",
+          "alt": "Разворот с объёмным бумажным планом сада слева и большой семейной фотографией сбора ягод справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/dacha-calendar.png",
+            "bytes": 3533651,
+            "sha256": "dd087a16f18b5f3d458cdab129a14232125ea05978ca4d6cd48caf68bd7c4b51",
+            "src": "assets/art-20261129/originals/dacha-calendar.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/dacha-calendar.webp",
+            "bytes": 402570,
+            "sha256": "db469af404e1ecbe3a55f5f9a6fee2fe6a7467d6bc0126ea2d40a3e6cce923de",
+            "src": "assets/art-20261129/full/dacha-calendar.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/dacha-calendar.webp",
+            "bytes": 64188,
+            "sha256": "d2b63b88681fd7c0a29131415a7d925e84cfd920a9c1bcb21cc40fee8da30a6b",
+            "src": "assets/art-20261129/small/dacha-calendar.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/generated/home-05.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "dacha-calendar",
+              "entrySha256": "3bc93ac6ef263bcf093758c418094fef7197fee12af897523b8bedac399507be"
+            }
+          }
         }
       ]
     },
     {
       "id": "summer-herbs",
+      "title": "Ладони с ромашками",
       "family": "garden",
-      "layout": "recipe",
-      "material": "linen",
-      "photos": [
-        "recipe-hands",
-        "recipe-cooking",
-        "summer-table"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "mothers-recipes",
-          "id": "flowering-thyme"
-        },
-        {
-          "pack": "mothers-recipes",
-          "id": "chive-blossom"
-        },
-        {
-          "pack": "mothers-recipes",
-          "id": "tea-towel"
+          "id": "summer-herbs--01",
+          "albumId": "summer-herbs",
+          "page": 1,
+          "title": "Ладони с ромашками",
+          "note": "Крупный кадр ладоней с ромашками переходит в засушенные стебли на бумаге. Один маленький портрет дополняет эту простую историю.",
+          "alt": "Альбом с крупной фотографией детских ладоней с ромашками слева, гербарием и небольшим портретом справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/summer-herbs.png",
+            "bytes": 3054124,
+            "sha256": "75df63bf604040bae0f14c4e38dc3e5eca3f47e846679491f87576e61a98e924",
+            "src": "assets/art-20261129/originals/summer-herbs.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/summer-herbs.webp",
+            "bytes": 251302,
+            "sha256": "3f7d7ed6fb7d10f1c4dded989aa674c0c8b1c8856d1340fcc0faaf4a18708f31",
+            "src": "assets/art-20261129/full/summer-herbs.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/summer-herbs.webp",
+            "bytes": 36554,
+            "sha256": "90242dd5b902d716b8b042c22403b8df1c9c89b7b44059cc5e7b382d08098f31",
+            "src": "assets/art-20261129/small/summer-herbs.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/sunny-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "summer-herbs",
+              "entrySha256": "08bef654ac559185e60fa4368471f00badf6dfacf10820b6f1cd462ec73130be"
+            }
+          }
         }
       ]
     },
     {
       "id": "shore-between-pages",
+      "title": "Наше море",
       "family": "travel",
-      "layout": "panorama",
-      "material": "kraft",
-      "photos": [
-        "seaside",
-        "train",
-        "summer-table",
-        "family-album"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "travel-notes",
-          "id": "shoreline-cut-paper"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "pressed-statice"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "compass"
+          "id": "shore-between-pages--01",
+          "albumId": "shore-between-pages",
+          "page": 1,
+          "title": "Наше море",
+          "note": "Море проходит через обе страницы. Рваная волна, прозрачный карман и ростовая вырезка пары сохраняют простор берега.",
+          "alt": "Морской разворот с длинной береговой панорамой через корешок, бумажной волной, карманом из кальки и вырезанными фигурами пары.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/shore-between-pages.png",
+            "bytes": 3173725,
+            "sha256": "b39d04547cbcc3fcd0823f979127dc5cbcfc5bef18266947e7930209f9900660",
+            "src": "assets/art-20261129/originals/shore-between-pages.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/shore-between-pages.webp",
+            "bytes": 293974,
+            "sha256": "b01cf8efa6496b95ff62b8ee10f47f422204c491de3cc18797ae431d6c983a74",
+            "src": "assets/art-20261129/full/shore-between-pages.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/shore-between-pages.webp",
+            "bytes": 40062,
+            "sha256": "1886322193ea915a2830d687a0b1fc30df445ce7499f39ef00cf2ace14a848a3",
+            "src": "assets/art-20261129/small/shore-between-pages.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "shore-between-pages",
+              "entrySha256": "a15606dcf81f692c45a6449205a1c9ecf4882c6e750fab43e19eaef0614c4fef"
+            }
+          }
         }
       ]
     },
     {
       "id": "train-windows",
+      "title": "Плацкартное лето",
       "family": "travel",
-      "layout": "window",
-      "material": "linen",
-      "photos": [
-        "train",
-        "seaside",
-        "courtyard"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "travel-notes",
-          "id": "ticket"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "train"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "folded-canvas-webbing"
+          "id": "train-windows--01",
+          "albumId": "train-windows",
+          "page": 1,
+          "title": "Плацкартное лето",
+          "note": "Большой снимок у окна поезда и пейзажная полоска, сложенная гармошкой. Билет остаётся в маленьком сетчатом кармане.",
+          "alt": "Дорожный альбом с мамой и ребёнком у окна поезда слева, складной полосой пейзажей и карманом для билета справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/train-windows.png",
+            "bytes": 3547893,
+            "sha256": "cf0ef0a290c0c5ad63388858dcabcd47442700c52b6b15bfdd2b77f29a881ab6",
+            "src": "assets/art-20261129/originals/train-windows.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/train-windows.webp",
+            "bytes": 379432,
+            "sha256": "85697e1cd913fb7432c5d50618d2b37df550f6171ee3ffbf6b8c90a1c177e156",
+            "src": "assets/art-20261129/full/train-windows.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/train-windows.webp",
+            "bytes": 49192,
+            "sha256": "60d15debdcae0982e9866a03bab4761b7e3ccf10d527d1387300dc1a63fb3022",
+            "src": "assets/art-20261129/small/train-windows.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/generated/night-05.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "train-windows",
+              "entrySha256": "d3a75a8424f374f3e15619f2b34ae5b2528efb4b2d1fd1664897495c8b64fa7e"
+            }
+          }
         }
       ]
     },
     {
       "id": "open-air-morning",
+      "title": "Палатка из крафта",
       "family": "travel",
-      "layout": "quilt",
-      "material": "blue",
-      "photos": [
-        "summer-table",
-        "seaside",
-        "train",
-        "generations"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "travel-notes",
-          "id": "pencil-camping-tent"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "pressed-statice"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "folded-canvas-webbing"
+          "id": "open-air-morning--01",
+          "albumId": "open-air-morning",
+          "page": 1,
+          "title": "Палатка из крафта",
+          "note": "Крафтовая палатка раскрывается над семейной сценой. Напротив крупный кадр шнуровки ботинка и первые сборы в дорогу.",
+          "alt": "Альбом с объёмной бумажной палаткой и семейной фотографией слева, крупной фотографией рук и походного ботинка справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/open-air-morning.png",
+            "bytes": 3415057,
+            "sha256": "f66889e5a3fdab94e6f6488047a1122a4645feb788491a05459ae722b241ba40",
+            "src": "assets/art-20261129/originals/open-air-morning.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/open-air-morning.webp",
+            "bytes": 358484,
+            "sha256": "6768161b62835edb195e655952f49707cacec01769a7385044c73ad23de7b01d",
+            "src": "assets/art-20261129/full/open-air-morning.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/open-air-morning.webp",
+            "bytes": 54136,
+            "sha256": "11c4318f400327516997d7b643a587731a1753ddea362cdc464bdb69b21e0a16",
+            "src": "assets/art-20261129/small/open-air-morning.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/generated/home-05.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "open-air-morning",
+              "entrySha256": "7cb6c437695601a1eec60cb751faa848b1a0239ac9c07ecd53acecadf8773270"
+            }
+          }
         }
       ]
     },
     {
       "id": "linen-suitcase",
+      "title": "Чемодан с чердака",
       "family": "travel",
-      "layout": "pocket",
-      "material": "linen",
-      "photos": [
-        "train",
-        "seaside",
-        "wedding",
-        "family-album"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "travel-notes",
-          "id": "luggage-tag"
-        },
-        {
-          "pack": "photo-box",
-          "id": "cotton-slide-strap"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "curled-receipt-paper"
+          "id": "linen-suitcase--01",
+          "albumId": "linen-suitcase",
+          "page": 1,
+          "title": "Чемодан с чердака",
+          "note": "Перекрещённые ремни удерживают фотографии отъезда. Большая багажная бирка напротив становится рамкой для прибытия.",
+          "alt": "Льняной дорожный разворот с перекрещёнными ремнями, двумя фотографиями слева и большой биркой с фотографией справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/linen-suitcase.png",
+            "bytes": 3704471,
+            "sha256": "765ce96b072d9e78a5c5d1439eb0629cac3018e793afe17ab4f7b58c4f22c34f",
+            "src": "assets/art-20261129/originals/linen-suitcase.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/linen-suitcase.webp",
+            "bytes": 422908,
+            "sha256": "260699af2c6723542cc9a62c47155c27ca79734fc28d4e0670b5bd982a7d7a32",
+            "src": "assets/art-20261129/full/linen-suitcase.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/linen-suitcase.webp",
+            "bytes": 57270,
+            "sha256": "290810940467257937c3c7299fe75cf22705be77446e5c1a8495d0134af96327",
+            "src": "assets/art-20261129/small/linen-suitcase.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "linen-suitcase",
+              "entrySha256": "474608b60fdb2917806509dbf3155ca4f653da48db9bd225a4be9a1247a3ab19"
+            }
+          }
         }
       ]
     },
     {
       "id": "road-home",
+      "title": "Поворот к дому",
       "family": "travel",
-      "layout": "postcard",
-      "material": "notebook",
-      "photos": [
-        "courtyard",
-        "seaside",
-        "train",
-        "generations"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "travel-notes",
-          "id": "map"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "route"
-        },
-        {
-          "pack": "travel-notes",
-          "id": "paper-hibiscus"
+          "id": "road-home--01",
+          "albumId": "road-home",
+          "page": 1,
+          "title": "Поворот к дому",
+          "note": "Извилистая бумажная дорога поднимается над страницей и приводит к домашним ступеням. Встреча становится концом путешествия.",
+          "alt": "Альбом с объёмной извилистой дорогой из бумаги слева, переходящей к большой семейной сцене возвращения домой справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/road-home.png",
+            "bytes": 3399944,
+            "sha256": "f1e90e2f7e726a10afa370e18fc63ff0d2972629b4213f7ebba1a775e752e901",
+            "src": "assets/art-20261129/originals/road-home.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/road-home.webp",
+            "bytes": 360684,
+            "sha256": "5cb3522a6d692659d6f7cb8a2ec348c4a99728728b57d4ad70112e869a65a60c",
+            "src": "assets/art-20261129/full/road-home.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/road-home.webp",
+            "bytes": 56016,
+            "sha256": "22827b3d8f52a0c0110a78db255de9dc88cc54d25b93054b832f173df9c6257c",
+            "src": "assets/art-20261129/small/road-home.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/generated/home-05.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "road-home",
+              "entrySha256": "977f7362d6aee22aa233d02f4c304e937bac3547c2e2eb83636c1f1abc3d5748"
+            }
+          }
         }
       ]
     },
     {
       "id": "paper-weekend",
+      "title": "Бумажный театр",
       "family": "childhood",
-      "layout": "quilt",
-      "material": "kraft",
-      "photos": [
-        "first-steps",
-        "grandfather",
-        "recipe-cooking",
-        "courtyard"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "cutout-home",
-          "id": "paper-cat"
-        },
-        {
-          "pack": "cutout-home",
-          "id": "paper-marigold"
-        },
-        {
-          "pack": "cutout-home",
-          "id": "gingham-cross-tie"
+          "id": "paper-weekend--01",
+          "albumId": "paper-weekend",
+          "page": 1,
+          "title": "Бумажный театр",
+          "note": "Бумажные кулисы превращают разворот в домашний театр. Большая семейная сцена соседствует с ростовой вырезкой ребёнка.",
+          "alt": "Объёмный бумажный театр: слева семья играет с кубиками, справа ребёнок несёт картонный домик, сверху небольшой кадр руки.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/paper-weekend.png",
+            "bytes": 3143571,
+            "sha256": "fdb0624182b5e3a2abba3d5819d2a29b047a5c53fb389cd4964c0edc971f82c3",
+            "src": "assets/art-20261129/originals/paper-weekend.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/paper-weekend.webp",
+            "bytes": 298032,
+            "sha256": "3ac02f9bef5487cc276f3be34647d80ea5b9030fa187752a36261ee5bb4a35a6",
+            "src": "assets/art-20261129/full/paper-weekend.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/paper-weekend.webp",
+            "bytes": 43784,
+            "sha256": "64162ad6ce71e3fc4f745502b76ad33e1f03d72920b209906aea5610db5c8aca",
+            "src": "assets/art-20261129/small/paper-weekend.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "paper-weekend",
+              "entrySha256": "5e42ea998a607c7892bd05c2fb40c745414f82e5f85085fa093a4bdb67781162"
+            }
+          }
         }
       ]
     },
     {
       "id": "notebook-moments",
+      "title": "Первый карандаш",
       "family": "childhood",
-      "layout": "editorial",
-      "material": "notebook",
-      "photos": [
-        "first-steps",
-        "recipe-hands",
-        "grandfather"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "childhood",
-          "id": "wax-butterfly"
-        },
-        {
-          "pack": "childhood",
-          "id": "snail"
-        },
-        {
-          "pack": "childhood",
-          "id": "grosgrain-fork-tab"
+          "id": "notebook-moments--01",
+          "albumId": "notebook-moments",
+          "page": 1,
+          "title": "Первый карандаш",
+          "note": "Карандашная линия выходит из фотографии и достраивает дом на соседней странице. В его крыше спрятан ещё один семейный кадр.",
+          "alt": "Тетрадный альбом: слева ребёнок рисует, линия продолжается нарисованным домом справа с фотографией родителей под крышей.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/notebook-moments.png",
+            "bytes": 3093380,
+            "sha256": "18cc0ffc6e14005a47e45d55cef4416320c77b48d89572aebc5381d6049a0a14",
+            "src": "assets/art-20261129/originals/notebook-moments.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/notebook-moments.webp",
+            "bytes": 281630,
+            "sha256": "2b8af669a8c72136c318aaaaf4af94f8006d2b95ac312c0d0c0632b68a05b12b",
+            "src": "assets/art-20261129/full/notebook-moments.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/notebook-moments.webp",
+            "bytes": 38278,
+            "sha256": "8cdcca34fbd60fa5f93b469f7e02e330d534e95296aac444782fb087e8d7fbf7",
+            "src": "assets/art-20261129/small/notebook-moments.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/sunny-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "notebook-moments",
+              "entrySha256": "11755cd35abc2bd926cc7091c81e828df0e1c73742c551a91a27fc7e473b3b4c"
+            }
+          }
         }
       ]
     },
     {
       "id": "evening-kite",
+      "title": "Змей над двором",
       "family": "childhood",
-      "layout": "constellation",
-      "material": "blue",
-      "photos": [
-        "grandfather",
-        "first-steps",
-        "family-album",
-        "recipe-grandmother"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "starry-childhood",
-          "id": "chalk-kite"
-        },
-        {
-          "pack": "starry-childhood",
-          "id": "felt-star"
-        },
-        {
-          "pack": "starry-childhood",
-          "id": "orbit"
+          "id": "evening-kite--01",
+          "albumId": "evening-kite",
+          "page": 1,
+          "title": "Змей над двором",
+          "note": "Ростовая вырезка ребёнка и воздушный змей с семейной фотографией. Одна ниточка соединяет бег, ветер и синее небо.",
+          "alt": "Синий тканевый разворот с вырезкой бегущего ребёнка слева, ромбовидным воздушным змеем с семейной фотографией и небольшим кадром ног справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/evening-kite.png",
+            "bytes": 3795926,
+            "sha256": "0eee2601dd9806a021fe00518d39a67d153612af1eb3e843a2a8277f8dca0df4",
+            "src": "assets/art-20261129/originals/evening-kite.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/evening-kite.webp",
+            "bytes": 417104,
+            "sha256": "6cbbe98fb69f619ae0392831828e711bf17b50393e9758eecf17c3f282094212",
+            "src": "assets/art-20261129/full/evening-kite.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/evening-kite.webp",
+            "bytes": 55386,
+            "sha256": "392c8ceb21793cfe4c5f0788ab15275734bdb3f80f872c4ff48120d9dd3c9a6b",
+            "src": "assets/art-20261129/small/evening-kite.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "evening-kite",
+              "entrySha256": "9983aa3ebbc132215219256e6684cd21c39653ce4a157f4e2eedcc4df553dc66"
+            }
+          }
         }
       ]
     },
     {
       "id": "quiet-denim",
+      "title": "Вырос на ладонь",
       "family": "childhood",
-      "layout": "portrait",
-      "material": "felt",
-      "photos": [
-        "first-steps",
-        "generations",
-        "grandfather"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "starry-childhood",
-          "id": "denim-cloud"
-        },
-        {
-          "pack": "starry-childhood",
-          "id": "stitched-daisy"
-        },
-        {
-          "pack": "starry-childhood",
-          "id": "denim-tail-ribbon"
+          "id": "quiet-denim--01",
+          "albumId": "quiet-denim",
+          "page": 1,
+          "title": "Вырос на ладонь",
+          "note": "Тканевая мерная лента хранит маленькие прибавки в росте. Рядом папа с ребёнком и две ростовые фотографии разных лет.",
+          "alt": "Джинсовый альбом с вырезкой отца и ребёнка слева, двумя ростовыми детскими вырезками и тканевой мерной лентой справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/quiet-denim.png",
+            "bytes": 3600675,
+            "sha256": "fa3f58507c271c121a2fc44f3136083d81597ef7b5a6f5079afc241b73b03206",
+            "src": "assets/art-20261129/originals/quiet-denim.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/quiet-denim.webp",
+            "bytes": 385256,
+            "sha256": "4c1e3bb9e6b8328ea6452d61708f02f62a03bf336254ac3635b2a4bc18187b82",
+            "src": "assets/art-20261129/full/quiet-denim.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/quiet-denim.webp",
+            "bytes": 46750,
+            "sha256": "ed6d3244a6de6f2b0d380e54fa9b45547e609e0cefc0d92449f5f2ece30ccdf1",
+            "src": "assets/art-20261129/small/quiet-denim.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-03.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "quiet-denim",
+              "entrySha256": "8d0485adce64d6c18b3503469a33f44d2862ce9f2c7ecb63f810916146f754e0"
+            }
+          }
         }
       ]
     },
     {
       "id": "yellow-thread",
+      "title": "Первые следы",
       "family": "childhood",
-      "layout": "botanical",
-      "material": "notebook",
-      "photos": [
-        "first-steps",
-        "summer-table",
-        "recipe-cooking",
-        "family-album"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "childhood",
-          "id": "wax-tulips"
-        },
-        {
-          "pack": "childhood",
-          "id": "wax-dandelion"
-        },
-        {
-          "pack": "starry-childhood",
-          "id": "mustard-flat-knot"
+          "id": "yellow-thread--01",
+          "albumId": "yellow-thread",
+          "page": 1,
+          "title": "Первые следы",
+          "note": "Один крупный кадр босых ног в луже. Акварельная вода и цепочка следов оставляют вокруг него много воздуха.",
+          "alt": "Светлый альбом с крупной фотографией босых детских ног в мелкой луже, голубой акварелью и отпечатками ступней.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/yellow-thread.png",
+            "bytes": 3285152,
+            "sha256": "6f242999f45adf0d2b8f5d11e6eed6afd6b94a16e9501a5a2fa9f1b420ce6eb2",
+            "src": "assets/art-20261129/originals/yellow-thread.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/yellow-thread.webp",
+            "bytes": 321518,
+            "sha256": "343f2e07eeba33275cff922daec2406c240170d88f149418ac355198dae4f099",
+            "src": "assets/art-20261129/full/yellow-thread.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/yellow-thread.webp",
+            "bytes": 44156,
+            "sha256": "22a6ba3a9d3e09f57d90448ca3726284ee19f0f093098ffa82d9324d71f5d4c2",
+            "src": "assets/art-20261129/small/yellow-thread.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/sunny-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "yellow-thread",
+              "entrySha256": "6f334dc89d27123b8699fbe0506cd4ac054d4477583577cd2b7715c02c28bacb"
+            }
+          }
         }
       ]
     },
     {
       "id": "apple-pie-day",
+      "title": "Пирог для всех",
       "family": "celebrations",
-      "layout": "recipe",
-      "material": "gingham",
-      "photos": [
-        "recipe-hands",
-        "recipe-cooking",
-        "recipe-grandmother",
-        "recipe-tea"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "mothers-recipes",
-          "id": "pencil-homemade-pie"
-        },
-        {
-          "pack": "mothers-recipes",
-          "id": "apple"
-        },
-        {
-          "pack": "mothers-recipes",
-          "id": "apron-flat-tie"
+          "id": "apple-pie-day--01",
+          "albumId": "apple-pie-day",
+          "page": 1,
+          "title": "Пирог для всех",
+          "note": "Пергамент, замешанное тесто и пирог на всю семью. Большая кухонная сцена дополнена кадром рук со скалкой.",
+          "alt": "Кухонный альбом: слева бабушка и ребёнок месят тесто, справа пирог и небольшая фотография рук со скалкой на пергаменте.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/apple-pie-day.png",
+            "bytes": 3293301,
+            "sha256": "aa7bacc304f5fe330d7ee6061882063cc5cdf6f24c925a4bd12a3646dc49a68b",
+            "src": "assets/art-20261129/originals/apple-pie-day.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/apple-pie-day.webp",
+            "bytes": 337846,
+            "sha256": "e9f5bde116cb0a25b6f3917910587f6214d8851d3f3d58e593de06e84d6b69dc",
+            "src": "assets/art-20261129/full/apple-pie-day.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/apple-pie-day.webp",
+            "bytes": 49400,
+            "sha256": "abcd59022503680c65b721a84b57694b1e05dd95642c116c1445297ea207884f",
+            "src": "assets/art-20261129/small/apple-pie-day.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "apple-pie-day",
+              "entrySha256": "757afb6ea04d82bb812235cb2e9fb14098b05919b3c9ab076ee0fa3c424d2710"
+            }
+          }
         }
       ]
     },
     {
       "id": "our-long-table",
+      "title": "Наш длинный стол",
       "family": "celebrations",
-      "layout": "panorama",
-      "material": "linen",
-      "photos": [
-        "summer-table",
-        "generations",
-        "recipe-tea",
-        "recipe-cooking",
-        "grandfather"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "family-celebration",
-          "id": "lace-cake-band"
-        },
-        {
-          "pack": "mothers-recipes",
-          "id": "rosemary"
-        },
-        {
-          "pack": "family-celebration",
-          "id": "folded-place-card"
+          "id": "our-long-table--01",
+          "albumId": "our-long-table",
+          "page": 1,
+          "title": "Наш длинный стол",
+          "note": "Одна широкая фотография собирает семью за длинным столом. Скатерть на снимке продолжается настоящим льняным краем страницы.",
+          "alt": "Панорамный разворот с шестью членами семьи за длинным садовым столом, переходом фотографической скатерти в ткань и вышитым заголовком.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/our-long-table.png",
+            "bytes": 3539482,
+            "sha256": "3f30c52f896b0c9a36fb2e49bc3c0f4f8becd669bbf24c9baee65628ee8670dc",
+            "src": "assets/art-20261129/originals/our-long-table.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/our-long-table.webp",
+            "bytes": 375802,
+            "sha256": "115c91a2210283e0115eb6a86f01ac55903fda5f7092e2a48f9039525d335985",
+            "src": "assets/art-20261129/full/our-long-table.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/our-long-table.webp",
+            "bytes": 52452,
+            "sha256": "528b543e6c6a2094ab803b70ea099ab017fad340affacea3a24aef8206a95c19",
+            "src": "assets/art-20261129/small/our-long-table.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/night-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "our-long-table",
+              "entrySha256": "acccef3cc1d3cda50cce2d1697b6f88b694ceee945b44a0b36dc812fec8e5f61"
+            }
+          }
         }
       ]
     },
     {
       "id": "celebration-in-folds",
+      "title": "Бумажный праздник",
       "family": "celebrations",
-      "layout": "celebration",
-      "material": "kraft",
-      "photos": [
-        "wedding",
-        "recipe-grandmother",
-        "recipe-tea",
-        "first-steps"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "family-celebration",
-          "id": "rosette"
-        },
-        {
-          "pack": "family-celebration",
-          "id": "woven-gift-ribbons"
-        },
-        {
-          "pack": "family-celebration",
-          "id": "folded-place-card"
+          "id": "celebration-in-folds--01",
+          "albumId": "celebration-in-folds",
+          "page": 1,
+          "title": "Бумажный праздник",
+          "note": "Объёмный торт сложен из бумаги прямо на странице. Слева свечи на настоящем пироге, справа смех после заветного желания.",
+          "alt": "Персиковый альбом с фотографией ребёнка, задувающего свечи, слева и семейной сценой над объёмным бумажным тортом справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/celebration-in-folds.png",
+            "bytes": 3218434,
+            "sha256": "631d37a9690d4ccacc588b25dbe83f91b849a55cbb06e8a2654a3a9b8ec4f9ad",
+            "src": "assets/art-20261129/originals/celebration-in-folds.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/celebration-in-folds.webp",
+            "bytes": 324000,
+            "sha256": "09af4b3c3cf4b6bde151fbf06c90a4a69befedff2c8edd18cad13ebfe8527250",
+            "src": "assets/art-20261129/full/celebration-in-folds.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/celebration-in-folds.webp",
+            "bytes": 50024,
+            "sha256": "8cb7d497a76262757707d09fd5e2403e96d17971fdcf8be689fa895f18bae518",
+            "src": "assets/art-20261129/small/celebration-in-folds.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/generated/home-05.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "celebration-in-folds",
+              "entrySha256": "d8e5b5a72e6bf686202b25293bbf452f4635af602662ddd1744f1f0007c28f8a"
+            }
+          }
         }
       ]
     },
     {
       "id": "warm-evening-guests",
+      "title": "Золотая годовщина",
       "family": "celebrations",
-      "layout": "constellation",
-      "material": "velvet",
-      "photos": [
-        "recipe-tea",
-        "grandfather",
-        "wedding",
-        "generations"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "family-celebration",
-          "id": "satin-dahlia"
-        },
-        {
-          "pack": "family-celebration",
-          "id": "candle"
-        },
-        {
-          "pack": "light-on-dark",
-          "id": "antique-gold-braid"
+          "id": "warm-evening-guests--01",
+          "albumId": "warm-evening-guests",
+          "page": 1,
+          "title": "Золотая годовщина",
+          "note": "Свадебный портрет в раскрытом бумажном медальоне и та же близость много лет спустя. Сливовый бархат соединён золотой нитью.",
+          "alt": "Альбом годовщины со свадебным портретом в бумажном медальоне слева, пожилой парой и отдельным снимком соединённых рук справа.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/warm-evening-guests.png",
+            "bytes": 3462206,
+            "sha256": "72b28dde6d6970764e4923b4e20bb9c0f151bba86d43b51b88dfb4f36845046c",
+            "src": "assets/art-20261129/originals/warm-evening-guests.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/warm-evening-guests.webp",
+            "bytes": 354040,
+            "sha256": "a1638c15a77a86aa49c87c63aa375024e1d2ed05fcdcbd7141319704026928a5",
+            "src": "assets/art-20261129/full/warm-evening-guests.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/warm-evening-guests.webp",
+            "bytes": 50058,
+            "sha256": "ba00ab1f4a7cf24b38e3f65f3fe5435f007bcbdb8a4575979be3de752f61849f",
+            "src": "assets/art-20261129/small/warm-evening-guests.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/home-02.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "warm-evening-guests",
+              "entrySha256": "7cac211a33e0d04c0b9701ad0a76d86ba2b5b7a17757ef4953bfc31a98625a22"
+            }
+          }
         }
       ]
     },
     {
       "id": "together-again",
+      "title": "На одном пледе",
       "family": "celebrations",
-      "layout": "celebration",
-      "material": "gingham",
-      "photos": [
-        "generations",
-        "recipe-grandmother",
-        "family-album",
-        "summer-table"
-      ],
-      "decor": [
+      "series": "warm",
+      "expectedSpreadCount": 5,
+      "readySpreadCount": 1,
+      "spreads": [
         {
-          "pack": "family-celebration",
-          "id": "bunting"
-        },
-        {
-          "pack": "family-celebration",
-          "id": "crepe-peony"
-        },
-        {
-          "pack": "calico-memory",
-          "id": "cotton-bow"
-        },
-        {
-          "pack": "family-celebration",
-          "id": "pencil-paper-crown"
+          "id": "together-again--01",
+          "albumId": "together-again",
+          "page": 1,
+          "title": "На одном пледе",
+          "note": "Клетчатый плед выходит из семейной фотографии на бумагу. Небольшой кадр с ромашкой и акварельные цветы дополняют пикник.",
+          "alt": "Светлый альбом с маленькой фотографией внучки и дедушки слева, большим семейным пикником справа, клетчатым пледом и акварельными цветами.",
+          "source": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/originals/together-again.png",
+            "bytes": 3115116,
+            "sha256": "cf49dad7519960fb17d301cb84ec01df8f48ce0d37c401e6a9a2452e9a94bb43",
+            "src": "assets/art-20261129/originals/together-again.png",
+            "width": 1536,
+            "height": 1024
+          },
+          "full": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/full/together-again.webp",
+            "bytes": 299304,
+            "sha256": "2f940774c3af97ad9328d6d0afa7a792623c0e1f83ac4dc80e51e5fbe153d8e0",
+            "src": "assets/art-20261129/full/together-again.webp",
+            "width": 1440,
+            "height": 960
+          },
+          "small": {
+            "projectPath": "concepts/online-albums/styles/assets/art-20261129/small/together-again.webp",
+            "bytes": 47706,
+            "sha256": "8dea9d5faf863207cc01b554a980f3a69832a963440ac8ea277035c1cb712cc3",
+            "src": "assets/art-20261129/small/together-again.webp",
+            "width": 600,
+            "height": 400
+          },
+          "provenance": {
+            "tool": "OpenAI built-in imagegen",
+            "fictional_people": true,
+            "references": [
+              "concepts/online-albums/assets/albums/originals/reference/sunny-03.png"
+            ],
+            "promptRef": {
+              "projectPath": "concepts/online-albums/styles/assets/art-20261129/prompts.json",
+              "entryId": "together-again",
+              "entrySha256": "9e694ae54a5312581bc80acc3595c935d65161e25d64e571f5d763706b54ad1e"
+            }
+          }
         }
       ]
-    }
-  ],
-  "photos": [
-    {
-      "projectPath": "concepts/online-albums/assets/images/courtyard.webp",
-      "bytes": 159768,
-      "sha256": "48c896d61b0c3f1b93b96b42cefd80b5e4ea443ff9f5ab958f84f6d8efbbf3a8",
-      "width": 1000,
-      "height": 563,
-      "src": "../assets/images/courtyard.webp",
-      "id": "courtyard",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/courtyard-small.webp",
-        "bytes": 26032,
-        "sha256": "b7de6ecb04634b4e4eed5a23cc37049913fc921a4890d9a2b5717c9708bdd70d",
-        "width": 420,
-        "height": 236,
-        "src": "../assets/images/courtyard-small.webp"
-      },
-      "provenance": {
-        "source": "research/letopis-visuals-2026-11-28/generated/letopis-40-childhood-courtyard.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/family-album.webp",
-      "bytes": 139548,
-      "sha256": "55311f2b6546b65007749b4d08a6300589f3b49edfdda6f02107e4be093bb44f",
-      "width": 1000,
-      "height": 750,
-      "src": "../assets/images/family-album.webp",
-      "id": "family-album",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/family-album-small.webp",
-        "bytes": 26014,
-        "sha256": "7da250f3a796bd27708f34b99aacca94ba461b4587042b5801191e4eec932864",
-        "width": 420,
-        "height": 315,
-        "src": "../assets/images/family-album-small.webp"
-      },
-      "provenance": {
-        "source": "research/letopis-visuals-2026-11-28/generated/letopis-23-mother-daughter-album.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/first-steps.webp",
-      "bytes": 171496,
-      "sha256": "a14c79287813e54ed4b5f7ff19d24b0917817bb775a9b7d3ceea3d7802a460b4",
-      "width": 1000,
-      "height": 1000,
-      "src": "../assets/images/first-steps.webp",
-      "id": "first-steps",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/first-steps-small.webp",
-        "bytes": 34072,
-        "sha256": "cd6da69ef31918f4836e746ce68b26a33167417d86340ed6fac63d1e247599bf",
-        "width": 420,
-        "height": 420,
-        "src": "../assets/images/first-steps-small.webp"
-      },
-      "provenance": {
-        "source": "assets/collections/photo-concepts-20/originals/pc010.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/generations.webp",
-      "bytes": 158214,
-      "sha256": "9eb983c141153d1dc2a7647f130f9937e6fd74b400ab07b17e5c4883a099a160",
-      "width": 1000,
-      "height": 750,
-      "src": "../assets/images/generations.webp",
-      "id": "generations",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/generations-small.webp",
-        "bytes": 26026,
-        "sha256": "21f3dc070ee2b594d30303e13a1aaacedf4fb0bdeead0fd9a2958606994fb40b",
-        "width": 420,
-        "height": 315,
-        "src": "../assets/images/generations-small.webp"
-      },
-      "provenance": {
-        "source": "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/grandfather.webp",
-      "bytes": 110536,
-      "sha256": "b1cd739b59eee1ef9e810de0b497e9a07de24392669a95f39509d9d0880527d9",
-      "width": 1000,
-      "height": 750,
-      "src": "../assets/images/grandfather.webp",
-      "id": "grandfather",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/grandfather-small.webp",
-        "bytes": 22642,
-        "sha256": "1b2e19d7e9ae3a5218a9cb3274b579a05a72d0db88ee9744392505862f99b8b2",
-        "width": 420,
-        "height": 315,
-        "src": "../assets/images/grandfather-small.webp"
-      },
-      "provenance": {
-        "source": "research/letopis-life-details-2026-11-28/generated/letopis-113-grandfather-storytime.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/recipe-cooking.webp",
-      "bytes": 97282,
-      "sha256": "1aa36b6cef26618a0d5824711f17d937819394c7903d90c5981b74d12261f428",
-      "width": 1000,
-      "height": 667,
-      "src": "../assets/images/recipe-cooking.webp",
-      "id": "recipe-cooking",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/recipe-cooking-small.webp",
-        "bytes": 21632,
-        "sha256": "4d7837eaa1994745adad24799bd42188ac54694c181af19716f4b44f7868caa7",
-        "width": 420,
-        "height": 280,
-        "src": "../assets/images/recipe-cooking-small.webp"
-      },
-      "provenance": {
-        "source": "assets/stories/mothers-recipe/01-cooking.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/recipe-grandmother.webp",
-      "bytes": 159772,
-      "sha256": "e86ac7c116e73ac92f834f5358360d85796fb4602b0f12b4def4a78d8defee64",
-      "width": 1000,
-      "height": 1250,
-      "src": "../assets/images/recipe-grandmother.webp",
-      "id": "recipe-grandmother",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/recipe-grandmother-small.webp",
-        "bytes": 35100,
-        "sha256": "34b34ec53405628a8cb32727bf6cc18eea0bb39fcc832f72e824f980facfa433",
-        "width": 420,
-        "height": 525,
-        "src": "../assets/images/recipe-grandmother-small.webp"
-      },
-      "provenance": {
-        "source": "assets/stories/mothers-recipe/02-grandmother.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/recipe-hands.webp",
-      "bytes": 122370,
-      "sha256": "75a428856ead151fe56319815cb41d07a40375293eed64efc68b12649c81f2b0",
-      "width": 1000,
-      "height": 1000,
-      "src": "../assets/images/recipe-hands.webp",
-      "id": "recipe-hands",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/recipe-hands-small.webp",
-        "bytes": 29462,
-        "sha256": "9e0e73d8bdb129786d8fe5ece32932f8725e522e878fdeb4063ffb313bb07597",
-        "width": 420,
-        "height": 420,
-        "src": "../assets/images/recipe-hands-small.webp"
-      },
-      "provenance": {
-        "source": "assets/stories/mothers-recipe/03-hands-and-recipe.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/recipe-tea.webp",
-      "bytes": 106144,
-      "sha256": "6b01b5ada30b60b868b66fc0c76b34a7f8387e3b890b1799c910cbac5b713a78",
-      "width": 1000,
-      "height": 667,
-      "src": "../assets/images/recipe-tea.webp",
-      "id": "recipe-tea",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/recipe-tea-small.webp",
-        "bytes": 22508,
-        "sha256": "0f56fc515c6c9291d444987b2a3b66470aa984337ab0742a237b839bbaf07a73",
-        "width": 420,
-        "height": 280,
-        "src": "../assets/images/recipe-tea-small.webp"
-      },
-      "provenance": {
-        "source": "assets/stories/mothers-recipe/04-tea-and-album.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/seaside.webp",
-      "bytes": 87130,
-      "sha256": "d3d44d08d97f5f6fbfc2038b54cd0bae1eaf0946307f0806d459fb68a4c8a79c",
-      "width": 1000,
-      "height": 667,
-      "src": "../assets/images/seaside.webp",
-      "id": "seaside",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/seaside-small.webp",
-        "bytes": 19552,
-        "sha256": "c3637b258fce2b05e7ca8adb3adead658980a6ef796deab9eb4036745f6f59b3",
-        "width": 420,
-        "height": 280,
-        "src": "../assets/images/seaside-small.webp"
-      },
-      "provenance": {
-        "source": "research/letopis-visuals-2026-11-28/generated/letopis-34-seaside-couple-snapshot.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/summer-table.webp",
-      "bytes": 129446,
-      "sha256": "fd63e132453a7c86166d8fae9c06bfb82861c10526eb509b3dbe2e120226d12e",
-      "width": 1000,
-      "height": 563,
-      "src": "../assets/images/summer-table.webp",
-      "id": "summer-table",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/summer-table-small.webp",
-        "bytes": 28196,
-        "sha256": "c27f0c02f57f081c33eb871c88c25e8d356c3d1c41a68956dfcef317459a9dc8",
-        "width": 420,
-        "height": 236,
-        "src": "../assets/images/summer-table-small.webp"
-      },
-      "provenance": {
-        "source": "research/letopis-visuals-2026-11-28/generated/letopis-32-summer-dacha-table.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/train.webp",
-      "bytes": 77466,
-      "sha256": "4245a3230d7187abd638c9f725b15581bb5c00700e186bc8bdcf9dcc6b3de0ba",
-      "width": 1000,
-      "height": 667,
-      "src": "../assets/images/train.webp",
-      "id": "train",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/train-small.webp",
-        "bytes": 14752,
-        "sha256": "cb7e84ec8a5b9b54e5448bb4f3d2bc98f7b05082f51b9eee276f2c54868ad98f",
-        "width": 420,
-        "height": 280,
-        "src": "../assets/images/train-small.webp"
-      },
-      "provenance": {
-        "source": "research/letopis-visuals-2026-11-28/generated/letopis-33-train-window-journey.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    },
-    {
-      "projectPath": "concepts/online-albums/assets/images/wedding.webp",
-      "bytes": 72070,
-      "sha256": "161f66f5a9a2f4ee137abb58fda5acacd3bc23857c46c0eef232f7891fa14101",
-      "width": 1000,
-      "height": 750,
-      "src": "../assets/images/wedding.webp",
-      "id": "wedding",
-      "thumbnail": {
-        "projectPath": "concepts/online-albums/assets/images/wedding-small.webp",
-        "bytes": 16786,
-        "sha256": "c785986b8370fc235f10751f4df1a72a07f63a9bf81770407c79d7d07019130b",
-        "width": 420,
-        "height": 315,
-        "src": "../assets/images/wedding-small.webp"
-      },
-      "provenance": {
-        "source": "research/letopis-visuals-2026-11-28/generated/letopis-43-parents-wedding-memory.png",
-        "description": "Existing project AI illustrations; people and archive scenes are fictional demonstrations."
-      }
-    }
-  ],
-  "sprites": [
-    {
-      "projectPath": "assets/album-sprites/png/calico-memory/calico-hollyhock.png",
-      "bytes": 220470,
-      "sha256": "fcc53d4ef31b9ddac5838a0950fce93ec31f545eb4124c049b273dee013a9c87",
-      "width": 257,
-      "height": 493,
-      "src": "../../../assets/album-sprites/png/calico-memory/calico-hollyhock.png",
-      "pack": "calico-memory",
-      "id": "calico-hollyhock",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 11
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/calico-memory/cotton-bow.png",
-      "bytes": 252861,
-      "sha256": "bff171b2c749dc2393a8db9972d1cba94f8a5e3f1d583624dac24bf73c385bc2",
-      "width": 440,
-      "height": 329,
-      "src": "../../../assets/album-sprites/png/calico-memory/cotton-bow.png",
-      "pack": "calico-memory",
-      "id": "cotton-bow",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 11
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/calico-memory/crochet-scallop-edge.png",
-      "bytes": 158201,
-      "sha256": "9dc49dbc435bd988b34d649d14eda9c6d2db8f01b17a28659301dd0ec32ae957",
-      "width": 451,
-      "height": 205,
-      "src": "../../../assets/album-sprites/png/calico-memory/crochet-scallop-edge.png",
-      "pack": "calico-memory",
-      "id": "crochet-scallop-edge",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 11
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/calico-memory/fabric-heart.png",
-      "bytes": 315864,
-      "sha256": "a3f41c1c99c83b3132e92498c4643f4931f64f8a1f522c15cd02d436d4616eb5",
-      "width": 419,
-      "height": 377,
-      "src": "../../../assets/album-sprites/png/calico-memory/fabric-heart.png",
-      "pack": "calico-memory",
-      "id": "fabric-heart",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 11
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/calico-memory/frayed-selvedge-strip.png",
-      "bytes": 238981,
-      "sha256": "f0c5eb05afecbd1a2b6e17fee6df74225803d13df9fac377a9504c61da4019e1",
-      "width": 469,
-      "height": 243,
-      "src": "../../../assets/album-sprites/png/calico-memory/frayed-selvedge-strip.png",
-      "pack": "calico-memory",
-      "id": "frayed-selvedge-strip",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 11
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/calico-memory/stitch.png",
-      "bytes": 64348,
-      "sha256": "a566151ca27df2bd4b304e77d1145a422b5885a477c8a9d1831a2b80fd04f233",
-      "width": 440,
-      "height": 99,
-      "src": "../../../assets/album-sprites/png/calico-memory/stitch.png",
-      "pack": "calico-memory",
-      "id": "stitch",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 11
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/calico-memory/wood-button.png",
-      "bytes": 179078,
-      "sha256": "469a8cabfff7618cfeeec41ade58394fb517fb3b0d482c9c626f2e72bb4f95e6",
-      "width": 309,
-      "height": 315,
-      "src": "../../../assets/album-sprites/png/calico-memory/wood-button.png",
-      "pack": "calico-memory",
-      "id": "wood-button",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 11
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/childhood/cotton-sewn-loop.png",
-      "bytes": 192012,
-      "sha256": "eaab9479ec7f8142fd685b0b986a918e61d7bc56514bd9ad46a37c632c069c62",
-      "width": 398,
-      "height": 264,
-      "src": "../../../assets/album-sprites/png/childhood/cotton-sewn-loop.png",
-      "pack": "childhood",
-      "id": "cotton-sewn-loop",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 1
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/childhood/grosgrain-fork-tab.png",
-      "bytes": 188786,
-      "sha256": "f7535707cb9d6cafd8ce0bfbf0536eb645211751f3dd881c0c1e83a5a18bf998",
-      "width": 227,
-      "height": 414,
-      "src": "../../../assets/album-sprites/png/childhood/grosgrain-fork-tab.png",
-      "pack": "childhood",
-      "id": "grosgrain-fork-tab",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 1
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/childhood/snail.png",
-      "bytes": 222215,
-      "sha256": "f423bfb7c82da2018e221d7627233f5e4831b01457bfcd3d0ec98a7414c1f419",
-      "width": 380,
-      "height": 298,
-      "src": "../../../assets/album-sprites/png/childhood/snail.png",
-      "pack": "childhood",
-      "id": "snail",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 1
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/childhood/wax-butterfly.png",
-      "bytes": 303060,
-      "sha256": "b443f0b99d53007b160b4f01b2e0b91d5d8f8c7c59ee79adf84cf2f24d7086f7",
-      "width": 421,
-      "height": 350,
-      "src": "../../../assets/album-sprites/png/childhood/wax-butterfly.png",
-      "pack": "childhood",
-      "id": "wax-butterfly",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 1
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/childhood/wax-dandelion.png",
-      "bytes": 299359,
-      "sha256": "e8b7234c706ab220d9f1b8b6c86d6cc817202de6d05973f0809791b5f022d30e",
-      "width": 402,
-      "height": 439,
-      "src": "../../../assets/album-sprites/png/childhood/wax-dandelion.png",
-      "pack": "childhood",
-      "id": "wax-dandelion",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 1
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/childhood/wax-tulips.png",
-      "bytes": 235542,
-      "sha256": "3fd37bf2a7c7e950ba8ba02f3d40ec9dada6d854e3383c83816b6aa5981ca771",
-      "width": 338,
-      "height": 410,
-      "src": "../../../assets/album-sprites/png/childhood/wax-tulips.png",
-      "pack": "childhood",
-      "id": "wax-tulips",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 1
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/common/button.png",
-      "bytes": 1291583,
-      "sha256": "a26fd99f04c0dde0df389e1fb06e96a5cbfd4c8c2f8a51ee94142ea029cf7fee",
-      "width": 1015,
-      "height": 1045,
-      "src": "../../../assets/album-sprites/png/common/button.png",
-      "pack": "common",
-      "id": "button",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": null
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/cutout-home/gingham-cross-tie.png",
-      "bytes": 314687,
-      "sha256": "de08ff2f5b5a23be277c450491341fafe7143db7067c186b33d8b9128313af39",
-      "width": 462,
-      "height": 439,
-      "src": "../../../assets/album-sprites/png/cutout-home/gingham-cross-tie.png",
-      "pack": "cutout-home",
-      "id": "gingham-cross-tie",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 2
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/cutout-home/half-round-doily.png",
-      "bytes": 272513,
-      "sha256": "dc7aa122b135cf1d053ccaa6478643e0c44d081bfbed66f32047702dbb404b24",
-      "width": 479,
-      "height": 303,
-      "src": "../../../assets/album-sprites/png/cutout-home/half-round-doily.png",
-      "pack": "cutout-home",
-      "id": "half-round-doily",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 2
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/cutout-home/paper-cat.png",
-      "bytes": 287245,
-      "sha256": "85cc6798d055d9b70f7fae4496297458f2cd465481c1137a1d9296cab451c56f",
-      "width": 320,
-      "height": 477,
-      "src": "../../../assets/album-sprites/png/cutout-home/paper-cat.png",
-      "pack": "cutout-home",
-      "id": "paper-cat",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 2
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/cutout-home/paper-marigold.png",
-      "bytes": 281505,
-      "sha256": "bf6a79f63d84e710a600de197f11bdb5e36a802e5bdd3d5ae5f277fefd8df5ac",
-      "width": 360,
-      "height": 439,
-      "src": "../../../assets/album-sprites/png/cutout-home/paper-marigold.png",
-      "pack": "cutout-home",
-      "id": "paper-marigold",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 2
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/bunting.png",
-      "bytes": 125583,
-      "sha256": "c96109429eedb058b91115f064fa7ad089ce9375b9f48f942ce895dab57eb840",
-      "width": 462,
-      "height": 189,
-      "src": "../../../assets/album-sprites/png/family-celebration/bunting.png",
-      "pack": "family-celebration",
-      "id": "bunting",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/candle.png",
-      "bytes": 52804,
-      "sha256": "71979f69d039e28363b0535496aa71124cbbf035ad4253d5258913dd249c63a6",
-      "width": 81,
-      "height": 428,
-      "src": "../../../assets/album-sprites/png/family-celebration/candle.png",
-      "pack": "family-celebration",
-      "id": "candle",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/crepe-peony.png",
-      "bytes": 373453,
-      "sha256": "3b63f4fac3d1ff79fc6e23cca3cf24bc2db9dd372e51184ba0bae08d3584cc84",
-      "width": 460,
-      "height": 429,
-      "src": "../../../assets/album-sprites/png/family-celebration/crepe-peony.png",
-      "pack": "family-celebration",
-      "id": "crepe-peony",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/folded-place-card.png",
-      "bytes": 256127,
-      "sha256": "4603a19759c6726f9797696ec3adbc7e9987c68ff56cc13fa05096c9a0d4d3b4",
-      "width": 473,
-      "height": 316,
-      "src": "../../../assets/album-sprites/png/family-celebration/folded-place-card.png",
-      "pack": "family-celebration",
-      "id": "folded-place-card",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/lace-cake-band.png",
-      "bytes": 217265,
-      "sha256": "3555a2d601f4d02808d0155a8557a2d6375b4cc7713df93f91116bd9eebd4d8e",
-      "width": 440,
-      "height": 284,
-      "src": "../../../assets/album-sprites/png/family-celebration/lace-cake-band.png",
-      "pack": "family-celebration",
-      "id": "lace-cake-band",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/pencil-paper-crown.png",
-      "bytes": 252054,
-      "sha256": "b027141c7408199cf48b15c1034b21a6db98ea0f50f96981bfeb1848ecdcc183",
-      "width": 427,
-      "height": 341,
-      "src": "../../../assets/album-sprites/png/family-celebration/pencil-paper-crown.png",
-      "pack": "family-celebration",
-      "id": "pencil-paper-crown",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/rosette.png",
-      "bytes": 303265,
-      "sha256": "2726524f633c897a22e2d78968c7ae61837d6e351d6343bff6622ea1183752b9",
-      "width": 416,
-      "height": 431,
-      "src": "../../../assets/album-sprites/png/family-celebration/rosette.png",
-      "pack": "family-celebration",
-      "id": "rosette",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/satin-dahlia.png",
-      "bytes": 371497,
-      "sha256": "ac12e0cebc011d7852503b044ea688ce342f39f2fca80c8832d016c255ea13c8",
-      "width": 451,
-      "height": 438,
-      "src": "../../../assets/album-sprites/png/family-celebration/satin-dahlia.png",
-      "pack": "family-celebration",
-      "id": "satin-dahlia",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/family-celebration/woven-gift-ribbons.png",
-      "bytes": 294093,
-      "sha256": "7111f182316270c9f909711117f2321bdaf2f2dfd3df531e3473eeea3800d19c",
-      "width": 447,
-      "height": 399,
-      "src": "../../../assets/album-sprites/png/family-celebration/woven-gift-ribbons.png",
-      "pack": "family-celebration",
-      "id": "woven-gift-ribbons",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 16
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/house-stories/curtain-ring-tie.png",
-      "bytes": 274778,
-      "sha256": "45c6ecd4334f227663fb7b6cb6a908e050745c8d011963b6d732100ed5ed8ac8",
-      "width": 341,
-      "height": 456,
-      "src": "../../../assets/album-sprites/png/house-stories/curtain-ring-tie.png",
-      "pack": "house-stories",
-      "id": "curtain-ring-tie",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 15
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/house-stories/paper-geranium.png",
-      "bytes": 327107,
-      "sha256": "4e9a2e1169450d7735bdeb7770134479e28b4d34ca71f1622fbf98ba8cb60343",
-      "width": 397,
-      "height": 432,
-      "src": "../../../assets/album-sprites/png/house-stories/paper-geranium.png",
-      "pack": "house-stories",
-      "id": "paper-geranium",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 15
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/house-stories/paper-nasturtium.png",
-      "bytes": 326419,
-      "sha256": "370f2da1e8d3f99e9e9892af73a0821c2037c140c1554c541a40954de7a42052",
-      "width": 432,
-      "height": 418,
-      "src": "../../../assets/album-sprites/png/house-stories/paper-nasturtium.png",
-      "pack": "house-stories",
-      "id": "paper-nasturtium",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 15
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/letters-home/folded-letter.png",
-      "bytes": 306618,
-      "sha256": "82705f3dcc56fe90a0d0392a4f01a5bfd998f42ab25b7727b21302a3bd75f89e",
-      "width": 371,
-      "height": 484,
-      "src": "../../../assets/album-sprites/png/letters-home/folded-letter.png",
-      "pack": "letters-home",
-      "id": "folded-letter",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 5
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/letters-home/linen-ribbon.png",
-      "bytes": 278710,
-      "sha256": "d20ccb3b324002bc2f0dfde8d2bf9872403a835e2f287eb8ad134a99c1bd3ec0",
-      "width": 384,
-      "height": 390,
-      "src": "../../../assets/album-sprites/png/letters-home/linen-ribbon.png",
-      "pack": "letters-home",
-      "id": "linen-ribbon",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 5
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/letters-home/pressed-lavender.png",
-      "bytes": 145246,
-      "sha256": "18613f7fa805dd3d8d34b74b99d49c11e91633ca93ca2c1203ae554d9eb53ecc",
-      "width": 243,
-      "height": 468,
-      "src": "../../../assets/album-sprites/png/letters-home/pressed-lavender.png",
-      "pack": "letters-home",
-      "id": "pressed-lavender",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 5
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/letters-home/sepia-quill.png",
-      "bytes": 249326,
-      "sha256": "a195c6848817484e5d8e1c263162e589233db29f773f6ca879c884e54dec7d2b",
-      "width": 345,
-      "height": 446,
-      "src": "../../../assets/album-sprites/png/letters-home/sepia-quill.png",
-      "pack": "letters-home",
-      "id": "sepia-quill",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 5
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/letters-home/watercolour-forgetmenot.png",
-      "bytes": 220211,
-      "sha256": "efc83fcbe7f3490a92034d91de6b1f44c27599a6bf6012d22846711b3d0d2d1f",
-      "width": 328,
-      "height": 459,
-      "src": "../../../assets/album-sprites/png/letters-home/watercolour-forgetmenot.png",
-      "pack": "letters-home",
-      "id": "watercolour-forgetmenot",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 5
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/letters-home/wax-seal.png",
-      "bytes": 260093,
-      "sha256": "f40a1a852d39615882aa14769de3d4aa2b20ccba9d5f70c03341808a70a4c38e",
-      "width": 381,
-      "height": 381,
-      "src": "../../../assets/album-sprites/png/letters-home/wax-seal.png",
-      "pack": "letters-home",
-      "id": "wax-seal",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 5
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/light-on-dark/antique-gold-braid.png",
-      "bytes": 98857,
-      "sha256": "c4f88d10da1e82e070c1a80057da92ea16772eb1b117b7ab82a572320804eb5b",
-      "width": 465,
-      "height": 108,
-      "src": "../../../assets/album-sprites/png/light-on-dark/antique-gold-braid.png",
-      "pack": "light-on-dark",
-      "id": "antique-gold-braid",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 20
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/light-on-dark/brass-clamp.png",
-      "bytes": 149789,
-      "sha256": "979f1df76e1e1683800e7fb201d169c3794d65793dfb8d1040e263890da78cf5",
-      "width": 313,
-      "height": 295,
-      "src": "../../../assets/album-sprites/png/light-on-dark/brass-clamp.png",
-      "pack": "light-on-dark",
-      "id": "brass-clamp",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 20
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/light-on-dark/embossed-magnolia.png",
-      "bytes": 292576,
-      "sha256": "57588ab71d67bd715c923ab2092ac584c888327804ec64b4ce8d2db39c97fa1a",
-      "width": 415,
-      "height": 407,
-      "src": "../../../assets/album-sprites/png/light-on-dark/embossed-magnolia.png",
-      "pack": "light-on-dark",
-      "id": "embossed-magnolia",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 20
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/little-treasures/cotton-ribbon-tassel.png",
-      "bytes": 202943,
-      "sha256": "574b9091ab4b6aad8a4bda04fcfbddc92cb696538e5eba9ec39a08de5b51aa2b",
-      "width": 309,
-      "height": 436,
-      "src": "../../../assets/album-sprites/png/little-treasures/cotton-ribbon-tassel.png",
-      "pack": "little-treasures",
-      "id": "cotton-ribbon-tassel",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 19
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/little-treasures/dried-strawflower.png",
-      "bytes": 179360,
-      "sha256": "d1661fef741abca45d367b030410228bf3af34c297c4f59a2f68de930eac57c6",
-      "width": 283,
-      "height": 401,
-      "src": "../../../assets/album-sprites/png/little-treasures/dried-strawflower.png",
-      "pack": "little-treasures",
-      "id": "dried-strawflower",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 19
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/little-treasures/glassine-pocket.png",
-      "bytes": 256997,
-      "sha256": "03db3f14ae7d4f6ee12bf75383e7e6a393623b35d566884be48309a9bba4246c",
-      "width": 441,
-      "height": 349,
-      "src": "../../../assets/album-sprites/png/little-treasures/glassine-pocket.png",
-      "pack": "little-treasures",
-      "id": "glassine-pocket",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 19
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/little-treasures/key.png",
-      "bytes": 220576,
-      "sha256": "814a84c146ae057f558243951d010b2931210aa77cef8d6a02a3b1d579b16d4d",
-      "width": 431,
-      "height": 387,
-      "src": "../../../assets/album-sprites/png/little-treasures/key.png",
-      "pack": "little-treasures",
-      "id": "key",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 19
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/little-treasures/notched-keepsake-bookmark.png",
-      "bytes": 163304,
-      "sha256": "8de638092a48650b6bfb4802bdbfb58e29bbfee7f7fa49f3a5e7445713472d9b",
-      "width": 181,
-      "height": 440,
-      "src": "../../../assets/album-sprites/png/little-treasures/notched-keepsake-bookmark.png",
-      "pack": "little-treasures",
-      "id": "notched-keepsake-bookmark",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 19
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/little-treasures/paperclip.png",
-      "bytes": 92368,
-      "sha256": "17bd8dbbabc66a9f049228383e453ce4840d1818c95426173dba952b293200ea",
-      "width": 404,
-      "height": 168,
-      "src": "../../../assets/album-sprites/png/little-treasures/paperclip.png",
-      "pack": "little-treasures",
-      "id": "paperclip",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 19
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/little-treasures/pearl-button.png",
-      "bytes": 155579,
-      "sha256": "0856dca3198434ce3af92aad560d89289eea1d191d48e5ab64c1327809055fa7",
-      "width": 299,
-      "height": 321,
-      "src": "../../../assets/album-sprites/png/little-treasures/pearl-button.png",
-      "pack": "little-treasures",
-      "id": "pearl-button",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 19
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/little-treasures/pressed-cosmos.png",
-      "bytes": 262002,
-      "sha256": "ab77b869a9a9cd00fecb3e28d19b3701e9596787abb6df156e0ba6cf676512fc",
-      "width": 371,
-      "height": 440,
-      "src": "../../../assets/album-sprites/png/little-treasures/pressed-cosmos.png",
-      "pack": "little-treasures",
-      "id": "pressed-cosmos",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 19
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/mothers-recipes/apple.png",
-      "bytes": 234559,
-      "sha256": "f73414d0e6c51ea98e83529e098534872823730c43324d432dd912b2c95a456e",
-      "width": 364,
-      "height": 370,
-      "src": "../../../assets/album-sprites/png/mothers-recipes/apple.png",
-      "pack": "mothers-recipes",
-      "id": "apple",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 12
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/mothers-recipes/apron-flat-tie.png",
-      "bytes": 229434,
-      "sha256": "d37c39024de1f79fbdefb04ea4432ccedf062f90cf648bf01ebe5d77e241443c",
-      "width": 405,
-      "height": 359,
-      "src": "../../../assets/album-sprites/png/mothers-recipes/apron-flat-tie.png",
-      "pack": "mothers-recipes",
-      "id": "apron-flat-tie",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 12
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/mothers-recipes/chive-blossom.png",
-      "bytes": 157136,
-      "sha256": "f20e0397aadccd389f325100671bd6a2824d8faf07c4d8ec3425efcbcf24e902",
-      "width": 279,
-      "height": 406,
-      "src": "../../../assets/album-sprites/png/mothers-recipes/chive-blossom.png",
-      "pack": "mothers-recipes",
-      "id": "chive-blossom",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 12
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/mothers-recipes/flowering-thyme.png",
-      "bytes": 210469,
-      "sha256": "785a0d78c59b5141f77aed99fd288a5cb44444fe849fb41dcd10b53e0ae96315",
-      "width": 364,
-      "height": 389,
-      "src": "../../../assets/album-sprites/png/mothers-recipes/flowering-thyme.png",
-      "pack": "mothers-recipes",
-      "id": "flowering-thyme",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 12
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/mothers-recipes/pencil-homemade-pie.png",
-      "bytes": 316977,
-      "sha256": "ce4cc73e976069c2012cd2ee9edb1e4df4cbe25d468a0d31fc2f1d66feb4205d",
-      "width": 409,
-      "height": 380,
-      "src": "../../../assets/album-sprites/png/mothers-recipes/pencil-homemade-pie.png",
-      "pack": "mothers-recipes",
-      "id": "pencil-homemade-pie",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 12
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/mothers-recipes/rosemary.png",
-      "bytes": 205535,
-      "sha256": "47dc03953521282c68f82c16157719a492fa5edb7ef73db6cb71ad218b63733f",
-      "width": 381,
-      "height": 389,
-      "src": "../../../assets/album-sprites/png/mothers-recipes/rosemary.png",
-      "pack": "mothers-recipes",
-      "id": "rosemary",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 12
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/mothers-recipes/tea-towel.png",
-      "bytes": 410704,
-      "sha256": "85e2bfa4c149d304b60755a2a3749b1bc0c6d955b823877b2fa6a67095bcb1b6",
-      "width": 444,
-      "height": 395,
-      "src": "../../../assets/album-sprites/png/mothers-recipes/tea-towel.png",
-      "pack": "mothers-recipes",
-      "id": "tea-towel",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 12
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/photo-box/archive-tab.png",
-      "bytes": 205046,
-      "sha256": "d96d13181f775b92c1949c4d7c17c88a43a426569583cfa73cdbaa6507019600",
-      "width": 451,
-      "height": 256,
-      "src": "../../../assets/album-sprites/png/photo-box/archive-tab.png",
-      "pack": "photo-box",
-      "id": "archive-tab",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 4
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/photo-box/concertina-paper-strip.png",
-      "bytes": 209987,
-      "sha256": "871abe729ce9ff276ad23c25d69a4ceec683db8bf521ff89055b552573715bf8",
-      "width": 452,
-      "height": 265,
-      "src": "../../../assets/album-sprites/png/photo-box/concertina-paper-strip.png",
-      "pack": "photo-box",
-      "id": "concertina-paper-strip",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 4
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/photo-box/cotton-slide-strap.png",
-      "bytes": 215280,
-      "sha256": "f7268e510b9bb2618f49524d3db2b7d52f1b31319fb9c7d06ff21ee7d5899361",
-      "width": 457,
-      "height": 227,
-      "src": "../../../assets/album-sprites/png/photo-box/cotton-slide-strap.png",
-      "pack": "photo-box",
-      "id": "cotton-slide-strap",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 4
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/photo-box/date-card.png",
-      "bytes": 206963,
-      "sha256": "b00ca4335e5d2902926463c814aed3647af4878d2455f3517230852e6c2618bc",
-      "width": 425,
-      "height": 296,
-      "src": "../../../assets/album-sprites/png/photo-box/date-card.png",
-      "pack": "photo-box",
-      "id": "date-card",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 4
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/photo-box/pencil-bellows-camera.png",
-      "bytes": 333884,
-      "sha256": "2b7976a98f72bc43b4441695e0fd8701a230c8fab8d4279a8c5f172cf7b47ea3",
-      "width": 394,
-      "height": 395,
-      "src": "../../../assets/album-sprites/png/photo-box/pencil-bellows-camera.png",
-      "pack": "photo-box",
-      "id": "pencil-bellows-camera",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 4
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/photo-box/pressed-clover.png",
-      "bytes": 240599,
-      "sha256": "f5b29a9690c6fe1614e98219edd44a738cce334060b5e22da18452b1f5825b2a",
-      "width": 334,
-      "height": 433,
-      "src": "../../../assets/album-sprites/png/photo-box/pressed-clover.png",
-      "pack": "photo-box",
-      "id": "pressed-clover",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 4
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/photo-box/pressed-pansy.png",
-      "bytes": 289863,
-      "sha256": "1706f420e131ac966ecf1e938b5bf0f86eed35c2f144382939440c2d3b383e01",
-      "width": 379,
-      "height": 382,
-      "src": "../../../assets/album-sprites/png/photo-box/pressed-pansy.png",
-      "pack": "photo-box",
-      "id": "pressed-pansy",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 4
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/starry-childhood/chalk-kite.png",
-      "bytes": 189811,
-      "sha256": "a3dfa1fa13405bff75f01277384e5f8aedaf86a3b8618cc0786d7a19da07f383",
-      "width": 338,
-      "height": 437,
-      "src": "../../../assets/album-sprites/png/starry-childhood/chalk-kite.png",
-      "pack": "starry-childhood",
-      "id": "chalk-kite",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 7
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/starry-childhood/denim-cloud.png",
-      "bytes": 312105,
-      "sha256": "fd66c3d15deef3a251f281c05b69e261e420b60a5314f3c76447af55b22bfd36",
-      "width": 470,
-      "height": 312,
-      "src": "../../../assets/album-sprites/png/starry-childhood/denim-cloud.png",
-      "pack": "starry-childhood",
-      "id": "denim-cloud",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 7
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/starry-childhood/denim-tail-ribbon.png",
-      "bytes": 230146,
-      "sha256": "afd300047c24e4efa736b5ad5730bd19fbd5a13b36b1093c55eb99d6b02cf47a",
-      "width": 467,
-      "height": 258,
-      "src": "../../../assets/album-sprites/png/starry-childhood/denim-tail-ribbon.png",
-      "pack": "starry-childhood",
-      "id": "denim-tail-ribbon",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 7
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/starry-childhood/felt-star.png",
-      "bytes": 265661,
-      "sha256": "5f8c8424585799b8efd9f58b73826fc6b07dc3e25f7349cba64d577a6c08ce16",
-      "width": 407,
-      "height": 395,
-      "src": "../../../assets/album-sprites/png/starry-childhood/felt-star.png",
-      "pack": "starry-childhood",
-      "id": "felt-star",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 7
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/starry-childhood/mustard-flat-knot.png",
-      "bytes": 195457,
-      "sha256": "91dcbc161a5cc489bc3915667fa18400a218031d7453bb85463d7cebc3e745e9",
-      "width": 472,
-      "height": 259,
-      "src": "../../../assets/album-sprites/png/starry-childhood/mustard-flat-knot.png",
-      "pack": "starry-childhood",
-      "id": "mustard-flat-knot",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 7
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/starry-childhood/orbit.png",
-      "bytes": 94098,
-      "sha256": "d2cb19c204354b0018f75a969a8ef113380949250fec803699a1bc9528f346e6",
-      "width": 429,
-      "height": 201,
-      "src": "../../../assets/album-sprites/png/starry-childhood/orbit.png",
-      "pack": "starry-childhood",
-      "id": "orbit",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 7
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/starry-childhood/stitched-daisy.png",
-      "bytes": 218278,
-      "sha256": "5b6866e2ead3a1d36ae28665f32fc59102768906675c52ee62d98260f42da9a5",
-      "width": 305,
-      "height": 434,
-      "src": "../../../assets/album-sprites/png/starry-childhood/stitched-daisy.png",
-      "pack": "starry-childhood",
-      "id": "stitched-daisy",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 7
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/compass.png",
-      "bytes": 238842,
-      "sha256": "760498130f427ef1cb327575ccb2452505ee72636a779c73a033bbe847070242",
-      "width": 376,
-      "height": 371,
-      "src": "../../../assets/album-sprites/png/travel-notes/compass.png",
-      "pack": "travel-notes",
-      "id": "compass",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/curled-receipt-paper.png",
-      "bytes": 313020,
-      "sha256": "396f1416686868797740f33bba4dba71da760a1f67d618445288bbe6897b902d",
-      "width": 342,
-      "height": 466,
-      "src": "../../../assets/album-sprites/png/travel-notes/curled-receipt-paper.png",
-      "pack": "travel-notes",
-      "id": "curled-receipt-paper",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/folded-canvas-webbing.png",
-      "bytes": 318191,
-      "sha256": "cfec312215aa66ba883ca362046232228e808228fb905b50b14b97e723eb4375",
-      "width": 410,
-      "height": 368,
-      "src": "../../../assets/album-sprites/png/travel-notes/folded-canvas-webbing.png",
-      "pack": "travel-notes",
-      "id": "folded-canvas-webbing",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/luggage-tag.png",
-      "bytes": 280688,
-      "sha256": "9b01606c63cf27f923f1ac18ed94e0705eb538e826a669d5db1fbbc46851d115",
-      "width": 431,
-      "height": 348,
-      "src": "../../../assets/album-sprites/png/travel-notes/luggage-tag.png",
-      "pack": "travel-notes",
-      "id": "luggage-tag",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/map.png",
-      "bytes": 328451,
-      "sha256": "0937734808f5d97b44ad45475ec5be2c5bb5783a395f6421472d8f0cbd222eb7",
-      "width": 428,
-      "height": 377,
-      "src": "../../../assets/album-sprites/png/travel-notes/map.png",
-      "pack": "travel-notes",
-      "id": "map",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/paper-hibiscus.png",
-      "bytes": 367947,
-      "sha256": "25b4e047e22640c73644b32c5b6f65d761c3fd90c6f11be9059d16335ef3e347",
-      "width": 451,
-      "height": 432,
-      "src": "../../../assets/album-sprites/png/travel-notes/paper-hibiscus.png",
-      "pack": "travel-notes",
-      "id": "paper-hibiscus",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/pencil-camping-tent.png",
-      "bytes": 188710,
-      "sha256": "26f9453c1846f50941fd80db3ebf7283bdf9892fb4502affb6bffdd15542afcd",
-      "width": 397,
-      "height": 274,
-      "src": "../../../assets/album-sprites/png/travel-notes/pencil-camping-tent.png",
-      "pack": "travel-notes",
-      "id": "pencil-camping-tent",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/pressed-statice.png",
-      "bytes": 256073,
-      "sha256": "bd511b3fafd244e3553ab074c5bcfacb98d595a66632097249abe7e001fc151d",
-      "width": 382,
-      "height": 449,
-      "src": "../../../assets/album-sprites/png/travel-notes/pressed-statice.png",
-      "pack": "travel-notes",
-      "id": "pressed-statice",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/route.png",
-      "bytes": 87721,
-      "sha256": "aeaf7f069b28dd482206ced4608e795158cd08debc274b418d023ee7573b4273",
-      "width": 442,
-      "height": 234,
-      "src": "../../../assets/album-sprites/png/travel-notes/route.png",
-      "pack": "travel-notes",
-      "id": "route",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/shoreline-cut-paper.png",
-      "bytes": 311360,
-      "sha256": "3fcd25397a2ea2b74566d476895b959c6fb45a5ce9cb80d2b9fdf7eb4a8d622e",
-      "width": 497,
-      "height": 335,
-      "src": "../../../assets/album-sprites/png/travel-notes/shoreline-cut-paper.png",
-      "pack": "travel-notes",
-      "id": "shoreline-cut-paper",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/ticket.png",
-      "bytes": 273211,
-      "sha256": "2263e76d5eab6f318bf118647bc689284365617e8e234c47b8f42e842071892b",
-      "width": 443,
-      "height": 294,
-      "src": "../../../assets/album-sprites/png/travel-notes/ticket.png",
-      "pack": "travel-notes",
-      "id": "ticket",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
-    },
-    {
-      "projectPath": "assets/album-sprites/png/travel-notes/train.png",
-      "bytes": 218859,
-      "sha256": "73a41887b08e7c4b97815617a7ed95706b32b0029514234e61b46956c3bcaad3",
-      "width": 452,
-      "height": 255,
-      "src": "../../../assets/album-sprites/png/travel-notes/train.png",
-      "pack": "travel-notes",
-      "id": "train",
-      "provenance": {
-        "registry": "assets/album-sprites/manifest.json",
-        "generatedDate": "2026-11-29",
-        "sourceConcept": 10
-      }
     }
   ]
 }

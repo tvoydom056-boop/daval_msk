@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "albumId": "inventory-of-precious",
+  "entries": [
+    {
+      "id": "inventory-of-precious--02",
+      "albumId": "inventory-of-precious",
+      "page": 2,
+      "title": "Часы ещё идут",
+      "note": "Часы, маленькая деталь инструмента и большая фотография работы за столом.",
+      "alt": "Разворот «Часы ещё идут»: часы, маленькая деталь инструмента и большая фотография работы за столом.",
+      "source": "originals/inventory-of-precious--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/inventory-of-precious.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nLarge tangible old watch object on LEFT with one tiny rectangular tool-hands detail; dominant rectangular photograph RIGHT grandfather calmly repairing a watch at table with child looking on. TWO photo scenes. Olive archival board, shallow box construction and brass findings, title upperLEFT, very few tools.\n\nNEW PAGE TITLE: 'Часы ещё идут'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "inventory-of-precious--03",
+      "albumId": "inventory-of-precious",
+      "page": 3,
+      "title": "Ключ от дачи",
+      "note": "Крупный кадр ключа в ладони и пустое место для маленькой истории.",
+      "alt": "Разворот «Ключ от дачи»: крупный кадр ключа в ладони и пустое место для маленькой истории.",
+      "source": "originals/inventory-of-precious--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/inventory-of-precious.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nONE oversized rectangular macro photograph on LEFT of adult hand holding an old key near a worn garden door. RIGHT a tiny flat map-like paper drawing without words and a real key object on simple thread, title upperRIGHT. Same olive cardboard/aged cream drawer book, no new family portrait.\n\nNEW PAGE TITLE: 'Ключ от дачи'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "inventory-of-precious--04",
+      "albumId": "inventory-of-precious",
+      "page": 4,
+      "title": "Пока дед мастерит",
+      "note": "Три снимка мастерской на небольшой бумажной лестнице.",
+      "alt": "Разворот «Пока дед мастерит»: три снимка мастерской на небольшой бумажной лестнице.",
+      "source": "originals/inventory-of-precious--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/inventory-of-precious.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTHREE rectangular prints form a low stepped composition across both leaves: grandfather's concentrated portrait LEFT, child sanding wood upperRIGHT, close-up small wooden boat lowerRIGHT. All faces entirely off seam, quiet expressions. Paper steps and thin cardboard tabs replace the big drawer. Title upperLEFT; retain olive/cream palette and brass binding.\n\nNEW PAGE TITLE: 'Пока дед мастерит'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "inventory-of-precious--05",
+      "albumId": "inventory-of-precious",
+      "page": 5,
+      "title": "Сложим обратно",
+      "note": "Полуоткрытый ящик справа и один небольшой семейный снимок слева.",
+      "alt": "Разворот «Сложим обратно»: полуоткрытый ящик справа и один небольшой семейный снимок слева.",
+      "source": "originals/inventory-of-precious--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/inventory-of-precious.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRIGHT dominant shallow cardboard drawer viewed from above, containing ONE small rectangular old photo and a key, no pile of props. LEFT one modest landscape rectangular print of grandfather and child quietly packing the workshop. TWO photo scenes, title upperLEFT, generous archival board negative space. Reverse the original drawer-on-left structure.\n\nNEW PAGE TITLE: 'Сложим обратно'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    }
+  ]
+}

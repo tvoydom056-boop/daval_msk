@@ -6,8 +6,8 @@
   <meta name="page-type" content="service">
   <meta name="site-kind" content="other">
   <meta name="theme-color" content="#eee6d5">
-  <meta name="description" content="30 новых альбомных стилистик: ткань и вышивка, домашний архив, сад, путешествия, детство и семейные праздники. Рассмотрите каждый готовый разворот.">
-  <title>Повод: 30 альбомных стилистик</title>
+  <meta name="description" content="Семейные альбомы с разными разворотами: ткань и вышивка, домашний архив, путешествия, детство и семейные праздники. Откройте и полистайте понравившийся альбом.">
+  <title>Повод: альбомы наших историй</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/caveat-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="atlas.css">
@@ -21,7 +21,7 @@
       <a class="wordmark" href="../" aria-label="Повод, основной сайт">повод<span>.</span></a>
       <nav aria-label="Основная навигация">
         <a href="../">Наши альбомы</a>
-        <a href="#albums" aria-current="page">30 стилистик</a>
+        <a href="#albums" aria-current="page">Коллекция альбомов</a>
         <a href="../../album-sprites/">Детали для альбомов</a>
       </nav>
     </div>
@@ -34,17 +34,17 @@
       </div>
       <div class="intro-note">
         <span class="note-pin" aria-hidden="true"></span>
-        <p>30 готовых разворотов. <br>У каждого свой характер. <br><span>Откройте альбом, который хочется оставить себе.</span></p>
+        <p><span data-catalog-summary>Готовые семейные альбомы.</span> <br>У каждого свой характер. <br><span>Откройте альбом, который хочется оставить себе.</span></p>
       </div>
     </section>
-    <section id="albums" class="atlas-section wrap" aria-label="Тридцать новых альбомных стилистик" tabindex="-1">
+    <section id="albums" class="atlas-section wrap" aria-label="Коллекция семейных альбомов" tabindex="-1">
       <div class="filter-panel" data-needs-js hidden>
         <div class="family-filters" role="group" aria-label="Направление альбома">
-          <button class="fabric-button" data-filter="all" aria-pressed="true">Все 30</button>
+          <button class="fabric-button" data-filter="all" aria-pressed="true">Все альбомы</button>
         </div>
-        <p id="result-count" class="result-count" role="status" aria-live="polite">30 альбомов</p>
+        <p id="result-count" class="result-count" role="status" aria-live="polite">Коллекция альбомов</p>
       </div>
-      <noscript><div class="nojs-note">Для просмотра новых составных разворотов включите JavaScript. <a href="../">Открыть три готовых альбома и обычные ссылки на их страницы</a>.</div></noscript>
+      <noscript><div class="nojs-note">Для просмотра альбомных разворотов включите JavaScript. <a href="../">Открыть три готовых альбома и обычные ссылки на их страницы</a>.</div></noscript>
       <div id="concept-grid" class="concept-grid"></div>
     </section>
   </main>
@@ -58,12 +58,17 @@
       <div><p id="reader-family" class="eyebrow"></p><h2 id="reader-title"></h2></div>
       <button class="fabric-button" type="button" data-close-reader>Закрыть альбом</button>
     </header>
-    <div id="reader-stage" class="reader-stage" tabindex="0" aria-label="Разворот альбома"></div>
-    <div class="reader-note"><p id="reader-note"></p><a id="album-permalink" href="#">Ссылка на этот альбом</a></div>
-    <nav class="reader-controls" aria-label="Переключение стилистик">
-      <button class="fabric-button" type="button" data-prev-concept>Предыдущий</button>
-      <p id="concept-position" aria-live="polite"></p>
-      <button class="fabric-button" type="button" data-next-concept>Следующий</button>
+    <div id="reader-stage" class="reader-stage" data-phase="idle" tabindex="0" aria-label="Разворот альбома"></div>
+    <div class="reader-note"><p id="reader-note"></p><button class="fabric-button" type="button" data-zoom-artwork aria-expanded="false" aria-controls="reader-leaves">Читать крупнее</button><a id="album-permalink" href="#">Ссылка на разворот</a><p id="reader-status" role="status" aria-live="polite" hidden></p></div>
+    <nav class="reader-controls" aria-label="Развороты альбома">
+      <button class="fabric-button" type="button" data-prev-spread>Назад</button>
+      <p id="spread-position" role="status" aria-live="polite" aria-atomic="true"></p>
+      <button class="fabric-button" type="button" data-next-spread>Дальше</button>
+    </nav>
+    <nav class="album-controls" aria-label="Выбор другого альбома">
+      <button class="fabric-button" type="button" data-prev-concept aria-label="Предыдущий альбом">Предыдущий</button>
+      <p id="concept-position"></p>
+      <button class="fabric-button" type="button" data-next-concept aria-label="Следующий альбом">Следующий</button>
     </nav>
   </dialog>
 </body>

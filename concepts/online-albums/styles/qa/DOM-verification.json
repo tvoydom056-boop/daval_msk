@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "branch": "site/unified-work",
+  "head": "d7cd1ed50e10be322e6e440f2b5ee59cf3550334",
+  "scope": "Local working-tree atlas implementation; shared snapshot HEAD is not the final implementation",
+  "sourceHashes": {
+    "concepts/online-albums/styles/qa/check_atlas.mjs": "0da64f60aa53d6adcbe910574c24f474cefd9597be2fa54a6fa2b4d5dab55f5e",
+    "concepts/online-albums/styles/assets-manifest.json": "ca7f44883ca250c6b73ebd9456528d542c0b2eeddeb6773c80265ce328b2b996",
+    "concepts/online-albums/styles/atlas.css": "a82f0d280af1ef49ca5fba9b92a5882ac3e6ee596af19cfd86019b3ab9758711",
+    "concepts/online-albums/styles/atlas.js": "776e4a1381489b9456b11fb84d5bd17a30481281188d279e8a9d2371aa6d5c67",
+    "concepts/online-albums/styles/book.css": "5bfe45ce3c76c8200cbe28b442a777ca95f35419f39bd91ce67bb1f3b8908566",
+    "concepts/online-albums/styles/concepts.js": "ef1d4af35666e2c1a16ffcfbb27795530b475c35f7be0269e5c3e838422fc829",
+    "concepts/online-albums/styles/index.html": "19cd6f503d1dc3b227721af168954e1baae054db799056d8ebad2db4265d85dc",
+    "concepts/online-albums/styles/prepare_manifest.py": "b93a84afb4323cd535675bd1b71c5b672ad31f9b433441dad189ace196238d2c",
+    "concepts/online-albums/index.html": "1a01aa64c45c6902e007f5e816269aaa9b86eae73e49356db48b33c8d1bd4e85"
+  },
+  "status": "PASS",
+  "checks": 87,
+  "openings": {
+    "375": 30,
+    "1440": 30
+  },
+  "screenshots": 62,
+  "viewports": [
+    [
+      320,
+      740
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "conceptCount": 30,
+  "families": [
+    {
+      "id": "fabric",
+      "count": 5
+    },
+    {
+      "id": "archive",
+      "count": 5
+    },
+    {
+      "id": "garden",
+      "count": 5
+    },
+    {
+      "id": "travel",
+      "count": 5
+    },
+    {
+      "id": "childhood",
+      "count": 5
+    },
+    {
+      "id": "celebrations",
+      "count": 5
+    }
+  ],
+  "layouts": 12,
+  "materials": 9,
+  "selectedPhotos": 13,
+  "selectedSprites": 80,
+  "errors": {
+    "consoleErrors": 0,
+    "warnings": 0,
+    "badResponses": 0,
+    "failedRequests": 0,
+    "externalRequests": 0,
+    "networkWrites": 0,
+    "webSockets": 0,
+    "storageWrites": 0
+  },
+  "protectedFiles": 50,
+  "protectedFilesStable": true,
+  "fullResults": "output/album-warm/style-atlas-30-2026-11-29/qa-4/results.json",
+  "visualReview": {
+    "desktopConceptsReviewed": 30,
+    "postFixIndependentFrames": 6,
+    "postFixIndependentStatus": "PASS",
+    "postFixRootFrames": 2
+  },
+  "tasteGate": "OFF (no build active)",
+  "jev": "Requirements coverage not approved; outline refused; no approval claimed",
+  "limits": [
+    "One spread per concept",
+    "No photo upload editor or further album pages",
+    "No print/PDF verification",
+    "No deployment by this task"
+  ]
+}

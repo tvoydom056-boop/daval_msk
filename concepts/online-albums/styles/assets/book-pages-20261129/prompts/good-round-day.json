@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "albumId": "good-round-day",
+  "entries": [
+    {
+      "id": "good-round-day--02",
+      "albumId": "good-round-day",
+      "page": 2,
+      "title": "Первые ростки",
+      "note": "Рассада в теплице и маленький кадр рук с ростком.",
+      "alt": "Оливковый альбом: слева бабушка с девочкой ухаживают за рассадой, справа заголовок и прямоугольный снимок рук.",
+      "source": "originals/good-round-day--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/good-round-day.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, ivory deckled handmade paper, terracotta/ochre cut-paper flowers and sage leaves. Keep paper flower relief restrained and mostly on the outer margins.\nNEW PAGE TITLE: 'Первые ростки'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTWO rectangular photographs: a very tall vertical print on the LEFT showing grandmother and little girl quietly tending seed trays at a greenhouse table, whole heads far from gutter; a small horizontal close-up of hands labelling pots on the lower RIGHT. Upper right has generous ivory paper and the title. Mount the tall print with a terracotta paper hinge, the small print with two cream corners. No original diagonal watering panorama, no round photos.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true
+    },
+    {
+      "id": "good-round-day--03",
+      "albumId": "good-round-day",
+      "page": 3,
+      "title": "Чай в саду",
+      "note": "Садовое чаепитие, чашка со смородиной и кот на кресле.",
+      "alt": "Бумажный садовый альбом с тремя прямоугольными фотографиями: бабушка и девочка пьют чай, рядом ягоды в чашке и кот.",
+      "source": "originals/good-round-day--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/good-round-day.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, ivory deckled handmade paper, terracotta/ochre cut-paper flowers and sage leaves. Keep paper flower relief restrained and mostly on the outer margins.\nNEW PAGE TITLE: 'Чай в саду'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTHREE rectangular prints arranged as a low horizontal frieze across the lower two leaves, with a clear paper gap at the gutter: one larger LEFT photograph of grandmother and girl drinking tea at a garden table, two smaller RIGHT photographs of a cup with currants and a quiet cat on a chair. The upper half is airy handmade paper with a single long paper-cut apple branch and the title wholly upper left. No heads cross gutter.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true
+    },
+    {
+      "id": "good-round-day--04",
+      "albumId": "good-round-day",
+      "page": 4,
+      "title": "Земля и ладони",
+      "note": "Семена, перчатки, пересадка ростка и капли из лейки.",
+      "alt": "Открытая книга с четырьмя прямоугольными фотографиями садовых дел и цветами из бумаги; бабушка помогает девочке сажать росток.",
+      "source": "originals/good-round-day--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/good-round-day.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, ivory deckled handmade paper, terracotta/ochre cut-paper flowers and sage leaves. Keep paper flower relief restrained and mostly on the outer margins.\nNEW PAGE TITLE: 'Земля и ладони'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nFOUR rectangular documentary photographs, two small stacked prints on LEFT of seed packets and muddy gardening gloves, one tall RIGHT print of mother showing a child how to transplant a seedling, and one tiny horizontal print of watering-can droplets tucked below it. Create an asymmetric herbarium ledger with two thin horizontal pencil rules, not a uniform grid. Title lower left in spacious paper. All photos rectangular, no paragraph labels.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true
+    },
+    {
+      "id": "good-round-day--05",
+      "albumId": "good-round-day",
+      "page": 5,
+      "title": "Тихий урожай",
+      "note": "Бабушка с девочкой на скамейке после сбора яблок.",
+      "alt": "Оливковый альбом: справа большой прямоугольный снимок бабушки и девочки с яблоками, слева бумажный конверт и заголовок.",
+      "source": "originals/good-round-day--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/good-round-day.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, ivory deckled handmade paper, terracotta/ochre cut-paper flowers and sage leaves. Keep paper flower relief restrained and mostly on the outer margins.\nNEW PAGE TITLE: 'Тихий урожай'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nONE large landscape rectangular photograph wholly on the RIGHT leaf: grandmother and little girl sitting side by side on a low garden bench with a small basket of apples, peaceful closed-lip expressions. LEFT leaf mostly tactile ivory paper with a folded ochre paper seed envelope and three tiny cut-paper flower shapes; title upper left. Large quiet print mounted under two sage paper corners. Different from original planting/diagonal montage, no detached adult cutout.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "albumId": "lucky-loop",
+  "entries": [
+    {
+      "id": "lucky-loop--02",
+      "albumId": "lucky-loop",
+      "page": 2,
+      "title": "Тесто на ладонях",
+      "note": "Крупный снимок рук и два маленьких кухонных кадра на льняных страницах.",
+      "alt": "Разворот «Тесто на ладонях»: крупный снимок рук и два маленьких кухонных кадра на льняных страницах.",
+      "source": "originals/lucky-loop--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/lucky-loop.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTHREE rectangular scenes: enormous kneading hands LEFT; two small upper/lower RIGHT of child shaping dumplings and an older woman checking the dough, attentive closed lips. Same flax apron/denim pocket/red-twill book. One folded apron hem diagonally under LEFT print, not giant apron outline holding the main photo.\n\nNEW PAGE TITLE: 'Тесто на ладонях'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "lucky-loop--03",
+      "albumId": "lucky-loop",
+      "page": 3,
+      "title": "Чай после хлопот",
+      "note": "Одна фотография за кухонным столом и сложенное полотенце.",
+      "alt": "Разворот «Чай после хлопот»: одна фотография за кухонным столом и сложенное полотенце.",
+      "source": "originals/lucky-loop--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/lucky-loop.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nONE broad rectangular photograph LEFT of grandmother alone quietly drinking tea after cooking, gaze toward window, natural neutral face. RIGHT has folded checked kitchen towel and title with plenty linen breathing room. Tiny wooden button, no ingredient photos or recipe paragraphs.\n\nNEW PAGE TITLE: 'Чай после хлопот'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "lucky-loop--04",
+      "albumId": "lucky-loop",
+      "page": 4,
+      "title": "Вишнёвый карман",
+      "note": "Два небольших снимка выглядывают из кармана рядом с крупной деталью вишни.",
+      "alt": "Разворот «Вишнёвый карман»: два небольших снимка выглядывают из кармана рядом с крупной деталью вишни.",
+      "source": "originals/lucky-loop--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/lucky-loop.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTHREE rectangular photos: large close-up bowl of cherries upperLEFT, two modest family kitchen prints tucked only by their lower edges into a sewn denim apron pocket on RIGHT. All heads completely visible. Title lowerLEFT, single cherry-tinted calico strip, same aged linen and restrained red tape.\n\nNEW PAGE TITLE: 'Вишнёвый карман'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "lucky-loop--05",
+      "albumId": "lucky-loop",
+      "page": 5,
+      "title": "Передник на крючке",
+      "note": "Две маленькие фотографии и много спокойной льняной поверхности.",
+      "alt": "Разворот «Передник на крючке»: две маленькие фотографии и много спокойной льняной поверхности.",
+      "source": "originals/lucky-loop--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/lucky-loop.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nQuiet TWO-photo closing composition: small vertical rectangular still-life of used apron hanging on a hook upperLEFT; small landscape of a calm family clearing kitchen table lowerRIGHT. Title upperRIGHT, long simple red-twill hanging loop left, plenty flax surface. No full apron-shaped photo frame.\n\nNEW PAGE TITLE: 'Передник на крючке'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    }
+  ]
+}

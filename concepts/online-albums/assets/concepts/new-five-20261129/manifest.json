@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "status": "concept-candidates",
+  "mode": "OpenAI built-in imagegen",
+  "intent": "generate-with-references",
+  "fictional_people": true,
+  "source_branch": "site/unified-work",
+  "source_head": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "scope": "Five new single-spread album concepts; not additional ready five-page albums.",
+  "entries": [
+    {
+      "id": "cyanotype-summer",
+      "title": "Отпечатки лета",
+      "direction": "Цианотипия и ботанические отпечатки",
+      "file": "01-cyanotype-summer.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3319692,
+      "sha256": "abfd3e2d473dac57da7ee17daf98f47dc5f12ad591e743fe52317630dad3cd55",
+      "prompt_file": "prompts.json",
+      "prompt_id": "cyanotype-summer",
+      "project_references": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+      ],
+      "reference_paths_relative_to": "repository_root"
+    },
+    {
+      "id": "kirigami-small-world",
+      "title": "Маленький большой мир",
+      "direction": "Киригами и объёмный бумажный мир",
+      "file": "02-kirigami-small-world.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3157085,
+      "sha256": "40523ed9805fca21daee16afca974515f105e4e66582b88f60517b31d441e8a9",
+      "prompt_file": "prompts.json",
+      "prompt_id": "kirigami-small-world",
+      "project_references": [
+        "output/album-warm/design-studies-2026-11-28/45-coloured-paper-home.png"
+      ],
+      "reference_paths_relative_to": "repository_root"
+    },
+    {
+      "id": "linocut-warm-days",
+      "title": "Дни, которые греют",
+      "direction": "Линогравюра, штампы и тёплая графика",
+      "file": "03-linocut-warm-days.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3265740,
+      "sha256": "3ea45bdc4c0bf706b560c8e156b1b2939269d8bd0a373ebcc5f283fc606c5167",
+      "prompt_file": "prompts.json",
+      "prompt_id": "linocut-warm-days",
+      "project_references": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+      ],
+      "reference_paths_relative_to": "repository_root"
+    },
+    {
+      "id": "quilling-paper-tenderness",
+      "title": "Нежность из бумаги",
+      "direction": "Квиллинг и пастельные бумажные завитки",
+      "file": "04-quilling-paper-tenderness.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3057781,
+      "sha256": "6b38f1675ae2a04bf5cf5fadaaf4567ff75c9a8a52033fb4ccd73fb9dec963c9",
+      "prompt_file": "prompts.json",
+      "prompt_id": "quilling-paper-tenderness",
+      "project_references": [
+        "concepts/online-albums/assets/albums/originals/reference/sunny-01.png"
+      ],
+      "reference_paths_relative_to": "repository_root"
+    },
+    {
+      "id": "pearl-light-moments",
+      "title": "Светлые мгновения",
+      "direction": "Перламутровая бумага, тиснение и фольга",
+      "file": "05-pearl-light-moments.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3318222,
+      "sha256": "b18eb0f2f98177db7029c1c01d9e1212ee923c3f4c2c5107a08ff03cb0cba61a",
+      "prompt_file": "prompts.json",
+      "prompt_id": "pearl-light-moments",
+      "project_references": [
+        "output/album-warm/design-studies-2026-11-28/52-memories-under-vellum.png"
+      ],
+      "reference_paths_relative_to": "repository_root"
+    }
+  ],
+  "workspace_branch_at_save": "site/album-art-redesign",
+  "workspace_head_at_save": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "verification": {
+    "image_count": 5,
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "unique_sha256": 5,
+    "png_decode": "PASS",
+    "visual_review": "Root and independent GPT inspected all five; no obvious defects; titles verified.",
+    "scope": "Static raster concepts only; existing website code unchanged by this task."
+  }
+}

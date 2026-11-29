@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "albumId": "open-air-morning",
+  "entries": [
+    {
+      "id": "open-air-morning--02",
+      "albumId": "open-air-morning",
+      "page": 2,
+      "title": "Утренний костёр",
+      "note": "Новый разворот семейной истории.",
+      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "source": "originals/open-air-morning--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/open-air-morning.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, warm kraft and fibrous cream paper, restrained burlap, short camping strap with brass buckle, fine dry wheat sprigs. Do not rebuild the original large folded-paper tent.\nNEW PAGE TITLE: 'Утренний костёр'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTWO rectangular photographs: RIGHT large vertical print father and daughter quietly heating a kettle on a safe camp stove at the edge of woods, LEFT small horizontal close-up of enamel mugs on a log. LEFT upper half open warm kraft with title and one narrow folded cream paper flap; brass strap at far outer lower edge only. Natural hands and closed-lip faces, no origami tent. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "open-air-morning--03",
+      "albumId": "open-air-morning",
+      "page": 3,
+      "title": "Лесная тропа",
+      "note": "Новый разворот семейной истории.",
+      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "source": "originals/open-air-morning--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/open-air-morning.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, warm kraft and fibrous cream paper, restrained burlap, short camping strap with brass buckle, fine dry wheat sprigs. Do not rebuild the original large folded-paper tent.\nNEW PAGE TITLE: 'Лесная тропа'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTHREE rectangular photographs across a stepped asymmetric composition: LEFT tall family walking along a forest path with full heads far from gutter, RIGHT upper wide detail of a folded trail map in hands, RIGHT lower smaller child examining a pine cone. Burlap mat only behind left portrait and tiny wheat stem on upper right, title lower right. No bare face at center and no whole-width panorama. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "open-air-morning--04",
+      "albumId": "open-air-morning",
+      "page": 4,
+      "title": "На привале",
+      "note": "Новый разворот семейной истории.",
+      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "source": "originals/open-air-morning--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/open-air-morning.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, warm kraft and fibrous cream paper, restrained burlap, short camping strap with brass buckle, fine dry wheat sprigs. Do not rebuild the original large folded-paper tent.\nNEW PAGE TITLE: 'На привале'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nONE broad landscape rectangular photo wholly RIGHT, parents and two children sitting quietly around a picnic cloth in a pine clearing, soft daylight, neutral attentive expressions. LEFT large cream paper fold with small cloth tab, title upper left, tiny kraft paper trail marker shape near bottom. Abundant breathing room, no extra portrait or original boot macro. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "open-air-morning--05",
+      "albumId": "open-air-morning",
+      "page": 5,
+      "title": "Вечер в палатке",
+      "note": "Новый разворот семейной истории.",
+      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "source": "originals/open-air-morning--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/open-air-morning.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, warm kraft and fibrous cream paper, restrained burlap, short camping strap with brass buckle, fine dry wheat sprigs. Do not rebuild the original large folded-paper tent.\nNEW PAGE TITLE: 'Вечер в палатке'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nFOUR rectangular photos arranged as a loose keepsake cluster, with distinct size hierarchy: LEFT large parent and child reading inside a real softly lit camping tent, lower LEFT tiny lantern detail; RIGHT two slim vertical photographs of folded blankets and the other parent quietly looking across trees. Keep photographic frames rectangular, one short woven strap through a blank paper corner, title upper right. No heavy tent-shaped paper overlay. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    }
+  ]
+}

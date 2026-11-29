@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "albumId": "family-date-ribbon",
+  "entries": [
+    {
+      "id": "family-date-ribbon--02",
+      "albumId": "family-date-ribbon",
+      "page": 2,
+      "title": "Уехали ненадолго",
+      "note": "Три небольших снимка на вертикально сложенной ленте.",
+      "alt": "Разворот «Уехали ненадолго»: три небольших снимка на вертикально сложенной ленте.",
+      "source": "originals/family-date-ribbon--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/family-date-ribbon.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nLEFT vertical paper accordion holds THREE small rectangular travel snapshots, quiet people packing and looking out train window, not smiling widely. RIGHT mostly vacant cream rag-paper with short title and one modest ticket scrap. Same blue/cream paper and lace from original but new vertical, not diagonal full-spread, rhythm.\n\nNEW PAGE TITLE: 'Уехали ненадолго'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "family-date-ribbon--03",
+      "albumId": "family-date-ribbon",
+      "page": 3,
+      "title": "Две половины лета",
+      "note": "Два больших снимка соединены одной узкой бумажной складкой.",
+      "alt": "Разворот «Две половины лета»: два больших снимка соединены одной узкой бумажной складкой.",
+      "source": "originals/family-date-ribbon--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/family-date-ribbon.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTWO large rectangular photographs staggered: lowerLEFT quiet countryside picnic, upperRIGHT family at home in soft late daylight. One narrow empty folded paper bridge joins them without crossing faces. Title upperLEFT, cream/blue book, minimal lace. No four-frame continuous accordion repeated.\n\nNEW PAGE TITLE: 'Две половины лета'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "family-date-ribbon--04",
+      "albumId": "family-date-ribbon",
+      "page": 4,
+      "title": "Снимок за снимком",
+      "note": "Большой семейный кадр и три маленькие повседневные детали.",
+      "alt": "Разворот «Снимок за снимком»: большой семейный кадр и три маленькие повседневные детали.",
+      "source": "originals/family-date-ribbon--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/family-date-ribbon.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nLEFT one dominant vertical rectangular portrait of a calm parent and child by door, closed-lip tiny smiles. RIGHT three very small rectangular detail photographs in a short vertical paper accordion: hands with keys, tea cup, shoes. FOUR scenes but strong scale hierarchy, no equal diagonal frames. Title upperRIGHT, same soft cream/blue paper.\n\nNEW PAGE TITLE: 'Снимок за снимком'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "family-date-ribbon--05",
+      "albumId": "family-date-ribbon",
+      "page": 5,
+      "title": "Все дороги домой",
+      "note": "Широкий снимок возвращения и маленькое окно в начале истории.",
+      "alt": "Разворот «Все дороги домой»: широкий снимок возвращения и маленькое окно в начале истории.",
+      "source": "originals/family-date-ribbon--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/family-date-ribbon.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRIGHT one broad rectangular photograph of family walking toward their house, mostly back/profile figures, quiet natural scene. LEFT one tiny rectangular lit-window detail near upperleft, below short title and an empty folded accordion flap near bottom. TWO scenes, lots of cream paper, no dense timeline or fixed four-photo layout.\n\nNEW PAGE TITLE: 'Все дороги домой'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    }
+  ]
+}

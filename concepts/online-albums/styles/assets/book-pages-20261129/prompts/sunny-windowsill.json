@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "albumId": "sunny-windowsill",
+  "entries": [
+    {
+      "id": "sunny-windowsill--02",
+      "albumId": "sunny-windowsill",
+      "page": 2,
+      "title": "Яблочный день",
+      "note": "Семья готовит яблочный пирог: большой кухонный кадр и две маленькие детали.",
+      "alt": "Бордовый альбом: слева бабушка и мама чистят яблоки, справа девочка раскладывает дольки и стоит миска у окна.",
+      "source": "originals/sunny-windowsill--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain brick/burgundy cloth binding, ivory paper, warm terracotta and muted sage paper architecture, hand-cut apple branches and modest paper relief. Use the house material language without repeating the original large facade.\nNEW PAGE TITLE: 'Яблочный день'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTHREE rectangular kitchen photographs: a broad horizontal LEFT print of grandmother and mother quietly peeling apples at the table; two small RIGHT prints placed vertically with generous gaps, child hands arranging apple slices and an enamel bowl beside the window. A single terracotta paper shelf runs under the right prints, title upper right. Tiny apple-leaf paper pieces only in outer corner, no big house facade.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "edits": [
+        {
+          "prompt": "Edit this exact1536x1024 whole open book. Preserve its entire binding, camera, background, paper, three photographic scenes, natural faces, correct Russian title 'Яблочный день', lighting and all right-leaf elements. CRITICAL ONLY CHANGE: shrink and reframe the large LEFT kitchen photograph so its entire rectangular print lies within x140..690 and y280..805, entirely on the LEFT page. Keep grandmother and mother both visible with complete natural heads/hair at least100px left of center x768; the mother's rightmost hair must be x650 or less. No photographic content may spill across the center binding. Fill the released paper area using the same cream fibrous paper. No new photos, no new text, no other changes.",
+          "tool": "OpenAI built-in imagegen",
+          "inputSha256": "8db6bed9192c48cc59083a3bba73efcb75bd628937cb36e31510cfe422181684",
+          "retainedInput": "output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--02-v1.png"
+        }
+      ]
+    },
+    {
+      "id": "sunny-windowsill--03",
+      "albumId": "sunny-windowsill",
+      "page": 3,
+      "title": "Под нашей кроной",
+      "note": "Мама с девочкой и дедушка с внучкой в яблоневом саду.",
+      "alt": "Два прямоугольных садовых снимка в бумажных ставнях: мама держит яблоко с девочкой, дедушка собирает яблоки в корзину.",
+      "source": "originals/sunny-windowsill--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain brick/burgundy cloth binding, ivory paper, warm terracotta and muted sage paper architecture, hand-cut apple branches and modest paper relief. Use the house material language without repeating the original large facade.\nNEW PAGE TITLE: 'Под нашей кроной'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTWO tall rectangular orchard portraits, one per leaf, unequal scale: LEFT small mother-and-daughter portrait under apple leaves with neutral tender expressions, RIGHT a larger full-height grandfather and girl collecting apples from the grass. Both full heads remain far from gutter. Compose ivory paper shutters folded toward the OUTSIDE edges, a little sage paper canopy across upper left, title low left. Do not recreate a single doorway photograph.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true
+    },
+    {
+      "id": "sunny-windowsill--04",
+      "albumId": "sunny-windowsill",
+      "page": 4,
+      "title": "Дом просыпается",
+      "note": "Утренние дела дома, обувь у порога и корзина яблок.",
+      "alt": "Бумажный дом-альбом с четырьмя фотографиями: папа завязывает девочке обувь, бабушка открывает занавеску, сапоги и корзина яблок.",
+      "source": "originals/sunny-windowsill--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain brick/burgundy cloth binding, ivory paper, warm terracotta and muted sage paper architecture, hand-cut apple branches and modest paper relief. Use the house material language without repeating the original large facade.\nNEW PAGE TITLE: 'Дом просыпается'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nFOUR modest rectangular prints gathered around a shallow central paper courtyard, none crossing gutter: large upper LEFT quiet father helping child put on shoes on porch, tiny lower LEFT doorstep boots; upper RIGHT grandmother opening kitchen curtains, lower RIGHT a basket of apples on a chair. Terracotta cut-paper steps connect paper spaces, not photos. Title in an open ivory strip lower right. No equal grid and no adult silhouette cutouts.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true
+    },
+    {
+      "id": "sunny-windowsill--05",
+      "albumId": "sunny-windowsill",
+      "page": 5,
+      "title": "После яблок",
+      "note": "Три поколения за яблочным пирогом на веранде.",
+      "alt": "Слева прямоугольная семейная фотография с яблочным пирогом, справа бумажная дверца и яблоневая ветка на кремовой странице.",
+      "source": "originals/sunny-windowsill--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain brick/burgundy cloth binding, ivory paper, warm terracotta and muted sage paper architecture, hand-cut apple branches and modest paper relief. Use the house material language without repeating the original large facade.\nNEW PAGE TITLE: 'После яблок'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nONE large rectangular landscape print wholly on the LEFT leaf, showing family of three generations quietly sharing apple pie at a veranda table, natural small closed-lip expressions. RIGHT is a generous empty cream-paper wall with one small folded terracotta door flap and sage branch shadow, title upper right. No extra photo behind the door and no return to the original big right photo or three architectural windows.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "edits": [
+        {
+          "prompt": "Edit this exact1536x1024 whole open book. Preserve its entire binding, camera, background, paper, correct Russian title 'После яблок', paper door on the right, lighting and apple branch decor. CRITICAL ONLY CHANGE: replace the oversized LEFT family table print with a smaller genuine straight RECTANGULAR print entirely within x100..690, y240..790. Recompose the SAME four family members (father, mother, child and grandmother) calmly having apple pie, ALL complete heads and hair inside this left photograph, every head at least100px left of center x768. Grandmother must move to x570..650, no part of a head on or right of the gutter. Preserve natural neutral expressions and anatomical hands. Fill the released space x700..900 with plain warm cream fibrous paper. ONE photo total; no additional photos or text. Keep all other book details unchanged.",
+          "tool": "OpenAI built-in imagegen",
+          "inputSha256": "5a0494d7e5b635c61fb42acb1becc6bf99d616548f2c2bd960225d82d7ffb8cf",
+          "retainedInput": "output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--05-v1.png"
+        }
+      ]
+    }
+  ]
+}

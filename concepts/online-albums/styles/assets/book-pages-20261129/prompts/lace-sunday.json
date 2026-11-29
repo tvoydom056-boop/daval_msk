@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "albumId": "lace-sunday",
+  "entries": [
+    {
+      "id": "lace-sunday--02",
+      "albumId": "lace-sunday",
+      "page": 2,
+      "title": "Свет у окна",
+      "note": "Два вертикальных снимка у окна и тонкий край кружева.",
+      "alt": "Разворот «Свет у окна»: два вертикальных снимка у окна и тонкий край кружева.",
+      "source": "originals/lace-sunday--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/lace-sunday.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTWO tall rectangular prints at staggered heights: LEFT grandmother watering a windowsill plant; RIGHT child looking through window thoughtfully. Same blue cloth and ivory lace, lace only as a slim bottom-edge strip, not a curtain over whole left photograph. Title upperRIGHT, very few objects.\n\nNEW PAGE TITLE: 'Свет у окна'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "lace-sunday--03",
+      "albumId": "lace-sunday",
+      "page": 3,
+      "title": "Скатерть для чая",
+      "note": "Один снимок накрытого стола рядом с большой кружевной складкой.",
+      "alt": "Разворот «Скатерть для чая»: один снимок накрытого стола рядом с большой кружевной складкой.",
+      "source": "originals/lace-sunday--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/lace-sunday.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nONE overhead rectangular photo on RIGHT of adult and child hands setting cups on a plain tea table, no full-body people portraits. LEFT broad draped ivory lace fold and title. Preserve dark dusty-blue linen book, cream stitches, intimate natural lighting, not a bright wedding look.\n\nNEW PAGE TITLE: 'Скатерть для чая'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "lace-sunday--04",
+      "albumId": "lace-sunday",
+      "page": 4,
+      "title": "Дождь за стеклом",
+      "note": "Большой кадр дождливого окна и два маленьких домашних снимка.",
+      "alt": "Разворот «Дождь за стеклом»: большой кадр дождливого окна и два маленьких домашних снимка.",
+      "source": "originals/lace-sunday--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/lace-sunday.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTHREE photos: large rectangular photograph of raindrops and a window with a seated quiet figure LEFT; two small rectangular lowerRIGHT prints of child reading and a hand turning a page. Lace ribbon lies along top, title upperRIGHT. Faces calm, composition spacious, no big pulled-left curtain.\n\nNEW PAGE TITLE: 'Дождь за стеклом'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "lace-sunday--05",
+      "albumId": "lace-sunday",
+      "page": 5,
+      "title": "Тихий вечер",
+      "note": "Маленький портрет в кресле и фотография света настольной лампы.",
+      "alt": "Разворот «Тихий вечер»: маленький портрет в кресле и фотография света настольной лампы.",
+      "source": "originals/lace-sunday--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/lace-sunday.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTWO small photos far apart: horizontal grandfather resting in an armchair upperLEFT, small vertical lamp still-life lowerRIGHT. A large area of unoccupied dark-blue cloth between, title upperRIGHT, one tiny ivory embroidered sprig and restrained lace border. No full-page portrait or repeating photo grid.\n\nNEW PAGE TITLE: 'Тихий вечер'. Replace ALL previous titles with EXACTLY this Russian title; no other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    }
+  ]
+}

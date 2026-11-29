@@ -1,0 +1,932 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "courtyard-blue--01",
+      "page": 1,
+      "title": "У нашего дома",
+      "note": "Крупная спокойная детская вырезка, небольшой билет и низкий фрагмент панельного дома.",
+      "alt": "Разворот с фигурной вырезкой ребёнка и чёрно-белым панельным домом на серо-синей бумаге.",
+      "source": "originals/courtyard-blue--01.png",
+      "albumId": "courtyard-blue",
+      "prompt": "Use case: product-mockup. Create ONE new, complete, physical open family photo album spread, landscape 1536x1024. This is final book artwork, not a poster, website, contact sheet or app interface. Camera: strictly overhead and square to the book, with the spine straight and vertical at x768. Centre the same rectangular book geometry: outside cover approximately x40..1495/y50..975, inner paper pages x84..1452/y87..932. Show the whole outside cover, thin layered page block, gentle central paper curve and a shallow contact shadow on a quiet warm-neutral surface. Never crop the book. This geometry is a repeatable master for five pages of the same album. Use flat scanned paper/photo collage with slight raised scissor-cut edges; avoid elaborate 3D popups, embroidery, felt, glitter, decorative sticker heaps or glossy modern product photography. New photographic people must be fictional, with plausible late-Soviet/1990s domestic styling and imperfect printed-film grain. Faces are neutral, reflective or at most a tiny closed-lip smile; no teeth-showing advertising smiles. Do not copy any reference person's identity. Ordinary photographs stay RECTANGULAR, with no circles, ovals or rounded masks. Explicit figure/head cutouts may have their actual scissor-cut human contours. Keep all faces, heads and any important lettering wholly on one paper page, well outside x718..818 around the gutter. Preserve natural anatomy. Leave generous calm unprinted paper or flat colour fields, around 50-70 percent of the spread. No hands holding the book, outside props, audio symbols, playback controls, brands, logos, addresses, real document numbers, slogans, watermark or extra readable microtext. Only the requested short Cyrillic title may be readable. Do not copy any quote or poster headline from a reference.\n\nImage1 is a design reference only: the relationship of grey scanned architecture, plain printed blue paper, modest ticket and restrained bold typography. Ignore its statements, dense text and exact buildings. Image2 contributes only the neutral amusing childhood photo grain and scissor-cut contour; do not copy the spoon, pose, identity or white-poster composition. Album cover: plain muted blue-grey #576D83. Pages: warm light grey #DDD8CF with one muted printed blue #2E63A1 paper field, ink #2A2E31. LEFT page: a large full-body photographic cutout of a fictional school-age child in a modest 1990s windbreaker and ordinary shoes, standing quietly with a school bag, a calm closed mouth and attentive expression. The entire head and body stay inside the left page, around x170..590, lower half. Place one small unlettered bus-ticket scrap high left. RIGHT page: a large monochrome cutout fragment of an ordinary panel apartment building fills only its lower half, with one small blue window accent. Keep the upper right mostly empty grey/blue paper. Exact title on the LEFT upper page in compact dark printed type: \"У нашего дома\". No extra people or ornamental windows holding faces.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-20c34257-a4c7-4475-a983-0e3e8cefef33.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-01.png",
+          "sha256": "9a8ab98d406c6694b49b7f80787db01f3e40ccedd9120a78e1e9fa46a8b08b17",
+          "role": "style_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "generatedFile": "exec-c2b7ce90-33f7-46fb-953e-c54e9de63735.png",
+      "sourceSha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "cream-notes--01",
+      "page": 1,
+      "title": "Чашка на столе",
+      "note": "Одна сидящая фигура с чашкой и небольшая группа книг внизу, свободное кремовое поле.",
+      "alt": "Фотографическая вырезка женщины с чашкой рядом с книгами на кремовой бумаге.",
+      "source": "originals/cream-notes--01.png",
+      "albumId": "cream-notes",
+      "prompt": "Use case: product-mockup. Create ONE new, complete, physical open family photo album spread, landscape 1536x1024. This is final book artwork, not a poster, website, contact sheet or app interface. Camera: strictly overhead and square to the book, with the spine straight and vertical at x768. Centre the same rectangular book geometry: outside cover approximately x40..1495/y50..975, inner paper pages x84..1452/y87..932. Show the whole outside cover, thin layered page block, gentle central paper curve and a shallow contact shadow on a quiet warm-neutral surface. Never crop the book. This geometry is a repeatable master for five pages of the same album. Use flat scanned paper/photo collage with slight raised scissor-cut edges; avoid elaborate 3D popups, embroidery, felt, glitter, decorative sticker heaps or glossy modern product photography. New photographic people must be fictional, with plausible late-Soviet/1990s domestic styling and imperfect printed-film grain. Faces are neutral, reflective or at most a tiny closed-lip smile; no teeth-showing advertising smiles. Do not copy any reference person's identity. Ordinary photographs stay RECTANGULAR, with no circles, ovals or rounded masks. Explicit figure/head cutouts may have their actual scissor-cut human contours. Keep all faces, heads and any important lettering wholly on one paper page, well outside x718..818 around the gutter. Preserve natural anatomy. Leave generous calm unprinted paper or flat colour fields, around 50-70 percent of the spread. No hands holding the book, outside props, audio symbols, playback controls, brands, logos, addresses, real document numbers, slogans, watermark or extra readable microtext. Only the requested short Cyrillic title may be readable. Do not copy any quote or poster headline from a reference.\n\nImage1 is a style reference only: soft cream fibrous paper, a loose low asymmetric cluster of human photo cutouts, quiet olive ink and large empty margins. Do not copy its real people, devices, university identifiers, English text or logos. Album cover: plain oatmeal #A79579. Both pages: calm cream #F1E8D5; ink #4C5038, olive accent #73734A. Put one fictional adult woman in a modest domestic knit outfit as a photographic seated cutout low on the LEFT page, holding a plain tea mug, calm and unsmiling with closed lips. Retain the chair, relaxed pose and all visible limbs; give it a narrow irregular pale paper cut edge. A small cutout stack of unbranded old books rests beside her, forming one low compact cluster; no screens or electronics. The RIGHT page is mostly quiet blank cream paper with only a small pencil-like olive arrow toward the mug and the exact short handwritten Cyrillic title high on that page: \"Чашка на столе\". Use at most two small tape marks. This is an unposed family memory rather than lifestyle advertising.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "generatedFile": "exec-bbe28f3e-afd2-4090-b101-b9a5f0da66d6.png",
+      "sourceSha256": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1
+    },
+    {
+      "id": "carpet-red--01",
+      "page": 1,
+      "title": "Мамин выходной",
+      "note": "Чёрно-белая ростовая вырезка женщины в пальто и маленький снимок старого автобуса.",
+      "alt": "Фигурная вырезка женщины в пальто, старый автобус и небольшой бордовый ковровый фрагмент.",
+      "source": "originals/carpet-red--01.png",
+      "albumId": "carpet-red",
+      "prompt": "Use case: product-mockup. Create ONE new, complete, physical open family photo album spread, landscape 1536x1024. This is final book artwork, not a poster, website, contact sheet or app interface. Camera: strictly overhead and square to the book, with the spine straight and vertical at x768. Centre the same rectangular book geometry: outside cover approximately x40..1495/y50..975, inner paper pages x84..1452/y87..932. Show the whole outside cover, thin layered page block, gentle central paper curve and a shallow contact shadow on a quiet warm-neutral surface. Never crop the book. This geometry is a repeatable master for five pages of the same album. Use flat scanned paper/photo collage with slight raised scissor-cut edges; avoid elaborate 3D popups, embroidery, felt, glitter, decorative sticker heaps or glossy modern product photography. New photographic people must be fictional, with plausible late-Soviet/1990s domestic styling and imperfect printed-film grain. Faces are neutral, reflective or at most a tiny closed-lip smile; no teeth-showing advertising smiles. Do not copy any reference person's identity. Ordinary photographs stay RECTANGULAR, with no circles, ovals or rounded masks. Explicit figure/head cutouts may have their actual scissor-cut human contours. Keep all faces, heads and any important lettering wholly on one paper page, well outside x718..818 around the gutter. Preserve natural anatomy. Leave generous calm unprinted paper or flat colour fields, around 50-70 percent of the spread. No hands holding the book, outside props, audio symbols, playback controls, brands, logos, addresses, real document numbers, slogans, watermark or extra readable microtext. Only the requested short Cyrillic title may be readable. Do not copy any quote or poster headline from a reference.\n\nImage1 is a reference only for an old paper photo-cutout silhouette, restrained burgundy carpet print and a small old bus. Do not copy its woman, theatrical facial expression, book text, slogans, dates or design density. Album cover: muted burgundy #7F4243. Pages: cream #EADCC7 with dark ink #383330 and a faded printed burgundy #873E44 carpet fragment covering at most 15-20 percent of one page. On the RIGHT page, place a new fictional mother in a simple late-Soviet/1990s coat and ordinary shoes, photographed walking with a modest fabric shopping bag. Use a whole-body monochrome scissor-cut silhouette with a narrow cream outline; her face is natural, neutral and closed-lipped. Keep her head at x1000..1250 and all her figure safely within that page. Low on the LEFT page, one small rectangular faded photograph shows an old unbranded village bus. The carpet fragment sits partly behind that small print; the upper left remains generous cream space. Exact short title on the LEFT upper page in plain dark printed Cyrillic: \"Мамин выходной\". No dramatic running pose, red full-page wallpaper or other photo portraits.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-9c16eee3-1202-4a33-8947-da7f4906e3a6.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-03.png",
+          "sha256": "f1968665fc4484183ea03a186dcc123bcb188cafb5cc2719535482a15a512ea8",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "generatedFile": "exec-06f5dfcb-45cf-45e7-9186-1d883afed8b0.png",
+      "sourceSha256": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "pencil-house--01",
+      "page": 1,
+      "title": "Наш дом",
+      "note": "Ребёнок со спины дорисовывает большой контур дома рядом с двумя диагональными бумажными полями.",
+      "alt": "Монохромная детская вырезка продолжает карандашную линию нарисованного дома.",
+      "source": "originals/pencil-house--01.png",
+      "albumId": "pencil-house",
+      "prompt": "Use case: product-mockup. Create ONE new, complete, physical open family photo album spread, landscape 1536x1024. This is final book artwork, not a poster, website, contact sheet or app interface. Camera: strictly overhead and square to the book, with the spine straight and vertical at x768. Centre the same rectangular book geometry: outside cover approximately x40..1495/y50..975, inner paper pages x84..1452/y87..932. Show the whole outside cover, thin layered page block, gentle central paper curve and a shallow contact shadow on a quiet warm-neutral surface. Never crop the book. This geometry is a repeatable master for five pages of the same album. Use flat scanned paper/photo collage with slight raised scissor-cut edges; avoid elaborate 3D popups, embroidery, felt, glitter, decorative sticker heaps or glossy modern product photography. New photographic people must be fictional, with plausible late-Soviet/1990s domestic styling and imperfect printed-film grain. Faces are neutral, reflective or at most a tiny closed-lip smile; no teeth-showing advertising smiles. Do not copy any reference person's identity. Ordinary photographs stay RECTANGULAR, with no circles, ovals or rounded masks. Explicit figure/head cutouts may have their actual scissor-cut human contours. Keep all faces, heads and any important lettering wholly on one paper page, well outside x718..818 around the gutter. Preserve natural anatomy. Leave generous calm unprinted paper or flat colour fields, around 50-70 percent of the spread. No hands holding the book, outside props, audio symbols, playback controls, brands, logos, addresses, real document numbers, slogans, watermark or extra readable microtext. Only the requested short Cyrillic title may be readable. Do not copy any quote or poster headline from a reference.\n\nImage1 is only a reference for a monochrome child cutout whose gesture continues into a simple hand-drawn house and for restrained torn grey/red diagonal paper. Do not copy its slogans, cranes, political meaning or dense black poster ground. Album cover: plain warm grey #7A7770. Pages: warm grey paper #DDD7CD, one subdued brick-red #963B37 paper fragment and graphite #343433 lines. On the LEFT lower page, one new fictional child in ordinary 1990s clothes is seen from behind, standing and raising one arm with a pencil or chalk. Keep the complete head and raised hand left of x650, with no exaggerated expression or pose. The photographed hand ends exactly where a thin imperfect graphite line begins. That line becomes a large very simple child-drawn house across the RIGHT lower page, with only a roof, door and a few windows; do not place photographs inside these windows. Use just two broad diagonal paper surfaces, not many scraps. Leave the upper right quiet. Exact small printed Cyrillic title on the RIGHT upper page: \"Наш дом\". Only one photographic person, no additional faces.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-1f510ec4-dbbf-4465-bd74-847920be626c.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-04.png",
+          "sha256": "d3722aad31f422a3ad8216b241aeab6acc9164237c409cad5fd9d447d593fa7d",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "generatedFile": "exec-05b6b364-a68d-4692-8964-92eaaa015e69.png",
+      "sourceSha256": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1
+    },
+    {
+      "id": "spoon-days--01",
+      "page": 1,
+      "title": "Вот такой я",
+      "note": "Одна крупная детская голова с синей ложкой на носу внизу справа и много белого фона.",
+      "alt": "Крупная цветная вырезка ребёнка с синей ложкой на носу и спокойным забавным выражением.",
+      "source": "originals/spoon-days--01.png",
+      "albumId": "spoon-days",
+      "prompt": "Use case: product-mockup. Create ONE new, complete, physical open family photo album spread, landscape 1536x1024. This is final book artwork, not a poster, website, contact sheet or app interface. Camera: strictly overhead and square to the book, with the spine straight and vertical at x768. Centre the same rectangular book geometry: outside cover approximately x40..1495/y50..975, inner paper pages x84..1452/y87..932. Show the whole outside cover, thin layered page block, gentle central paper curve and a shallow contact shadow on a quiet warm-neutral surface. Never crop the book. This geometry is a repeatable master for five pages of the same album. Use flat scanned paper/photo collage with slight raised scissor-cut edges; avoid elaborate 3D popups, embroidery, felt, glitter, decorative sticker heaps or glossy modern product photography. New photographic people must be fictional, with plausible late-Soviet/1990s domestic styling and imperfect printed-film grain. Faces are neutral, reflective or at most a tiny closed-lip smile; no teeth-showing advertising smiles. Do not copy any reference person's identity. Ordinary photographs stay RECTANGULAR, with no circles, ovals or rounded masks. Explicit figure/head cutouts may have their actual scissor-cut human contours. Keep all faces, heads and any important lettering wholly on one paper page, well outside x718..818 around the gutter. Preserve natural anatomy. Leave generous calm unprinted paper or flat colour fields, around 50-70 percent of the spread. No hands holding the book, outside props, audio symbols, playback controls, brands, logos, addresses, real document numbers, slogans, watermark or extra readable microtext. Only the requested short Cyrillic title may be readable. Do not copy any quote or poster headline from a reference.\n\nImage1 is the reference for a very large flat photographic childhood head cutout, a harmless amusing spoon pose, plain white space and simple dark blue handwriting. Create a different fictional child, not the same person. Album cover: plain muted navy #6A7891; both pages: nearly white matte paper #FAF9F5 with extremely subtle fibres, not yellow antique parchment. Dark blue ink #173A8A is the only graphic accent. Place ONE large colour photographic head cutout low on the RIGHT page, entirely around x950..1350/y420..870, complete chin, ears, forehead and hair visible with a natural scissor-cut edge. The child has gently pursed closed lips and a serious attentive, slightly amused expression, balancing one plain blue plastic spoon vertically on the bridge of the nose. Keep eyes plausible and no broad smile, tongue, extra spoon or grotesque distortion. Use a slightly faded 1990s flash-print appearance, not glossy contemporary portrait retouching. Leave almost the entire LEFT page and much of the upper right empty white paper. On the LEFT upper page, put only the exact relaxed dark-blue handwritten Cyrillic title \"Вот такой я\". No frames, stickers, cloth patches, extra photographs or English words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "generatedFile": "exec-9e9cc50b-0464-4315-8af4-fddd1bc4cc86.png",
+      "sourceSha256": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1
+    },
+    {
+      "id": "courtyard-blue--02",
+      "albumId": "courtyard-blue",
+      "page": 2,
+      "title": "Едем к бабушке",
+      "note": "Автобус в нижней полосе, билет и один семейный снимок на свободном синем поле.",
+      "alt": "Старый автобус, бумажный билет и прямоугольная семейная фотография.",
+      "source": "originals/courtyard-blue--02.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page2 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nPlace the exact Cyrillic title \"Едем к бабушке\" in restrained bold dark type high on the RIGHT page. On the LEFT lower half place one long contour-cut photograph of a faded cream 1980s suburban bus, front and all wheels fully visible, facing right, ending before x700. A small unlettered blue bus ticket is high left. On the RIGHT lower half one small straight rectangular 1990s film print shows a grandmother and child waiting together with a cloth bag, neutral faces, no grins. Keep a solid matte blue rectangular band as a low ground on left, upper cream fields mostly empty. Do not repeat the pilot standing schoolboy or apartment building.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/courtyard-blue--01.png",
+          "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-20c34257-a4c7-4475-a983-0e3e8cefef33.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-01.png",
+          "sha256": "9a8ab98d406c6694b49b7f80787db01f3e40ccedd9120a78e1e9fa46a8b08b17",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "0845ce37fca616989c169262e478d980a0adb5ca35f56bf55b1cf70df5c88234",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "courtyard-blue--03",
+      "albumId": "courtyard-blue",
+      "page": 3,
+      "title": "Свой подоконник",
+      "note": "Архитектурный фрагмент и один домашний портрет, много чистой бумаги.",
+      "alt": "Вырезка окна жилого дома и семейный портрет рядом.",
+      "source": "originals/courtyard-blue--03.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page3 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact title \"Свой подоконник\", dark narrow bold type at upper LEFT. On LEFT below it, a small rectangular colour film portrait shows a calm mother and child at their kitchen windowsill, heads completely visible. RIGHT lower page has a larger contour-cut monochrome concrete window bay with a sill, a small potted plant and curtain, seen straight on; this architectural photograph stays within x875..1420, does not fill the whole page. One tall muted blue paper strip behind the right window, otherwise grey cream empty paper. No giant person, bus, ticket, schoolbag or full apartment facade.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/courtyard-blue--01.png",
+          "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-20c34257-a4c7-4475-a983-0e3e8cefef33.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-01.png",
+          "sha256": "9a8ab98d406c6694b49b7f80787db01f3e40ccedd9120a78e1e9fa46a8b08b17",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "d6adf211b9405b02c8e2c6779be8ae11786c146eac13bc3293194e4d65c5103e",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "courtyard-blue--04",
+      "albumId": "courtyard-blue",
+      "page": 4,
+      "title": "После уроков",
+      "note": "Ростовая вырезка школьника соседствует с одним маленьким снимком знакомого двора.",
+      "alt": "Спокойный ребёнок со школьной сумкой и небольшой прямоугольный снимок двора.",
+      "source": "originals/courtyard-blue--04.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page4 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact title \"После уроков\" in dark condensed type at upper RIGHT. A medium contour-cut 1990s schoolchild sitting sideways on a low concrete courtyard step is on lower RIGHT, wearing a plain jacket and holding a closed notebook on lap, calm closed lips, whole head/legs inside this page. LEFT middle has one small landscape rectangular print of an empty familiar courtyard, swing and birch tree, all print edges visible. A broad low horizontal blue paper slab supports the small left print only. Leave the top and gutter empty. No standing front-facing pilot figure, no repeating house facade.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/courtyard-blue--01.png",
+          "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-20c34257-a4c7-4475-a983-0e3e8cefef33.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-01.png",
+          "sha256": "9a8ab98d406c6694b49b7f80787db01f3e40ccedd9120a78e1e9fa46a8b08b17",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "9a6ab9855c3cd59e06f3f8ec5b4adea09fc91b78a3e14da05baf0d11eeb8d7d2",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "courtyard-blue--05",
+      "albumId": "courtyard-blue",
+      "page": 5,
+      "title": "Вернулись домой",
+      "note": "Семейная вырезка сгруппирована справа, маленький фасад остаётся слева.",
+      "alt": "Семья у дома в бумажном коллаже с синими акцентами.",
+      "source": "originals/courtyard-blue--05.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page5 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact title \"Вернулись домой\" high LEFT in quiet dark bold type. On lower RIGHT one medium-wide contour-cut family group of father, mother and schoolchild stands close together in simple 1990s clothes, all three heads between x930 and1390, tiny closed-mouth expressions, feet visible. LEFT bottom holds one small rectangular monochrome facade print under the title with one muted-blue handwritten line, no words beyond title. Two flat modest blue paper corners balance the outer edges. The group must be compact, no head or limb within x718..818. Do not repeat the giant pilot building or schoolbag.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/courtyard-blue--01.png",
+          "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-20c34257-a4c7-4475-a983-0e3e8cefef33.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-01.png",
+          "sha256": "9a8ab98d406c6694b49b7f80787db01f3e40ccedd9120a78e1e9fa46a8b08b17",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "acd93402b5cf9fd8e24a776642e5e6aa0c022ebd3be4abd60fb08779315a23dd",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "cream-notes--02",
+      "albumId": "cream-notes",
+      "page": 2,
+      "title": "Кухонный разговор",
+      "note": "Маленькая прямоугольная фотография семьи и отдельно увеличенная вырезка чашки.",
+      "alt": "Небольшой семейный снимок и крупная фотографическая чашка.",
+      "source": "originals/cream-notes--02.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page2 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact short olive handwritten title \"Кухонный разговор\" high LEFT. On LEFT middle one small landscape rectangular film print with white paper border shows two adults and one child at a modest 1990s kitchen table, quiet closed mouths, all faces visible. On RIGHT lower outer quarter one enlarged photograph cutout of a plain pale ceramic tea mug on a small saucer, no brand, one single olive pen curve pointing gently toward it. The mug is an object cutout, not a person. Keep upper right and lower left mostly unprinted warm cream. Do not repeat the seated armchair portrait or book pile from reference.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/cream-notes--01.png",
+          "sha256": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "bcd1d70db12722101bac4b4c10455d9710770c5d0f50c2313bcfe5384e375e45",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "cream-notes--03",
+      "albumId": "cream-notes",
+      "page": 3,
+      "title": "Собрались на дачу",
+      "note": "Ростовая семейная вырезка с сумками и маленький кадр у поезда.",
+      "alt": "Семья с дорожными сумками и один небольшой снимок поезда.",
+      "source": "originals/cream-notes--03.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page3 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact olive handwritten title \"Собрались на дачу\" high RIGHT. On LEFT lower page one modest contour-cut family group with cloth bags, father and mother with a child, late 1980s ordinary clothes, all neutral closed-lip faces and all figures complete; compact group ends by x675. On RIGHT lower page a very small horizontal rectangular print of a green commuter train at a rural platform, no readable signage, no faces. Add one simple olive pen underline beneath the train. 60 percent of cream ragpaper empty, no ticket pile or map, no repeated sitting armchair.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/cream-notes--01.png",
+          "sha256": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "d6224ccdbb245da2708df20a8900557da176e71936673f2a6027e8f0860ae714",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "cream-notes--04",
+      "albumId": "cream-notes",
+      "page": 4,
+      "title": "За одним столом",
+      "note": "Снимок совместного чтения и отдельная детская вырезка с рисунком.",
+      "alt": "Прямоугольная фотография чтения и ребёнок с бумажным рисунком.",
+      "source": "originals/cream-notes--04.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page4 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact olive handwritten title \"За одним столом\" high LEFT. On LEFT lower outer corner one rectangular film print shows a father reading a large picture book to a younger child at a small table, closed mouths, full heads. On RIGHT lower outer quarter a separate small full-body contour-cut schoolchild holds a plain drawing of a blue house, relaxed neutral face, no text on the drawing. One olive doodle line connects the two areas through EMPTY lower paper without crossing a human. Keep center and upper fields very spacious. No mug or book pile cutout reused.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/cream-notes--01.png",
+          "sha256": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "39ac082576c82de6cb9e7b90390bc5980da8d9944e5ef9066c8a3f0b13d28f2d",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "cream-notes--05",
+      "albumId": "cream-notes",
+      "page": 5,
+      "title": "Оставим на память",
+      "note": "Плоский конверт с двумя видимыми отпечатками и крупная деталь рук.",
+      "alt": "Открытый бумажный конверт с фотографиями и снимок рук.",
+      "source": "originals/cream-notes--05.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page5 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact olive handwritten title \"Оставим на память\" upper RIGHT. On LEFT lower page an opened flat buff envelope holds TWO clearly separated small rectangular film prints protruding upward, one domestic adult portrait and one child at a window, faces fully above the envelope edge and entirely left of x700. On RIGHT lower outer corner one modest rectangular macro print shows two natural adult hands gently sorting an unlettered paper photograph, normal finger anatomy. A single thin olive arrow, generous empty cream paper. No full-body person and no circular image masks. Envelope flap may overlap print corners but never eyes or faces.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/cream-notes--01.png",
+          "sha256": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "c82248439ced37d946326dd266c8e44c363280a4898485570dcd16aba2a54875",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 3
+    },
+    {
+      "id": "carpet-red--02",
+      "albumId": "carpet-red",
+      "page": 2,
+      "title": "Бабушкин сервант",
+      "note": "Вырезка серванта соседствует с цветным детским портретом, не закрывая свободный фон.",
+      "alt": "Старый сервант и спокойная детская вырезка на бумажной странице.",
+      "source": "originals/carpet-red--02.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page2 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact Cyrillic serif title \"Бабушкин сервант\" high RIGHT. On LEFT lower page place a contour-cut photograph of a modest dark walnut Soviet glass cupboard with a few plain cups, its whole top and feet visible, bounded x150..610. On RIGHT lower outer quarter place one colour head-and-shoulders cutout of a fictional 1990s child in a plain knit top, calm closed lips and a slight inquisitive tilt, whole hair and chin visible, no spoon. Behind the LEFT cupboard a small irregular faded burgundy carpet paper fragment covers under15percent of the spread. No walking adult or bus. Keep the upper fields and gutter empty.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/carpet-red--01.png",
+          "sha256": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-9c16eee3-1202-4a33-8947-da7f4906e3a6.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-03.png",
+          "sha256": "f1968665fc4484183ea03a186dcc123bcb188cafb5cc2719535482a15a512ea8",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "70c022019e5afaf757c679def0fa1b7657aec973e1b3b54da906555fd16e4e95",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "carpet-red--03",
+      "albumId": "carpet-red",
+      "page": 3,
+      "title": "Гости на пороге",
+      "note": "Узкий семейный снимок и крупная фотографическая деталь рук с цветами.",
+      "alt": "Семейный снимок и вырезка рук с небольшим букетом.",
+      "source": "originals/carpet-red--03.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page3 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact quiet serif title \"Гости на пороге\" at upper LEFT. One narrow vertical rectangular faded film print on LEFT lower half shows three adults standing at a flat doorway, subdued closed-mouth expressions, all heads within its full white border. On RIGHT lower half a much larger contour-cut photographic detail shows two natural adult hands holding a simple modest bunch of asters wrapped in plain paper, no body or face; whole bouquet stays right of x900. A short torn burgundy carpet strip anchors the outer right bottom edge, cream remains predominant. Avoid full-body walking silhouette, bus and decorative flower stickers.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/carpet-red--01.png",
+          "sha256": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-9c16eee3-1202-4a33-8947-da7f4906e3a6.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-03.png",
+          "sha256": "f1968665fc4484183ea03a186dcc123bcb188cafb5cc2719535482a15a512ea8",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "0043fda24a7aebc55f064560ed7d235c2dc7447a100afe77c91c4bfb517ee239",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "carpet-red--04",
+      "albumId": "carpet-red",
+      "page": 4,
+      "title": "Воскресный телевизор",
+      "note": "Вырезка старого телевизора и один обычный семейный кадр.",
+      "alt": "Бумажный коллаж со старым телевизором и семейной фотографией.",
+      "source": "originals/carpet-red--04.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page4 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact serif title \"Воскресный телевизор\" high RIGHT. On LEFT lower outer page a large flat photographic contour cutout of a squat old wood-sided CRT television, unplugged and silent, no logo and no media controls, its screen shows only dull blank grey reflection. On RIGHT lower middle one small rectangular 1990s family print shows a grandmother and child seated together on a sofa with calm faces and complete heads, no giant cutout people. A small rectangular faded burgundy carpet remnant behind the television only. Wide cream blank fields, no speech, music notes, playback icons or audio imagery.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/carpet-red--01.png",
+          "sha256": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-9c16eee3-1202-4a33-8947-da7f4906e3a6.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-03.png",
+          "sha256": "f1968665fc4484183ea03a186dcc123bcb188cafb5cc2719535482a15a512ea8",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "47e65f568c3af442e7a4bf07dae3a48a3cecf80302c097656c1e4f27a13a9620",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "carpet-red--05",
+      "albumId": "carpet-red",
+      "page": 5,
+      "title": "Переезд на дачу",
+      "note": "Низкая полоса старого автобуса и семейная фигура с сумкой на кремовом поле.",
+      "alt": "Старый автобус и семья с сумкой в спокойном бумажном коллаже.",
+      "source": "originals/carpet-red--05.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page5 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact serif title \"Переезд на дачу\" high LEFT. The LEFT lower page has one long low contour-cut photograph of a cream vintage bus seen entirely from the side, wheels and front intact, ending before x700. RIGHT lower page has a smaller colour contour-cut father sitting on a fabric travel bag next to a child, both complete, quiet closed mouths, heads x1040..1350. A faded burgundy carpet fragment forms a small angled patch behind the RIGHT bag, no full carpet background. Keep center and upper two thirds cream and clear. Do not repeat the pilot walking mother or diagonal placement of that bus print.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/carpet-red--01.png",
+          "sha256": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-9c16eee3-1202-4a33-8947-da7f4906e3a6.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-03.png",
+          "sha256": "f1968665fc4484183ea03a186dcc123bcb188cafb5cc2719535482a15a512ea8",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "eaa9c745b52537e485aab51ba7bb81f7b11108ae096ae4ea232f796a4c3076af",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "pencil-house--02",
+      "albumId": "pencil-house",
+      "page": 2,
+      "title": "Окна во двор",
+      "note": "Крупный спокойный профиль и нарисованные окна с двумя обычными прямоугольными отпечатками.",
+      "alt": "Детский профиль и карандашные окна с небольшими фотографиями.",
+      "source": "originals/pencil-house--02.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page2 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact dark Cyrillic title \"Окна во двор\" upper RIGHT in plain restrained type. On LEFT lower outer page one large monochrome child profile contour cutout faces inward, calm closed lips, head fully inside x160..580, neck and shoulder visible. On RIGHT lower page two simple graphite-drawn window rectangles at different heights each contain one small ordinary rectangular film print, one child in courtyard and one adult by window, all print borders and faces intact. A broad muted grey diagonal paper field under left portrait and a SMALL torn brick-red triangle at far right. Keep upper center empty. No round masks, no house facade with many windows.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/pencil-house--01.png",
+          "sha256": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-1f510ec4-dbbf-4465-bd74-847920be626c.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-04.png",
+          "sha256": "d3722aad31f422a3ad8216b241aeab6acc9164237c409cad5fd9d447d593fa7d",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "94c3c36b003d944eaa194a81f0f3d8549fb76e34b172b7fd596d24a0b0083270",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 3
+    },
+    {
+      "id": "pencil-house--03",
+      "albumId": "pencil-house",
+      "page": 3,
+      "title": "Мел на асфальте",
+      "note": "Ростовая вырезка ребёнка с мелом, небольшой снимок старых кед и нарисованные классики.",
+      "alt": "Ребёнок рисует мелом классики рядом с прямоугольным снимком старых кед.",
+      "source": "originals/pencil-house--03.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page3 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact dark title \"Мел на асфальте\" upper LEFT. On RIGHT lower page a full-body monochrome contour-cut child bends slightly while drawing with chalk, head and all limbs entirely x950..1360, safe natural anatomy, looking down rather than broad smile. LEFT lower page one small rectangular closeup film print of two worn children shoes on asphalt, no extra limbs. A simple graphite hopscotch pattern runs on the bare paper between these two areas, no numerals, no face near gutter. A low torn grey strip and modest brick-red corner only, large empty upper paper.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/pencil-house--01.png",
+          "sha256": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-1f510ec4-dbbf-4465-bd74-847920be626c.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-04.png",
+          "sha256": "d3722aad31f422a3ad8216b241aeab6acc9164237c409cad5fd9d447d593fa7d",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "04b7941413b5469cfbdcca0eedbdc61acccb692bb17891858a0bd9bc3d263fe3",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "pencil-house--04",
+      "albumId": "pencil-house",
+      "page": 4,
+      "title": "Папин чертёж",
+      "note": "Прямоугольное фото за столом и одна увеличенная деталь линейки и рук.",
+      "alt": "Снимок взрослого за столом и крупная деталь рук с линейкой.",
+      "source": "originals/pencil-house--04.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page4 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact dark title \"Папин чертёж\" upper RIGHT. On LEFT lower outer page one modest rectangular monochrome photograph shows a calm father at a kitchen table leaning over a paper plan with a pencil, full head and shoulders within the print. On RIGHT lower outer quarter one enlarged contour-cut photographic detail of two natural adult hands using a wooden ruler and pencil on blank paper, clean normal fingers; the ruler points toward but ends before x820. One thin graphite drawn roofline low center and a flat small brick-red diagonal patch left. No head cutout, no photo windows, generous empty grey cream paper.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/pencil-house--01.png",
+          "sha256": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-1f510ec4-dbbf-4465-bd74-847920be626c.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-04.png",
+          "sha256": "d3722aad31f422a3ad8216b241aeab6acc9164237c409cad5fd9d447d593fa7d",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "ce52ef79cb03c92b29f63437ea87cba9c96bf8b85ec0230d01d2f9157beaba2a",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "pencil-house--05",
+      "albumId": "pencil-house",
+      "page": 5,
+      "title": "Дом построен",
+      "note": "Семейная вырезка стоит на одной нарисованной линии, большое свободное серое поле.",
+      "alt": "Семейные фигуры на карандашной линии рядом с простым рисунком дома.",
+      "source": "originals/pencil-house--05.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page5 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact dark title \"Дом построен\" upper LEFT. A SMALL medium-width contour-cut family group of three, two adults and one child, stands close on lower LEFT x150..650 along a single graphite-drawn ground line, quiet closed-lip faces and whole heads. On RIGHT lower page a large simple childish graphite house drawing with one door and two EMPTY windows, no pictures inside, and a tiny brick-red paper chimney. Top two thirds mostly calm warm-grey paper, only one grey diagonal torn corner. Keep all people entirely left; only the ground line may cross gutter. Do not recreate pilot solitary boy raising arm.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/pencil-house--01.png",
+          "sha256": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-1f510ec4-dbbf-4465-bd74-847920be626c.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-04.png",
+          "sha256": "d3722aad31f422a3ad8216b241aeab6acc9164237c409cad5fd9d447d593fa7d",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "81810f08899ec19f6d0db588d7caa80e2c019d63726c4a83014222958e0015e4",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1
+    },
+    {
+      "id": "spoon-days--02",
+      "albumId": "spoon-days",
+      "page": 2,
+      "title": "Шапка велика",
+      "note": "Одна небольшая ростовая фигура в слишком большой шапке слева, несколько простых синих штрихов.",
+      "alt": "Ребёнок в большой шапке на свободной белой странице.",
+      "source": "originals/spoon-days--02.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page2 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact bold simple blue handwritten Cyrillic title \"Шапка велика\" upper RIGHT. On LEFT lower outer page one SMALL whole-body photographic contour cutout of a 1990s child in a comically oversized wool hat and plain jacket, sleeves slightly long, neutral closed lips and curious eyes; whole hat, boots, hands and face visible, x210..520,y420..840. No spoon on nose, no giant head. Add just two rough blue pen rays beside the hat, no text beyond title, 70percent open near-white paper. No other photos or embellishment.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/spoon-days--01.png",
+          "sha256": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "68e948a03eddb6761f8b7eccc9d5a09dbc0afc50141e4ac4b3f114ecd1a9fdc3",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1
+    },
+    {
+      "id": "spoon-days--03",
+      "albumId": "spoon-days",
+      "page": 3,
+      "title": "Серьёзное чаепитие",
+      "note": "Маленький прямоугольный снимок двоих за столом и одна отдельная синяя ложка.",
+      "alt": "Спокойные дети за чаем и вырезка синей ложки.",
+      "source": "originals/spoon-days--03.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page3 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact plain blue handwritten title \"Серьёзное чаепитие\" upper LEFT, all words fit within left page. On RIGHT lower outer quarter place one small landscape rectangular 1990s flash photograph with a complete plain white print border, showing TWO children quietly sitting at a modest tea table, attentive neutral expressions and closed lips, their heads both fully visible. On LEFT bottom a separate small flat cutout of a single blue plastic spoon lies diagonally, with one tiny blue ink loop next to it. Wide near-white space. No head cutout, no floating body parts, no second family print.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/spoon-days--01.png",
+          "sha256": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "5f827e58dbab066e28e4ce2995c0a57fff80742e4e577b3213403238c559276b",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "spoon-days--04",
+      "albumId": "spoon-days",
+      "page": 4,
+      "title": "Есть секрет",
+      "note": "Одна ростовая вырезка с руками за спиной и пара линий синей ручкой.",
+      "alt": "Ребёнок с руками за спиной на белом фоне с простыми синими линиями.",
+      "source": "originals/spoon-days--04.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page4 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact simple blue handwritten title \"Есть секрет\" upper LEFT. On lower RIGHT one medium height full-body photographic contour cutout of a fictional 1990s child standing in profile with both hands hidden naturally behind the back, looking toward the left, quiet closed-lip face with a tiny amused eye expression, complete hair and shoes. Keep figure x1080..1320,y350..850, no head near gutter. Two short blue pen strokes only at lower left, near-white background very open. No spoon, hat, extra photographs, hearts, stars or decorations.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/spoon-days--01.png",
+          "sha256": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "b3ae5603e73a4cb88db5deea1cc013f9d181e000e2568757fecd06f0613b93bb",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1
+    },
+    {
+      "id": "spoon-days--05",
+      "albumId": "spoon-days",
+      "page": 5,
+      "title": "Очень похожи",
+      "note": "Две разновозрастные фотографические головы по диагонали с короткой синей подписью.",
+      "alt": "Два спокойных семейных портрета разных возрастов на белой бумаге.",
+      "source": "originals/spoon-days--05.png",
+      "prompt": "Create the NEXT physical scrapbook spread as an image EDIT guided by Reference1. Output one opaque1536x1024 image, no collage contact sheet. PRESERVE EXACTLY the reference book outer contour, cover colour/material, thin page block, fixed overhead camera, same scale and paper corners, gutter atx768, same ambient beige tabletop and soft shadow. Retain the exact inner paper texture and its boundaries. Replace ALL previous interior photographs, title and decorative paper with a new composition described below; do not retain the previous person or objects. This is page5 of the SAME real album, not a different book. Reference2 is only the original style language, never copy its people identity or any slogans.\n\nExact simple blue handwritten title \"Очень похожи\" upper LEFT. TWO photographic contour-cut heads of fictional family members at different ages on otherwise near-white paper: a smaller older adult man head with modest knit collar on lower LEFT x240..510,y560..820 and a slightly larger child head-and-neck on mid RIGHT x1030..1330,y390..740, both with calm closed-lip expressions, complete hair, ears and chins. They resemble family but are distinct ages, no spoon. One single loose blue pen line under each, no arrows across gutter. More than60percent blank paper, no round masks or rectangular portrait frames.\n\nUse convincing flat scanned paper photo collage with slight scissors-cut edges, subtle pasted paper lift; no new3D pop-up, embroidery, felt, digital UI, poster, grids, glossy ad look, stickers or decorative overload. New FICTIONAL late-Soviet/1990s domestic people, printed-film grain, ordinary clothes, closed lips, neutral or very small soft smile, no teeth. Never copy the user reference identity. Ordinary prints rectangular with full edge; human cutouts follow a true silhouette. No significant face, head, text, hands or other important object within the quiet fold bandx718..818. Entire head and body on ONE page. Keep45-70percent plain paper or flat calm fields. No props outside book, holding hands, branding, addresses, dates, numbers, slogans, watermark, audio/playback symbols or microtext. Only the ONE exact Cyrillic title specified, no additional words. Book still perfectly complete and centered.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "generated_album_reference",
+          "source": "originals/spoon-days--01.png",
+          "sha256": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba",
+          "role": "same_book_camera_material_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": true,
+      "sourceSha256": "c1367eb77f7e1e03f3f6d1b3646735ab94acea97f687a23d516f6b7c179db3c3",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2
+    },
+    {
+      "id": "notebook-days--01",
+      "albumId": "notebook-days",
+      "page": 1,
+      "title": "Бумажный самолётик",
+      "note": "Детская вырезка за столом и увеличенный бумажный самолётик на тетрадном поле.",
+      "alt": "Ребёнок за столом рядом с плоской вырезкой бумажного самолётика.",
+      "source": "originals/notebook-days--01.png",
+      "prompt": "Generate one photorealistic flat physical open family scrapbook, one single spread not a contact sheet. Opaque1536x1024 landscape image, perfectly overhead fixed camera, complete rectangular book centered with exterior cover aroundx40..1495,y50..975, pages withinx80..1455,y88..933 and vertical gutterx768. Thin page block, real plain cover, soft subtle tabletopshadow, beige tabletop. No hands holding book, nothing outside book. This pilot will be reference for four matching later pages, preserve clean regular bookgeometry.\n\nOn the LEFT lower page a medium photographic contour-cut child seated at a plain school desk, 1990s sweater, whole head and both hands visible, looking quietly at a folded paper plane held close to the desk. On RIGHT lower outer page a single enlarged flat photographic cutout of an off-white folded paper airplane, seen from above, no dramatic3D pop-up shadow. Entire paper printed with VERY faint small grey-blue notebook squares and one muted red vertical margin at farLEFT. Simple blue ballpoint Cyrillic title \"Бумажный самолётик\" high RIGHT, broken into two short lines if needed, never crosses fold. Small plain ballpoint loop under left desk only. No ruler, oversized head, architectural house, mug, film frames or stitched textiles. New dark school-green plain book cover. Keep60percent grid paper mostly clear.\n\nReference images specify mood, printed-film grain, collage freedom and quiet faces ONLY; do not copy any person identity, slogans or words. All photographed people are NEW FICTIONAL ordinary late-Soviet/1990s people with natural faces, neutral or tiny closed-lip smiles, no teeth. No child/adult head, face, hand or important lettering may enterx718..818 fold band; keep each whole human on ONE page. Normal photographs rectangular, photo-cutout people follow silhouette not round masks. Keep40-70percent calm background. No felt, embroidery, lace, 3Dpopup, glitter, stickers, glossy ad, devices, website controls, music, audio, playbuttons, logos, brands, dates, numbers, watermark or extra microtext. Only exact title requested; use correct Cyrillic.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "family-xerox--01",
+      "albumId": "family-xerox",
+      "page": 1,
+      "title": "Простой выходной",
+      "note": "Растровый семейный снимок и большая вырезка домашнего стула с одним охристым акцентом.",
+      "alt": "Чёрно-белый семейный отпечаток и вырезка стула на газетной бумаге.",
+      "source": "originals/family-xerox--01.png",
+      "prompt": "Generate one photorealistic flat physical open family scrapbook, one single spread not a contact sheet. Opaque1536x1024 landscape image, perfectly overhead fixed camera, complete rectangular book centered with exterior cover aroundx40..1495,y50..975, pages withinx80..1455,y88..933 and vertical gutterx768. Thin page block, real plain cover, soft subtle tabletopshadow, beige tabletop. No hands holding book, nothing outside book. This pilot will be reference for four matching later pages, preserve clean regular bookgeometry.\n\nCreate a quiet photocopied family newspaper collage on warm grey-beige NEWSPRINT: visible fine monochrome halftone dots and slightly uneven cheap black printing, NO actual news columns or body text. On LEFT lower page one narrow vertical rectangular blackwhite film print shows a calm father and child together at home, whole heads and plain white border. On RIGHT lower outer page one much larger photographic contour cutout of a simple empty curved wooden kitchen chair, worn seat visible, entirely on right page. Behind chair one small flat warm OCHRE rectangle, the sole colour accent covering under12percent of spread. Exact Cyrillic title \"Простой выходной\" upper LEFT in restrained old newspaper serif, one short thin horizontal printer rule below. Warm paper mostly blank55-65percent, no torn redpaper, notebookgrid, buildings, carpet, bluepen or embroidery. New plain dull warm-grey paperboard book cover.\n\nReference images specify mood, printed-film grain, collage freedom and quiet faces ONLY; do not copy any person identity, slogans or words. All photographed people are NEW FICTIONAL ordinary late-Soviet/1990s people with natural faces, neutral or tiny closed-lip smiles, no teeth. No child/adult head, face, hand or important lettering may enterx718..818 fold band; keep each whole human on ONE page. Normal photographs rectangular, photo-cutout people follow silhouette not round masks. Keep40-70percent calm background. No felt, embroidery, lace, 3Dpopup, glitter, stickers, glossy ad, devices, website controls, music, audio, playbuttons, logos, brands, dates, numbers, watermark or extra microtext. Only exact title requested; use correct Cyrillic.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-20c34257-a4c7-4475-a983-0e3e8cefef33.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-01.png",
+          "sha256": "9a8ab98d406c6694b49b7f80787db01f3e40ccedd9120a78e1e9fa46a8b08b17",
+          "role": "style_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "film-weekend--01",
+      "albumId": "film-weekend",
+      "page": 1,
+      "title": "Один рулон",
+      "note": "Одна плоская контактная полоса с тремя семейными сценами и пустым кадром у сгиба.",
+      "alt": "Три семейные сцены в одной горизонтальной полосе фотоплёнки.",
+      "source": "originals/film-weekend--01.png",
+      "prompt": "Generate one photorealistic flat physical open family scrapbook, one single spread not a contact sheet. Opaque1536x1024 landscape image, perfectly overhead fixed camera, complete rectangular book centered with exterior cover aroundx40..1495,y50..975, pages withinx80..1455,y88..933 and vertical gutterx768. Thin page block, real plain cover, soft subtle tabletopshadow, beige tabletop. No hands holding book, nothing outside book. This pilot will be reference for four matching later pages, preserve clean regular bookgeometry.\n\nWarm light-grey PHOTO MOUNT CARD, matte smooth paper and only one long FLAT developed35mm film contact strip across the lower middle. The strip has exactly FOUR successive full rectangular frames: LEFT frame1 a mother with child quietly by a kitchen window, LEFT frame2 a child holding a plain toy; central blank opaque dark frame across gutter bandx680..855 with NO people; RIGHT frame4 a father and child at a courtyard bench, all complete heads and closed lips. Three actual photo-scenes in total, no face crosses fold. The long contact strip rests flat and has small realistic sprocket perforations, NO readable film numbers, no curled film ribbon and no stacked2x2 grids. Exact small Cyrillic serif title \"Один рулон\" upper RIGHT, generous blank lightgrey upper half and lower margin. One tiny warm-brown tape tab away from faces. New plain slate-grey album cover, no velvet, scrapbook lace or giant head.\n\nReference images specify mood, printed-film grain, collage freedom and quiet faces ONLY; do not copy any person identity, slogans or words. All photographed people are NEW FICTIONAL ordinary late-Soviet/1990s people with natural faces, neutral or tiny closed-lip smiles, no teeth. No child/adult head, face, hand or important lettering may enterx718..818 fold band; keep each whole human on ONE page. Normal photographs rectangular, photo-cutout people follow silhouette not round masks. Keep40-70percent calm background. No felt, embroidery, lace, 3Dpopup, glitter, stickers, glossy ad, devices, website controls, music, audio, playbuttons, logos, brands, dates, numbers, watermark or extra microtext. Only exact title requested; use correct Cyrillic.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-9c16eee3-1202-4a33-8947-da7f4906e3a6.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-03.png",
+          "sha256": "f1968665fc4484183ea03a186dcc123bcb188cafb5cc2719535482a15a512ea8",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "wrapper-memories--01",
+      "albumId": "wrapper-memories",
+      "page": 1,
+      "title": "Ягоды из пиалы",
+      "note": "Небольшая детская вырезка с пиалой ягод и семейный отпечаток рядом с двумя тонкими фантиками.",
+      "alt": "Ребёнок с ягодами и маленький семейный снимок с бумажными фантиками.",
+      "source": "originals/wrapper-memories--01.png",
+      "prompt": "Generate one photorealistic flat physical open family scrapbook, one single spread not a contact sheet. Opaque1536x1024 landscape image, perfectly overhead fixed camera, complete rectangular book centered with exterior cover aroundx40..1495,y50..975, pages withinx80..1455,y88..933 and vertical gutterx768. Thin page block, real plain cover, soft subtle tabletopshadow, beige tabletop. No hands holding book, nothing outside book. This pilot will be reference for four matching later pages, preserve clean regular bookgeometry.\n\nCalm matte pale BUTTER-CREAM paper with domestic wrapping-paper collage, not a candy advertisement. On LEFT lower outer page a medium contour-cut photograph of a fictional1990s child from waist up holding a plain ceramic bowl of raspberries, quiet attentive eyes and closed lips, complete hair, arms and bowl. On RIGHT lower outer page one SMALL landscape rectangular colour print shows a grandmother and child at a wooden kitchen table, all heads complete and tiny soft closed-mouth expressions. Under this print only TWO thin torn generic sweet-wrapper scraps with faded red stripes and muted brown-blue geometric print, unbranded and NO lettering or logos. Wrapper scraps stay flat, no shiny foil and no3D mosaic. Exact modest warm-brown serif Cyrillic title \"Ягоды из пиалы\" high RIGHT; sixtypercent butter-cream paper open, no huge head, carpet, notebook or photo film. New plain light-brown board album cover.\n\nReference images specify mood, printed-film grain, collage freedom and quiet faces ONLY; do not copy any person identity, slogans or words. All photographed people are NEW FICTIONAL ordinary late-Soviet/1990s people with natural faces, neutral or tiny closed-lip smiles, no teeth. No child/adult head, face, hand or important lettering may enterx718..818 fold band; keep each whole human on ONE page. Normal photographs rectangular, photo-cutout people follow silhouette not round masks. Keep40-70percent calm background. No felt, embroidery, lace, 3Dpopup, glitter, stickers, glossy ad, devices, website controls, music, audio, playbuttons, logos, brands, dates, numbers, watermark or extra microtext. Only exact title requested; use correct Cyrillic.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-549c5966-7f93-4769-8911-f7ed233ac950.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-02.png",
+          "sha256": "a610d2916e18529e474da030e605f724cb4d518bf692b59dc862cee95e943573",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "id": "two-inks--01",
+      "albumId": "two-inks",
+      "page": 1,
+      "title": "Из цветной бумаги",
+      "note": "Двухкрасочная деталь рук и маленькая вырезка ребёнка с игрушкой на плоских цветных обрывках.",
+      "alt": "Растровые руки и небольшая детская фигура в двухкрасочном бумажном коллаже.",
+      "source": "originals/two-inks--01.png",
+      "prompt": "Generate one photorealistic flat physical open family scrapbook, one single spread not a contact sheet. Opaque1536x1024 landscape image, perfectly overhead fixed camera, complete rectangular book centered with exterior cover aroundx40..1495,y50..975, pages withinx80..1455,y88..933 and vertical gutterx768. Thin page block, real plain cover, soft subtle tabletopshadow, beige tabletop. No hands holding book, nothing outside book. This pilot will be reference for four matching later pages, preserve clean regular bookgeometry.\n\nAn expressive but quiet TWO-INK handmade printed paper collage on matte warm SAND paper: only dark petrol TEAL and faded brick-red inks, subtle halftone printing and tiny imperfect registration, no full colour photographs. LEFT lower outer page one large diagonal photographic detail of two natural adult hands folding a plain paper sheet, printed in FADED BRICK monochrome, all fingers anatomically normal and ending beforex690. RIGHT lower outer page one SMALL full-body contour-cut1990s child holding a plain wooden pull-along toy, printed TEAL monochrome, calm closed lips, whole body and toy entirely right ofx940. Two broad flat irregular geometric colourpaper shards under these elements, never a curtain/frame, each limited area. Exact darkteal short Cyrillic title \"Из цветной бумаги\" upper LEFT in simple old book sans, restrained two lines if needed. At least55percent bare sand paper, no notebook, film strips, carpet, mug, gianthead or 3D. New muted teal-grey plain book cover.\n\nReference images specify mood, printed-film grain, collage freedom and quiet faces ONLY; do not copy any person identity, slogans or words. All photographed people are NEW FICTIONAL ordinary late-Soviet/1990s people with natural faces, neutral or tiny closed-lip smiles, no teeth. No child/adult head, face, hand or important lettering may enterx718..818 fold band; keep each whole human on ONE page. Normal photographs rectangular, photo-cutout people follow silhouette not round masks. Keep40-70percent calm background. No felt, embroidery, lace, 3Dpopup, glitter, stickers, glossy ad, devices, website controls, music, audio, playbuttons, logos, brands, dates, numbers, watermark or extra microtext. Only exact title requested; use correct Cyrillic.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-1f510ec4-dbbf-4465-bd74-847920be626c.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-04.png",
+          "sha256": "d3722aad31f422a3ad8216b241aeab6acc9164237c409cad5fd9d447d593fa7d",
+          "role": "style_reference"
+        },
+        {
+          "inputKind": "user_attachment",
+          "originalFilename": "codex-clipboard-ebcee9f3-bd01-47ee-98b2-a4d110683dcb.png",
+          "archivePath": "output/album-warm/five-spread-books-20261129/references/user-ref-05.png",
+          "sha256": "58ccce482057883facb3eba7dc0757977916f97217239b797487af442baa3182",
+          "role": "style_reference"
+        }
+      ],
+      "accepted": false
+    }
+  ]
+}

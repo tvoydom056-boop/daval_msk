@@ -1,118 +1,160 @@
 import { families, concepts } from './concepts.js';
+import { beginBookTurn, setBookGeometry } from './book-turn.js';
 
-const photoNames = {
-  'first-steps':'Малыш делает шаги между сидящими на полу взрослыми',
-  'family-album':'Две женщины разного возраста рассматривают раскрытый фотоальбом дома',
-  generations:'Четыре человека разного возраста позируют у входа в деревянный дом',
-  'summer-table':'Деревянный садовый стол со стульями среди зелени возле дома',
-  train:'Женщина и ребёнок сидят у столика возле окна в вагоне поезда',
-  seaside:'Мужчина и женщина стоят рядом на морском берегу',
-  courtyard:'Двор с деревьями, дорожкой, лавочкой и входом в жилой дом',
-  wedding:'Чёрно-белый свадебный снимок четырёх взрослых',
-  grandfather:'Пожилой мужчина читает раскрытую книгу двум детям на диване',
-  'recipe-cooking':'Две женщины разного возраста на кухне у стола с тестом и посудой',
-  'recipe-grandmother':'Пожилая женщина сидит у кухонного стола возле окна',
-  'recipe-hands':'Крупный план рук над тестом на посыпанном мукой столе',
-  'recipe-tea':'Две женщины смотрят в планшет за столом с чашками и выпечкой'
-};
-const slot = (page,x,y,w,h,rotation=0,frame='tape',shape='rect') => ({page,x,y,w,h,rotation,frame,shape});
-const layouts = {
-  portrait:{title:[9,6,82,18],note:[0,10,87,49,10],slots:[slot(0,8,27,82,58),slot(1,11,10,76,39,-2),slot(1,15,59,68,29,3),slot(0,65,71,27,24,5),slot(1,65,39,27,22,-4)]},
-  gallery:{title:[8,6,84,16],note:[0,12,74,63,19],slots:[slot(0,8,26,82,42,0,'corners'),slot(1,10,8,80,37,2,'corners'),slot(1,12,56,38,31,-3,'corners'),slot(1,57,59,32,28,4,'corners'),slot(0,65,72,27,22,-4,'corners')]},
-  pocket:{title:[9,6,82,18],note:[0,9,82,75,12],slots:[slot(0,9,28,79,51,-2),slot(1,12,10,76,35,-3),slot(1,52,53,38,29,3),slot(1,9,53,37,29,-3),slot(0,63,69,29,24,5)]},
-  editorial:{title:[8,6,84,16],note:[0,10,77,48,16],slots:[slot(0,8,25,84,45,0,'bare'),slot(1,8,8,84,44,0,'bare'),slot(1,8,63,39,26,0,'corners'),slot(1,55,63,37,26,0,'corners'),slot(0,64,76,27,19,0,'corners')]},
-  window:{title:[10,5,80,17],note:[0,8,87,53,10],slots:[slot(0,12,26,76,60,0,'stitched','arch'),slot(1,14,12,72,39,0,'stitched','arch'),slot(1,13,63,35,27,0,'corners','arch'),slot(1,56,63,32,27,0,'corners','arch'),slot(0,68,73,24,20,3)]},
-  quilt:{title:[9,6,80,18],note:[0,9,86,50,11],slots:[slot(0,12,28,76,55,-2,'stitched','soft'),slot(1,14,12,68,35,2,'stitched','soft'),slot(1,15,59,69,29,-3,'stitched','soft'),slot(0,65,71,27,23,5),slot(1,65,38,26,24,-4)]},
-  botanical:{title:[10,6,80,18],note:[0,10,86,50,11],slots:[slot(0,15,28,70,55,-2,'deckle'),slot(1,13,12,71,38,3,'deckle'),slot(1,19,62,64,25,-2,'deckle'),slot(0,66,74,25,20,4,'deckle'),slot(1,66,42,25,23,-5,'deckle')]},
-  postcard:{title:[10,6,80,17],note:[0,9,82,52,13],slots:[slot(0,11,28,77,48,-3),slot(1,13,13,74,39,4),slot(1,15,65,69,22,-2),slot(0,63,73,28,21,6),slot(1,65,43,26,22,-5)]},
-  panorama:{title:[8,5,84,15],note:[0,10,76,46,18],slots:[slot(0,6,24,88,43,0,'bare'),slot(1,6,13,88,42,0,'bare'),slot(1,10,67,35,23,-3,'corners'),slot(1,55,67,35,23,3,'corners'),slot(0,64,77,27,18,0,'corners')]},
-  recipe:{title:[9,5,82,18],note:[0,9,83,58,12],slots:[slot(0,11,28,74,51,-3,'deckle'),slot(1,12,9,76,43,2,'deckle'),slot(1,12,65,34,25,-4),slot(1,54,65,34,25,3),slot(0,67,74,25,20,5)]},
-  constellation:{title:[9,6,81,18],note:[0,10,85,49,12],slots:[slot(0,9,28,80,53,-2,'bare','arch'),slot(1,12,11,69,36,-5),slot(1,13,61,66,27,4),slot(0,63,72,28,23,4),slot(1,67,42,24,23,-4)]},
-  celebration:{title:[10,6,80,18],note:[0,9,84,48,12],slots:[slot(0,11,28,78,53,-2,'deckle'),slot(1,21,9,58,40,0,'corners','round'),slot(1,10,66,36,24,-4),slot(1,54,66,36,24,4),slot(0,64,75,27,20,4)]}
-};
 const grid = document.querySelector('#concept-grid');
 const filters = document.querySelector('.family-filters');
 const dialog = document.querySelector('#concept-reader');
 const stage = document.querySelector('#reader-stage');
 const resultCount = document.querySelector('#result-count');
-let currentIndex = 0;
+const zoomButton = document.querySelector('[data-zoom-artwork]');
+const closeButton = document.querySelector('[data-close-reader]');
+const previousSpread = document.querySelector('[data-prev-spread]');
+const nextSpread = document.querySelector('[data-next-spread]');
+const previousAlbum = document.querySelector('[data-prev-concept]');
+const nextAlbum = document.querySelector('[data-next-concept]');
+const status = document.querySelector('#reader-status');
+const mobileReader = matchMedia('(max-width: 700px)');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let albumIndex = 0;
+let spreadIndex = 0;
 let opener;
+let session = 0;
+let request;
+let turn;
 
+function spreadsFor(concept) {
+  return concept.spreads?.length ? concept.spreads : [{id:`${concept.id}--01`,title:concept.title,note:concept.note,artwork:concept.artwork}];
+}
 function element(tag, className, text) {
   const node = document.createElement(tag);
   if (className) node.className = className;
   if (text !== undefined) node.textContent = text;
   return node;
 }
-function place(node, [x,y,w,h]) {
-  Object.assign(node.style,{left:`${x}%`,top:`${y}%`,width:`${w}%`,height:`${h}%`});
+function familyTitle(concept) {
+  return families.find(item => item.id === concept.family)?.title || concept.family;
 }
 function palette(node, concept) {
-  for (const [name,value] of Object.entries({cover:concept.cover,ink:concept.ink,accent:concept.accent,thread:concept.thread})) node.style.setProperty(`--book-${name}`,value);
-  node.style.setProperty('--page-left',concept.left);
-  node.style.setProperty('--page-right',concept.right);
-  node.style.setProperty('--patch-color',concept.right);
+  for (const [name,value] of Object.entries({cover:concept.cover,ink:concept.ink,accent:concept.accent})) node.style.setProperty(`--book-${name}`,value);
 }
-function makeBook(concept, large = false) {
-  const book = element('div','album-book');
-  book.dataset.layout = concept.layout;
-  book.dataset.material = concept.material;
-  book.dataset.tone = concept.photoTone || 'color';
-  book.dataset.slot = `Разворот: ${concept.title}`;
-  palette(book,concept);
-  const leaves = [0,1].map((side) => {
-    const leaf = element('div','page-leaf');
-    leaf.dataset.side = side === 0 ? 'left' : 'right';
-    leaf.append(element('span','page-number',side === 0 ? '1' : '2'));
-    book.append(leaf);
-    return leaf;
+function artworkImage(item, large = false, decorative = false) {
+  const image = element('img',decorative ? 'art-leaf-image' : 'whole-spread-art');
+  image.src = large ? item.artwork.full : item.artwork.small;
+  image.width = item.artwork.width;
+  image.height = item.artwork.height;
+  image.alt = decorative ? '' : item.artwork.alt;
+  image.loading = large ? 'eager' : 'lazy';
+  image.decoding = 'async';
+  if (decorative) image.setAttribute('aria-hidden','true');
+  if (!large) {
+    image.srcset = `${item.artwork.small} 600w, ${item.artwork.full} 1440w`;
+    image.sizes = '(max-width: 760px) 90vw, 46vw';
+  }
+  return image;
+}
+function makeArtwork(item, large = false, album) {
+  const figure = element('figure','album-artwork');
+  figure.dataset.artwork = item.id;
+  figure.dataset.slot = item.title;
+  if (album) {
+    figure.dataset.bookView = '';
+    setBookGeometry(figure,album.pageBounds);
+    const shell = artworkImage(album,true,true);
+    shell.className = 'book-shell';
+    figure.append(shell);
+  }
+  figure.append(artworkImage(item,large));
+  return figure;
+}
+function makeLeaves(spread) {
+  const leaves = element('div','reader-leaves');
+  leaves.id = 'reader-leaves';
+  leaves.hidden = true;
+  leaves.setAttribute('aria-hidden','true');
+  for (const side of ['left','right']) {
+    const leaf = element('div',`art-leaf ${side}`);
+    leaf.append(artworkImage(spread,true,true));
+    leaves.append(leaf);
+  }
+  return leaves;
+}
+function setZoom(expanded) {
+  const leaves = stage.querySelector('#reader-leaves');
+  expanded = Boolean(expanded && mobileReader.matches);
+  stage.classList.toggle('zoomed',expanded);
+  zoomButton.setAttribute('aria-expanded',String(expanded));
+  zoomButton.textContent = expanded ? 'Показать целиком' : 'Читать крупнее';
+  if (!leaves) return;
+  leaves.hidden = !expanded;
+  fitArtwork();
+  stage.scrollTop = expanded ? leaves.getBoundingClientRect().top - stage.getBoundingClientRect().top + stage.scrollTop - 16 : 0;
+}
+function fitArtwork() {
+  if (!dialog.open) return;
+  stage.style.removeProperty('--art-fit-width');
+  if (mobileReader.matches && stage.classList.contains('zoomed')) return;
+  const dialogStyle = getComputedStyle(dialog);
+  const stageStyle = getComputedStyle(stage);
+  const furniture = [...dialog.children].filter(child => child !== stage).reduce((sum,child) => sum + child.getBoundingClientRect().height,0);
+  const border = parseFloat(dialogStyle.borderTopWidth) + parseFloat(dialogStyle.borderBottomWidth);
+  const padding = parseFloat(stageStyle.paddingTop) + parseFloat(stageStyle.paddingBottom);
+  const available = Math.max(1,parseFloat(dialogStyle.maxHeight) - furniture - border - padding - 2);
+  stage.style.setProperty('--art-fit-width',`${available * 1.5}px`);
+}
+function setPhase(phase, target, direction) {
+  stage.dataset.phase = phase;
+  stage.setAttribute('aria-busy',String(phase !== 'idle'));
+  if (target) stage.dataset.targetSpread = target;
+  else delete stage.dataset.targetSpread;
+  if (direction) stage.dataset.turnDirection = direction;
+  else delete stage.dataset.turnDirection;
+  for (const button of [previousSpread,nextSpread,zoomButton]) {
+    if (phase !== 'idle') button.setAttribute('aria-disabled','true');
+    else button.removeAttribute('aria-disabled');
+  }
+}
+function setStatus(message = '') {
+  status.textContent = message;
+  status.hidden = !message;
+  fitArtwork();
+}
+function cancelTransition() {
+  session++;
+  request?.abort();
+  request = undefined;
+  turn?.cancel();
+  turn = undefined;
+  setPhase('idle');
+}
+function decodeArtwork(artwork, signal) {
+  return new Promise((resolve,reject) => {
+    const image = new Image();
+    const abort = () => reject(new DOMException('Cancelled artwork request','AbortError'));
+    signal.addEventListener('abort',abort,{once:true});
+    image.src = artwork.full;
+    image.decode().then(() => {
+      signal.removeEventListener('abort',abort);
+      resolve();
+    },error => {
+      signal.removeEventListener('abort',abort);
+      reject(error);
+    });
   });
-  const layout = layouts[concept.layout];
-  if (layout.slots.slice(1,concept.photos.length).some(spec => spec.page === 0)) book.classList.add('has-left-inset');
-  const heading = element('h3','page-heading',concept.title);
-  place(heading,layout.title);
-  leaves[0].append(heading);
-  const [noteSide,...noteBounds] = layout.note;
-  const note = element('div','page-note');
-  note.append(element('span','note-label',concept.kicker));
-  place(note,noteBounds);
-  leaves[noteSide].append(note);
-  if (concept.layout === 'quilt') leaves[1].append(element('div','material-patch'));
-  if (concept.layout === 'pocket') leaves[1].append(element('div','pocket-piece'));
-  if (concept.layout === 'celebration') leaves[1].append(element('div','paper-rosette'));
-  if (concept.layout === 'constellation') leaves[1].append(element('div','thread-line'));
-  if (concept.layout === 'postcard') leaves[0].append(element('div','postage-mark'));
-  concept.photos.forEach((photo,index) => {
-    const spec = layout.slots[index];
-    const holder = element('div','photo-slot');
-    holder.dataset.frame = spec.frame;
-    holder.dataset.shape = spec.shape;
-    holder.dataset.photo = photo.id;
-    holder.dataset.index = index;
-    holder.style.setProperty('--rotation',`${spec.rotation}deg`);
-    holder.style.setProperty('--photo-position',photo.position || '50% 40%');
-    place(holder,[spec.x,spec.y,spec.w,spec.h]);
-    const figure = element('figure','album-photo');
-    const img = element('img');
-    img.src = `../assets/images/${photo.id}${large ? '' : '-small'}.webp`;
-    img.alt = photoNames[photo.id];
-    img.loading = large ? 'eager' : 'lazy';
-    img.decoding = 'async';
-    figure.append(img,element('figcaption','photo-caption',photo.caption));
-    holder.append(figure);
-    leaves[spec.page].append(holder);
+}
+function readyFigure(figure) {
+  const token = session;
+  const valid = () => token === session && dialog.open && figure.isConnected;
+  figure.style.visibility = 'hidden';
+  setPhase('loading',figure.dataset.artwork);
+  Promise.all([...figure.querySelectorAll('img')].map(image => image.decode())).then(async () => {
+    if (!valid()) return;
+    setStatus();
+    figure.style.removeProperty('visibility');
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    if (valid()) setPhase('idle');
+  }).catch(() => {
+    if (valid()) {setStatus('Не удалось открыть разворот. Попробуйте ещё раз.');setPhase('idle');}
   });
-  concept.decor.forEach(decor => {
-    const img = element('img','book-decor');
-    img.src = `../../../assets/album-sprites/png/${decor.pack}/${decor.id}.png`;
-    img.alt = '';
-    img.setAttribute('aria-hidden','true');
-    img.dataset.placement = decor.placement;
-    img.loading = large ? 'eager' : 'lazy';
-    img.decoding = 'async';
-    book.append(img);
-  });
-  return book;
 }
 function makeCard(concept, index) {
   const card = element('article','concept-card');
@@ -121,8 +163,7 @@ function makeCard(concept, index) {
   card.style.setProperty('--stage',concept.cover);
   const top = element('header','card-top');
   const title = element('div');
-  const family = families.find(item => item.id === concept.family);
-  title.append(element('p','eyebrow',`${String(index+1).padStart(2,'0')} / ${family.title}`),element('h2',null,concept.title));
+  title.append(element('p','eyebrow',`${String(index+1).padStart(2,'0')} / ${familyTitle(concept)}`),element('h2',null,concept.title));
   const colors = element('span','palette');
   colors.setAttribute('aria-hidden','true');
   [concept.cover,concept.left,concept.accent].forEach(color => {const swatch = element('i');swatch.style.backgroundColor = color;colors.append(swatch);});
@@ -133,7 +174,7 @@ function makeCard(concept, index) {
   preview.setAttribute('aria-label',`Открыть альбом ${concept.title}`);
   preview.setAttribute('aria-haspopup','dialog');
   const mat = element('div','book-mat');
-  mat.append(makeBook(concept));
+  mat.append(makeArtwork(concept));
   const bottom = element('div','card-bottom');
   bottom.append(element('p',null,concept.note),element('span','open-label','Рассмотреть альбом'));
   preview.append(mat,bottom);
@@ -148,82 +189,161 @@ for (const family of families) {
   filters.append(button);
 }
 concepts.forEach((concept,index) => grid.append(makeCard(concept,index)));
+document.querySelector('[data-catalog-summary]').textContent = `Альбомов в коллекции: ${concepts.length}.`;
+document.querySelector('[data-filter="all"]').textContent = `Все ${concepts.length}`;
+resultCount.textContent = `Альбомы: ${concepts.length}`;
 document.querySelector('.filter-panel').hidden = false;
-
+setPhase('idle');
 filters.addEventListener('click',event => {
   const selected = event.target.closest('[data-filter]');
   if (!selected) return;
   const family = selected.dataset.filter;
   filters.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed',String(button === selected)));
   grid.querySelectorAll('.concept-card').forEach(card => {card.hidden = family !== 'all' && card.dataset.family !== family;});
-  resultCount.textContent = family === 'all' ? '30 альбомов' : '5 альбомов';
+  resultCount.textContent = `Альбомы: ${concepts.filter(item => family === 'all' || item.family === family).length}`;
 });
-function updateAddress(id) {
+function updateAddress(id, index = 0) {
   const url = new URL(location.href);
-  if (id) url.searchParams.set('album',id);
-  else url.searchParams.delete('album');
+  if (id) {url.searchParams.set('album',id);url.searchParams.set('spread',String(index+1));}
+  else {url.searchParams.delete('album');url.searchParams.delete('spread');}
   history.replaceState(null,'',url);
 }
-function renderReader() {
-  const concept = concepts[currentIndex];
-  const activeControl = dialog.querySelector('.reader-controls button:focus');
+function renderReader(preparedFigure) {
+  const concept = concepts[albumIndex];
+  const spreads = spreadsFor(concept);
+  const spread = spreads[spreadIndex];
+  const focused = document.activeElement;
   palette(dialog,concept);
   dialog.style.setProperty('--cover-ink',coverInk(concept.cover));
   dialog.style.setProperty('--reader-ground',concept.left);
   document.querySelector('#reader-title').textContent = concept.title;
-  document.querySelector('#reader-family').textContent = families.find(family => family.id === concept.family).title;
-  document.querySelector('#reader-note').textContent = concept.note;
-  document.querySelector('#concept-position').textContent = `${currentIndex+1} из ${concepts.length}`;
-  document.querySelector('[data-prev-concept]').disabled = currentIndex === 0;
-  document.querySelector('[data-next-concept]').disabled = currentIndex === concepts.length-1;
-  if (activeControl?.disabled) {
-    const enabledControl = dialog.querySelector('.reader-controls button:not(:disabled)');
-    enabledControl.focus({preventScroll:true});
+  document.querySelector('#reader-family').textContent = familyTitle(concept);
+  document.querySelector('#reader-note').textContent = spread.note || concept.note;
+  document.querySelector('#concept-position').textContent = `Альбом ${albumIndex+1} из ${concepts.length}`;
+  document.querySelector('#spread-position').textContent = `Разворот ${spreadIndex+1} из ${spreads.length}`;
+  previousAlbum.disabled = albumIndex === 0;
+  nextAlbum.disabled = albumIndex === concepts.length-1;
+  previousSpread.disabled = spreadIndex === 0;
+  nextSpread.disabled = spreadIndex === spreads.length-1;
+  if (focused instanceof HTMLButtonElement && focused.disabled && dialog.contains(focused)) {
+    (focused.closest('nav')?.querySelector('button:not(:disabled)') || closeButton).focus({preventScroll:true});
   }
-  stage.replaceChildren(makeBook(concept,true));
-  stage.scrollTop = 0;
+  const figure = preparedFigure || makeArtwork(spread,true,concept);
+  stage.replaceChildren(figure,makeLeaves(spread));
+  stage.dataset.album = concept.id;
+  stage.dataset.spread = spread.id;
+  stage.dataset.spreadIndex = String(spreadIndex+1);
+  setZoom(false);
+  setPhase('idle');
+  setStatus();
   const link = new URL(location.href);
   link.searchParams.set('album',concept.id);
+  link.searchParams.set('spread',String(spreadIndex+1));
   document.querySelector('#album-permalink').href = link.href;
-  updateAddress(concept.id);
+  updateAddress(concept.id,spreadIndex);
+  if (!preparedFigure) readyFigure(figure);
 }
 function coverInk(hex) {
   const rgb = hex.replace('#','').match(/../g).map(value => parseInt(value,16)/255).map(value => value <= .04045 ? value/12.92 : ((value+.055)/1.055)**2.4);
   return rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722 > .36 ? '#493c29' : '#fff3d9';
 }
-function openConcept(id,source) {
+function openConcept(id,source,requested = 0) {
   const index = concepts.findIndex(concept => concept.id === id);
   if (index === -1) return;
+  cancelTransition();
   opener = source;
-  currentIndex = index;
+  albumIndex = index;
+  spreadIndex = Number.isInteger(requested) && requested >= 0 && requested < spreadsFor(concepts[index]).length ? requested : 0;
   renderReader();
   if (!dialog.open) dialog.showModal();
   document.body.classList.add('reader-open');
-  document.querySelector('[data-close-reader]').focus();
+  fitArtwork();
+  closeButton.focus();
 }
-function step(direction) {
-  const next = currentIndex + direction;
+function stepAlbum(direction) {
+  const next = albumIndex + direction;
   if (next < 0 || next >= concepts.length) return;
-  currentIndex = next;
+  cancelTransition();
+  albumIndex = next;
+  spreadIndex = 0;
   renderReader();
+}
+async function stepSpread(direction) {
+  if (stage.dataset.phase !== 'idle') return;
+  const concept = concepts[albumIndex];
+  const spreads = spreadsFor(concept);
+  const next = spreadIndex + direction;
+  if (next < 0 || next >= spreads.length) return;
+  cancelTransition();
+  const token = session;
+  const controller = request = new AbortController();
+  const valid = () => token === session && dialog.open && !controller.signal.aborted;
+  const target = spreads[next];
+  let localTurn;
+  setStatus();
+  setZoom(false);
+  setPhase('loading',target.id,direction > 0 ? 'next' : 'prev');
+  try {
+    await decodeArtwork(target.artwork,controller.signal);
+    if (!valid()) return;
+    const preparedFigure = makeArtwork(target,true,concept);
+    await Promise.all([...preparedFigure.querySelectorAll('img')].map(image => image.decode()));
+    if (!valid()) return;
+    if (!reducedMotion.matches) {
+      localTurn = await beginBookTurn(stage.querySelector('.album-artwork'),spreads[spreadIndex],target,direction > 0 ? 'next' : 'prev',controller.signal);
+      if (!localTurn || !valid()) return;
+      turn = localTurn;
+      setPhase('turning',target.id,direction > 0 ? 'next' : 'prev');
+      if (!await localTurn.finished || !valid()) return;
+    }
+    if (valid()) {spreadIndex = next;renderReader(preparedFigure);}
+  } catch (error) {
+    if (valid() && error.name !== 'AbortError') setStatus('Не удалось открыть разворот. Попробуйте ещё раз.');
+  } finally {
+    localTurn?.dispose();
+    if (token === session) {request = undefined;turn = undefined;setPhase('idle');}
+  }
 }
 grid.addEventListener('click',event => {
   const button = event.target.closest('[data-open-concept]');
   if (button) openConcept(button.dataset.openConcept,button);
 });
-document.querySelector('[data-close-reader]').addEventListener('click',() => dialog.close());
-document.querySelector('[data-prev-concept]').addEventListener('click',() => step(-1));
-document.querySelector('[data-next-concept]').addEventListener('click',() => step(1));
+closeButton.addEventListener('click',() => dialog.close());
+previousAlbum.addEventListener('click',() => stepAlbum(-1));
+nextAlbum.addEventListener('click',() => stepAlbum(1));
+previousSpread.addEventListener('click',() => stepSpread(-1));
+nextSpread.addEventListener('click',() => stepSpread(1));
 dialog.addEventListener('keydown',event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault();
-    step(event.key === 'ArrowRight' ? 1 : -1);
+    stepSpread(event.key === 'ArrowRight' ? 1 : -1);
   }
 });
+zoomButton.addEventListener('click',() => {if (stage.dataset.phase === 'idle') setZoom(zoomButton.getAttribute('aria-expanded') !== 'true');});
+function resizeReader() {
+  cancelTransition();
+  setZoom(false);
+  fitArtwork();
+  const figure = stage.querySelector('.album-artwork');
+  if (dialog.open && figure?.style.visibility === 'hidden') readyFigure(figure);
+  const focused = document.activeElement;
+  if (dialog.open && document.hasFocus() && (!dialog.contains(focused) || !focused.getClientRects().length)) closeButton.focus({preventScroll:true});
+}
+mobileReader.addEventListener('change',resizeReader);
+reducedMotion.addEventListener('change',resizeReader);
+addEventListener('resize',resizeReader);
+document.fonts.ready.then(fitArtwork);
+dialog.addEventListener('cancel',cancelTransition);
 dialog.addEventListener('close',() => {
+  cancelTransition();
+  setZoom(false);
+  setStatus();
   document.body.classList.remove('reader-open');
   updateAddress(null);
   opener?.focus({preventScroll:true});
 });
-const selectedId = new URL(location.href).searchParams.get('album');
-if (selectedId) openConcept(selectedId,document.querySelector(`[data-open-concept="${CSS.escape(selectedId)}"]`));
+const address = new URL(location.href);
+const selectedId = address.searchParams.get('album');
+const requested = address.searchParams.has('spread') ? Number(address.searchParams.get('spread')) - 1 : 0;
+if (selectedId) openConcept(selectedId,document.querySelector(`[data-open-concept="${CSS.escape(selectedId)}"]`),requested);

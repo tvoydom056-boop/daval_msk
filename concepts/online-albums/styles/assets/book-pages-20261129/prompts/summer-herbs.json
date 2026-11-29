@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "albumId": "summer-herbs",
+  "entries": [
+    {
+      "id": "summer-herbs--02",
+      "albumId": "summer-herbs",
+      "page": 2,
+      "title": "Чай с мелиссой",
+      "note": "Новый разворот семейной истории.",
+      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "source": "originals/summer-herbs--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/summer-herbs.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, fibrous warm ivory leaves, honey-yellow paper wash, delicate linen/gauze scraps, pressed daisies and fine graphite botanical marks. Ornament sparse, airy, handmade.\nNEW PAGE TITLE: 'Чай с мелиссой'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTWO rectangular photographic prints: one tall RIGHT photograph grandmother and little girl quietly smelling fresh lemon-balm over a kitchen table, one small horizontal LEFT close-up of a teapot and herb sprigs. LEFT upper paper largely open with title, a loose rectangle of gauze under the small print and one actual pressed leaf. No repeated daisy-bouquet hands panorama and no flower-face apertures. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "summer-herbs--03",
+      "albumId": "summer-herbs",
+      "page": 3,
+      "title": "Тропинка к ромашкам",
+      "note": "Новый разворот семейной истории.",
+      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "source": "originals/summer-herbs--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/summer-herbs.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, fibrous warm ivory leaves, honey-yellow paper wash, delicate linen/gauze scraps, pressed daisies and fine graphite botanical marks. Ornament sparse, airy, handmade.\nNEW PAGE TITLE: 'Тропинка к ромашкам'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTHREE rectangular photos in a staggered upward sequence: LEFT medium landscape child crouching beside meadow flowers, RIGHT top larger landscape grandmother tying a herb bundle, RIGHT bottom tiny field-path detail. Soft honey paper strip under left print, narrow linen edge under top right, title lower left. Keep heads intact and far from gutter, no diagonal full-width image. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "summer-herbs--04",
+      "albumId": "summer-herbs",
+      "page": 4,
+      "title": "Травяной стол",
+      "note": "Новый разворот семейной истории.",
+      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "source": "originals/summer-herbs--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/summer-herbs.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, fibrous warm ivory leaves, honey-yellow paper wash, delicate linen/gauze scraps, pressed daisies and fine graphite botanical marks. Ornament sparse, airy, handmade.\nNEW PAGE TITLE: 'Травяной стол'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nFOUR rectangular photographs composed like a quiet working tabletop, three small LEFT images of mint leaves, child hands rinsing herbs, and a cotton cloth, plus one large RIGHT landscape scene mother and grandmother preparing herbal tea together. Cream mats overlap only their blank paper edges, tiny graphite botanical sketch above left group, title upper right. No written recipe paragraphs, no equal square grid. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    },
+    {
+      "id": "summer-herbs--05",
+      "albumId": "summer-herbs",
+      "page": 5,
+      "title": "Летний запах",
+      "note": "Новый разворот семейной истории.",
+      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "source": "originals/summer-herbs--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/summer-herbs.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain olive cloth binding, fibrous warm ivory leaves, honey-yellow paper wash, delicate linen/gauze scraps, pressed daisies and fine graphite botanical marks. Ornament sparse, airy, handmade.\nNEW PAGE TITLE: 'Летний запах'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nONE large portrait-format rectangular print wholly LEFT, grandmother sitting by an open porch window with little girl leaning peacefully beside her, holding a small herb bundle low down. RIGHT leaf open handmade paper with a tall pressed chamomile stem secured by two small linen tabs, title upper right and a pale honey wash near bottom. No extra photo and no cutout people. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": false
+    }
+  ]
+}

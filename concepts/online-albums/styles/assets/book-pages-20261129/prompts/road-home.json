@@ -7,8 +7,8 @@
       "albumId": "road-home",
       "page": 2,
       "title": "С порога",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Возвращение домой: пальто у вешалки, тапочки и чайник.",
+      "alt": "Альбом с бумажной дорогой и тремя прямоугольными фотографиями: папа с девочкой в прихожей, бабушка раскладывает тапочки, чайник на плите.",
       "source": "originals/road-home--02.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/road-home.png"
@@ -16,15 +16,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain brick cloth binding, dusty-blue and warm kraft torn-paper layers, red/cream gingham corner, tiny paper house and thin winding stitched/paper road, dried grass sprigs. Keep road motif modest and do not repeat original large doorway greeting.\nNEW PAGE TITLE: 'С порога'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTHREE rectangular photographs: LEFT large vertical father and child hanging coats in a warm entryway, RIGHT upper small horizontal grandmother setting house slippers side by side, RIGHT lower wider print of a tea kettle on the kitchen stove. One tiny paper house tab at lower left, title upper right, short stitched road stays only at bottom paper edge. No cutout adult figures. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "road-home--03",
       "albumId": "road-home",
       "page": 3,
       "title": "Кухонное тепло",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Бабушка, папа и девочка готовят ягодное варенье.",
+      "alt": "Справа большой прямоугольный кухонный снимок бабушки, папы и девочки с вареньем, слева бумажный домик и свободная кремовая страница.",
       "source": "originals/road-home--03.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/road-home.png"
@@ -32,15 +32,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain brick cloth binding, dusty-blue and warm kraft torn-paper layers, red/cream gingham corner, tiny paper house and thin winding stitched/paper road, dried grass sprigs. Keep road motif modest and do not repeat original large doorway greeting.\nNEW PAGE TITLE: 'Кухонное тепло'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nONE large horizontal rectangular photograph wholly on RIGHT, grandmother, father and child quietly making berry preserves at a kitchen table, relaxed closed-lip faces. LEFT mostly warm cream paper with a broad folded dusty-blue paper panel and small red/cream gingham edge, title upper left. No extra photos, no original exterior house snapshot. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "road-home--04",
       "albumId": "road-home",
       "page": 4,
       "title": "Память о доме",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Домашний портрет, старая ручка, семейное чтение и садовая дорожка.",
+      "alt": "Четыре прямоугольные фотографии: дедушка у окна, старая дверная ручка, бабушка читает детям и дорожка к садовой калитке.",
       "source": "originals/road-home--04.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/road-home.png"
@@ -48,15 +48,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain brick cloth binding, dusty-blue and warm kraft torn-paper layers, red/cream gingham corner, tiny paper house and thin winding stitched/paper road, dried grass sprigs. Keep road motif modest and do not repeat original large doorway greeting.\nNEW PAGE TITLE: 'Память о доме'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nFOUR rectangular photographs in an asymmetric family archive: LEFT one medium portrait grandfather by a window and one small photo of worn door handle; RIGHT one broad landscape grandmother and two children reading on a sofa plus a tiny garden-path print below. Kraft photo corners and sparse dusty-blue paper strips, tiny paper roof near upper right. Title lower left, all faces well away from center. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "road-home--05",
       "albumId": "road-home",
       "page": 5,
       "title": "До скорой встречи",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Бабушка с внучкой читают на крыльце; папа ждёт с дорожной сумкой.",
+      "alt": "Два прямоугольных снимка на бумажной дорожной композиции: бабушка и девочка с книгой на ступенях, папа с сумкой у калитки.",
       "source": "originals/road-home--05.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/road-home.png"
@@ -64,7 +64,7 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain brick cloth binding, dusty-blue and warm kraft torn-paper layers, red/cream gingham corner, tiny paper house and thin winding stitched/paper road, dried grass sprigs. Keep road motif modest and do not repeat original large doorway greeting.\nNEW PAGE TITLE: 'До скорой встречи'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTWO rectangular photographs on separate leaves: LEFT one large landscape grandmother and child quietly sitting together on front steps, RIGHT small portrait father with travel bag by the garden gate. Winding stitched paper road links blank lower margins but never photo faces. RIGHT upper paper open for title, small gingham triangle outer bottom. Gentle farewell, no exaggerated waving or toothy smiles. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     }
   ]
 }

@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "kind": "incremental-project-preservation",
+  "date": "2026-11-29",
+  "snapshot_id": "2d85d346862efe2f",
+  "purpose": "Capture project output created or changed after the base preservation snapshot.",
+  "entries": [
+    {
+      "source": "output/album-warm/five-spread-books-20261129/audit-garden-travel.py",
+      "git_path": "archive/source-materials-20261129/updates/b97d9908d56caeff/album-warm/five-spread-books-20261129/audit-garden-travel.py",
+      "original_sha256": "b97d9908d56caeff71e4e8f49e025fddac2013c61338d0ed8a2e791d35ed8db0",
+      "published_sha256": "b97d9908d56caeff71e4e8f49e025fddac2013c61338d0ed8a2e791d35ed8db0",
+      "original_bytes": 2706,
+      "published_bytes": 2706,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/audit-garden-travel.py",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/garden-travel-copy-map.json",
+      "git_path": "archive/source-materials-20261129/updates/7c5ef1a6b1c0283e/album-warm/five-spread-books-20261129/garden-travel-copy-map.json",
+      "original_sha256": "7c5ef1a6b1c0283e7c8f4ca7fd86a610b0714f7c302074613b8171a40c8d308d",
+      "published_sha256": "e64457cc0530b028eefe150af1e1d916261beb5a9bcd19a197a3c054653d35b7",
+      "original_bytes": 12211,
+      "published_bytes": 11731,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/garden-travel-copy-map.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/road-home-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/road-home-five-contact.jpg",
+      "original_sha256": "5ce81e63ffca699e90454e448b2ef5cd240cd7c3b855f3a95256df0f8f7a357d",
+      "published_sha256": "5ce81e63ffca699e90454e448b2ef5cd240cd7c3b855f3a95256df0f8f7a357d",
+      "original_bytes": 399016,
+      "published_bytes": 399016,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/road-home-five-contact.jpg",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/road-home-review.json",
+      "git_path": "archive/source-materials-20261129/updates/9eef73b07153aedd/album-warm/five-spread-books-20261129/road-home-review.json",
+      "original_sha256": "9eef73b07153aedd5a6160c94a02a94eb9592284bd36a1d4d54eca01c39fd551",
+      "published_sha256": "939289be2eb1cee0615a31e451647a9c5284fbfefb1175eb95cbd981341752a1",
+      "original_bytes": 1503,
+      "published_bytes": 1591,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/road-home-review.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    }
+  ],
+  "duplicate_aliases": [],
+  "source_index": {
+    "output/album-warm/five-spread-books-20261129/audit-garden-travel.py": {
+      "b97d9908d56caeff71e4e8f49e025fddac2013c61338d0ed8a2e791d35ed8db0": {
+        "git_path": "archive/source-materials-20261129/updates/b97d9908d56caeff/album-warm/five-spread-books-20261129/audit-garden-travel.py",
+        "published_sha256": "b97d9908d56caeff71e4e8f49e025fddac2013c61338d0ed8a2e791d35ed8db0"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/garden-travel-copy-map.json": {
+      "7c5ef1a6b1c0283e7c8f4ca7fd86a610b0714f7c302074613b8171a40c8d308d": {
+        "git_path": "archive/source-materials-20261129/updates/7c5ef1a6b1c0283e/album-warm/five-spread-books-20261129/garden-travel-copy-map.json",
+        "published_sha256": "e64457cc0530b028eefe150af1e1d916261beb5a9bcd19a197a3c054653d35b7"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/road-home-five-contact.jpg": {
+      "5ce81e63ffca699e90454e448b2ef5cd240cd7c3b855f3a95256df0f8f7a357d": {
+        "git_path": "output/album-warm/five-spread-books-20261129/road-home-five-contact.jpg",
+        "published_sha256": "5ce81e63ffca699e90454e448b2ef5cd240cd7c3b855f3a95256df0f8f7a357d"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/road-home-review.json": {
+      "9eef73b07153aedd5a6160c94a02a94eb9592284bd36a1d4d54eca01c39fd551": {
+        "git_path": "archive/source-materials-20261129/updates/9eef73b07153aedd/album-warm/five-spread-books-20261129/road-home-review.json",
+        "published_sha256": "939289be2eb1cee0615a31e451647a9c5284fbfefb1175eb95cbd981341752a1"
+      }
+    }
+  },
+  "archive_members": [],
+  "zip_checks": [
+    {
+      "source": "output/album-warm/letopis-panel-five-2026-11-29/letopis-panel-five-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 5
+    },
+    {
+      "source": "output/album-warm/letopis-paper-50-2026-11-29/letopis-paper-50.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 64
+    },
+    {
+      "source": "output/album-warm/letopis-scattered-five-2026-11-29/letopis-10-retro-sprites.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 10
+    },
+    {
+      "source": "output/album-warm/letopis-scattered-five-2026-11-29/letopis-scattered-five-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 5
+    },
+    {
+      "source": "output/album-warm/letopis-sprite-five-2026-11-29/letopis-sprite-five-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 5
+    },
+    {
+      "source": "output/album-warm/letopis-thirty-2026-11-29/letopis-30-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 30
+    },
+    {
+      "source": "output/album-warm/letopis-twenty-more-2026-11-29/letopis-20-more-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 20
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/calico-memory.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/childhood.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/common.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/cutout-home.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/family-celebration.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/house-stories.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/letters-home.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/light-on-dark.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/little-treasures.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/mothers-recipes.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/photo-box.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/starry-childhood.zip",
+      "status": "identical-archive-already-captured"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/travel-notes.zip",
+      "status": "identical-archive-already-captured"
+    }
+  ],
+  "notes": [
+    "SHA values describe prepared file bytes; text Git blobs must be verified after staging.",
+    "User reference originals, process state, caches and operational logs remain local.",
+    "This snapshot does not deploy a website or establish functional/browser checks."
+  ]
+}

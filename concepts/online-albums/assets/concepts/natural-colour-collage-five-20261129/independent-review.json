@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "pinterest_archive_editorial",
+  "reviewedAt": "2026-11-29T16:04:31.038560+00:00",
+  "reviewKind": "GPT visual review",
+  "status": "PASS",
+  "mode": "complete",
+  "expectedCount": 5,
+  "reviewedCount": 5,
+  "passCount": 5,
+  "criticalFailureCount": 0,
+  "acceptedGpt": true,
+  "userApproval": false,
+  "scope": "Independent GPT visual review of five actual native PNGs after natural-colour edits to the previous B1-B5 trials. Not user approval, browser QA, command-test PASS or acceptance of a published site. No3D or responsive behavior was evaluated.",
+  "method": "Each final PNG was viewed separately at native resolution, compared with the previously reviewed B originals and their full contact sheet, and checked against the courtyard-blue tonal reference. Reviewed composition, scene count, image cutouts and borders, complete hair, faces, hands, calm mouths, legible unchanged titles, natural skin/clothing/interior colors and residual duotone. Source hashes bind these visual observations to final bytes; hashes do not establish visual quality.",
+  "comparisonContact": {
+    "projectPath": "output/album-warm/nostalgic-collage-trials-20261129/duotone-contact.jpg",
+    "sha256": "e509fac1602a7ae6c64d21aebb532d8c2104d122d6532f1988137756245ebe88",
+    "viewed": true
+  },
+  "tonalReference": {
+    "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+    "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
+    "viewed": true
+  },
+  "entries": [
+    {
+      "id": "01",
+      "projectPath": "concepts/online-albums/assets/concepts/natural-colour-collage-five-20261129/originals/01.png",
+      "sourceSha256": "0121208be1b77773f28353fadb319d9a43646565fba9fbf5fafefd3a2e2b3cd9",
+      "bytes": 2897881,
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "status": "PASS",
+      "titleObserved": "Из цветной бумаги",
+      "photoSceneCountObserved": 4,
+      "compositionPreserved": true,
+      "naturalPhotographicColour": true,
+      "residualPhotographicDuotone": false,
+      "observations": "The diagonal hands, full-height boy, two kitchen photographs, paper plane, notebook sketch and title remain in the same positions as B1. Skin is natural, hair brown, clothing navy/teal/purple, household objects have distinct photographic colors. Decorative paper is blue. Complete hair and whole-book edges retained; calm closed lips; no visible green/rust photographic duotone.",
+      "criticalFindings": [],
+      "comparisonSource": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/01.png",
+        "sha256": "261b1ee7905b4b6fb4816d0d414bd66e9a002ad78374176aac2fc0bf311d8bb3",
+        "unchangedFromPreviousReview": true
+      },
+      "acceptedGpt": true,
+      "userApproval": false
+    },
+    {
+      "id": "02",
+      "projectPath": "concepts/online-albums/assets/concepts/natural-colour-collage-five-20261129/originals/02.png",
+      "sourceSha256": "ad35527c7592b5c32db778383e88417f52a4136c1ce7c15f93210150a2a64db7",
+      "bytes": 3070055,
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "status": "PASS",
+      "titleObserved": "Двор нашего дома",
+      "photoSceneCountObserved": 4,
+      "compositionPreserved": true,
+      "naturalPhotographicColour": true,
+      "residualPhotographicDuotone": false,
+      "observations": "The courtyard panorama, standing boy with ball, mother photograph, grandparents photograph, heading and small drawings retain the B2 composition. The building is grey, foliage naturally green and the people have distinct natural skin, hair and clothing colors. Blue paper replaces the rust band. Complete hair, closed lips and whole-book borders remain intact; no residual photographic duotone.",
+      "criticalFindings": [],
+      "comparisonSource": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/02.png",
+        "sha256": "931ba4b0ae330d36e5ccfd32a03a87a0000eae3646d8a4d4ffa0f9ec6cd92c62",
+        "unchangedFromPreviousReview": true
+      },
+      "acceptedGpt": true,
+      "userApproval": false
+    },
+    {
+      "id": "03",
+      "projectPath": "concepts/online-albums/assets/concepts/natural-colour-collage-five-20261129/originals/03.png",
+      "sourceSha256": "4f76fe78cafbbbe9e45ba22bec29d2f77936169a406a26d8cf73d15b99305adf",
+      "bytes": 3000824,
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "status": "PASS",
+      "titleObserved": "После уроков",
+      "photoSceneCountObserved": 4,
+      "compositionPreserved": true,
+      "naturalPhotographicColour": true,
+      "residualPhotographicDuotone": false,
+      "observations": "The upper-left boy cutout, lower-left homework scene, two tilted school photographs, notebook drawing, satchel and title preserve B3. Skin has natural warm freckled tones, hair is brown, knitwear navy and brown; wood, paper and chalkboard retain distinct real-world colors. All heads remain complete, hands and closed lips are plausible, and no essential text or face enters the gutter. No residual photographic duotone.",
+      "criticalFindings": [],
+      "comparisonSource": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/03.png",
+        "sha256": "4e5bd65eb6d321afdb7bedf854fbfeab5d5b681b5078f8fd04b2f0fe844c3ceb",
+        "unchangedFromPreviousReview": true
+      },
+      "acceptedGpt": true,
+      "userApproval": false
+    },
+    {
+      "id": "04",
+      "projectPath": "concepts/online-albums/assets/concepts/natural-colour-collage-five-20261129/originals/04.png",
+      "sourceSha256": "579825bd59366bf34c25b980f8fe97e6660cb001389ec500695a051ed65141cb",
+      "bytes": 3018092,
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "status": "PASS",
+      "titleObserved": "Поезд к бабушке",
+      "photoSceneCountObserved": 4,
+      "compositionPreserved": true,
+      "naturalPhotographicColour": true,
+      "residualPhotographicDuotone": false,
+      "observations": "The large mother-and-boy train scene remains on the right; the left retains the train, ticket hand and grandmother photographs, heading, rail drawing and suitcase. Train metal, foliage, navy clothing, hair, wood and skin now have ordinary photographic colors. Blue paper is decorative; no green/rust monochrome remains in the photographs. Complete hair, natural hands, calm mouths and the whole-book framing remain intact.",
+      "criticalFindings": [],
+      "comparisonSource": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/04.png",
+        "sha256": "af9a0e2c950fb9794639ecd6f35658df684bd9176b0e3501340711f832e36b6a",
+        "unchangedFromPreviousReview": true
+      },
+      "acceptedGpt": true,
+      "userApproval": false
+    },
+    {
+      "id": "05",
+      "projectPath": "concepts/online-albums/assets/concepts/natural-colour-collage-five-20261129/originals/05.png",
+      "sourceSha256": "cb0686d00909969dd1883ed004f137fff1c0a77e852933c9af4ca5aa3dd99dcc",
+      "bytes": 3043931,
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "status": "PASS",
+      "titleObserved": "Наш выходной",
+      "photoSceneCountObserved": 4,
+      "compositionPreserved": true,
+      "naturalPhotographicColour": true,
+      "residualPhotographicDuotone": false,
+      "observations": "The seated family photograph on the upper left, grandmother-and-boy reading cutout below right, kettle and plant details, window drawing, title and small book remain in the B5 arrangement. Skin, brown/grey hair, navy/purple knitwear, red upholstery, metal and green leaves have distinct natural photographic colors. No residual green/rust photographic duotone, new head crop, hand defect, toothy pose or text distortion is visible.",
+      "criticalFindings": [],
+      "comparisonSource": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/05.png",
+        "sha256": "a195a44df10789215a433107b00591e83540b5329970099a79973c456507c46b",
+        "unchangedFromPreviousReview": true
+      },
+      "acceptedGpt": true,
+      "userApproval": false
+    }
+  ],
+  "collectionObservation": "All five preserve their respective original compositions and four photographic scenes each. Photographs now use ordinary skin, hair, clothing, foliage, wood and metal colors. The blue/cream paper treatment is decorative and does not apply a monochrome filter to the people or surroundings. No critical new crop, anatomy, text or composition defect was observed.",
+  "writes": "Only this independent report was written by this reviewer. Source PNGs, original B trials, metadata, UI, README and HANDOFF were not modified."
+}

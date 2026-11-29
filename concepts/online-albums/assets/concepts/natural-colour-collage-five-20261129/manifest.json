@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "kind": "natural-photographic-colour-edits",
+  "conceptCount": 5,
+  "concepts": [
+    {
+      "id": "natural-colour-01",
+      "label": "N1",
+      "fromLabel": "B1",
+      "title": "Из цветной бумаги",
+      "source": "originals/01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2897881,
+      "sha256": "0121208be1b77773f28353fadb319d9a43646565fba9fbf5fafefd3a2e2b3cd9",
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/01.png",
+        "sha256": "261b1ee7905b4b6fb4816d0d414bd66e9a002ad78374176aac2fc0bf311d8bb3"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "prompts.json",
+        "entryId": "natural-colour-01"
+      }
+    },
+    {
+      "id": "natural-colour-02",
+      "label": "N2",
+      "fromLabel": "B2",
+      "title": "Двор нашего дома",
+      "source": "originals/02.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3070055,
+      "sha256": "ad35527c7592b5c32db778383e88417f52a4136c1ce7c15f93210150a2a64db7",
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/02.png",
+        "sha256": "931ba4b0ae330d36e5ccfd32a03a87a0000eae3646d8a4d4ffa0f9ec6cd92c62"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "prompts.json",
+        "entryId": "natural-colour-02"
+      }
+    },
+    {
+      "id": "natural-colour-03",
+      "label": "N3",
+      "fromLabel": "B3",
+      "title": "После уроков",
+      "source": "originals/03.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3000824,
+      "sha256": "4f76fe78cafbbbe9e45ba22bec29d2f77936169a406a26d8cf73d15b99305adf",
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/03.png",
+        "sha256": "4e5bd65eb6d321afdb7bedf854fbfeab5d5b681b5078f8fd04b2f0fe844c3ceb"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "prompts.json",
+        "entryId": "natural-colour-03"
+      }
+    },
+    {
+      "id": "natural-colour-04",
+      "label": "N4",
+      "fromLabel": "B4",
+      "title": "Поезд к бабушке",
+      "source": "originals/04.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3018092,
+      "sha256": "579825bd59366bf34c25b980f8fe97e6660cb001389ec500695a051ed65141cb",
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/04.png",
+        "sha256": "af9a0e2c950fb9794639ecd6f35658df684bd9176b0e3501340711f832e36b6a"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "prompts.json",
+        "entryId": "natural-colour-04"
+      }
+    },
+    {
+      "id": "natural-colour-05",
+      "label": "N5",
+      "fromLabel": "B5",
+      "title": "Наш выходной",
+      "source": "originals/05.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3043931,
+      "sha256": "cb0686d00909969dd1883ed004f137fff1c0a77e852933c9af4ca5aa3dd99dcc",
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/05.png",
+        "sha256": "a195a44df10789215a433107b00591e83540b5329970099a79973c456507c46b"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "prompts.json",
+        "entryId": "natural-colour-05"
+      }
+    }
+  ],
+  "preview": {
+    "path": "preview-five.jpg",
+    "width": 2400,
+    "height": 1160,
+    "sha256": "51fbbd0208f86756221dd204433c7f2e64f15893b6bc630a4b1c1b4e391b9ec4"
+  },
+  "sourceRegistrySha256": "60b3c5fafec30bd96892f8ecc23e6653444df339d71bbf35045da238f3dfd127",
+  "visualReview": {
+    "path": "independent-review.json",
+    "sha256": "3bfe1e1208b2f9fc13dce12f81548e68c1357bbce79de685396a3bd6387f7b25",
+    "scope": "GPT native-image review, not user approval or command/browser QA"
+  },
+  "userApproval": false
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "scope": "Static five-image colour edits; exact PNG, provenance and visual review bindings",
+  "sourceCount": 5,
+  "nativeReviewCount": 5,
+  "independentNativeReviewCount": 5,
+  "userApproval": false,
+  "sourceHashes": {
+    "originals/01.png": "0121208be1b77773f28353fadb319d9a43646565fba9fbf5fafefd3a2e2b3cd9",
+    "originals/02.png": "ad35527c7592b5c32db778383e88417f52a4136c1ce7c15f93210150a2a64db7",
+    "originals/03.png": "4f76fe78cafbbbe9e45ba22bec29d2f77936169a406a26d8cf73d15b99305adf",
+    "originals/04.png": "579825bd59366bf34c25b980f8fe97e6660cb001389ec500695a051ed65141cb",
+    "originals/05.png": "cb0686d00909969dd1883ed004f137fff1c0a77e852933c9af4ca5aa3dd99dcc"
+  },
+  "startingAssetBaseline": {
+    "path": "output/album-warm/natural-colour-collage-five-20261129/baseline.json",
+    "sha256": "3a5ff5a662ea2f09a418c5ab226ac1b49e27a39ca432c23b7bb01c9e79bccdec",
+    "files": 654
+  },
+  "checker": {
+    "path": "output/album-warm/natural-colour-collage-five-20261129/verify_natural.py",
+    "sha256": "7d647b4b1f9d1f4de4395b7ebf3544a3ec24f15aaae1984337ee131ba53a843b"
+  },
+  "commandCheckNames": [
+    "natural-colour-assets",
+    "natural-colour-diff"
+  ],
+  "commandReceiptPolicy": "Only current PASS from code-checks status counts; visual review is separate",
+  "limitations": [
+    "Static trial images, no browser/editor/page-animation/print/PDF checks",
+    "Plausible colours of fictional photos, not documented historical colour restoration"
+  ],
+  "branch": "site/album-collage-trials"
+}

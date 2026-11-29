@@ -1,0 +1,62 @@
+{
+ "files": [
+  {
+   "words": 1211,
+   "headings": [
+    "Память, которую можно открыть",
+    "Так выглядит страница памяти",
+    "Николай Петрович Соколов",
+    "Детство в Тереньге",
+    "Учёба и Анна",
+    "Мосты",
+    "Дом и внуки",
+    "Награды и документы",
+    "Возвращаем старым фотографиям лицо и цвет",
+    "Пять поколений на одной странице",
+    "Голос, который хочется услышать снова",
+    "Наведите камеру - и история рядом",
+    "Память, которая останется у семьи",
+    "Три формата под разную историю",
+    "Страница памяти",
+    "История жизни",
+    "Семейное древо",
+    "От вас - воспоминания, от нас - всё остальное",
+    "Что обычно спрашивают",
+    "Расскажите, о ком хотите сохранить память"
+   ],
+   "findings": [
+    {
+     "sev": "WARN",
+     "id": "copy-stat-strip",
+     "count": 1,
+     "msg": "stat strip x1",
+     "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out",
+     "examples": [
+      "1931 / 1949 / 1957 / 1985"
+     ],
+     "hits": [
+      {
+       "match": "1931 / 1949 / 1957 / 1985",
+       "sentence": "1931 / 1949 / 1957 / 1985"
+      }
+     ]
+    },
+    {
+     "sev": "WARN",
+     "id": "copy-eyebrows",
+     "count": 10,
+     "msg": "10 eyebrow or kicker labels",
+     "fix": "one or two a page; a heading that names the thing needs no label over it",
+     "examples": [],
+     "hits": []
+    }
+   ],
+   "file": "index.html",
+   "kind": "service"
+  }
+ ],
+ "cross": {
+  "heroes": [],
+  "shared": []
+ }
+}

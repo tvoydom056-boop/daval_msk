@@ -60,6 +60,8 @@ python -m http.server 8765
 | Прототип «Летописи» v3 | [Инструкция](v3/letopis/README.md) |
 | Тематические PNG, медали и профессии | [Каталог коллекций](assets/collections/README.md), [медали](assets/medals/README.md), [профессии](assets/professions/README.md) |
 | 120 изображений семейных историй | [Визуальный каталог](research/letopis-catalog.html) |
+| 30 новых стилистик «Летописи» | [Все концепты и оригинальные PNG](research/letopis-thirty-styles-2026-11-29/README.md) |
+| Три бумажных концепта «Летописи» | [Тёплый отпечаток, документальная память и тихий коллаж](research/letopis-paper-concepts-2026-11-29/README.md) |
 | Фотографии людей и событий | [Набор](assets/collections/people-events-50/README.md) |
 | Аудиопилот и альбом | [Инструкция](v3/letopis-voice/README.md) |
 | Самостоятельный scrapbook | [Альбом](letopis-scrapbook/index.html) |

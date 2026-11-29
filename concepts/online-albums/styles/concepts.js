@@ -15,10 +15,10 @@ export const concepts = [
     material: 'linen', layout: 'portrait',
     cover: '#BCA787', left: '#F5EBD5', right: '#EDE1C8', ink: '#473A2C', accent: '#92522E', thread: '#FFFAE9',
     photos: [
-      { id: 'first-steps', caption: 'Первые шаги между мамиными и папиными руками', position: '50% 42%' },
-      { id: 'grandfather', caption: 'Одна история на троих', position: '50% 38%' },
-      { id: 'family-album', caption: 'Как мы смотрели старые фотографии', position: '50% 38%' },
-      { id: 'generations', caption: 'Семья у знакомого порога', position: '50% 35%' },
+      { id: 'first-steps', caption: 'Первые шаги с родителями', position: '50% 10%' },
+      { id: 'grandfather', caption: 'История на троих', position: '50% 5%' },
+      { id: 'family-album', caption: 'Листаем старые фотографии', position: '50% 5%' },
+      { id: 'generations', caption: 'Вместе у порога', position: '50% 0%' },
     ],
     decor: [
       { pack: 'calico-memory', id: 'cotton-bow', placement: 'top' },
@@ -33,11 +33,11 @@ export const concepts = [
     material: 'gingham', layout: 'quilt',
     cover: '#C09272', left: '#F1E4C8', right: '#DFE1CF', ink: '#443B2A', accent: '#86503C', thread: '#FFF5DF',
     photos: [
-      { id: 'summer-table', caption: 'Стол в саду ждёт гостей', position: '50% 50%' },
-      { id: 'generations', caption: 'Все рядом с домом', position: '50% 35%' },
-      { id: 'seaside', caption: 'Двое на летнем берегу', position: '50% 38%' },
-      { id: 'recipe-tea', caption: 'Чай, который можно пить не спеша', position: '50% 38%' },
-      { id: 'courtyard', caption: 'Дорога от дома до знакомой лавочки', position: '50% 50%' },
+      { id: 'summer-table', caption: 'Стол под деревьями', position: '50% 50%' },
+      { id: 'generations', caption: 'Семья у дома', position: '50% 0%' },
+      { id: 'seaside', caption: 'Вдвоём на берегу', position: '50% 5%' },
+      { id: 'recipe-tea', caption: 'Вместе за чаем', position: '50% 5%' },
+      { id: 'courtyard', caption: 'Наш знакомый двор', position: '50% 50%' },
     ],
     decor: [
       { pack: 'calico-memory', id: 'frayed-selvedge-strip', placement: 'bottom' },
@@ -52,9 +52,9 @@ export const concepts = [
     material: 'linen', layout: 'editorial',
     cover: '#91A4A8', left: '#EEE8D8', right: '#DDDCCD', ink: '#30434B', accent: '#83523E', thread: '#F8EFD9',
     photos: [
-      { id: 'generations', caption: 'Четыре поколения у двери', position: '50% 35%' },
-      { id: 'wedding', caption: 'Свадебная фотография из семейной пачки', position: '50% 38%' },
-      { id: 'family-album', caption: 'Вспоминаем, кто стоял рядом на снимке', position: '50% 38%' },
+      { id: 'generations', caption: 'Поколения одной семьи', position: '50% 0%' },
+      { id: 'wedding', caption: 'Свадебный день в альбоме', position: '50% 0%' },
+      { id: 'family-album', caption: 'Листаем книгу воспоминаний', position: '50% 5%' },
     ],
     decor: [
       { pack: 'calico-memory', id: 'stitch', placement: 'top' },
@@ -69,10 +69,10 @@ export const concepts = [
     material: 'felt', layout: 'pocket',
     cover: '#C3A75F', left: '#EEE8CF', right: '#D8DFD5', ink: '#35463D', accent: '#825030', thread: '#FFF3DA',
     photos: [
-      { id: 'first-steps', caption: 'Держим наготове обе руки', position: '50% 42%' },
-      { id: 'grandfather', caption: 'Слушаем знакомый голос', position: '50% 38%' },
-      { id: 'recipe-grandmother', caption: 'Бабушка у кухонного окна', position: '50% 34%' },
-      { id: 'family-album', caption: 'Достаём фотографии ещё раз', position: '50% 38%' },
+      { id: 'first-steps', caption: 'Делаем первые шаги', position: '50% 10%' },
+      { id: 'grandfather', caption: 'Слушаем одну историю', position: '50% 5%' },
+      { id: 'recipe-grandmother', caption: 'У кухонного окна', position: '50% 5%' },
+      { id: 'family-album', caption: 'Вспоминаем по фотографиям', position: '50% 5%' },
     ],
     decor: [
       { pack: 'childhood', id: 'cotton-sewn-loop', placement: 'top' },
@@ -87,9 +87,9 @@ export const concepts = [
     material: 'linen', layout: 'window',
     cover: '#C4B6A0', left: '#FAF0DD', right: '#E6E8DF', ink: '#3C4747', accent: '#80543D', thread: '#FFFBEF',
     photos: [
-      { id: 'recipe-tea', caption: 'Засиделись вместе за чаем', position: '50% 38%' },
-      { id: 'recipe-grandmother', caption: 'Спокойная минута у окна', position: '50% 34%' },
-      { id: 'summer-table', caption: 'Скатерть сегодня не понадобилась', position: '50% 50%' },
+      { id: 'recipe-tea', caption: 'Засиделись за чаем', position: '50% 5%' },
+      { id: 'recipe-grandmother', caption: 'Минута у окна', position: '50% 5%' },
+      { id: 'summer-table', caption: 'Старый стол в саду', position: '50% 50%' },
     ],
     decor: [
       { pack: 'calico-memory', id: 'crochet-scallop-edge', placement: 'top' },
@@ -104,10 +104,10 @@ export const concepts = [
     material: 'archive', layout: 'gallery',
     cover: '#A58E70', left: '#E9DFCA', right: '#E1D4B9', ink: '#443A2D', accent: '#79513B', thread: '#FFF2D6', photoTone: 'sepia',
     photos: [
-      { id: 'wedding', caption: 'Свадебный снимок, который берегли', position: '50% 38%' },
-      { id: 'seaside', caption: 'Двое у моря', position: '50% 38%' },
-      { id: 'generations', caption: 'Знакомый порог и близкие лица', position: '50% 35%' },
-      { id: 'family-album', caption: 'Сверяем воспоминания по фотографиям', position: '50% 38%' },
+      { id: 'wedding', caption: 'Бережём свадебный снимок', position: '50% 0%' },
+      { id: 'seaside', caption: 'Мы вдвоём у моря', position: '50% 5%' },
+      { id: 'generations', caption: 'У знакомого порога', position: '50% 0%' },
+      { id: 'family-album', caption: 'Узнаём старые лица', position: '50% 5%' },
     ],
     decor: [
       { pack: 'photo-box', id: 'date-card', placement: 'top' },
@@ -122,9 +122,9 @@ export const concepts = [
     material: 'kraft', layout: 'postcard',
     cover: '#B49A7D', left: '#F1E4CD', right: '#E4D4B7', ink: '#493C31', accent: '#7D3F42', thread: '#FFF1D9',
     photos: [
-      { id: 'family-album', caption: 'Каждый снимок просит свою историю', position: '50% 38%' },
-      { id: 'train', caption: 'Вдвоём у окна поезда', position: '50% 42%' },
-      { id: 'seaside', caption: 'Открытка с нашего берега', position: '50% 38%' },
+      { id: 'family-album', caption: 'Снимки помнят многое', position: '50% 5%' },
+      { id: 'train', caption: 'У окна вдвоём', position: '50% 5%' },
+      { id: 'seaside', caption: 'Открытка с берега', position: '50% 5%' },
     ],
     decor: [
       { pack: 'letters-home', id: 'folded-letter', placement: 'bottom' },
@@ -140,10 +140,10 @@ export const concepts = [
     material: 'archive', layout: 'editorial',
     cover: '#A0997C', left: '#E8E2CE', right: '#DCD6BC', ink: '#414331', accent: '#7D5633', thread: '#FAF0D6',
     photos: [
-      { id: 'generations', caption: 'Люди, благодаря которым дом остаётся домом', position: '50% 35%' },
-      { id: 'courtyard', caption: 'Лавочка у знакомого подъезда', position: '50% 50%' },
-      { id: 'grandfather', caption: 'Книга из рук дедушки', position: '50% 38%' },
-      { id: 'wedding', caption: 'Один из самых бережно хранимых отпечатков', position: '50% 38%' },
+      { id: 'generations', caption: 'Люди нашего дома', position: '50% 0%' },
+      { id: 'courtyard', caption: 'Лавочка у подъезда', position: '50% 50%' },
+      { id: 'grandfather', caption: 'Книга в руках', position: '50% 5%' },
+      { id: 'wedding', caption: 'Наш свадебный снимок', position: '50% 0%' },
     ],
     decor: [
       { pack: 'little-treasures', id: 'key', placement: 'seal' },
@@ -159,9 +159,9 @@ export const concepts = [
     material: 'velvet', layout: 'portrait',
     cover: '#252832', left: '#353943', right: '#30343E', ink: '#FFF0D6', accent: '#E8BF7A', thread: '#F2DFC0', photoTone: 'mono',
     photos: [
-      { id: 'recipe-grandmother', caption: 'Знакомая улыбка у окна', position: '50% 34%' },
-      { id: 'wedding', caption: 'Белый букет на старом снимке', position: '50% 38%' },
-      { id: 'generations', caption: 'Лица одной семьи', position: '50% 35%' },
+      { id: 'recipe-grandmother', caption: 'Улыбка у окна', position: '50% 5%' },
+      { id: 'wedding', caption: 'Свадебный белый букет', position: '50% 0%' },
+      { id: 'generations', caption: 'Все близкие рядом', position: '50% 0%' },
     ],
     decor: [
       { pack: 'light-on-dark', id: 'antique-gold-braid', placement: 'bottom' },
@@ -176,11 +176,11 @@ export const concepts = [
     material: 'archive', layout: 'panorama',
     cover: '#968C7E', left: '#F0E7D4', right: '#DDD8CB', ink: '#3F3F39', accent: '#52636F', thread: '#FFF6E6', photoTone: 'sepia',
     photos: [
-      { id: 'generations', caption: 'Все поколения в одном кадре', position: '50% 35%' },
-      { id: 'wedding', caption: 'Тот самый свадебный день', position: '50% 38%' },
-      { id: 'seaside', caption: 'Лето на берегу', position: '50% 38%' },
-      { id: 'first-steps', caption: 'Совсем новая семейная глава', position: '50% 42%' },
-      { id: 'family-album', caption: 'А теперь вспоминаем вместе', position: '50% 38%' },
+      { id: 'generations', caption: 'Четыре поколения рядом', position: '50% 0%' },
+      { id: 'wedding', caption: 'Тот свадебный день', position: '50% 0%' },
+      { id: 'seaside', caption: 'Наше лето у моря', position: '50% 5%' },
+      { id: 'first-steps', caption: 'Первые шаги дома', position: '50% 10%' },
+      { id: 'family-album', caption: 'И снова вспоминаем', position: '50% 5%' },
     ],
     decor: [
       { pack: 'photo-box', id: 'concertina-paper-strip', placement: 'bottom' },
@@ -195,10 +195,10 @@ export const concepts = [
     material: 'linen', layout: 'botanical',
     cover: '#AAA67D', left: '#F4EDD9', right: '#E8E5CF', ink: '#3D442F', accent: '#825034', thread: '#FFF8E5',
     photos: [
-      { id: 'summer-table', caption: 'Место для долгого разговора', position: '50% 50%' },
-      { id: 'generations', caption: 'Собрались у дома', position: '50% 35%' },
-      { id: 'recipe-tea', caption: 'Можно налить ещё по чашке', position: '50% 38%' },
-      { id: 'courtyard', caption: 'Тень деревьев в знакомом дворе', position: '50% 50%' },
+      { id: 'summer-table', caption: 'Стол для разговора', position: '50% 50%' },
+      { id: 'generations', caption: 'Собрались у дома', position: '50% 0%' },
+      { id: 'recipe-tea', caption: 'Ещё чашка чая', position: '50% 5%' },
+      { id: 'courtyard', caption: 'Тень знакомого двора', position: '50% 50%' },
     ],
     decor: [
       { pack: 'cutout-home', id: 'half-round-doily', placement: 'top' },
@@ -213,9 +213,9 @@ export const concepts = [
     material: 'botanical', layout: 'window',
     cover: '#9DAE99', left: '#F2EBD8', right: '#E0E6D7', ink: '#32483A', accent: '#8B4A37', thread: '#FFF4DB',
     photos: [
-      { id: 'courtyard', caption: 'Двор, который узнаёшь с первого взгляда', position: '50% 50%' },
-      { id: 'recipe-grandmother', caption: 'Свет из кухонного окна', position: '50% 34%' },
-      { id: 'family-album', caption: 'Домашние истории в старой книге', position: '50% 38%' },
+      { id: 'courtyard', caption: 'Узнаём родной двор', position: '50% 50%' },
+      { id: 'recipe-grandmother', caption: 'Свет кухонного окна', position: '50% 5%' },
+      { id: 'family-album', caption: 'Вспоминаем, листая альбом', position: '50% 5%' },
     ],
     decor: [
       { pack: 'cutout-home', id: 'paper-cat', placement: 'seal' },
@@ -230,10 +230,10 @@ export const concepts = [
     material: 'kraft', layout: 'pocket',
     cover: '#B38F68', left: '#EEDDC1', right: '#F3E8D1', ink: '#4C3E2B', accent: '#775532', thread: '#FFF5DE',
     photos: [
-      { id: 'summer-table', caption: 'Наш стол среди зелени', position: '50% 50%' },
-      { id: 'courtyard', caption: 'Поворачиваем к знакомой лавочке', position: '50% 50%' },
-      { id: 'first-steps', caption: 'Самые маленькие семейные новости', position: '50% 42%' },
-      { id: 'seaside', caption: 'Одна фотография из летней поездки', position: '50% 38%' },
+      { id: 'summer-table', caption: 'Сад вокруг стола', position: '50% 50%' },
+      { id: 'courtyard', caption: 'К знакомой лавочке', position: '50% 50%' },
+      { id: 'first-steps', caption: 'Самые первые шаги', position: '50% 10%' },
+      { id: 'seaside', caption: 'Лето на двоих', position: '50% 5%' },
     ],
     decor: [
       { pack: 'little-treasures', id: 'glassine-pocket', placement: 'bottom' },
@@ -248,11 +248,11 @@ export const concepts = [
     material: 'botanical', layout: 'gallery',
     cover: '#9BA780', left: '#EEE9D4', right: '#DFE3CB', ink: '#38442C', accent: '#834750', thread: '#FFF6DE',
     photos: [
-      { id: 'summer-table', caption: 'Первым делом выносим чашки в сад', position: '50% 50%' },
-      { id: 'recipe-tea', caption: 'Чайная пауза среди домашних дел', position: '50% 38%' },
-      { id: 'generations', caption: 'Сегодня приехали все', position: '50% 35%' },
-      { id: 'courtyard', caption: 'На обратном пути через двор', position: '50% 50%' },
-      { id: 'recipe-grandmother', caption: 'У окна всегда хороший свет', position: '50% 34%' },
+      { id: 'summer-table', caption: 'Сад ждёт гостей', position: '50% 50%' },
+      { id: 'recipe-tea', caption: 'Чай среди дел', position: '50% 5%' },
+      { id: 'generations', caption: 'Сегодня все вместе', position: '50% 0%' },
+      { id: 'courtyard', caption: 'Прогулка через двор', position: '50% 50%' },
+      { id: 'recipe-grandmother', caption: 'Мягкий свет у окна', position: '50% 5%' },
     ],
     decor: [
       { pack: 'calico-memory', id: 'calico-hollyhock', placement: 'corner' },
@@ -267,9 +267,9 @@ export const concepts = [
     material: 'linen', layout: 'recipe',
     cover: '#A4A07C', left: '#F5EBD7', right: '#E6DFC6', ink: '#42432D', accent: '#74533C', thread: '#FFF6E0',
     photos: [
-      { id: 'recipe-hands', caption: 'Руки помнят, как складывать тесто', position: '50% 52%' },
-      { id: 'recipe-cooking', caption: 'Вместе у кухонного стола', position: '50% 38%' },
-      { id: 'summer-table', caption: 'Потом можно вынести чай в сад', position: '50% 50%' },
+      { id: 'recipe-hands', caption: 'Руки помнят рецепт', position: '50% 52%' },
+      { id: 'recipe-cooking', caption: 'Готовим заодно с разговорами', position: '50% 5%' },
+      { id: 'summer-table', caption: 'Садовый стол ждёт', position: '50% 50%' },
     ],
     decor: [
       { pack: 'mothers-recipes', id: 'flowering-thyme', placement: 'corner' },
@@ -284,10 +284,10 @@ export const concepts = [
     material: 'kraft', layout: 'panorama',
     cover: '#B9A07B', left: '#EFE0C3', right: '#E7E3D4', ink: '#34464E', accent: '#80563A', thread: '#FFF6DE',
     photos: [
-      { id: 'seaside', caption: 'Двое у воды, и можно никуда не спешить', position: '50% 38%' },
-      { id: 'train', caption: 'Сначала долго смотрели в окно', position: '50% 42%' },
-      { id: 'summer-table', caption: 'Домашний стол дождётся возвращения', position: '50% 50%' },
-      { id: 'family-album', caption: 'А после поездки останутся фотографии', position: '50% 38%' },
+      { id: 'seaside', caption: 'Вдвоём у воды', position: '50% 5%' },
+      { id: 'train', caption: 'Дорога за окном', position: '50% 5%' },
+      { id: 'summer-table', caption: 'Наш стол у дома', position: '50% 50%' },
+      { id: 'family-album', caption: 'После поездки вспоминаем', position: '50% 5%' },
     ],
     decor: [
       { pack: 'travel-notes', id: 'shoreline-cut-paper', placement: 'bottom' },
@@ -302,9 +302,9 @@ export const concepts = [
     material: 'linen', layout: 'window',
     cover: '#9B9D8A', left: '#E7E6D3', right: '#F0E5CE', ink: '#354337', accent: '#7A4F37', thread: '#FFF4DD',
     photos: [
-      { id: 'train', caption: 'За окном сменяются поля', position: '50% 42%' },
-      { id: 'seaside', caption: 'Здесь можно наконец выйти к воде', position: '50% 38%' },
-      { id: 'courtyard', caption: 'Двор, в который вернёмся', position: '50% 50%' },
+      { id: 'train', caption: 'Поля за окном', position: '50% 5%' },
+      { id: 'seaside', caption: 'Вышли к морю', position: '50% 5%' },
+      { id: 'courtyard', caption: 'Домашний двор ждёт', position: '50% 50%' },
     ],
     decor: [
       { pack: 'travel-notes', id: 'ticket', placement: 'top' },
@@ -319,10 +319,10 @@ export const concepts = [
     material: 'blue', layout: 'quilt',
     cover: '#6F8D9B', left: '#DDE4DD', right: '#ECE5D4', ink: '#304749', accent: '#765334', thread: '#FFF1D7',
     photos: [
-      { id: 'summer-table', caption: 'Утро начинается с открытого воздуха', position: '50% 50%' },
-      { id: 'seaside', caption: 'Летняя дорога привела к берегу', position: '50% 38%' },
-      { id: 'train', caption: 'Самое удобное место у окна', position: '50% 42%' },
-      { id: 'generations', caption: 'Хорошо знать, что дома ждут', position: '50% 35%' },
+      { id: 'summer-table', caption: 'Утро на воздухе', position: '50% 50%' },
+      { id: 'seaside', caption: 'Дошли до берега', position: '50% 5%' },
+      { id: 'train', caption: 'Место у окна', position: '50% 5%' },
+      { id: 'generations', caption: 'Дома все рядом', position: '50% 0%' },
     ],
     decor: [
       { pack: 'travel-notes', id: 'pencil-camping-tent', placement: 'seal' },
@@ -337,10 +337,10 @@ export const concepts = [
     material: 'linen', layout: 'pocket',
     cover: '#A79070', left: '#E9E0CA', right: '#D9DFD5', ink: '#3B433A', accent: '#805238', thread: '#FFF4DE',
     photos: [
-      { id: 'train', caption: 'Можно прислониться к окну и смотреть', position: '50% 42%' },
-      { id: 'seaside', caption: 'Наш берег на маленьком отпечатке', position: '50% 38%' },
-      { id: 'wedding', caption: 'Снимок, который тоже хочется взять с собой', position: '50% 38%' },
-      { id: 'family-album', caption: 'Разложим всё по альбому дома', position: '50% 38%' },
+      { id: 'train', caption: 'Смотрим в окно', position: '50% 5%' },
+      { id: 'seaside', caption: 'Наш морской берег', position: '50% 5%' },
+      { id: 'wedding', caption: 'Свадебный снимок рядом', position: '50% 0%' },
+      { id: 'family-album', caption: 'Разберём снимки дома', position: '50% 5%' },
     ],
     decor: [
       { pack: 'travel-notes', id: 'luggage-tag', placement: 'corner' },
@@ -355,10 +355,10 @@ export const concepts = [
     material: 'notebook', layout: 'postcard',
     cover: '#9AABAF', left: '#EEEADB', right: '#DDE4DE', ink: '#34484A', accent: '#80543E', thread: '#FFF5DF',
     photos: [
-      { id: 'courtyard', caption: 'Поворот, после которого уже дома', position: '50% 50%' },
-      { id: 'seaside', caption: 'Ещё одна открытка с берега', position: '50% 38%' },
-      { id: 'train', caption: 'Пока едем, можно помолчать вдвоём', position: '50% 42%' },
-      { id: 'generations', caption: 'У двери снова все знакомые лица', position: '50% 35%' },
+      { id: 'courtyard', caption: 'Здесь уже дома', position: '50% 50%' },
+      { id: 'seaside', caption: 'Память о море', position: '50% 5%' },
+      { id: 'train', caption: 'Тихая дорога вдвоём', position: '50% 5%' },
+      { id: 'generations', caption: 'У двери вместе', position: '50% 0%' },
     ],
     decor: [
       { pack: 'travel-notes', id: 'map', placement: 'seal' },
@@ -373,10 +373,10 @@ export const concepts = [
     material: 'kraft', layout: 'quilt',
     cover: '#C7956F', left: '#F0DDC0', right: '#E2DDC9', ink: '#4B3B2D', accent: '#964D32', thread: '#FFF5DC',
     photos: [
-      { id: 'first-steps', caption: 'Суббота, когда все оказались на полу', position: '50% 42%' },
-      { id: 'grandfather', caption: 'Потом попросили почитать', position: '50% 38%' },
-      { id: 'recipe-cooking', caption: 'На кухне тоже нашлось общее дело', position: '50% 38%' },
-      { id: 'courtyard', caption: 'А за окном всё тот же двор', position: '50% 50%' },
+      { id: 'first-steps', caption: 'Вся семья рядом', position: '50% 10%' },
+      { id: 'grandfather', caption: 'Почитаем ещё немного', position: '50% 5%' },
+      { id: 'recipe-cooking', caption: 'Общее дело дома', position: '50% 5%' },
+      { id: 'courtyard', caption: 'Всё тот же двор', position: '50% 50%' },
     ],
     decor: [
       { pack: 'cutout-home', id: 'paper-cat', placement: 'seal' },
@@ -391,9 +391,9 @@ export const concepts = [
     material: 'notebook', layout: 'editorial',
     cover: '#B1B398', left: '#F5EDDA', right: '#E6E5D3', ink: '#3E4438', accent: '#8D522F', thread: '#FFF7E3',
     photos: [
-      { id: 'first-steps', caption: 'Запишем: сегодня получилось ещё несколько шагов', position: '50% 42%' },
-      { id: 'recipe-hands', caption: 'И руки тоже всё запоминают', position: '50% 52%' },
-      { id: 'grandfather', caption: 'Эту историю хочется услышать ещё раз', position: '50% 38%' },
+      { id: 'first-steps', caption: 'Ещё несколько шагов', position: '50% 10%' },
+      { id: 'recipe-hands', caption: 'Память тёплых рук', position: '50% 52%' },
+      { id: 'grandfather', caption: 'Послушаем ещё раз', position: '50% 5%' },
     ],
     decor: [
       { pack: 'childhood', id: 'wax-butterfly', placement: 'corner' },
@@ -408,10 +408,10 @@ export const concepts = [
     material: 'blue', layout: 'constellation',
     cover: '#254B67', left: '#315873', right: '#2D526C', ink: '#FFF2D9', accent: '#EAC46C', thread: '#F5E7C7',
     photos: [
-      { id: 'grandfather', caption: 'Почитаем перед сном', position: '50% 38%' },
-      { id: 'first-steps', caption: 'Наш самый маленький человек', position: '50% 42%' },
-      { id: 'family-album', caption: 'Истории взрослых тоже были когда-то маленькими', position: '50% 38%' },
-      { id: 'recipe-grandmother', caption: 'Одна тёплая улыбка на память', position: '50% 34%' },
+      { id: 'grandfather', caption: 'История перед сном', position: '50% 5%' },
+      { id: 'first-steps', caption: 'Наш маленький человек', position: '50% 10%' },
+      { id: 'family-album', caption: 'Детство на фотографиях', position: '50% 5%' },
+      { id: 'recipe-grandmother', caption: 'Улыбка на память', position: '50% 5%' },
     ],
     decor: [
       { pack: 'starry-childhood', id: 'chalk-kite', placement: 'corner' },
@@ -426,9 +426,9 @@ export const concepts = [
     material: 'felt', layout: 'portrait',
     cover: '#7B96A6', left: '#E4E7DB', right: '#D7E0DA', ink: '#304550', accent: '#80513A', thread: '#FFF0D2',
     photos: [
-      { id: 'first-steps', caption: 'Улыбка между двумя протянутыми руками', position: '50% 42%' },
-      { id: 'generations', caption: 'Сколько близких людей рядом', position: '50% 35%' },
-      { id: 'grandfather', caption: 'Посидеть поближе к дедушке', position: '50% 38%' },
+      { id: 'first-steps', caption: 'Шаг навстречу родителям', position: '50% 10%' },
+      { id: 'generations', caption: 'Семья всегда рядом', position: '50% 0%' },
+      { id: 'grandfather', caption: 'Поближе к дедушке', position: '50% 5%' },
     ],
     decor: [
       { pack: 'starry-childhood', id: 'denim-cloud', placement: 'top' },
@@ -443,10 +443,10 @@ export const concepts = [
     material: 'notebook', layout: 'botanical',
     cover: '#C5AD70', left: '#F4EBD1', right: '#E8E5CE', ink: '#44402D', accent: '#8B4F2F', thread: '#FFF6DE',
     photos: [
-      { id: 'first-steps', caption: 'Ещё один шаг по домашнему ковру', position: '50% 42%' },
-      { id: 'summer-table', caption: 'Летом все столы немного садовые', position: '50% 50%' },
-      { id: 'recipe-cooking', caption: 'Большим и маленьким есть чем заняться дома', position: '50% 38%' },
-      { id: 'family-album', caption: 'Оставим эти дни в альбоме', position: '50% 38%' },
+      { id: 'first-steps', caption: 'Шагаем по ковру', position: '50% 10%' },
+      { id: 'summer-table', caption: 'Лето за столом', position: '50% 50%' },
+      { id: 'recipe-cooking', caption: 'Общее домашнее дело', position: '50% 5%' },
+      { id: 'family-album', caption: 'Дни в альбоме', position: '50% 5%' },
     ],
     decor: [
       { pack: 'childhood', id: 'wax-tulips', placement: 'bottom' },
@@ -461,10 +461,10 @@ export const concepts = [
     material: 'gingham', layout: 'recipe',
     cover: '#B7886C', left: '#F4E6CD', right: '#EBDAC0', ink: '#4B3B2B', accent: '#8C4736', thread: '#FFF4DF',
     photos: [
-      { id: 'recipe-hands', caption: 'Складываем тесто так, как привыкли дома', position: '50% 52%' },
-      { id: 'recipe-cooking', caption: 'У каждой своя часть работы', position: '50% 38%' },
-      { id: 'recipe-grandmother', caption: 'Пока пирог ещё в духовке', position: '50% 34%' },
-      { id: 'recipe-tea', caption: 'Теперь можно сесть рядом', position: '50% 38%' },
+      { id: 'recipe-hands', caption: 'Тесто помнит руки', position: '50% 52%' },
+      { id: 'recipe-cooking', caption: 'Готовим и разговариваем', position: '50% 5%' },
+      { id: 'recipe-grandmother', caption: 'Пока печётся пирог', position: '50% 5%' },
+      { id: 'recipe-tea', caption: 'Можно сесть рядом', position: '50% 5%' },
     ],
     decor: [
       { pack: 'mothers-recipes', id: 'pencil-homemade-pie', placement: 'seal' },
@@ -479,11 +479,11 @@ export const concepts = [
     material: 'linen', layout: 'panorama',
     cover: '#A39B7F', left: '#F4EBD7', right: '#E6E1CB', ink: '#3E4433', accent: '#7D4A3D', thread: '#FFF7E5',
     photos: [
-      { id: 'summer-table', caption: 'Большой стол пока только ждёт гостей', position: '50% 50%' },
-      { id: 'generations', caption: 'Хорошо, когда можно собраться всем', position: '50% 35%' },
-      { id: 'recipe-tea', caption: 'Самый неторопливый разговор за чаем', position: '50% 38%' },
-      { id: 'recipe-cooking', caption: 'Готовим немного больше обычного', position: '50% 38%' },
-      { id: 'grandfather', caption: 'После чая можно почитать вместе', position: '50% 38%' },
+      { id: 'summer-table', caption: 'Стол ждёт гостей', position: '50% 50%' },
+      { id: 'generations', caption: 'Можно собраться всем', position: '50% 0%' },
+      { id: 'recipe-tea', caption: 'Разговор за чаем', position: '50% 5%' },
+      { id: 'recipe-cooking', caption: 'Готовим для своих', position: '50% 5%' },
+      { id: 'grandfather', caption: 'Почитаем после чая', position: '50% 5%' },
     ],
     decor: [
       { pack: 'family-celebration', id: 'lace-cake-band', placement: 'bottom' },
@@ -498,10 +498,10 @@ export const concepts = [
     material: 'kraft', layout: 'celebration',
     cover: '#C5987A', left: '#F2E1CA', right: '#E8D7C4', ink: '#4B3B31', accent: '#854441', thread: '#FFF2DC',
     photos: [
-      { id: 'wedding', caption: 'Свадебный снимок из домашнего архива', position: '50% 38%' },
-      { id: 'generations', caption: 'Пусть сегодня в кадр попадут все', position: '50% 35%' },
-      { id: 'recipe-tea', caption: 'И ещё немного посидим за чаем', position: '50% 38%' },
-      { id: 'first-steps', caption: 'У маленьких тоже есть повод для радости', position: '50% 42%' },
+      { id: 'wedding', caption: 'Свадьба в альбоме', position: '50% 0%' },
+      { id: 'recipe-grandmother', caption: 'К бабушке всей семьёй', position: '50% 5%' },
+      { id: 'recipe-tea', caption: 'Посидим ещё немного', position: '50% 5%' },
+      { id: 'first-steps', caption: 'Радость первых шагов', position: '50% 10%' },
     ],
     decor: [
       { pack: 'family-celebration', id: 'rosette', placement: 'corner' },
@@ -516,10 +516,10 @@ export const concepts = [
     material: 'velvet', layout: 'constellation',
     cover: '#3C3640', left: '#4D4147', right: '#51474A', ink: '#FFF0DD', accent: '#E6BD83', thread: '#EEDCB9',
     photos: [
-      { id: 'recipe-tea', caption: 'Разговор ещё не закончился', position: '50% 38%' },
-      { id: 'grandfather', caption: 'В другой комнате читают вслух', position: '50% 38%' },
-      { id: 'wedding', caption: 'Достаём и старые праздничные фотографии', position: '50% 38%' },
-      { id: 'generations', caption: 'На память о том, как мы были рядом', position: '50% 35%' },
+      { id: 'recipe-tea', caption: 'Разговор ещё продолжается', position: '50% 5%' },
+      { id: 'grandfather', caption: 'Тихое чтение вместе', position: '50% 5%' },
+      { id: 'wedding', caption: 'Достаём свадебный снимок', position: '50% 0%' },
+      { id: 'generations', caption: 'Хорошо быть рядом', position: '50% 0%' },
     ],
     decor: [
       { pack: 'family-celebration', id: 'satin-dahlia', placement: 'corner' },
@@ -534,10 +534,10 @@ export const concepts = [
     material: 'gingham', layout: 'celebration',
     cover: '#B29B78', left: '#EEE5CF', right: '#E2DFCC', ink: '#414132', accent: '#87513A', thread: '#FFF6DF',
     photos: [
-      { id: 'generations', caption: 'Все на месте, можно фотографироваться', position: '50% 35%' },
-      { id: 'first-steps', caption: 'Появился ещё один маленький участник встречи', position: '50% 42%' },
-      { id: 'family-album', caption: 'По фотографиям вспоминаем прошлые встречи', position: '50% 38%' },
-      { id: 'summer-table', caption: 'Потом перенесём чашки в сад', position: '50% 50%' },
+      { id: 'generations', caption: 'Все собрались вместе', position: '50% 0%' },
+      { id: 'recipe-grandmother', caption: 'Радость быть вместе', position: '50% 5%' },
+      { id: 'family-album', caption: 'Встречи на фотографиях', position: '50% 5%' },
+      { id: 'summer-table', caption: 'Пойдём пить чай', position: '50% 50%' },
     ],
     decor: [
       { pack: 'family-celebration', id: 'bunting', placement: 'top' },

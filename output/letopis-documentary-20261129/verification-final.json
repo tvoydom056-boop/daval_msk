@@ -1,0 +1,1059 @@
+{
+  "date": "2026-11-29",
+  "branch": "site/unified-work",
+  "head": "d7cd1ed50e10be322e6e440f2b5ee59cf3550334",
+  "note": "HEAD advanced through parallel work during this task. Verification is bound to the exact file hashes below; no commits, push or deployment performed by this task.",
+  "sourceV1": "781a8f3fa341e12ec07f4098ff30c1708fe5574c",
+  "selectedStyle": "Gray paper, neutral monochrome photos, muted red accents, user attached documentary collage",
+  "url": "http://127.0.0.1:8793/concepts/letopis-documentary/",
+  "fileSha256": {
+    "index.html": "3d94824f1d10b2768fbfc40b5bec6e1c1f4600ceddd08fa06fed7fa0ecfc7160",
+    "base.css": "39485b28b5178e3a8fdad8918cca7022b3ba7c5aebff0ad08d8ebc7b08e8089b",
+    "documentary.css": "7ddcec8eea8614b21257e9f92398b6f9d7537a3003b1bec4135842c2f7db7725",
+    "details.css": "0c98bfa543ab48475f88af2551baa4515bea9297d1351aea9e37fb77be336456",
+    "app.js": "9201ad122cd99f5d56f7ce852e62ab9b06b3bb6801c0f5538d4b4931c2a0fadd"
+  },
+  "browser": {
+    "tool": "CUA",
+    "finalSizes": [
+      1440,
+      1024,
+      768,
+      375,
+      320
+    ],
+    "allImagesLoaded": true,
+    "horizontalOverflow": false,
+    "memorialTitleClipped": false,
+    "chapterTitles": [
+      "Детство в Тереньге",
+      "Учёба и Анна",
+      "Мосты",
+      "Дом и внуки",
+      "Награды и документы"
+    ],
+    "chapterKeyboard": "Home/ArrowLeft wrap and ArrowRight checked",
+    "candle": "0 -> 1, disabled after click",
+    "compare": "Keyboard 1% and 100%; restored color filter none",
+    "tree": "10 people; selecting Anna displays Anna",
+    "mobileMenu": "Open, anchor navigation and close verified",
+    "faq": "Second details opens",
+    "plan": "History of life selects corresponding form option",
+    "form": "Local submit displays demo notice; no send",
+    "slots": "Toggle on and off",
+    "consoleErrorsAndWarningsAfterFreshReload": 0,
+    "heroOpacityOnFirstPaint": "1",
+    "heroImageFilter": "grayscale(1) contrast(0.92)"
+  },
+  "static": {
+    "scriptSyntax": "PASS",
+    "localHtmlResources": 16,
+    "resourceHttp200AndExactBytes": true,
+    "anchorTargets": "PASS",
+    "copyLint": "No FAIL; retained years/section-label WARN",
+    "finalResources": [
+      {
+        "ref": "base.css",
+        "status": 200,
+        "sha256": "39485b28b5178e3a8fdad8918cca7022b3ba7c5aebff0ad08d8ebc7b08e8089b"
+      },
+      {
+        "ref": "documentary.css",
+        "status": 200,
+        "sha256": "7ddcec8eea8614b21257e9f92398b6f9d7537a3003b1bec4135842c2f7db7725"
+      },
+      {
+        "ref": "details.css",
+        "status": 200,
+        "sha256": "0c98bfa543ab48475f88af2551baa4515bea9297d1351aea9e37fb77be336456"
+      },
+      {
+        "ref": "../../letopis/assets/img/family-1985.jpg",
+        "status": 200,
+        "sha256": "24e1d477c4f1aaa82c2a90d8dc6ffeafc65e0e9a3ed46bcdff9c7b102bfb9230"
+      },
+      {
+        "ref": "../../letopis/assets/img/bridge-1967.jpg",
+        "status": 200,
+        "sha256": "89477f13e90bed8ed7b0eacaa74dd89e3c9db5774f379f3e6b49f9c5f0fea94d"
+      },
+      {
+        "ref": "../../letopis/assets/img/nikolay-color.jpg",
+        "status": 200,
+        "sha256": "8a3fdc29119e450f2cd6ed22e8a6e3cb752f5591385eb912be4378d403ae038d"
+      },
+      {
+        "ref": "../../letopis/assets/img/wedding-1956.jpg",
+        "status": 200,
+        "sha256": "d03d1523aa017f094f6fdd1443a4a40efd625a71b700e34088187422d58096f8"
+      },
+      {
+        "ref": "../../letopis/assets/img/bridge-1967.jpg",
+        "status": 200,
+        "sha256": "89477f13e90bed8ed7b0eacaa74dd89e3c9db5774f379f3e6b49f9c5f0fea94d"
+      },
+      {
+        "ref": "../../letopis/assets/img/family-1985.jpg",
+        "status": 200,
+        "sha256": "24e1d477c4f1aaa82c2a90d8dc6ffeafc65e0e9a3ed46bcdff9c7b102bfb9230"
+      },
+      {
+        "ref": "../../letopis/assets/img/medals.jpg",
+        "status": 200,
+        "sha256": "3843804ebd2c0fa50433ccd712e8747c2c64282bb4e381d5fa932be96a55904b"
+      },
+      {
+        "ref": "../../letopis/assets/img/nikolay-color.jpg",
+        "status": 200,
+        "sha256": "8a3fdc29119e450f2cd6ed22e8a6e3cb752f5591385eb912be4378d403ae038d"
+      },
+      {
+        "ref": "../../letopis/assets/img/nikolay-bw.jpg",
+        "status": 200,
+        "sha256": "081cfd0a5cdcfa3e4ddf196dc425d87cbe8ad7e392243efc3a48728ad5fd57c5"
+      },
+      {
+        "ref": "../../letopis/assets/img/family-1985.jpg",
+        "status": 200,
+        "sha256": "24e1d477c4f1aaa82c2a90d8dc6ffeafc65e0e9a3ed46bcdff9c7b102bfb9230"
+      },
+      {
+        "ref": "../../letopis/assets/img/grave-qr.jpg",
+        "status": 200,
+        "sha256": "3b043243e4d6b1e40e489dbc60c73d791741e5c9a8b8f1f4035501eb2174db9b"
+      },
+      {
+        "ref": "assets/qrcode.min.js",
+        "status": 200,
+        "sha256": "bb2365e4902f4f84852cf4025e6f6a60325a682aeafa43fb63b7fc8f098d1ef2"
+      },
+      {
+        "ref": "app.js",
+        "status": 200,
+        "sha256": "9201ad122cd99f5d56f7ce852e62ab9b06b3bb6801c0f5538d4b4931c2a0fadd"
+      }
+    ],
+    "copyLintFindings": [
+      {
+        "sev": "WARN",
+        "id": "copy-stat-strip",
+        "count": 1,
+        "msg": "stat strip x1",
+        "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out",
+        "examples": [
+          "1931 / 1949 / 1957 / 1985"
+        ],
+        "hits": [
+          {
+            "match": "1931 / 1949 / 1957 / 1985",
+            "sentence": "1931 / 1949 / 1957 / 1985"
+          }
+        ]
+      },
+      {
+        "sev": "WARN",
+        "id": "copy-eyebrows",
+        "count": 10,
+        "msg": "10 eyebrow or kicker labels",
+        "fix": "one or two a page; a heading that names the thing needs no label over it",
+        "examples": [],
+        "hits": []
+      }
+    ],
+    "assetProbeNote": "A concurrent 16-request probe hit a local-server connection failure. Retried in batches of 3; all final resources passed HTTP 200 and byte comparison."
+  },
+  "independentReview": {
+    "scope": "New prototype versus original v1, excluding unrelated working tree",
+    "result": "No P1/P2; mild sepia note resolved by removing sepia",
+    "execution": "Reviewer ran node syntax and source checks; browser checks by root only"
+  },
+  "reviewLimits": {
+    "Jev": "Both final requirements supported, total coverage inconclusive; outline refused for lack of approved requirements, no detail/final approval",
+    "designGate": "GATE: FAIL 107 (round 2 of 3). Readability and visible-field-label failures resolved; remaining generic composition requirements conflict with supplied collage and preserved v1. No PASS or OPEN claimed, no waivers/checker edits.",
+    "reducedMotion": "CSS and scroll branch inspected; OS preference not changed",
+    "remainingGateFindings": [
+      {
+        "check": "spill",
+        "where": "section#home > div.wrap.hero__grid > div.hero__collage > figure.archive-photo.archive-photo--bridge",
+        "msg": "runs 154px past the bottom edge of the panel it sits on (div.wrap.hero__grid > div.hero__collage > figure.archive-photo.archive-photo--family > img)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "overlap-text",
+        "where": "input#restorationRange",
+        "msg": "lies over the text \"Оригинал, 1958\" (div#compare > span.compare__tag.compare__tag--l)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "row-gap",
+        "where": "section#example > div.wrap > article.mem > p.mem__bar \"Демонстрационный пример\"",
+        "msg": "fills 20% of its grid row and leaves 80% of it empty on the right",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "no-visual",
+        "where": "main#content > section.sec:nth-of-type(7) \"Память, которая останется у семьи\"",
+        "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "no-visual",
+        "where": "section#how \"От вас - воспоминания, от нас - всё оста\"",
+        "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "no-visual",
+        "where": "section#request \"Расскажите, о ком хотите сохранить памят\"",
+        "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "text-only",
+        "where": "section#prices \"Три формата под разную историю\"",
+        "msg": "the section is only text: no picture, icon, mock or effect in it (2 sections like it at this width)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "text-only",
+        "where": "section#faq \"Что обычно спрашивают\"",
+        "msg": "the section is only text: no picture, icon, mock or effect in it (2 sections like it at this width)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "button-styles",
+        "where": "(one screen)",
+        "msg": "3 button styles on one screen: square, fill #f0eee8, outline #c0bbb2 (\"Анна Ивановна, жена\"); square, fill #964438, outline #964438 (\"Зажечь свечу\"); square, fill #2b2927, outline #2b2927 (\"Открыть всё древо\"); the odd one out: \"Открыть всё древо\"",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "button-styles",
+        "where": "(the page)",
+        "msg": "8 button styles on the page: square, fill #964438, outline #964438 x6 (\"Посмотреть пример\"); square, fill #f0eee8, outline #c0bbb2 x7 (\"Анна Ивановна, жена\"); square, fill #2b2927, outline #2b2927 x1 (\"Открыть всё древо\"); square, fill #f0eee8, outline #605b54 x5 (\"ПА Пётр Алексеевич 1902 - 1943\"); square, fill #eceae4, outline #964438 x1 (\"Николай Петрович 1931 - 2019\"); square, outline #c0bbb2 x7 (\"Пётр Алексеевич\"); square, fill #964438 x1 (\"Открыть страницу памяти\"); square, outline #964438 x3 (\"Для всех\")",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "button-styles",
+        "where": "div#treeCanvas > div.tree__inner > button.person.person--live:nth-of-type(6) \"ИВ Ирина Викторовна род. 1960\"",
+        "msg": "one button style (square, fill #f0eee8, outline #c0bbb2) in 2 heights: 44, 76px (\"ИВ Ирина Викторовна род. 1960\" 76px, \"Анна Ивановна, жена\" 44px)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "button-styles",
+        "where": "div.wrap > div.plans > div.plan:nth-of-type(1) > a.btn.btn--line \"Выбрать\"",
+        "msg": "one button style (square, outline #964438) in 2 heights: 44, 52px (\"Выбрать\" 52px, \"Для всех\" 44px)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "button-picture",
+        "where": "div#treeCanvas > div.tree__inner > button.person:nth-of-type(3) \"Николай Петрович 1931 - 2019\"",
+        "msg": "a photograph sits inside the button \"Николай Петрович 1931 - 2019\" (and 1 more like it: \"Анна Ивановна 1933 - 202\")",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "copy-fact",
+        "where": "h1#hero-title \"Память, которую можно открыть\"",
+        "msg": "the first screen holds no number, price, date, place, platform or genre",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "heading-scale",
+        "where": "article.mem > div.mem__head > div.mem__title > h3 \"Николай Петрович Соколов\"",
+        "msg": "an h3 at 54px, as large as the smallest h2 (54px) or larger",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "off-grid",
+        "where": "article.mem > div.mem__head > div.mem__title > blockquote.mem__epitaph \"«Мост строят не для себя. Его строят, чт\"",
+        "msg": "left edge at 433px, 17px off a common edge of its section at 416px (7 elements, like p.mem__role)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "off-grid",
+        "where": "div.plans > div.plan:nth-of-type(1) > ul > li:nth-of-type(1) \"Один человек, до 15 фото\"",
+        "msg": "left edge at 106px, 18px off the page margin at 88px (58 elements, like p.plan__for); 4 more in this section off the grid too (li:nth-of-type(2) at 106px, li:nth-of-type(3) at 106px, li:nth-of-type(4) at 106px, li:nth-of-type(5) at 106px)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "right-edge",
+        "where": "section#home > div.wrap.hero__grid > div.hero__collage > figure.archive-photo.archive-photo--bridge",
+        "msg": "its right edge runs 9px past the content's right edge (1352px, where 10 boxes end)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "tilt",
+        "where": "section#home > div.wrap.hero__grid > div.hero__collage > div.hero__note \"Наши люди. Наши истории.\"",
+        "msg": "rotated -6.0° (and 2 more like it: svg.hero__sprig, div.mem__portrait.media)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "tilt",
+        "where": "section#home > div.wrap.hero__grid > div.hero__collage > figure.archive-photo.archive-photo--bridge",
+        "msg": "rotated 5.0°",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "coordinates",
+        "where": "div.qr__row > dl.place > div:nth-of-type(3) > dd \"54.3712, 48.5521\"",
+        "msg": "map coordinates: \"54.3712, 48.5521\"; they point at one building on a map",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-tile",
+        "where": "section#example \"Так выглядит страница памяти\"",
+        "msg": "the section is 1598px tall (1.78 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 1800px) shows 600px of it and 202px of the next section, its heading \"Возвращаем старым фотографиям \" on screen",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-tile",
+        "where": "main#content > section.sec:nth-of-type(5) \"Голос, который хочется услышать снова\"",
+        "msg": "the section is 1112px tall (1.24 screens at 1440x900), not one screen or two: the screen one screen on from its top (scroll 5744px) shows 113px of it and 689px of the next section, its heading \"Наведите камеру - и история ря\" on screen",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-tile",
+        "where": "section#faq \"Что обычно спрашивают\"",
+        "msg": "the section is 713px tall (0.79 screens at 1440x900), shorter than the screen: its tile (the screen from its top) shows 614px of it and 188px of the next section, its heading \"Расскажите, о ком хотите сохра\" on screen",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "hero-enter",
+        "where": "section#home",
+        "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "moment-none",
+        "where": "(the page)",
+        "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "hero-screen",
+        "where": "section#home \"Страницы памяти Память, которуюможно отк\"",
+        "msg": "the hero's content is 12px taller than the hero (scrollHeight 814, clientHeight 802): it spills out or scrolls inside it (SR-1)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "footer.foot \"Летопись Страницы памяти и семейные древ\"",
+        "msg": "the section is 106px tall (0.1 screens), 794px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "section#tree \"Семейное древо Пять поколений на одной с\"",
+        "msg": "the section is 1465px tall (1.6 screens), 335px short of two screens (1800px): every section after the hero is one screen or two, 2px either way (SR-2)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "section#how \"Как мы работаем От вас - воспоминания, о\"",
+        "msg": "the section is 593px tall (0.7 screens), 307px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 8 more like it: \"Что вы получаете Память,\", \"Голос и видео Голос, кот\", \"Так выглядит страница па\") (SR-2)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "main#content > section.sec:nth-of-type(7) \"Что вы получаете Память, которая останет\"",
+        "msg": "the section starts at 6816px, 384px above the screen grid (8 x 900px): sections start on whole screens (SR-2)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "section#qr \"QR-код на памятник Наведите камеру - и и\"",
+        "msg": "the section starts at 5955px, 345px above the screen grid (7 x 900px): sections start on whole screens (and 8 more like it: \"Голос и видео Голос, кот\", \"Цены Три формата под раз\", \"Семейное древо Пять поко\") (SR-2)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-air",
+        "where": "section#example > div.wrap > article.mem > div.mem__foot \"Слова памяти «Дед никогда не повышал гол\"",
+        "msg": "a top border across 93% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-air",
+        "where": "section#example > div.wrap > article.mem > div.mem__links \"Родные на странице: Анна Ивановна, жена \"",
+        "msg": "a top border across 93% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "section-air",
+        "where": "section#prices > div.wrap > div.plans \"Страница памяти 3 990 ₽ Когда хочется со\"",
+        "msg": "a top border across 93% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "one-section",
+        "where": "section.sec:nth-of-type(7) > div.wrap > div.sec__head > h2 \"Память, которая останется у семьи\"",
+        "msg": "the screen at scroll 6300px (stride 7) shows 384px of section 7 and the heading of section 7 whole and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "one-section",
+        "where": "section#qr > div.wrap.qr > div.qr__text > h2 \"Наведите камеру - и история рядом\"",
+        "msg": "the screen at scroll 5400px (stride 6) shows 345px of section 6 and the heading of section 6 whole and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "one-section",
+        "where": "section#prices \"Цены Три формата под разную историю Разм\"",
+        "msg": "the screen at scroll 8100px (stride 9) shows 333px of section 8 and the content of 2 sections, over 24px each beside section 9: a screen shows one section (another may peek 8px, 24px WARN) (and 14 more like it: scroll 8531px, scroll 6816px, scroll 4500px) (SR-4)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "header#top \"Летопись Пример Древо Как это работает Ц\"",
+        "msg": "the nav's content runs 40px from the left and 40px from the right: the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "section#home \"Страницы памяти Память, которуюможно отк\"",
+        "msg": "the content of section 1 runs 40px from the left and 40px from the right: the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (and 12 more like it: \"Так выглядит страница па\", \"Реставрация и цвет Возвр\", \"Семейное древо Пять поко\") (SR-6)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "a.skip-link \"К содержанию\"",
+        "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "section#home > div.wrap.hero__grid > div.hero__collage > div.hero__note \"Наши люди.Наши истории.\"",
+        "msg": "1 text block starts on a left line at x 770, 730px from the container's left: text starts on the container's left, or on one split line (x 617, 732, 847) (SR-6)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "section#qr > div.wrap.qr > div.qr__text > p.eyebrow \"QR-код на памятник\"",
+        "msg": "8 text blocks start on a left line at x 763, 723px from the container's left: text starts on the container's left, or on one split line (x 617, 732, 847) (also \"Наведите камеру - и история рядо\", \"Мы даём файл QR-кода для печати \", \"Как к вам обращаться\") (and 15 more like it: \"Наведите камеру - и исто\", x 633, x 416) (SR-6)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "svg#treeLines",
+        "msg": "a <svg> over half the container wide runs 88-992px, not on the container's lines at 40-1400px (SR-6)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "article.mem > div.mem__head > div.mem__title > blockquote.mem__epitaph \"«Мост строят не для себя. Его строят, чт\"",
+        "msg": "a box over half the container wide runs 416-1352px, not on the container's lines at 40-1400px (and 4 more like it: \"1931Детство 1949Учёба и \", \"Слова памяти «Дед никогд\", \"Родные на странице: Анна\") (SR-6)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "row-lines",
+        "where": "main#content > section.sec:nth-of-type(7) > div.wrap > ol.gets \"Страница по постоянному адресуОткрываетс\"",
+        "msg": "a row of 4 items: its first item starts at 88px, the container's left line at 40px; its last item ends at 1352px, the container's right line at 1400px (2px either way) (SR-7)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "row-lines",
+        "where": "section#prices > div.wrap > div.plans \"Страница памяти 3 990 ₽ Когда хочется со\"",
+        "msg": "a row of 3 items: its first item starts at 88px, the container's left line at 40px; its last item ends at 1352px, the container's right line at 1400px (2px either way) (SR-7)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "row-lines",
+        "where": "section#how > div.wrap > ol.steps \"01ЗаявкаПишете нам, о ком хотите рассказ\"",
+        "msg": "a row of 4 items: its first item starts at 88px, the container's left line at 40px; its last item ends at 1352px, the container's right line at 1400px (2px either way) (SR-7)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "section#qr > div.wrap.qr \"QR-код на памятник Наведите камеру - и и\"",
+        "msg": "the two columns of the split start 92px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "section#home > div.wrap.hero__grid \"Страницы памяти Память, которуюможно отк\"",
+        "msg": "the two columns of the split start 45px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "section#example > div.wrap > article.mem > div.mem__foot \"Слова памяти «Дед никогда не повышал гол\"",
+        "msg": "the two columns of the split start 37px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "div#chapter-0 \"Детство в Тереньге Николай родился в сел\"",
+        "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 899, the first split's at 674; its right column starts at x 899, on none of the split lines 617 (k=5), 732 (k=6), 847 (k=7) (and 6 more like it: \"Слова памяти «Дед никогд\", \"QR-код на памятник Навед\", \"Заявка Расскажите, о ком\") (SR-8)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "cut-text",
+        "where": "div#treeCanvas > div.tree__inner > button.person:nth-of-type(2) > span.person__n \"Мария Фёдоровна 1906 - 1988\"",
+        "msg": "1 of 2 lines hidden by the overflow of div#treeCanvas (and 1 more like it: \"Анна Ивановна 1933 - 202\")",
+        "widths": [
+          390
+        ]
+      },
+      {
+        "check": "button-styles",
+        "where": "aside#treeCard > div.tc__chips > button:nth-of-type(1) \"Пётр Алексеевич\"",
+        "msg": "one button style (square, outline #c0bbb2) with labels in 2 sizes: 13, 16px (\"Пётр Алексеевич\", \"Слоты медиа\")",
+        "widths": [
+          390
+        ]
+      },
+      {
+        "check": "heading-scale",
+        "where": "div.wrap > div.plans > div.plan:nth-of-type(1) > p.plan__price \"3 990 ₽\"",
+        "msg": "the figure \"3 990 ₽\" is set at 44px, larger than the h1 (39px) (and 1 more like it: \"7 900 ₽\")",
+        "widths": [
+          390
+        ]
+      },
+      {
+        "check": "off-grid",
+        "where": "section#home > div.wrap.hero__grid > div.hero__collage > div.hero__note \"Наши люди. Наши истории.\"",
+        "msg": "left edge at 26px, 4px off the page margin at 22px (136 elements, like h2)",
+        "widths": [
+          390
+        ]
+      },
+      {
+        "check": "centre-axis",
+        "where": "div.wrap.qr > div.qr__text > div.qr__row > div.qr__code \"Наведите камеру\"",
+        "msg": "centred text 84px left of the middle of its page (111px against 195px)",
+        "widths": [
+          390
+        ]
+      },
+      {
+        "check": "tilt",
+        "where": "section#home > div.wrap.hero__grid > div.hero__collage > svg.hero__sprig",
+        "msg": "rotated -12.0° (and 1 more like it: div.mem__portrait.media)",
+        "widths": [
+          390
+        ]
+      },
+      {
+        "check": "hole",
+        "where": "section#qr \"Наведите камеру - и история рядом\"",
+        "msg": "an empty hole 192x328px inside the section (39% of the screen's height), with content above and below it",
+        "widths": [
+          390
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#home div.hero__collage \"Наши люди.Наши истории.\"",
+        "msg": "starts at x 674.4; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#home figure.archive-photo.archive-photo--family",
+        "msg": "starts at x 674.4; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#example p.mem__years \"12 марта 1931 - 4 ноября 2019\"",
+        "msg": "starts at x 416; the lines are 88 and the column starts",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#example h3 \"Николай ПетровичСоколов\"",
+        "msg": "starts at x 416; the lines are 88 and the column starts",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#example p.mem__role \"Инженер-мостостроитель, отец, де\"",
+        "msg": "starts at x 416; the lines are 88 and the column starts",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#example p \"Николай родился в селе Тереньга \"",
+        "msg": "starts at x 416; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#example p \"В десять лет Коля уже чинил сосе\"",
+        "msg": "starts at x 416; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#example figure.chapter__fig.chapter__fig--quote \"«Каждую весну мы с братьями бега\"",
+        "msg": "starts at x 899; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "section.sec.sec--paper2 div.compare.media \"Оригинал, 1958 После\"",
+        "msg": "starts at x 832; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#tree p.tc__rel \"Герой страницы\"",
+        "msg": "starts at x 1061; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#tree p.tc__name \"Николай Петрович Соколов\"",
+        "msg": "starts at x 1061; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#tree p.tc__years \"1931 - 2019\"",
+        "msg": "starts at x 1061; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#tree p.tc__bio \"Инженер-мостостроитель. 34 года \"",
+        "msg": "starts at x 1061; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#tree p.tc__kin \"Родные\"",
+        "msg": "starts at x 1061; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-right",
+        "where": "#qr div.qr__photo.media",
+        "msg": "ends at x 676.8; the right line is 1352",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#qr div.qr__text \"QR-код на памятник Наведите каме\"",
+        "msg": "starts at x 763.2; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#qr p.eyebrow \"QR-код на памятник\"",
+        "msg": "starts at x 763.2; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#qr h2 \"Наведите камеру - и история рядо\"",
+        "msg": "starts at x 763.2; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#qr p \"Мы даём файл QR-кода для печати \"",
+        "msg": "starts at x 763.2; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#qr dl.place \"Место захороненияКладбище Северн\"",
+        "msg": "starts at x 965.2; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#prices h3 \"Семейное древо\"",
+        "msg": "starts at x 958.7; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#prices p.plan__price \"от 14 900 ₽\"",
+        "msg": "starts at x 958.7; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#prices p.plan__for \"История рода на несколько поколе\"",
+        "msg": "starts at x 958.7; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#prices ul \"До 12 человек с карточками Интер\"",
+        "msg": "starts at x 958.7; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#faq div.faq__list \"У нас мало фотографий и почти ни\"",
+        "msg": "starts at x 615.6; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#request form.form \"Как к вам обращаться Телефон или\"",
+        "msg": "starts at x 763.2; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#request p.form__note \"Это макет: заявка не отправляетс\"",
+        "msg": "starts at x 763.2; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "footer.foot span \"Страницы памяти и семейные древа\"",
+        "msg": "starts at x 209.1; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "footer.foot span \"Политика конфиденциальности · Оф\"",
+        "msg": "starts at x 1013.5; the lines are 88 and the column starts",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-short",
+        "where": "#home section.hero \"Страницы памяти Память, которуюм\"",
+        "msg": "802px tall; one screen under the nav is 900px",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-height",
+        "where": "#example section.sec \"Так выглядит страница памяти Вым\"",
+        "msg": "1598px, 1.78 screens; a section is exactly one or two (--h)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "#example section.sec \"Так выглядит страница памяти Вым\"",
+        "msg": "framed, 85px of section.sec.sec--paper2 section.sec.sec--paper2 \"Реставрация и цвет Возвращаем ст\" shows",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-short",
+        "where": "section.sec.sec--paper2 section.sec.sec--paper2 \"Реставрация и цвет Возвращаем ст\"",
+        "msg": "881px tall; one screen under the nav is 900px",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-height",
+        "where": "section.sec.sec--paper2 section.sec.sec--paper2 \"Реставрация и цвет Возвращаем ст\"",
+        "msg": "881px, 0.98 screens; a section is exactly one or two (--h)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "#tree section.sec.sec--night \"Семейное древо Пять поколений на\"",
+        "msg": "framed, 89px of section.sec section.sec \"Голос и видео Голос, который хоч\" shows",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-height",
+        "where": "section.sec section.sec \"Голос и видео Голос, который хоч\"",
+        "msg": "1112px, 1.24 screens; a section is exactly one or two (--h)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-short",
+        "where": "section.sec section.sec \"Что вы получаете Память, которая\"",
+        "msg": "631px tall; one screen under the nav is 900px",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-height",
+        "where": "section.sec section.sec \"Что вы получаете Память, которая\"",
+        "msg": "631px, 0.70 screens; a section is exactly one or two (--h)",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "section.sec section.sec \"Что вы получаете Память, которая\"",
+        "msg": "framed, 63px of #prices section.sec.sec--paper2 \"Цены Три формата под разную исто\" shows",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-height",
+        "where": "#prices section.sec.sec--paper2 \"Цены Три формата под разную исто\"",
+        "msg": "1085px, 1.21 screens; a section is exactly one or two (--h)",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "#how section.sec \"Как мы работаем От вас - воспоми\"",
+        "msg": "framed, 126px of #faq section.sec.sec--paper2 \"Вопросы Что обычно спрашивают У \" shows",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-short",
+        "where": "#faq section.sec.sec--paper2 \"Вопросы Что обычно спрашивают У \"",
+        "msg": "713px tall; one screen under the nav is 900px",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "#faq section.sec.sec--paper2 \"Вопросы Что обычно спрашивают У \"",
+        "msg": "framed, 71px of #request section.sec.sec--night \"Заявка Расскажите, о ком хотите \" shows",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "screen-short",
+        "where": "#request section.sec.sec--night \"Заявка Расскажите, о ком хотите \"",
+        "msg": "873px tall; one screen under the nav is 900px",
+        "widths": [
+          1440
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "#request section.sec.sec--night \"Заявка Расскажите, о ком хотите \"",
+        "msg": "framed, 27px of the footer shows",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "hero-fold",
+        "where": "#home section.hero \"Страницы памяти Память, которуюм\"",
+        "msg": "starts at y 98, not under the nav",
+        "widths": [
+          1440,
+          390
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "section.sec.sec--paper2 section.sec.sec--paper2 \"Реставрация и цвет Возвращаем ст\"",
+        "msg": "framed, 132px of #tree section.sec.sec--night \"Семейное древо Пять поколений на\" shows",
+        "widths": [
+          390
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "section.sec section.sec \"Голос и видео Голос, который хоч\"",
+        "msg": "framed, 260px of #qr section.sec.sec--paper2 \"QR-код на памятник Наведите каме\" shows",
+        "widths": [
+          390
+        ]
+      }
+    ]
+  },
+  "limits": "Prototype only; no real request send, audio/video file, server privacy or publication."
+}

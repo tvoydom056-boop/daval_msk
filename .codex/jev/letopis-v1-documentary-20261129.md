@@ -24,3 +24,5 @@ Serve the separate prototype at http://127.0.0.1:8793/concepts/letopis-documenta
 ## Review state
 
 The Codex Jev connection identified itself as codex-gpt-via-cli. Three requirements evaluations returned inconsistent coverage without a concrete missing need; the final evaluation supported both items at 0.98 and 0.99 but coverage remained inconclusive. This is advisory, not plan approval. Record remaining review phases and implementation verification separately.
+
+Outline was submitted and refused because requirements were not approved. Detail/finalize could not be validly submitted. No formal plan approval is claimed. Implementation was checked separately in CUA; results and exact hashes are in output/letopis-documentary-20261129/verification-final.json.

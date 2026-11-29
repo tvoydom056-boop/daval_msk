@@ -198,6 +198,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Тканевый альбом: справа семейная кухонная фотография внутри большого фартука, слева три небольшие фотографии."
       }
+    },
+    {
+      "id": "lucky-loop--02",
+      "title": "Тесто на ладонях",
+      "note": "Крупный снимок рук и два маленьких кухонных кадра на льняных страницах.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/lucky-loop--02.webp",
+        "small": "assets/book-pages-20261129/small/lucky-loop--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Разворот «Тесто на ладонях»: крупный снимок рук и два маленьких кухонных кадра на льняных страницах."
+      }
+    },
+    {
+      "id": "lucky-loop--03",
+      "title": "Чай после хлопот",
+      "note": "Одна фотография за кухонным столом и сложенное полотенце.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/lucky-loop--03.webp",
+        "small": "assets/book-pages-20261129/small/lucky-loop--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Разворот «Чай после хлопот»: одна фотография за кухонным столом и сложенное полотенце."
+      }
+    },
+    {
+      "id": "lucky-loop--04",
+      "title": "Вишнёвый карман",
+      "note": "Два небольших снимка выглядывают из кармана рядом с крупной деталью вишни.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/lucky-loop--04.webp",
+        "small": "assets/book-pages-20261129/small/lucky-loop--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Разворот «Вишнёвый карман»: два небольших снимка выглядывают из кармана рядом с крупной деталью вишни."
+      }
+    },
+    {
+      "id": "lucky-loop--05",
+      "title": "Передник на крючке",
+      "note": "Две маленькие фотографии и много спокойной льняной поверхности.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/lucky-loop--05.webp",
+        "small": "assets/book-pages-20261129/small/lucky-loop--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Разворот «Передник на крючке»: две маленькие фотографии и много спокойной льняной поверхности."
+      }
     }
   ],
   "lace-sunday": [
@@ -211,6 +259,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Кремовый разворот с объёмной кружевной занавеской, фотографией чтения бабушки с ребёнком и небольшим снимком рук."
+      }
+    },
+    {
+      "id": "lace-sunday--02",
+      "title": "Свет у окна",
+      "note": "Два вертикальных снимка у окна и тонкий край кружева.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/lace-sunday--02.webp",
+        "small": "assets/book-pages-20261129/small/lace-sunday--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Разворот «Свет у окна»: два вертикальных снимка у окна и тонкий край кружева."
+      }
+    },
+    {
+      "id": "lace-sunday--03",
+      "title": "Скатерть для чая",
+      "note": "Один снимок накрытого стола рядом с большой кружевной складкой.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/lace-sunday--03.webp",
+        "small": "assets/book-pages-20261129/small/lace-sunday--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Разворот «Скатерть для чая»: один снимок накрытого стола рядом с большой кружевной складкой."
+      }
+    },
+    {
+      "id": "lace-sunday--04",
+      "title": "Дождь за стеклом",
+      "note": "Большой кадр дождливого окна и два маленьких домашних снимка.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/lace-sunday--04.webp",
+        "small": "assets/book-pages-20261129/small/lace-sunday--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Разворот «Дождь за стеклом»: большой кадр дождливого окна и два маленьких домашних снимка."
+      }
+    },
+    {
+      "id": "lace-sunday--05",
+      "title": "Тихий вечер",
+      "note": "Маленький портрет в кресле и фотография света настольной лампы.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/lace-sunday--05.webp",
+        "small": "assets/book-pages-20261129/small/lace-sunday--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Разворот «Тихий вечер»: маленький портрет в кресле и фотография света настольной лампы."
       }
     }
   ],
@@ -226,6 +322,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Архивный альбом с большой свадебной фотографией и отогнутым уголком слева, современной семейной сценой справа."
       }
+    },
+    {
+      "id": "photo-reverse--02",
+      "title": "В руках у внука",
+      "note": "Бабушкин портрет рядом с внуком, рассматривающим старую карточку.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/photo-reverse--02.webp",
+        "small": "assets/book-pages-20261129/small/photo-reverse--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева прямоугольный портрет бабушки, справа большой снимок мальчика со старой семейной фотографией в руках; заголовок вышит на ткани."
+      }
+    },
+    {
+      "id": "photo-reverse--03",
+      "title": "То самое место",
+      "note": "Одна садовая калитка в старом чёрно-белом и современном цветном кадрах.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/photo-reverse--03.webp",
+        "small": "assets/book-pages-20261129/small/photo-reverse--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Два прямоугольных снимка одинаковой садовой калитки: слева чёрно-белый с карандашной датой, справа цветной с сиренью."
+      }
+    },
+    {
+      "id": "photo-reverse--04",
+      "title": "Подпись карандашом",
+      "note": "Оборот старой карточки с датой и семейный разбор фотографий.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/photo-reverse--04.webp",
+        "small": "assets/book-pages-20261129/small/photo-reverse--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева большой оборот фотокарточки с датой1989, справа прямоугольный снимок папы с девочкой, рассматривающих старые фотографии."
+      }
+    },
+    {
+      "id": "photo-reverse--05",
+      "title": "Снова вместе",
+      "note": "Старая свадебная карточка и новый портрет трёх поколений.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/photo-reverse--05.webp",
+        "small": "assets/book-pages-20261129/small/photo-reverse--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева маленькая чёрно-белая свадебная фотография, справа большой прямоугольный портрет бабушки, взрослой дочери и мальчика на диване."
+      }
     }
   ],
   "letter-between-years": [
@@ -239,6 +383,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Бумажный альбом с большим раскрытым письмом слева и фотографией двух поколений, читающих письмо, в конверте справа."
+      }
+    },
+    {
+      "id": "letter-between-years--02",
+      "title": "За чистым листом",
+      "note": "Бабушка пишет письмо, взрослая дочь тихо наблюдает.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/letter-between-years--02.webp",
+        "small": "assets/book-pages-20261129/small/letter-between-years--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева прямоугольный снимок бабушки, пишущей письмо за столом, рядом дочь; справа большой сложенный лист и бордовая лента."
+      }
+    },
+    {
+      "id": "letter-between-years--03",
+      "title": "Дошло до дома",
+      "note": "Три маленьких домашних снимка рядом с запечатанным конвертом.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/letter-between-years--03.webp",
+        "small": "assets/book-pages-20261129/small/letter-between-years--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "На кремовых листах три прямоугольные фотографии: бабушка с дочерью на крыльце, руки с конвертом и девочка у окна; сверху сургучный конверт."
+      }
+    },
+    {
+      "id": "letter-between-years--04",
+      "title": "Почерк рядом",
+      "note": "Задумчивый портрет и маленький снимок пишущей руки.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/letter-between-years--04.webp",
+        "small": "assets/book-pages-20261129/small/letter-between-years--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева крупный прямоугольный портрет бабушки у окна, справа фотография руки с ручкой возле письма; вокруг мягкая бумага и бордовая лента."
+      }
+    },
+    {
+      "id": "letter-between-years--05",
+      "title": "Ответим завтра",
+      "note": "Бабушка с внучкой убирают письмо в деревянную шкатулку.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/letter-between-years--05.webp",
+        "small": "assets/book-pages-20261129/small/letter-between-years--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Справа прямоугольный снимок бабушки и девочки у шкатулки, слева открытый бумажный конверт с чистым листом и лентой."
       }
     }
   ],
@@ -254,6 +446,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Разворот с объёмным картонным ящиком для памятных вещей слева и фотографией дедушки с ребёнком в мастерской справа."
       }
+    },
+    {
+      "id": "inventory-of-precious--02",
+      "title": "Часы ещё идут",
+      "note": "Старинные часы и тихая работа дедушки с внуком.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/inventory-of-precious--02.webp",
+        "small": "assets/book-pages-20261129/small/inventory-of-precious--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева картонный ящик с карманными часами и маленьким снимком механизма; справа прямоугольная фотография дедушки и мальчика за ремонтом часов."
+      }
+    },
+    {
+      "id": "inventory-of-precious--03",
+      "title": "Ключ от дачи",
+      "note": "Ключ от дачи, деревянная дверь и маленький рисунок дома.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/inventory-of-precious--03.webp",
+        "small": "assets/book-pages-20261129/small/inventory-of-precious--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева один большой прямоугольный снимок руки с ключом у старой двери, справа настоящий ключ на бечёвке и бумажный рисунок дома."
+      }
+    },
+    {
+      "id": "inventory-of-precious--04",
+      "title": "Пока дед мастерит",
+      "note": "Дедушка и внук мастерят деревянный кораблик.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/inventory-of-precious--04.webp",
+        "small": "assets/book-pages-20261129/small/inventory-of-precious--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Три прямоугольные фотографии на оливковом картоне: дедушка вырезает дерево, мальчик шлифует деталь и готовый игрушечный кораблик."
+      }
+    },
+    {
+      "id": "inventory-of-precious--05",
+      "title": "Сложим обратно",
+      "note": "Уборка мастерской и маленькая старая фотография в ящике.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/inventory-of-precious--05.webp",
+        "small": "assets/book-pages-20261129/small/inventory-of-precious--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева дедушка с мальчиком складывают вещи в коробку, справа картонный ящик с маленькой чёрно-белой фотографией и ключом."
+      }
     }
   ],
   "dark-velvet": [
@@ -268,6 +508,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Тёмный бархатный альбом с большой семейной сценой слева и изогнутой полупрозрачной полосой кадров справа."
       }
+    },
+    {
+      "id": "dark-velvet--02",
+      "title": "На паузе",
+      "note": "Три поколения читают семейную книгу в гостиной со старым телевизором.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/dark-velvet--02.webp",
+        "small": "assets/book-pages-20261129/small/dark-velvet--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Справа один большой прямоугольный семейный снимок в гостиной, слева заголовок и короткий кусочек плёнки на чёрном бархате."
+      }
+    },
+    {
+      "id": "dark-velvet--03",
+      "title": "Лето на плёнке",
+      "note": "Летняя прогулка, старшее поколение у окна и дорога к озеру.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/dark-velvet--03.webp",
+        "small": "assets/book-pages-20261129/small/dark-velvet--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Три прямоугольных снимка на льняной полосе: семья на лугу слева, пожилая пара у окна и семья у озера справа; корешок проходит между снимками."
+      }
+    },
+    {
+      "id": "dark-velvet--04",
+      "title": "Один кадр",
+      "note": "Один спокойный портрет пожилого мужчины у окна.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/dark-velvet--04.webp",
+        "small": "assets/book-pages-20261129/small/dark-velvet--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева большой прямоугольный портрет пожилого мужчины, справа свободный чёрный бархат, заголовок и пустой хвост фотоплёнки."
+      }
+    },
+    {
+      "id": "dark-velvet--05",
+      "title": "После титров",
+      "note": "Семейное чтение и тихая комната после вечера.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/dark-velvet--05.webp",
+        "small": "assets/book-pages-20261129/small/dark-velvet--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "На тёмном бархате два небольших прямоугольных снимка: семья с книгой внизу слева и лампа у пустого кресла вверху справа."
+      }
     }
   ],
   "family-date-ribbon": [
@@ -281,6 +569,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Семейный альбом с диагональной объёмной бумажной гармошкой, соединяющей четыре фотографии на двух страницах."
+      }
+    },
+    {
+      "id": "family-date-ribbon--02",
+      "title": "Уехали ненадолго",
+      "note": "Сборы, вагонное окно и платформа в вертикальной бумажной ленте.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/family-date-ribbon--02.webp",
+        "small": "assets/book-pages-20261129/small/family-date-ribbon--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева вертикальная гармошка из трёх прямоугольных снимков семьи в поездке; справа заголовок, билет и кружевная деталь."
+      }
+    },
+    {
+      "id": "family-date-ribbon--03",
+      "title": "Две половины лета",
+      "note": "Пикник в дороге и семейное чтение дома.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/family-date-ribbon--03.webp",
+        "small": "assets/book-pages-20261129/small/family-date-ribbon--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Два прямоугольных снимка со сдвигом по высоте: пикник слева внизу и три поколения с книгой справа вверху, между ними пустой бумажный мостик."
+      }
+    },
+    {
+      "id": "family-date-ribbon--04",
+      "title": "Снимок за снимком",
+      "note": "Крупный портрет папы с ребёнком и три маленькие домашние детали.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/family-date-ribbon--04.webp",
+        "small": "assets/book-pages-20261129/small/family-date-ribbon--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева папа обнимает мальчика на большом прямоугольном снимке, справа маленькая бумажная гармошка с ключами, чашкой и обувью."
+      }
+    },
+    {
+      "id": "family-date-ribbon--05",
+      "title": "Все дороги домой",
+      "note": "Свет в домашнем окне и вся семья на дорожке к дому.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/family-date-ribbon--05.webp",
+        "small": "assets/book-pages-20261129/small/family-date-ribbon--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева маленький прямоугольный снимок освещённого окна и пустая бумажная гармошка, справа большой семейный кадр со спины у дома."
       }
     }
   ],
@@ -482,6 +818,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Разворот с объёмным бумажным планом сада слева и большой семейной фотографией сбора ягод справа."
       }
+    },
+    {
+      "id": "dacha-calendar--02",
+      "title": "Первый полив",
+      "note": "Дедушка с внучкой несут лейку; рядом ростки и рисунок грядок.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/dacha-calendar--02.webp",
+        "small": "assets/book-pages-20261129/small/dacha-calendar--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Бордовый дачный альбом: слева дедушка с девочкой и лейкой, справа прямоугольный снимок полива и бумажный план огорода."
+      }
+    },
+    {
+      "id": "dacha-calendar--03",
+      "title": "Собрали смородину",
+      "note": "Смородина в ладони, сортировка ягод и общий урожай.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/dacha-calendar--03.webp",
+        "small": "assets/book-pages-20261129/small/dacha-calendar--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Три прямоугольные фотографии в дачном альбоме: ягоды в руке, бабушка за столом, мама и девочка с миской смородины."
+      }
+    },
+    {
+      "id": "dacha-calendar--04",
+      "title": "Наши шесть соток",
+      "note": "Починка забора, помидоры, семена и садовый шланг.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/dacha-calendar--04.webp",
+        "small": "assets/book-pages-20261129/small/dacha-calendar--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Открытый альбом с четырьмя прямоугольными снимками: папа и подросток чинят забор, бабушка ухаживает за томатами, пакеты семян и шланг."
+      }
+    },
+    {
+      "id": "dacha-calendar--05",
+      "title": "У калитки",
+      "note": "Три поколения отдыхают у дачной калитки.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/dacha-calendar--05.webp",
+        "small": "assets/book-pages-20261129/small/dacha-calendar--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева большой прямоугольный семейный снимок у калитки, справа бумажный пакет семян, листья смородины и заголовок."
+      }
     }
   ],
   "summer-herbs": [
@@ -495,6 +879,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Альбом с крупной фотографией детских ладоней с ромашками слева, гербарием и небольшим портретом справа."
+      }
+    },
+    {
+      "id": "summer-herbs--02",
+      "title": "Чай с мелиссой",
+      "note": "Бабушка с девочкой вдыхают аромат мелиссы; рядом чайник.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/summer-herbs--02.webp",
+        "small": "assets/book-pages-20261129/small/summer-herbs--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Альбом с медовыми бумажными пятнами: справа бабушка и девочка с мелиссой, слева прямоугольный снимок прозрачного чайника."
+      }
+    },
+    {
+      "id": "summer-herbs--03",
+      "title": "Тропинка к ромашкам",
+      "note": "Ромашковая тропинка и подготовка полевого букета.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/summer-herbs--03.webp",
+        "small": "assets/book-pages-20261129/small/summer-herbs--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Три прямоугольные фотографии: девочка среди ромашек, бабушка связывает букет и узкая луговая тропинка; вокруг марля и карандашные цветы."
+      }
+    },
+    {
+      "id": "summer-herbs--04",
+      "title": "Травяной стол",
+      "note": "Сбор трав и семейное приготовление чая.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/summer-herbs--04.webp",
+        "small": "assets/book-pages-20261129/small/summer-herbs--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Четыре прямоугольных снимка: мята в миске, девочка моет зелень, льняное полотенце и мама с бабушкой заваривают травяной чай."
+      }
+    },
+    {
+      "id": "summer-herbs--05",
+      "title": "Летний запах",
+      "note": "Тихий портрет бабушки с внучкой у открытого окна.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/summer-herbs--05.webp",
+        "small": "assets/book-pages-20261129/small/summer-herbs--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева большой прямоугольный портрет бабушки и девочки с букетом трав, справа сухие ромашки, льняные крепления и заголовок."
       }
     }
   ],
@@ -510,6 +942,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Морской разворот с длинной береговой панорамой через корешок, бумажной волной, карманом из кальки и вырезанными фигурами пары."
       }
+    },
+    {
+      "id": "shore-between-pages--02",
+      "title": "По кромке воды",
+      "note": "Мама с ребёнком идут по воде, рядом ракушки в ладони.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/shore-between-pages--02.webp",
+        "small": "assets/book-pages-20261129/small/shore-between-pages--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Морской альбом с двумя прямоугольными фотографиями: прогулка по мелководью и ракушки на ладони, вокруг бумажные волны и конверт."
+      }
+    },
+    {
+      "id": "shore-between-pages--03",
+      "title": "Карман ракушек",
+      "note": "Ракушки, песчаная стенка, морской закат и маленький карман.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/shore-between-pages--03.webp",
+        "small": "assets/book-pages-20261129/small/shore-between-pages--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Четыре фотографии в синем бумажном альбоме: девочка с ракушкой, папа строит стенку из песка, закат и ноги на песке в кармане."
+      }
+    },
+    {
+      "id": "shore-between-pages--04",
+      "title": "Завтрак у моря",
+      "note": "Спокойный семейный завтрак на морском балконе.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/shore-between-pages--04.webp",
+        "small": "assets/book-pages-20261129/small/shore-between-pages--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Справа большой прямоугольный снимок родителей и девочки за завтраком у моря, слева бумажная карта в конверте и заголовок."
+      }
+    },
+    {
+      "id": "shore-between-pages--05",
+      "title": "До следующего лета",
+      "note": "Морская трава, мама с ребёнком и семья на каменной набережной.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/shore-between-pages--05.webp",
+        "small": "assets/book-pages-20261129/small/shore-between-pages--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Три фотографии в альбоме с голубыми бумажными волнами: трава у берега, мама обнимает ребёнка в полотенце, семья сидит у моря."
+      }
     }
   ],
   "train-windows": [
@@ -523,6 +1003,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Дорожный альбом с мамой и ребёнком у окна поезда слева, складной полосой пейзажей и карманом для билета справа."
+      }
+    },
+    {
+      "id": "train-windows--02",
+      "title": "Перед отправлением",
+      "note": "Ожидание поезда на платформе, билет и синяя вагонная дверь.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/train-windows--02.webp",
+        "small": "assets/book-pages-20261129/small/train-windows--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Тканевый полосатый альбом с тремя прямоугольными фотографиями: папа и мальчик на станции, руки с билетом и дверь вагона."
+      }
+    },
+    {
+      "id": "train-windows--03",
+      "title": "Завтрак в пути",
+      "note": "Мама с сыном завтракают в плацкартном вагоне.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/train-windows--03.webp",
+        "small": "assets/book-pages-20261129/small/train-windows--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева один большой прямоугольный снимок мамы и мальчика за вагонным столиком, справа полосатая салфетка и сетчатый карман."
+      }
+    },
+    {
+      "id": "train-windows--04",
+      "title": "За стеклом",
+      "note": "Берёзы за окном, рисунок, станционные часы и портрет у окна.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/train-windows--04.webp",
+        "small": "assets/book-pages-20261129/small/train-windows--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Четыре прямоугольные фотографии на оливковом текстиле: пейзаж из поезда, руки с альбомом, часы на станции и мальчик у окна."
+      }
+    },
+    {
+      "id": "train-windows--05",
+      "title": "Мы приехали",
+      "note": "Встреча с бабушкой на платформе и старый чемодан.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/train-windows--05.webp",
+        "small": "assets/book-pages-20261129/small/train-windows--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Справа прямоугольная фотография бабушки, мамы и мальчика на станции, слева снимок чемодана и сетчатый карман; головы далеко от корешка."
       }
     }
   ],
@@ -538,6 +1066,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Альбом с объёмной бумажной палаткой и семейной фотографией слева, крупной фотографией рук и походного ботинка справа."
       }
+    },
+    {
+      "id": "open-air-morning--02",
+      "title": "Утренний костёр",
+      "note": "Папа с дочкой греют чайник; рядом две походные кружки.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/open-air-morning--02.webp",
+        "small": "assets/book-pages-20261129/small/open-air-morning--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Крафтовый альбом: справа прямоугольный снимок папы и девочки у походной горелки, слева фотография эмалированных кружек."
+      }
+    },
+    {
+      "id": "open-air-morning--03",
+      "title": "Лесная тропа",
+      "note": "Семейная лесная прогулка, карта и маленькая шишка.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/open-air-morning--03.webp",
+        "small": "assets/book-pages-20261129/small/open-air-morning--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Три прямоугольных фотографии в альбоме с мешковиной и ремешком: семья идёт по лесу, руки держат карту, мальчик рассматривает шишку."
+      }
+    },
+    {
+      "id": "open-air-morning--04",
+      "title": "На привале",
+      "note": "Родители с детьми отдыхают на лесном привале.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/open-air-morning--04.webp",
+        "small": "assets/book-pages-20261129/small/open-air-morning--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Справа большой прямоугольный семейный снимок на пикнике, слева свободный крафтовый лист с загнутым углом и небольшим бумажным знаком."
+      }
+    },
+    {
+      "id": "open-air-morning--05",
+      "title": "Вечер в палатке",
+      "note": "Чтение в палатке, фонарь, пледы и тихий лесной портрет.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/open-air-morning--05.webp",
+        "small": "assets/book-pages-20261129/small/open-air-morning--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Четыре прямоугольные фотографии: папа и мальчик читают в палатке, горит фонарь, лежат сложенные пледы, мама смотрит на лес."
+      }
     }
   ],
   "linen-suitcase": [
@@ -552,6 +1128,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Льняной дорожный разворот с перекрещёнными ремнями, двумя фотографиями слева и большой биркой с фотографией справа."
       }
+    },
+    {
+      "id": "linen-suitcase--02",
+      "title": "Разбираем чемодан",
+      "note": "Мама с ребёнком разбирают книги и тёплые вещи из чемодана.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/linen-suitcase--02.webp",
+        "small": "assets/book-pages-20261129/small/linen-suitcase--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Слева один прямоугольный снимок мамы с мальчиком у открытого чемодана, справа пустая крафтовая багажная бирка на льняной подложке."
+      }
+    },
+    {
+      "id": "linen-suitcase--03",
+      "title": "Вещи из поездки",
+      "note": "Блокнот, карта, тёплая кофта и бабушкин фотоаппарат.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/linen-suitcase--03.webp",
+        "small": "assets/book-pages-20261129/small/linen-suitcase--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Четыре прямоугольные фотографии на крафте и мешковине: старый блокнот, дети над картой, вязаная кофта и бабушка с фотоаппаратом."
+      }
+    },
+    {
+      "id": "linen-suitcase--04",
+      "title": "Город на ладони",
+      "note": "Папа с сыном читают карту; мама и бабушка отдыхают на станции.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/linen-suitcase--04.webp",
+        "small": "assets/book-pages-20261129/small/linen-suitcase--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Два прямоугольных снимка на льняных уголках: папа с мальчиком над картой города и мама с бабушкой на станционной скамейке."
+      }
+    },
+    {
+      "id": "linen-suitcase--05",
+      "title": "Перед дорогой",
+      "note": "Сбор тёплых вещей перед обратной дорогой.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/linen-suitcase--05.webp",
+        "small": "assets/book-pages-20261129/small/linen-suitcase--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Три прямоугольные фотографии в джинсово-крафтовом альбоме: бабушка с мальчиком складывают вещи, обувь у двери и мама с чемоданом."
+      }
     }
   ],
   "road-home": [
@@ -565,6 +1189,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Альбом с объёмной извилистой дорогой из бумаги слева, переходящей к большой семейной сцене возвращения домой справа."
+      }
+    },
+    {
+      "id": "road-home--02",
+      "title": "С порога",
+      "note": "Возвращение домой: пальто у вешалки, тапочки и чайник.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/road-home--02.webp",
+        "small": "assets/book-pages-20261129/small/road-home--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Альбом с бумажной дорогой и тремя прямоугольными фотографиями: папа с девочкой в прихожей, бабушка раскладывает тапочки, чайник на плите."
+      }
+    },
+    {
+      "id": "road-home--03",
+      "title": "Кухонное тепло",
+      "note": "Бабушка, папа и девочка готовят ягодное варенье.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/road-home--03.webp",
+        "small": "assets/book-pages-20261129/small/road-home--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Справа большой прямоугольный кухонный снимок бабушки, папы и девочки с вареньем, слева бумажный домик и свободная кремовая страница."
+      }
+    },
+    {
+      "id": "road-home--04",
+      "title": "Память о доме",
+      "note": "Домашний портрет, старая ручка, семейное чтение и садовая дорожка.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/road-home--04.webp",
+        "small": "assets/book-pages-20261129/small/road-home--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Четыре прямоугольные фотографии: дедушка у окна, старая дверная ручка, бабушка читает детям и дорожка к садовой калитке."
+      }
+    },
+    {
+      "id": "road-home--05",
+      "title": "До скорой встречи",
+      "note": "Бабушка с внучкой читают на крыльце; папа ждёт с дорожной сумкой.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/road-home--05.webp",
+        "small": "assets/book-pages-20261129/small/road-home--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Два прямоугольных снимка на бумажной дорожной композиции: бабушка и девочка с книгой на ступенях, папа с сумкой у калитки."
       }
     }
   ],
@@ -704,6 +1376,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Синий тканевый разворот с вырезкой бегущего ребёнка слева, ромбовидным воздушным змеем с семейной фотографией и небольшим кадром ног справа."
       }
+    },
+    {
+      "id": "evening-kite--02",
+      "title": "Первый ветер",
+      "note": "Одна широкая фотография прогулки и лёгкие тканевые облака.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/evening-kite--02.webp",
+        "small": "assets/book-pages-20261129/small/evening-kite--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Синий тканевый разворот с одной панорамной фотографией семьи в поле, кремовыми тканевыми облаками и жёлтой нитью; головы расположены по краям от сгиба."
+      }
+    },
+    {
+      "id": "evening-kite--03",
+      "title": "Крылья из бумаги",
+      "note": "Два кадра изготовления змея слева и фигурная фотография ребёнка справа.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/evening-kite--03.webp",
+        "small": "assets/book-pages-20261129/small/evening-kite--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Синяя тканевая книга: слева два прямоугольных снимка рук, складывающих бумагу и соединяющих рейки, справа ростовая фотовырезка ребёнка с воздушным змеем."
+      }
+    },
+    {
+      "id": "evening-kite--04",
+      "title": "Двор после дождя",
+      "note": "Два прямоугольных кадра: резиновые сапоги и спокойная прогулка.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/evening-kite--04.webp",
+        "small": "assets/book-pages-20261129/small/evening-kite--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Синие тканевые страницы с крупной фотографией прогулки мамы и ребёнка справа и узким снимком сапог у лужи слева; жёлтая строчка проходит между ними."
+      }
+    },
+    {
+      "id": "evening-kite--05",
+      "title": "Нить домой",
+      "note": "Возвращение домой связывают три прямоугольных кадра и свободная жёлтая нить.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/evening-kite--05.webp",
+        "small": "assets/book-pages-20261129/small/evening-kite--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "В синем тканевом альбоме слева фотография семьи на дороге домой, справа два маленьких кадра руки с ниткой и спокойного профиля ребёнка."
+      }
     }
   ],
   "quiet-denim": [
@@ -717,6 +1437,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Джинсовый альбом с вырезкой отца и ребёнка слева, двумя ростовыми детскими вырезками и тканевой мерной лентой справа."
+      }
+    },
+    {
+      "id": "quiet-denim--02",
+      "title": "Следы роста",
+      "note": "Три маленькие детали взросления и ростовая фотография папы с ребёнком.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/quiet-denim--02.webp",
+        "small": "assets/book-pages-20261129/small/quiet-denim--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Альбом с джинсовыми лоскутами: слева три небольших прямоугольных снимка детской обуви и вещей, справа фотографическая вырезка папы и ребёнка, стоящих рядом."
+      }
+    },
+    {
+      "id": "quiet-denim--03",
+      "title": "Первый карман",
+      "note": "Снимок спрятан в большом джинсовом кармане, рядом фотография маленьких рук.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/quiet-denim--03.webp",
+        "small": "assets/book-pages-20261129/small/quiet-denim--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Кремовые страницы с большим джинсовым карманом справа, из которого выступает прямоугольный портрет ребёнка; слева кадр рук, кладущих игрушку в карман."
+      }
+    },
+    {
+      "id": "quiet-denim--04",
+      "title": "Большая дорога",
+      "note": "Одна панорамная фотография дороги и редкие джинсовые детали.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/quiet-denim--04.webp",
+        "small": "assets/book-pages-20261129/small/quiet-denim--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Кремовый разворот с одной широкой фотографией папы и ребёнка на парковой дороге, джинсовыми полосками и горчичной бумажной подложкой."
+      }
+    },
+    {
+      "id": "quiet-denim--05",
+      "title": "День за днём",
+      "note": "Большая семейная сцена и два снимка повседневных деталей.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/quiet-denim--05.webp",
+        "small": "assets/book-pages-20261129/small/quiet-denim--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Джинсовый альбом: слева прямоугольная фотография папы и ребёнка за ремонтом велосипеда, справа два маленьких кадра пуговицы на рубашке и завязывания шнурков."
       }
     }
   ],
@@ -732,6 +1500,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Светлый альбом с крупной фотографией босых детских ног в мелкой луже, голубой акварелью и отпечатками ступней."
       }
+    },
+    {
+      "id": "yellow-thread--02",
+      "title": "Шаг за шагом",
+      "note": "Одна сцена первых шагов и две маленькие детали прогулки.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/yellow-thread--02.webp",
+        "small": "assets/book-pages-20261129/small/yellow-thread--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Светлый альбом с голубой акварелью и жёлтой нитью: слева фотография малыша между взрослыми, справа два прямоугольных кадра первых ботинок и маленькой руки."
+      }
+    },
+    {
+      "id": "yellow-thread--03",
+      "title": "Солнечные ладони",
+      "note": "Одна фотография ребёнка и голубые отпечатки ладоней на свободном листе.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/yellow-thread--03.webp",
+        "small": "assets/book-pages-20261129/small/yellow-thread--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "В акварельном альбоме справа одна прямоугольная фотография ребёнка с ладонями в краске, слева голубые отпечатки и тонкий жёлтый шов."
+      }
+    },
+    {
+      "id": "yellow-thread--04",
+      "title": "Маленький маршрут",
+      "note": "Два небольших снимка прогулки и фигурная фотография шагающего ребёнка.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/yellow-thread--04.webp",
+        "small": "assets/book-pages-20261129/small/yellow-thread--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Светлая книга: слева две прямоугольные фотографии ребёнка с листом и обуви на ступеньке, справа ростовая фотовырезка малыша с деревянной игрушкой на верёвочке."
+      }
+    },
+    {
+      "id": "yellow-thread--05",
+      "title": "После прогулки",
+      "note": "Два спокойных кадра завершают историю прогулки.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/yellow-thread--05.webp",
+        "small": "assets/book-pages-20261129/small/yellow-thread--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Акварельный альбом с жёлтой нитью: справа мама держит уснувшего ребёнка на прямоугольной фотографии, слева небольшой кадр рук, складывающих мягкий плед."
+      }
     }
   ],
   "apple-pie-day": [
@@ -745,6 +1561,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Кухонный альбом: слева бабушка и ребёнок месят тесто, справа пирог и небольшая фотография рук со скалкой на пергаменте."
+      }
+    },
+    {
+      "id": "apple-pie-day--02",
+      "title": "Яблочный сбор",
+      "note": "Одна панорамная фотография сбора яблок и спокойные поля пергаментной бумаги.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/apple-pie-day--02.webp",
+        "small": "assets/book-pages-20261129/small/apple-pie-day--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Пергаментный альбом с красной клетчатой тканью: одна широкая фотография бабушки и ребёнка в яблоневом саду, по краям яблоки и листья."
+      }
+    },
+    {
+      "id": "apple-pie-day--03",
+      "title": "Мерная чашка",
+      "note": "Три кадра подготовки к выпечке подвешены на тонкой кухонной бечёвке.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/apple-pie-day--03.webp",
+        "small": "assets/book-pages-20261129/small/apple-pie-day--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Книга из тёплого пергамента: три прямоугольных снимка рук с мукой и мерной чашкой, бабушки с ребёнком и нарезанных яблок; красная ткань остаётся сдержанной подложкой."
+      }
+    },
+    {
+      "id": "apple-pie-day--04",
+      "title": "Тёплый кусочек",
+      "note": "Небольшой кадр пирога и семейная сцена за чаем окружены свободной бумагой.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/apple-pie-day--04.webp",
+        "small": "assets/book-pages-20261129/small/apple-pie-day--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Пергаментный альбом: слева маленькая фотография кусочка яблочного пирога и сложенный лист рецепта без текста, справа фотография бабушки с ребёнком за чаем."
+      }
+    },
+    {
+      "id": "apple-pie-day--05",
+      "title": "До новой встречи",
+      "note": "Два маленьких кадра уборки и одна большая спокойная сцена кухни завершают историю.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/apple-pie-day--05.webp",
+        "small": "assets/book-pages-20261129/small/apple-pie-day--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Кухонная книга: слева два небольших прямоугольных снимка рук, складывающих салфетку и убирающих миску, справа большая фотография взрослого и ребёнка с чистым полотенцем."
       }
     }
   ],
@@ -760,6 +1624,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Панорамный разворот с шестью членами семьи за длинным садовым столом, переходом фотографической скатерти в ткань и вышитым заголовком."
       }
+    },
+    {
+      "id": "our-long-table--02",
+      "title": "Собираем стол",
+      "note": "Три небольшие детали сервировки и одна семейная фотография.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/our-long-table--02.webp",
+        "small": "assets/book-pages-20261129/small/our-long-table--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Льняной альбом с оливковой клеткой: слева три прямоугольных кадра хлеба, чая и цветов, справа бабушка и ребёнок расставляют тарелки."
+      }
+    },
+    {
+      "id": "our-long-table--03",
+      "title": "Гости у калитки",
+      "note": "Крупный семейный портрет и фигурная фотография ребёнка с корзиной.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/our-long-table--03.webp",
+        "small": "assets/book-pages-20261129/small/our-long-table--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Льняная книга: слева прямоугольная фотография дедушки с внуком у калитки, справа ростовая фотовырезка ребёнка, несущего корзину с хлебом."
+      }
+    },
+    {
+      "id": "our-long-table--04",
+      "title": "Чашка за чашкой",
+      "note": "Два прямоугольных снимка и сложенная льняная салфетка.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/our-long-table--04.webp",
+        "small": "assets/book-pages-20261129/small/our-long-table--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Тканевый альбом: слева фотография рук, наливающих чай, справа спокойная семейная сцена за столом; внизу свободная льняная салфетка и небольшой цветок."
+      }
+    },
+    {
+      "id": "our-long-table--05",
+      "title": "После гостей",
+      "note": "Одна панорамная вечерняя фотография и спокойный льняной фон.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/our-long-table--05.webp",
+        "small": "assets/book-pages-20261129/small/our-long-table--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Льняной альбом с одной широкой фотографией опустевшего садового стола; бабушка и дедушка спокойно сидят в правой части, слева остаются чашки и цветы."
+      }
     }
   ],
   "celebration-in-folds": [
@@ -773,6 +1685,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Персиковый альбом с фотографией ребёнка, задувающего свечи, слева и семейной сценой над объёмным бумажным тортом справа."
+      }
+    },
+    {
+      "id": "celebration-in-folds--02",
+      "title": "Первые подарки",
+      "note": "Кадр упаковки подарка и фигурная фотография ребёнка с коробкой.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/celebration-in-folds--02.webp",
+        "small": "assets/book-pages-20261129/small/celebration-in-folds--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Персиковая бумажная книга: слева прямоугольный снимок рук, заворачивающих подарок, справа ростовая фотовырезка ребёнка с коробкой и складная бумажная конструкция."
+      }
+    },
+    {
+      "id": "celebration-in-folds--03",
+      "title": "Гирлянда дня",
+      "note": "Одна семейная панорама и объёмные бумажные флажки.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/celebration-in-folds--03.webp",
+        "small": "assets/book-pages-20261129/small/celebration-in-folds--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Персиковый разворот с одной широкой прямоугольной фотографией семьи, развешивающей гирлянду; сверху небольшие складные бумажные флажки."
+      }
+    },
+    {
+      "id": "celebration-in-folds--04",
+      "title": "Наши детали",
+      "note": "Четыре небольших кадра домашних приготовлений с разным масштабом.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/celebration-in-folds--04.webp",
+        "small": "assets/book-pages-20261129/small/celebration-in-folds--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Персиковая книга: четыре прямоугольные фотографии рук со свечами, ребёнка в бумажной шапочке, сложенной салфетки и крошек пирога, смонтированные свободно."
+      }
+    },
+    {
+      "id": "celebration-in-folds--05",
+      "title": "Тёплый вечер",
+      "note": "Два небольших кадра и наполовину сложенный бумажный веер.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/celebration-in-folds--05.webp",
+        "small": "assets/book-pages-20261129/small/celebration-in-folds--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "В бумажном альбоме слева складной веер с маленьким снимком свечи, справа спокойная фотография мамы с ребёнком, рассматривающих открытку."
       }
     }
   ],
@@ -788,6 +1748,54 @@ export const additionalSpreads = {
         "height": 960,
         "alt": "Альбом годовщины со свадебным портретом в бумажном медальоне слева, пожилой парой и отдельным снимком соединённых рук справа."
       }
+    },
+    {
+      "id": "warm-evening-guests--02",
+      "title": "Сквозь годы",
+      "note": "Три прямоугольные фотографии разных лет соединены складной бумажной лентой.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/warm-evening-guests--02.webp",
+        "small": "assets/book-pages-20261129/small/warm-evening-guests--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Юбилейный альбом на бордовом бархате: три прямоугольные фотографии молодой пары, семьи с ребёнком и пожилой пары, оформленные как бумажная гармошка."
+      }
+    },
+    {
+      "id": "warm-evening-guests--03",
+      "title": "Письмо вдвоём",
+      "note": "Два кадра письма и объёмный конверт.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/warm-evening-guests--03.webp",
+        "small": "assets/book-pages-20261129/small/warm-evening-guests--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Бархатная юбилейная книга: справа пожилая пара пишет письмо на прямоугольной фотографии, слева большой тиснёный конверт и небольшой снимок рук с ручкой."
+      }
+    },
+    {
+      "id": "warm-evening-guests--04",
+      "title": "Танец у окна",
+      "note": "Одна широкая фотография и свободные бархатные поля.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/warm-evening-guests--04.webp",
+        "small": "assets/book-pages-20261129/small/warm-evening-guests--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Юбилейный альбом с одной панорамной фотографией пожилой пары, спокойно танцующей у окна в левой части; справа остаётся свет комнаты и тиснёная бумага."
+      }
+    },
+    {
+      "id": "warm-evening-guests--05",
+      "title": "Вечер рядом",
+      "note": "Две небольшие детали и спокойная семейная фотография.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/warm-evening-guests--05.webp",
+        "small": "assets/book-pages-20261129/small/warm-evening-guests--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Бордовый бархатный альбом: слева два маленьких прямоугольных снимка рук с кольцами и чайных чашек, справа пожилая пара читает альбом на диване."
+      }
     }
   ],
   "together-again": [
@@ -801,6 +1809,54 @@ export const additionalSpreads = {
         "width": 1440,
         "height": 960,
         "alt": "Светлый альбом с маленькой фотографией внучки и дедушки слева, большим семейным пикником справа, клетчатым пледом и акварельными цветами."
+      }
+    },
+    {
+      "id": "together-again--02",
+      "title": "Собираем корзину",
+      "note": "Крупный кадр рук, маленькая фотография дедушки и фигурная фотография ребёнка.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/together-again--02.webp",
+        "small": "assets/book-pages-20261129/small/together-again--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Пикниковый альбом: слева снимок рук, укладывающих еду в корзину, справа маленький портрет дедушки у калитки и ростовая фотовырезка ребёнка с тканью."
+      }
+    },
+    {
+      "id": "together-again--03",
+      "title": "Тропа к поляне",
+      "note": "Одна широкая фотография прогулки и ботанические отпечатки.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/together-again--03.webp",
+        "small": "assets/book-pages-20261129/small/together-again--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Кремовый пикниковый альбом с одной панорамной фотографией семьи на лесной тропе, оливковыми растительными отпечатками и небольшой клетчатой тканью."
+      }
+    },
+    {
+      "id": "together-again--04",
+      "title": "Букет для дедушки",
+      "note": "Три прямоугольных фотографии и редкие цветочные отпечатки.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/together-again--04.webp",
+        "small": "assets/book-pages-20261129/small/together-again--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Пикниковая книга: слева крупная фотография дедушки с ребёнком и цветком, справа два небольших кадра руки с ромашками и клетчатой скатерти с чашками."
+      }
+    },
+    {
+      "id": "together-again--05",
+      "title": "Плед под вечер",
+      "note": "Два кадра и спокойная предметная композиция завершают прогулку.",
+      "artwork": {
+        "full": "assets/book-pages-20261129/full/together-again--05.webp",
+        "small": "assets/book-pages-20261129/small/together-again--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Пикниковый альбом: справа спокойная семейная фотография на пледе, слева маленький снимок снятой обуви и сложенная бумажная корзинка с клетчатой тканью."
       }
     }
   ],
@@ -1114,11 +2170,316 @@ export const additionalSpreads = {
       }
     }
   ],
-  "notebook-days": [],
-  "family-xerox": [],
-  "film-weekend": [],
-  "wrapper-memories": [],
-  "two-inks": []
+  "notebook-days": [
+    {
+      "id": "notebook-days--01",
+      "title": "Бумажный самолётик",
+      "note": "Детская вырезка за столом и увеличенный бумажный самолётик на тетрадном поле.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/notebook-days--01.webp",
+        "small": "assets/retro-collage-20261129/small/notebook-days--01.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Ребёнок за столом рядом с плоской вырезкой бумажного самолётика."
+      }
+    },
+    {
+      "id": "notebook-days--02",
+      "title": "Первая пятёрка",
+      "note": "Маленький школьный отпечаток и крупная деталь руки с карандашом, без оценок цифрами.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/notebook-days--02.webp",
+        "small": "assets/retro-collage-20261129/small/notebook-days--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Школьный снимок и фотографическая деталь руки с карандашом."
+      }
+    },
+    {
+      "id": "notebook-days--03",
+      "title": "Большая перемена",
+      "note": "Две детские фигуры у края и один небольшой двор в прямоугольном отпечатке.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/notebook-days--03.webp",
+        "small": "assets/retro-collage-20261129/small/notebook-days--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Двое детей и небольшой снимок школьного двора."
+      }
+    },
+    {
+      "id": "notebook-days--04",
+      "title": "Урок рисования",
+      "note": "Один вид сверху на детский стол, отдельная вырезка стаканчика с карандашами.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/notebook-days--04.webp",
+        "small": "assets/retro-collage-20261129/small/notebook-days--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Фотография детского стола и стаканчик с карандашами."
+      }
+    },
+    {
+      "id": "notebook-days--05",
+      "title": "На последней парте",
+      "note": "Низкая широкая вырезка школьной парты с детьми и пустое тетрадное поле.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/notebook-days--05.webp",
+        "small": "assets/retro-collage-20261129/small/notebook-days--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Дети за школьной партой на бумаге в мелкую клетку."
+      }
+    }
+  ],
+  "family-xerox": [
+    {
+      "id": "family-xerox--01",
+      "title": "Простой выходной",
+      "note": "Растровый семейный снимок и большая вырезка домашнего стула с одним охристым акцентом.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/family-xerox--01.webp",
+        "small": "assets/retro-collage-20261129/small/family-xerox--01.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Чёрно-белый семейный отпечаток и вырезка стула на газетной бумаге."
+      }
+    },
+    {
+      "id": "family-xerox--02",
+      "title": "Все во дворе",
+      "note": "Низкая широкая группа соседей и один маленький детский профиль, без газетных колонок.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/family-xerox--02.webp",
+        "small": "assets/retro-collage-20261129/small/family-xerox--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Семейная группа во дворе и небольшой детский профиль."
+      }
+    },
+    {
+      "id": "family-xerox--03",
+      "title": "Записки на кухне",
+      "note": "Крупная растрированная рука с запиской и небольшой прямоугольный кухонный снимок.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/family-xerox--03.webp",
+        "small": "assets/retro-collage-20261129/small/family-xerox--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Рука с листком бумаги и маленький кухонный снимок."
+      }
+    },
+    {
+      "id": "family-xerox--04",
+      "title": "Субботний рынок",
+      "note": "Фигурная вырезка взрослого с сетчатой сумкой и прямоугольная деталь яблок.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/family-xerox--04.webp",
+        "small": "assets/retro-collage-20261129/small/family-xerox--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Взрослый с авоськой и небольшой снимок яблок."
+      }
+    },
+    {
+      "id": "family-xerox--05",
+      "title": "Домашняя хроника",
+      "note": "Два узких фотоснимка разного размера и одна крупная вырезка старого чайника.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/family-xerox--05.webp",
+        "small": "assets/retro-collage-20261129/small/family-xerox--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Чёрно-белые домашние фотографии и вырезка чайника."
+      }
+    }
+  ],
+  "film-weekend": [
+    {
+      "id": "film-weekend--01",
+      "title": "Один рулон",
+      "note": "Одна плоская контактная полоса с тремя семейными сценами и пустым кадром у сгиба.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/film-weekend--01.webp",
+        "small": "assets/retro-collage-20261129/small/film-weekend--01.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Три семейные сцены в одной горизонтальной полосе фотоплёнки."
+      }
+    },
+    {
+      "id": "film-weekend--02",
+      "title": "Утро на кухне",
+      "note": "Семейный матовый отпечаток и два пустых кадра плёнки на свободном сером поле.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/film-weekend--02.webp",
+        "small": "assets/retro-collage-20261129/small/film-weekend--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Семейный снимок на кухне рядом с пустым вертикальным фрагментом фотоплёнки."
+      }
+    },
+    {
+      "id": "film-weekend--03",
+      "title": "Кадр со двора",
+      "note": "Фигурная вырезка ребёнка и один вертикальный контактный диптих с пустыми полями.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/film-weekend--03.webp",
+        "small": "assets/retro-collage-20261129/small/film-weekend--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Детская вырезка рядом с двумя маленькими кадрами двора."
+      }
+    },
+    {
+      "id": "film-weekend--04",
+      "title": "Почти получилось",
+      "note": "Два снимка одного простого жеста с разным масштабом и маленькая деталь края плёнки.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/film-weekend--04.webp",
+        "small": "assets/retro-collage-20261129/small/film-weekend--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Два спокойных снимка семейного жеста на светлом фотокартоне."
+      }
+    },
+    {
+      "id": "film-weekend--05",
+      "title": "Последний кадр",
+      "note": "Один широкий семейный кадр справа, слева низкая вырезка фотоконверта.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/film-weekend--05.webp",
+        "small": "assets/retro-collage-20261129/small/film-weekend--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Большой семейный снимок и плоский конверт для фотоплёнки."
+      }
+    }
+  ],
+  "wrapper-memories": [
+    {
+      "id": "wrapper-memories--01",
+      "title": "Ягоды из пиалы",
+      "note": "Небольшая детская вырезка с пиалой ягод и семейный отпечаток рядом с двумя тонкими фантиками.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/wrapper-memories--01.webp",
+        "small": "assets/retro-collage-20261129/small/wrapper-memories--01.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Ребёнок с ягодами и маленький семейный снимок с бумажными фантиками."
+      }
+    },
+    {
+      "id": "wrapper-memories--02",
+      "title": "На кухонной полке",
+      "note": "Большая плоская упаковочная вырезка и один семейный снимок у полки.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/wrapper-memories--02.webp",
+        "small": "assets/retro-collage-20261129/small/wrapper-memories--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Фрагмент бытовой упаковки и небольшой кухонный семейный снимок."
+      }
+    },
+    {
+      "id": "wrapper-memories--03",
+      "title": "Чай с вареньем",
+      "note": "Вырезка руки с ложкой варенья и один прямоугольный портрет за чаем.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/wrapper-memories--03.webp",
+        "small": "assets/retro-collage-20261129/small/wrapper-memories--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Рука с вареньем и спокойный семейный портрет."
+      }
+    },
+    {
+      "id": "wrapper-memories--04",
+      "title": "После магазина",
+      "note": "Взрослый и ребёнок с простой бумажной сумкой на свободном фоне, два обрывка упаковки.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/wrapper-memories--04.webp",
+        "small": "assets/retro-collage-20261129/small/wrapper-memories--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Семейные фигуры с бумажной сумкой и небрандированные упаковочные обрывки."
+      }
+    },
+    {
+      "id": "wrapper-memories--05",
+      "title": "Оставили фантик",
+      "note": "Один маленький детский профиль и плоский раскрытый фантик с фотографией чашки рядом.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/wrapper-memories--05.webp",
+        "small": "assets/retro-collage-20261129/small/wrapper-memories--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Небольшой детский профиль, раскрытый бумажный фантик и снимок чашки."
+      }
+    }
+  ],
+  "two-inks": [
+    {
+      "id": "two-inks--01",
+      "title": "Из цветной бумаги",
+      "note": "Двухкрасочная деталь рук и маленькая вырезка ребёнка с игрушкой на плоских цветных обрывках.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/two-inks--01.webp",
+        "small": "assets/retro-collage-20261129/small/two-inks--01.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Растровые руки и небольшая детская фигура в двухкрасочном бумажном коллаже."
+      }
+    },
+    {
+      "id": "two-inks--02",
+      "title": "Красный кораблик",
+      "note": "Один ребёнок и крупный бумажный кораблик, отпечатанные разными красками.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/two-inks--02.webp",
+        "small": "assets/retro-collage-20261129/small/two-inks--02.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Детская вырезка и бумажный кораблик в двухкрасочном растре."
+      }
+    },
+    {
+      "id": "two-inks--03",
+      "title": "Летний силуэт",
+      "note": "Семейная сцена у воды и ладонь с листком в двух печатных красках.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/two-inks--03.webp",
+        "small": "assets/retro-collage-20261129/small/two-inks--03.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Семья стоит у воды рядом с растрированной вырезкой ладони с листком."
+      }
+    },
+    {
+      "id": "two-inks--04",
+      "title": "По дороге домой",
+      "note": "Две ростовые семейные фигуры по внешним краям и широкая плоская цветная дорожка.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/two-inks--04.webp",
+        "small": "assets/retro-collage-20261129/small/two-inks--04.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Семейные фигуры по краям бумажного коллажа с цветной полосой."
+      }
+    },
+    {
+      "id": "two-inks--05",
+      "title": "Собрались вместе",
+      "note": "Один широкий прямоугольный групповой кадр и пустые цветные поля разных размеров.",
+      "artwork": {
+        "full": "assets/retro-collage-20261129/full/two-inks--05.webp",
+        "small": "assets/retro-collage-20261129/small/two-inks--05.webp",
+        "width": 1440,
+        "height": 960,
+        "alt": "Семейный групповой снимок в спокойном двухкрасочном печатном коллаже."
+      }
+    }
+  ]
 };
 export const additionalAlbums = [
   {
@@ -1243,6 +2604,131 @@ export const additionalAlbums = [
       "top": 0.093,
       "right": 0.97,
       "bottom": 0.908,
+      "gutter": 0.5
+    }
+  },
+  {
+    "id": "notebook-days",
+    "title": "На полях тетради",
+    "family": "retro",
+    "series": "retro",
+    "cover": "#4E6652",
+    "left": "#E8E2CF",
+    "accent": "#385F91",
+    "ink": "#273C58",
+    "note": "Детская вырезка за столом и увеличенный бумажный самолётик на тетрадном поле.",
+    "artwork": {
+      "full": "assets/retro-collage-20261129/full/notebook-days--01.webp",
+      "small": "assets/retro-collage-20261129/small/notebook-days--01.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "Ребёнок за столом рядом с плоской вырезкой бумажного самолётика."
+    },
+    "pageBounds": {
+      "left": 0.038,
+      "top": 0.085,
+      "right": 0.962,
+      "bottom": 0.921,
+      "gutter": 0.5
+    }
+  },
+  {
+    "id": "family-xerox",
+    "title": "Наша газета",
+    "family": "retro",
+    "series": "retro",
+    "cover": "#8B8474",
+    "left": "#DED9C9",
+    "accent": "#B99143",
+    "ink": "#282827",
+    "note": "Растровый семейный снимок и большая вырезка домашнего стула с одним охристым акцентом.",
+    "artwork": {
+      "full": "assets/retro-collage-20261129/full/family-xerox--01.webp",
+      "small": "assets/retro-collage-20261129/small/family-xerox--01.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "Чёрно-белый семейный отпечаток и вырезка стула на газетной бумаге."
+    },
+    "pageBounds": {
+      "left": 0.034,
+      "top": 0.088,
+      "right": 0.966,
+      "bottom": 0.92,
+      "gutter": 0.5
+    }
+  },
+  {
+    "id": "film-weekend",
+    "title": "Плёнка выходного",
+    "family": "retro",
+    "series": "retro",
+    "cover": "#777F80",
+    "left": "#E5E4DC",
+    "accent": "#9C7550",
+    "ink": "#303534",
+    "note": "Одна плоская контактная полоса с тремя семейными сценами и пустым кадром у сгиба.",
+    "artwork": {
+      "full": "assets/retro-collage-20261129/full/film-weekend--01.webp",
+      "small": "assets/retro-collage-20261129/small/film-weekend--01.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "Три семейные сцены в одной горизонтальной полосе фотоплёнки."
+    },
+    "pageBounds": {
+      "left": 0.032,
+      "top": 0.083,
+      "right": 0.967,
+      "bottom": 0.92,
+      "gutter": 0.5
+    }
+  },
+  {
+    "id": "wrapper-memories",
+    "title": "Фантики лета",
+    "family": "retro",
+    "series": "retro",
+    "cover": "#AA9273",
+    "left": "#F4E7C8",
+    "accent": "#B48257",
+    "ink": "#513F30",
+    "note": "Небольшая детская вырезка с пиалой ягод и семейный отпечаток рядом с двумя тонкими фантиками.",
+    "artwork": {
+      "full": "assets/retro-collage-20261129/full/wrapper-memories--01.webp",
+      "small": "assets/retro-collage-20261129/small/wrapper-memories--01.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "Ребёнок с ягодами и маленький семейный снимок с бумажными фантиками."
+    },
+    "pageBounds": {
+      "left": 0.04,
+      "top": 0.078,
+      "right": 0.959,
+      "bottom": 0.924,
+      "gutter": 0.5
+    }
+  },
+  {
+    "id": "two-inks",
+    "title": "Цветные обрывки",
+    "family": "retro",
+    "series": "retro",
+    "cover": "#7B8C83",
+    "left": "#E5D8BC",
+    "accent": "#A65142",
+    "ink": "#234E4C",
+    "note": "Двухкрасочная деталь рук и маленькая вырезка ребёнка с игрушкой на плоских цветных обрывках.",
+    "artwork": {
+      "full": "assets/retro-collage-20261129/full/two-inks--01.webp",
+      "small": "assets/retro-collage-20261129/small/two-inks--01.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": "Растровые руки и небольшая детская фигура в двухкрасочном бумажном коллаже."
+    },
+    "pageBounds": {
+      "left": 0.04,
+      "top": 0.079,
+      "right": 0.957,
+      "bottom": 0.921,
       "gutter": 0.5
     }
   }

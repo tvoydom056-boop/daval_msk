@@ -91,6 +91,7 @@
       "legibletitle",
       "safegutter"
     ],
-    "contactPending": true
+    "contactPending": false,
+    "contact": "output/album-warm/five-spread-books-20261129/root-fabric-five.jpg"
   }
 }

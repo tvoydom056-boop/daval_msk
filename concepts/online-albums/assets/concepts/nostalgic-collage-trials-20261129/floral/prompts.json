@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "status": "complete",
+  "direction": "floral",
+  "title": "Цветочная бумага и домашние фотографии",
+  "scope": "five standalone static concept trials; not expanded album pages",
+  "sourceReference": {
+    "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/wrapper-memories--01.png",
+    "sha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+    "role": "approved_existing_style_reference",
+    "fictional_people": true
+  },
+  "entries": [
+    {
+      "id": "floral-01",
+      "title": "Чай после прогулки",
+      "note": "Крупная вырезка бабушки с чашкой слева и две семейные сцены справа, сдержанные цветочные обрывки.",
+      "alt": "Открытый бумажный альбом с вырезкой бабушки с чашкой и двумя прямоугольными домашними снимками.",
+      "composition": "A welcoming asymmetrical portrait-and-two-scenes composition. LEFT page: a large waist-up photographic contour cutout of a grandmother about65 in a plain cardigan seated with a ceramic tea cup, x140..660,y300..920, full hair and calm closed lips. Title upper LEFT x120..660,y130..270 in restrained warm-brown old book serif; split into Чай после / прогулки. RIGHT page: TWO substantial rectangular1990s colour photographs at staggered heights, one x875..1425,y170..485 shows the grandmother and child taking off outdoor coats by an old domestic doorway; second x875..1435,y555..900 shows father, mother and child at a simple tea table. Entire heads visible in both photos, no grins. Three small flat torn scraps: faded rose floral below the grandmother, striped buff scrap under lower right print, narrow blue diamond paper by outer upper edge. The grandmother cutout is the main weight, right photographs are distinct scenes, no circular frames.",
+      "scenes": 3,
+      "source": "originals/01.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/wrapper-memories--01.png",
+          "sha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+          "role": "approved_existing_style_reference",
+          "fictional_people": true
+        }
+      ],
+      "acceptedGpt": true,
+      "userApproval": false,
+      "prompt": "REQUIRED RUSSIAN TITLE EXACTLY: «Чай после прогулки». Render this exact Cyrillic heading, not the reference title and not a substitute.\n\nA welcoming asymmetrical portrait-and-two-scenes composition. LEFT page: a large waist-up photographic contour cutout of a grandmother about65 in a plain cardigan seated with a ceramic tea cup, x140..660,y300..920, full hair and calm closed lips. Title upper LEFT x120..660,y130..270 in restrained warm-brown old book serif; split into Чай после / прогулки. RIGHT page: TWO substantial rectangular1990s colour photographs at staggered heights, one x875..1425,y170..485 shows the grandmother and child taking off outdoor coats by an old domestic doorway; second x875..1435,y555..900 shows father, mother and child at a simple tea table. Entire heads visible in both photos, no grins. Three small flat torn scraps: faded rose floral below the grandmother, striped buff scrap under lower right print, narrow blue diamond paper by outer upper edge. The grandmother cutout is the main weight, right photographs are distinct scenes, no circular frames.\n\nCreate ONE NEW complete physical open family scrapbook, opaque1536x1024 landscape3:2 image, overhead camera, whole book centered with every outer cover corner and thin page block visible. Reference1 supplies the warm cream fibrous paper, modest faded floral wrapping paper, scissor-cut old family photographs and1990s printed-film grain ONLY. Do not repeat its berry-bowl girl, grandmother photo, layout, title or identities. Use new fictional people with ordinary neutral expressions or a tiny CLOSED-LIP smile, no visible teeth. Photographic not cartoon, no painted faces, natural small hands and believable anatomy. Actual photo portraits and scenes must have full natural heads and hair; all ordinary photo prints rectangular with intact paper edges. Only people/object silhouette cutouts may follow a real contour, never circular or oval head masks. Keep every head, hair and title at least60px away from center gutterx768, so NO significant human head or lettering withinx708..828. Give all printed heads comfortable headroom INSIDE their photographs, never clipped by borders. Photos/people occupy about40-55percent of the spread; moderate breathing room without a whole empty page. Two to four modest meaningful flat paper fragments, faded floral or wrapper paper, no decoration pile, no felt, embroidery, elaborate3D, doily explosion, glossy colours, stickers, UI, devices, hands holding the album, audio, music, playback symbols, brand names, dates, slogans, watermark or tiny text. Nothing outside the book. Only the ONE exact requested Russian Cyrillic heading, no other lettering.",
+      "sourceSha256": "65af42075b81877da868bce71886454a7e5012489458d2ee351ee606d49063b2",
+      "generatedFile": "exec-8630e7d0-08e3-47ae-8218-1ca2cd9ae895.png",
+      "actualSceneCount": 3,
+      "review": "Whole book, heads/hair, hands, Cyrillic title and fold visually checked at native resolution.",
+      "width": 1536,
+      "height": 1024,
+      "generatedDate": "2026-11-29",
+      "nativeViewedBeforeCopy": true,
+      "canonicalBytesUnchanged": true
+    },
+    {
+      "id": "floral-02",
+      "title": "Лето у бабушки",
+      "note": "Ростовой детский силуэт с банкой смородины и один крупный снимок знакомого двора на кремовой бумаге.",
+      "alt": "Фигурная вырезка ребёнка с банкой смородины рядом с большим прямоугольным снимком деревенского двора.",
+      "composition": "A two-scale outdoor summer composition, clearly different from a portrait with two stacked photographs. LEFT page: ONE large landscape-to-near-square rectangular faded film print x110..695,y290..870 shows a modest grandmother country courtyard with wooden fence, apple tree and two adults quietly sitting on a low porch; all heads fully inside photo with visible headroom. RIGHT page: a large full-body contour-cut child about7 in a faded summer shirt and shorts, x990..1415,y285..915, holding a clear small jar of blackcurrants carefully with both hands, full hair and shoes, curious neutral closed mouth. Title upper RIGHT x865..1430,y130..245 in modest brown serif, Лето у / бабушки. Use a tall thin faded raspberry floral paper strip behind the courtyard outer-left edge, one pale-blue diamond wrapper triangle behind the child lower legs and a small buff paper tab. Jar naturally held, correct fingers, no copying reference bowl. Faces stay far from fold; right child is full-body, not a floating head.",
+      "scenes": 2,
+      "source": "originals/02.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/wrapper-memories--01.png",
+          "sha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+          "role": "approved_existing_style_reference",
+          "fictional_people": true
+        }
+      ],
+      "acceptedGpt": true,
+      "userApproval": false,
+      "prompt": "REQUIRED RUSSIAN TITLE EXACTLY: «Лето у бабушки». Render this exact Cyrillic heading, not the reference title and not a substitute.\n\nA two-scale outdoor summer composition, clearly different from a portrait with two stacked photographs. LEFT page: ONE large landscape-to-near-square rectangular faded film print x110..695,y290..870 shows a modest grandmother country courtyard with wooden fence, apple tree and two adults quietly sitting on a low porch; all heads fully inside photo with visible headroom. RIGHT page: a large full-body contour-cut child about7 in a faded summer shirt and shorts, x990..1415,y285..915, holding a clear small jar of blackcurrants carefully with both hands, full hair and shoes, curious neutral closed mouth. Title upper RIGHT x865..1430,y130..245 in modest brown serif, Лето у / бабушки. Use a tall thin faded raspberry floral paper strip behind the courtyard outer-left edge, one pale-blue diamond wrapper triangle behind the child lower legs and a small buff paper tab. Jar naturally held, correct fingers, no copying reference bowl. Faces stay far from fold; right child is full-body, not a floating head.\n\nCreate ONE NEW complete physical open family scrapbook, opaque1536x1024 landscape3:2 image, overhead camera, whole book centered with every outer cover corner and thin page block visible. Reference1 supplies the warm cream fibrous paper, modest faded floral wrapping paper, scissor-cut old family photographs and1990s printed-film grain ONLY. Do not repeat its berry-bowl girl, grandmother photo, layout, title or identities. Use new fictional people with ordinary neutral expressions or a tiny CLOSED-LIP smile, no visible teeth. Photographic not cartoon, no painted faces, natural small hands and believable anatomy. Actual photo portraits and scenes must have full natural heads and hair; all ordinary photo prints rectangular with intact paper edges. Only people/object silhouette cutouts may follow a real contour, never circular or oval head masks. Keep every head, hair and title at least60px away from center gutterx768, so NO significant human head or lettering withinx708..828. Give all printed heads comfortable headroom INSIDE their photographs, never clipped by borders. Photos/people occupy about40-55percent of the spread; moderate breathing room without a whole empty page. Two to four modest meaningful flat paper fragments, faded floral or wrapper paper, no decoration pile, no felt, embroidery, elaborate3D, doily explosion, glossy colours, stickers, UI, devices, hands holding the album, audio, music, playback symbols, brand names, dates, slogans, watermark or tiny text. Nothing outside the book. Only the ONE exact requested Russian Cyrillic heading, no other lettering.",
+      "sourceSha256": "24eb157fd8e80b7f393489633650ec3e5c41cf47b12c40df80793ff49db18dd5",
+      "generatedFile": "exec-7818a7c2-9a87-419d-91f9-b6b5b716bf6a.png",
+      "actualSceneCount": 2,
+      "review": "Whole hair and shoes, normal jar grip, both rectangular print head contours, exact Cyrillic title and safe fold viewed native.",
+      "width": 1536,
+      "height": 1024,
+      "generatedDate": "2026-11-29",
+      "nativeViewedBeforeCopy": true,
+      "canonicalBytesUnchanged": true
+    },
+    {
+      "id": "floral-03",
+      "title": "Мамин выходной",
+      "note": "Взрослый женский портрет в верхней правой части, два небольших домашних отпечатка образуют свободную диагональ.",
+      "alt": "Бумажный альбом с крупной вырезкой женщины и двумя прямоугольными домашними фотографиями.",
+      "composition": "A quiet L-shaped diagonal editorial collage, NOT the same left portrait/right stacked-photo layout. UPPER RIGHT page: a large chest-up contour-cut photographic woman about35 with a modest wavy1990s hairstyle, plain blouse, thoughtful closed lips, x930..1415,y150..655; preserve full hair and natural shoulders, looking inward gently. LEFT upper third has the exact title x120..670,y130..275, brown serif, Мамин / выходной. LEFT lower area: one generous rectangular photo x125..680,y440..850 shows her and a child reading a picture book on an old sofa, both heads completely visible. RIGHT lower outer area: one smaller wide rectangular photo x905..1420,y725..920 shows an ordinary bright kitchen table with tea and two adult hands arranging a cloth, no cropped human heads. Three modest paper scraps: an uneven faded pink floral patch peeking behind left print, one long narrow buff-red striped paper on far-right edge and a small pale-green wrapper corner. Main woman occupies upper-right, prints form an unequal low diagonal; no whole blank page.",
+      "scenes": 3,
+      "source": "originals/03.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/wrapper-memories--01.png",
+          "sha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+          "role": "approved_existing_style_reference",
+          "fictional_people": true
+        }
+      ],
+      "acceptedGpt": true,
+      "userApproval": false,
+      "prompt": "REQUIRED RUSSIAN TITLE EXACTLY: «Мамин выходной». Render this exact Cyrillic heading, not the reference title and not a substitute.\n\nA quiet L-shaped diagonal editorial collage, NOT the same left portrait/right stacked-photo layout. UPPER RIGHT page: a large chest-up contour-cut photographic woman about35 with a modest wavy1990s hairstyle, plain blouse, thoughtful closed lips, x930..1415,y150..655; preserve full hair and natural shoulders, looking inward gently. LEFT upper third has the exact title x120..670,y130..275, brown serif, Мамин / выходной. LEFT lower area: one generous rectangular photo x125..680,y440..850 shows her and a child reading a picture book on an old sofa, both heads completely visible. RIGHT lower outer area: one smaller wide rectangular photo x905..1420,y725..920 shows an ordinary bright kitchen table with tea and two adult hands arranging a cloth, no cropped human heads. Three modest paper scraps: an uneven faded pink floral patch peeking behind left print, one long narrow buff-red striped paper on far-right edge and a small pale-green wrapper corner. Main woman occupies upper-right, prints form an unequal low diagonal; no whole blank page.\n\nCreate ONE NEW complete physical open family scrapbook, opaque1536x1024 landscape3:2 image, overhead camera, whole book centered with every outer cover corner and thin page block visible. Reference1 supplies the warm cream fibrous paper, modest faded floral wrapping paper, scissor-cut old family photographs and1990s printed-film grain ONLY. Do not repeat its berry-bowl girl, grandmother photo, layout, title or identities. Use new fictional people with ordinary neutral expressions or a tiny CLOSED-LIP smile, no visible teeth. Photographic not cartoon, no painted faces, natural small hands and believable anatomy. Actual photo portraits and scenes must have full natural heads and hair; all ordinary photo prints rectangular with intact paper edges. Only people/object silhouette cutouts may follow a real contour, never circular or oval head masks. Keep every head, hair and title at least60px away from center gutterx768, so NO significant human head or lettering withinx708..828. Give all printed heads comfortable headroom INSIDE their photographs, never clipped by borders. Photos/people occupy about40-55percent of the spread; moderate breathing room without a whole empty page. Two to four modest meaningful flat paper fragments, faded floral or wrapper paper, no decoration pile, no felt, embroidery, elaborate3D, doily explosion, glossy colours, stickers, UI, devices, hands holding the album, audio, music, playback symbols, brand names, dates, slogans, watermark or tiny text. Nothing outside the book. Only the ONE exact requested Russian Cyrillic heading, no other lettering.",
+      "sourceSha256": "d1070f30fc436facdd465fe4c8d7281ac7bc5f2706c09637a1dea42e15a6cf45",
+      "generatedFile": "exec-1742aa4a-3ff6-4d4a-8b8a-984ec6b3262a.png",
+      "actualSceneCount": 3,
+      "review": "Large natural head silhouette at upper right, two rectangular domestic scenes, readable exact title; no critical head/hand/fold artifact observed native.",
+      "width": 1536,
+      "height": 1024,
+      "generatedDate": "2026-11-29",
+      "nativeViewedBeforeCopy": true,
+      "canonicalBytesUnchanged": true
+    },
+    {
+      "id": "floral-04",
+      "title": "У старого серванта",
+      "note": "Брат и сестра стоят вырезанными фигурами по внешним краям, семейный снимок и небольшой фарфоровый натюрморт связывают страницы.",
+      "alt": "Открытый альбом с двумя детскими фигурными вырезками, семейной фотографией и прямоугольным снимком фарфоровой чашки.",
+      "composition": "An outward-edge family frieze rather than one central portrait: TWO separate full-body photo contour cutouts of fictional brother and sister in ordinary1990s clothes. Boy on outer LEFT x130..405,y300..910, girl on outer RIGHT x1150..1410,y475..915, both natural complete hair, heads and shoes, calm closed lips. Upper RIGHT x865..1430,y140..430 has ONE wide rectangular film print showing parents and grandparents calmly standing beside a walnut glass cupboard, full headroom for all four. LEFT middle-lower x425..695,y510..780 has ONE smaller straight rectangular still-life photo of a plain old porcelain teacup and saucer on a cupboard shelf, whole handle and cup intact, no branding. Title upper LEFT x110..690,y125..260, warm brown serif split У старого / серванта. Use three small flat paper fragments: faded flower strip along the outer-left bottom, soft blue geometric wrapper by the porcelain print and small buff-red wrapper corner at right. No giant head, no oval portraits, no photo collage inside the children, and no figures crossing gutter.",
+      "scenes": 4,
+      "source": "originals/04.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/wrapper-memories--01.png",
+          "sha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+          "role": "approved_existing_style_reference",
+          "fictional_people": true
+        }
+      ],
+      "acceptedGpt": true,
+      "userApproval": false,
+      "prompt": "REQUIRED RUSSIAN TITLE EXACTLY: «У старого серванта». Render this exact Cyrillic heading, not the reference title and not a substitute.\n\nAn outward-edge family frieze rather than one central portrait: TWO separate full-body photo contour cutouts of fictional brother and sister in ordinary1990s clothes. Boy on outer LEFT x130..405,y300..910, girl on outer RIGHT x1150..1410,y475..915, both natural complete hair, heads and shoes, calm closed lips. Upper RIGHT x865..1430,y140..430 has ONE wide rectangular film print showing parents and grandparents calmly standing beside a walnut glass cupboard, full headroom for all four. LEFT middle-lower x425..695,y510..780 has ONE smaller straight rectangular still-life photo of a plain old porcelain teacup and saucer on a cupboard shelf, whole handle and cup intact, no branding. Title upper LEFT x110..690,y125..260, warm brown serif split У старого / серванта. Use three small flat paper fragments: faded flower strip along the outer-left bottom, soft blue geometric wrapper by the porcelain print and small buff-red wrapper corner at right. No giant head, no oval portraits, no photo collage inside the children, and no figures crossing gutter.\n\nCreate ONE NEW complete physical open family scrapbook, opaque1536x1024 landscape3:2 image, overhead camera, whole book centered with every outer cover corner and thin page block visible. Reference1 supplies the warm cream fibrous paper, modest faded floral wrapping paper, scissor-cut old family photographs and1990s printed-film grain ONLY. Do not repeat its berry-bowl girl, grandmother photo, layout, title or identities. Use new fictional people with ordinary neutral expressions or a tiny CLOSED-LIP smile, no visible teeth. Photographic not cartoon, no painted faces, natural small hands and believable anatomy. Actual photo portraits and scenes must have full natural heads and hair; all ordinary photo prints rectangular with intact paper edges. Only people/object silhouette cutouts may follow a real contour, never circular or oval head masks. Keep every head, hair and title at least60px away from center gutterx768, so NO significant human head or lettering withinx708..828. Give all printed heads comfortable headroom INSIDE their photographs, never clipped by borders. Photos/people occupy about40-55percent of the spread; moderate breathing room without a whole empty page. Two to four modest meaningful flat paper fragments, faded floral or wrapper paper, no decoration pile, no felt, embroidery, elaborate3D, doily explosion, glossy colours, stickers, UI, devices, hands holding the album, audio, music, playback symbols, brand names, dates, slogans, watermark or tiny text. Nothing outside the book. Only the ONE exact requested Russian Cyrillic heading, no other lettering.",
+      "sourceSha256": "07473bfd1068bae919e6b205384ce7553fd240a40b9ef920480bb3438c1791de",
+      "generatedFile": "exec-c5f4fd7f-5fef-405f-a19c-fec38b793f7e.png",
+      "actualSceneCount": 4,
+      "review": "Separate full-body sibling silhouettes, four complete adult heads in family print, porcelain print intact; title/fold/heads nativePASS.",
+      "width": 1536,
+      "height": 1024,
+      "generatedDate": "2026-11-29",
+      "nativeViewedBeforeCopy": true,
+      "canonicalBytesUnchanged": true
+    },
+    {
+      "id": "floral-05",
+      "title": "Суббота на даче",
+      "note": "Связная вырезка отца с ребёнком внизу слева и два крупных дачных снимка разного формата, тёплые обрывки упаковочной бумаги.",
+      "alt": "Бумажный разворот с вырезкой отца и ребёнка, снимком у дачного крыльца и большой фотографией работы в саду.",
+      "composition": "A substantial three-scene family montage with a LOW connected father-and-child silhouette and two LARGE rectangular prints. LEFT lower page x125..695,y470..920: a seated father in an old work shirt with a child beside him on a low wooden step, both fully visible heads, quiet closed mouths, normal relaxed hands, cut out together as ONE connected scissor silhouette with actual natural hair, not a photo window. LEFT upper page x120..690,y130..425: a wide rectangular faded film photo shows two grandparents and a child on a country house porch, all heads complete with background above them. RIGHT page x900..1430,y340..900: a larger nearly square rectangular garden photo shows mother and child quietly watering plants together, full heads and arms, soft1990s colour grain. Exact title upper RIGHT x865..1435,y130..270 in warm-brown serif split Суббота / на даче. Two to three flat torn paper scraps only: muted berry floral behind left lower silhouette feet, buff-red stripe peeking under the large right print, small pale-blue diamond corner. Photos and people fill abouthalf the spread, neither page empty, avoid miniature photos and excessive tags.",
+      "scenes": 3,
+      "source": "originals/05.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/wrapper-memories--01.png",
+          "sha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+          "role": "approved_existing_style_reference",
+          "fictional_people": true
+        }
+      ],
+      "acceptedGpt": true,
+      "userApproval": false,
+      "prompt": "REQUIRED RUSSIAN TITLE EXACTLY: «Суббота на даче». Render this exact Cyrillic heading, not the reference title and not a substitute.\n\nA substantial three-scene family montage with a LOW connected father-and-child silhouette and two LARGE rectangular prints. LEFT lower page x125..695,y470..920: a seated father in an old work shirt with a child beside him on a low wooden step, both fully visible heads, quiet closed mouths, normal relaxed hands, cut out together as ONE connected scissor silhouette with actual natural hair, not a photo window. LEFT upper page x120..690,y130..425: a wide rectangular faded film photo shows two grandparents and a child on a country house porch, all heads complete with background above them. RIGHT page x900..1430,y340..900: a larger nearly square rectangular garden photo shows mother and child quietly watering plants together, full heads and arms, soft1990s colour grain. Exact title upper RIGHT x865..1435,y130..270 in warm-brown serif split Суббота / на даче. Two to three flat torn paper scraps only: muted berry floral behind left lower silhouette feet, buff-red stripe peeking under the large right print, small pale-blue diamond corner. Photos and people fill abouthalf the spread, neither page empty, avoid miniature photos and excessive tags.\n\nCreate ONE NEW complete physical open family scrapbook, opaque1536x1024 landscape3:2 image, overhead camera, whole book centered with every outer cover corner and thin page block visible. Reference1 supplies the warm cream fibrous paper, modest faded floral wrapping paper, scissor-cut old family photographs and1990s printed-film grain ONLY. Do not repeat its berry-bowl girl, grandmother photo, layout, title or identities. Use new fictional people with ordinary neutral expressions or a tiny CLOSED-LIP smile, no visible teeth. Photographic not cartoon, no painted faces, natural small hands and believable anatomy. Actual photo portraits and scenes must have full natural heads and hair; all ordinary photo prints rectangular with intact paper edges. Only people/object silhouette cutouts may follow a real contour, never circular or oval head masks. Keep every head, hair and title at least60px away from center gutterx768, so NO significant human head or lettering withinx708..828. Give all printed heads comfortable headroom INSIDE their photographs, never clipped by borders. Photos/people occupy about40-55percent of the spread; moderate breathing room without a whole empty page. Two to four modest meaningful flat paper fragments, faded floral or wrapper paper, no decoration pile, no felt, embroidery, elaborate3D, doily explosion, glossy colours, stickers, UI, devices, hands holding the album, audio, music, playback symbols, brand names, dates, slogans, watermark or tiny text. Nothing outside the book. Only the ONE exact requested Russian Cyrillic heading, no other lettering.",
+      "sourceSha256": "d37a6fef216a069063d1078dc5041963bf49e9fbed240ec4ae1c78d32ee94d67",
+      "generatedFile": "exec-ac50d608-5768-4818-96b5-c60bba8c4b46.png",
+      "actualSceneCount": 3,
+      "review": "Connected seated father/child silhouette, two substantial rectangular country scenes, whole hair/headroom, believable hands, exact title and safe fold viewed native.",
+      "width": 1536,
+      "height": 1024,
+      "generatedDate": "2026-11-29",
+      "nativeViewedBeforeCopy": true,
+      "canonicalBytesUnchanged": true
+    }
+  ],
+  "acceptedGpt": true,
+  "userApproval": false,
+  "generatedCount": 5,
+  "reviewRef": "review.json"
+}

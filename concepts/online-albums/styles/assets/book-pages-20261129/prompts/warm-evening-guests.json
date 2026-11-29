@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "albumId": "warm-evening-guests",
+  "entries": [
+    {
+      "id": "warm-evening-guests--02",
+      "albumId": "warm-evening-guests",
+      "page": 2,
+      "title": "Сквозь годы",
+      "note": "Три прямоугольные фотографии разных лет соединены складной бумажной лентой.",
+      "alt": "Юбилейный альбом на бордовом бархате: три прямоугольные фотографии молодой пары, семьи с ребёнком и пожилой пары, оформленные как бумажная гармошка.",
+      "source": "originals/warm-evening-guests--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/warm-evening-guests.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Burgundy wine velvet patches, warm buff embossed floral paper, a fine gold cord/thread and restrained dried cream flowers, same burgundy-bound anniversary book and top-down camera. Preserve the elegant tactile character without clutter.\nTHREE ordinary rectangular photos on one restrained ivory accordion-paper ribbon across the middle/lower book. LEFT two smaller images, young fictional couple in a modest old black-and-white photo and the same family world with a small child; RIGHT one larger warm colour photograph of the older couple sitting together quietly, heads x1100..1330. Keep the gutter between photo panels, no head or hair x708..828. Fine gold thread and embossing, broad burgundy/cream negative space. No ornate double-door wedding frame from Image1.\nNEW PAGE TITLE: 'Сквозь годы'. Replace all previous titles with exactly this title. Render this exact title in compact lettering matching the reference on the upper LEFT leaf, entirely within x160..650. Title layout: Сквозь годы. Slash means line break, NEVER print slash. Keep100px or more clear from the spine; no letter may enter x708..828. All complete heads/hair outside x708..828; the upper one-fifth of every people photograph must be visible background above all hair. Use wider photographic framing, NO cropped crowns or tight face crops. All faces calm with CLOSED lips, no teeth. Ordinary photographs RECTANGULAR; only described child cutouts allowed. No new circles, no UI, page numbers, extra captions or paragraphs. Exact same whole3:2 book/camera.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "e545d34c5313251d19b1962c231ba4217997b9062128c2b7414f01a07571f028",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/warm-evening-guests--02-v1.png",
+          "reason": "Middle family photograph initially placed the father's hair near the gutter; zoomed the photographed family out and repositioned left, leaving the complete heads clear for mobile leaf zoom.",
+          "prompt": "Make one surgical photographic composition correction to this exact whole open album image. Preserve the entire physical book, camera, burgundy velvet, embossed paper, gold thread, all three accordion photograph frames, title 'Сквозь годы', shadows and all other details unchanged. Modify ONLY the people inside the MIDDLE black-and-white family photograph: zoom the photographed family out about 25 percent, and reposition all three family members together further left within that same photograph. Every complete head, all hair and face of father, mother and child must fit wholly LEFT of image coordinate x690 in this 1536x1024 canvas, leaving at least78px clear distance before the central spine x768. Add natural garden/house photographic background around them. The father's face and hair must never touch or cross the central book gutter. Do not move a person to the right leaf. Do not crop any crown, hair or chin. Calm CLOSED-lip expressions. Keep the right modern older-couple photograph and the left young-couple photograph unchanged. Output the same full3:2 book image at the same dimensions, no cropping or enlargement of the book.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
+    },
+    {
+      "id": "warm-evening-guests--03",
+      "albumId": "warm-evening-guests",
+      "page": 3,
+      "title": "Письмо вдвоём",
+      "note": "Два кадра письма и объёмный конверт.",
+      "alt": "Бархатная юбилейная книга: справа пожилая пара пишет письмо на прямоугольной фотографии, слева большой тиснёный конверт и небольшой снимок рук с ручкой.",
+      "source": "originals/warm-evening-guests--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/warm-evening-guests.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Burgundy wine velvet patches, warm buff embossed floral paper, a fine gold cord/thread and restrained dried cream flowers, same burgundy-bound anniversary book and top-down camera. Preserve the elegant tactile character without clutter.\nTWO scenes. RIGHT one medium vertical rectangular print of the older couple quietly writing a letter together at a small table, full heads/hair within x1070..1350 and generous background above. LEFT a large dimensional ivory envelope with delicate floral embossing and thin gold cord, plus one SMALL rectangular macro photograph of hands holding a pen over blank paper. No legible writing except heading, no wedding portrait, no portrait cutout. Wine velvet as a quiet corner patch, airy buff paper center.\nNEW PAGE TITLE: 'Письмо вдвоём'. Replace all previous titles with exactly this title. Render this exact title in compact lettering matching the reference on the upper LEFT leaf, entirely within x160..650. Title layout: Письмо вдвоём. Slash means line break, NEVER print slash. Keep100px or more clear from the spine; no letter may enter x708..828. All complete heads/hair outside x708..828; the upper one-fifth of every people photograph must be visible background above all hair. Use wider photographic framing, NO cropped crowns or tight face crops. All faces calm with CLOSED lips, no teeth. Ordinary photographs RECTANGULAR; only described child cutouts allowed. No new circles, no UI, page numbers, extra captions or paragraphs. Exact same whole3:2 book/camera.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 2,
+      "sourceSha256": "24b5134735a6882b840d15e40ea3c6c9ff10b3e94c55c342918ef03e9168d3bc",
+      "review": {
+        "actualPhotoSceneCount": 2,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    },
+    {
+      "id": "warm-evening-guests--04",
+      "albumId": "warm-evening-guests",
+      "page": 4,
+      "title": "Танец у окна",
+      "note": "Одна широкая фотография и свободные бархатные поля.",
+      "alt": "Юбилейный альбом с одной панорамной фотографией пожилой пары, спокойно танцующей у окна в левой части; справа остаётся свет комнаты и тиснёная бумага.",
+      "source": "originals/warm-evening-guests--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/warm-evening-guests.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Burgundy wine velvet patches, warm buff embossed floral paper, a fine gold cord/thread and restrained dried cream flowers, same burgundy-bound anniversary book and top-down camera. Preserve the elegant tactile character without clutter.\nONE wide rectangular panoramic photo across the lower leaves. The older couple stands close in a quiet gentle dance by a window, full bodies and all complete heads entirely in the LEFT x210..650, relaxed CLOSED lips. The center and RIGHT show only soft room/window light and curtain background, absolutely no head at the gutter. Broad calm buff embossed-paper band above, one narrow wine-velvet fold and delicate gold-thread curve. No audio players, musical symbols or sound elements, no extra photos.\nNEW PAGE TITLE: 'Танец у окна'. Replace all previous titles with exactly this title. Render this exact title in compact lettering matching the reference on the upper RIGHT leaf, entirely within x900..1380. Title layout: Танец у окна. Slash means line break, NEVER print slash. Keep100px or more clear from the spine; no letter may enter x708..828. All complete heads/hair outside x708..828; the upper one-fifth of every people photograph must be visible background above all hair. Use wider photographic framing, NO cropped crowns or tight face crops. All faces calm with CLOSED lips, no teeth. Ordinary photographs RECTANGULAR; only described child cutouts allowed. No new circles, no UI, page numbers, extra captions or paragraphs. Exact same whole3:2 book/camera.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 1,
+      "sourceSha256": "4a0eec796221c7355ad6aec897365ae68a484e213abfadf6b7d26fd1dda95441",
+      "review": {
+        "actualPhotoSceneCount": 1,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    },
+    {
+      "id": "warm-evening-guests--05",
+      "albumId": "warm-evening-guests",
+      "page": 5,
+      "title": "Вечер рядом",
+      "note": "Две небольшие детали и спокойная семейная фотография.",
+      "alt": "Бордовый бархатный альбом: слева два маленьких прямоугольных снимка рук с кольцами и чайных чашек, справа пожилая пара читает альбом на диване.",
+      "source": "originals/warm-evening-guests--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/warm-evening-guests.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Burgundy wine velvet patches, warm buff embossed floral paper, a fine gold cord/thread and restrained dried cream flowers, same burgundy-bound anniversary book and top-down camera. Preserve the elegant tactile character without clutter.\nTHREE photographic scenes. LEFT two modest separated rectangular details: resting older hands with wedding rings, then two quiet teacups on a small table. RIGHT one medium landscape rectangular photo of the older couple looking down at an album on a sofa, gentle closed-lip expressions, complete heads x1070..1340 with space above. A simple buff paper pocket under the small photos, tiny embossed floral impression and a loose gold thread, not a large ornamental portrait door. Keep velvet restrained and the center open.\nNEW PAGE TITLE: 'Вечер рядом'. Replace all previous titles with exactly this title. Render this exact title in compact lettering matching the reference on the upper LEFT leaf, entirely within x160..650. Title layout: Вечер рядом. Slash means line break, NEVER print slash. Keep100px or more clear from the spine; no letter may enter x708..828. All complete heads/hair outside x708..828; the upper one-fifth of every people photograph must be visible background above all hair. Use wider photographic framing, NO cropped crowns or tight face crops. All faces calm with CLOSED lips, no teeth. Ordinary photographs RECTANGULAR; only described child cutouts allowed. No new circles, no UI, page numbers, extra captions or paragraphs. Exact same whole3:2 book/camera.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "dbea07634dc5c4e037d1f0fb7ee1be9771edf1e202050d70349ac709ad2a2eaf",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    }
+  ]
+}

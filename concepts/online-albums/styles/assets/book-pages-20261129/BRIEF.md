@@ -4,8 +4,8 @@ Task: existing30 albums must contain5 unique spreads each. Existing30 originals/
 
 ## Ownership
 
-- Root: fabric + archive, IDs first-stitches, striped-summer, threads-of-generations, lucky-loop, lace-sunday, photo-reverse, letter-between-years, inventory-of-precious, dark-velvet, family-date-ribbon.
-- project_album_context after UI: garden + travel, IDs good-round-day, sunny-windowsill, summer-pockets, dacha-calendar, summer-herbs, shore-between-pages, train-windows, open-air-morning, linen-suitcase, road-home.
+- Root: fabric, IDs first-stitches, striped-summer, threads-of-generations, lucky-loop, lace-sunday (20new accepted).
+- project_album_context after UI: garden + travel, IDs good-round-day, sunny-windowsill, summer-pockets, dacha-calendar, summer-herbs, shore-between-pages, train-windows, open-air-morning, linen-suitcase, road-home (40new accepted); then archive20 using root-prepared prompts: photo-reverse, letter-between-years, inventory-of-precious, dark-velvet, family-date-ribbon.
 - pinterest_archive_editorial after QA scaffold: childhood + celebrations, IDs paper-weekend, notebook-moments, evening-kite, quiet-denim, yellow-thread, apple-pie-day, our-long-table, celebration-in-folds, warm-evening-guests, together-again.
 
 ## Artwork

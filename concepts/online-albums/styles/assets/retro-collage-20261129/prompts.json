@@ -33,7 +33,24 @@
       "sourceSha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 2
+      "actualSceneCount": 2,
+      "reviewReceipt": {
+        "sourceSha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "cream-notes--01",
@@ -60,7 +77,24 @@
       "sourceSha256": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 1
+      "actualSceneCount": 1,
+      "reviewReceipt": {
+        "sourceSha256": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "carpet-red--01",
@@ -87,7 +121,24 @@
       "sourceSha256": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 2
+      "actualSceneCount": 2,
+      "reviewReceipt": {
+        "sourceSha256": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "pencil-house--01",
@@ -114,7 +165,24 @@
       "sourceSha256": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 1
+      "actualSceneCount": 1,
+      "reviewReceipt": {
+        "sourceSha256": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "spoon-days--01",
@@ -141,7 +209,24 @@
       "sourceSha256": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 1
+      "actualSceneCount": 1,
+      "reviewReceipt": {
+        "sourceSha256": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "courtyard-blue--02",
@@ -174,7 +259,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-92e0db06-9858-4160-a593-d642ec7a4a84.png"
+      "generatedFile": "exec-92e0db06-9858-4160-a593-d642ec7a4a84.png",
+      "reviewReceipt": {
+        "sourceSha256": "0845ce37fca616989c169262e478d980a0adb5ca35f56bf55b1cf70df5c88234",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "courtyard-blue--03",
@@ -207,7 +308,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-851f8c3d-e6fe-495f-b66c-5ae9af30326b.png"
+      "generatedFile": "exec-851f8c3d-e6fe-495f-b66c-5ae9af30326b.png",
+      "reviewReceipt": {
+        "sourceSha256": "d6adf211b9405b02c8e2c6779be8ae11786c146eac13bc3293194e4d65c5103e",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "courtyard-blue--04",
@@ -240,7 +357,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-0c07649a-a8e9-40dc-827a-0e7e06bae8d6.png"
+      "generatedFile": "exec-0c07649a-a8e9-40dc-827a-0e7e06bae8d6.png",
+      "reviewReceipt": {
+        "sourceSha256": "9a6ab9855c3cd59e06f3f8ec5b4adea09fc91b78a3e14da05baf0d11eeb8d7d2",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "courtyard-blue--05",
@@ -273,7 +406,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-b11833e8-0e9c-4744-b76f-f6bc5b6e18d8.png"
+      "generatedFile": "exec-b11833e8-0e9c-4744-b76f-f6bc5b6e18d8.png",
+      "reviewReceipt": {
+        "sourceSha256": "acd93402b5cf9fd8e24a776642e5e6aa0c022ebd3be4abd60fb08779315a23dd",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "cream-notes--02",
@@ -306,7 +455,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-542dd08f-0bf8-4de7-ba0b-90650815e709.png"
+      "generatedFile": "exec-542dd08f-0bf8-4de7-ba0b-90650815e709.png",
+      "reviewReceipt": {
+        "sourceSha256": "bcd1d70db12722101bac4b4c10455d9710770c5d0f50c2313bcfe5384e375e45",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "cream-notes--03",
@@ -339,7 +504,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-297d4546-cc40-44f0-aa88-5d218e29253d.png"
+      "generatedFile": "exec-297d4546-cc40-44f0-aa88-5d218e29253d.png",
+      "reviewReceipt": {
+        "sourceSha256": "d6224ccdbb245da2708df20a8900557da176e71936673f2a6027e8f0860ae714",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "cream-notes--04",
@@ -372,7 +553,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-96e166b6-5481-4f24-9348-d089c7b9d9ee.png"
+      "generatedFile": "exec-96e166b6-5481-4f24-9348-d089c7b9d9ee.png",
+      "reviewReceipt": {
+        "sourceSha256": "39ac082576c82de6cb9e7b90390bc5980da8d9944e5ef9066c8a3f0b13d28f2d",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "cream-notes--05",
@@ -405,7 +602,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 3,
-      "generatedFile": "exec-3202fce1-bd5e-4e7f-a435-0f0b934d9305.png"
+      "generatedFile": "exec-3202fce1-bd5e-4e7f-a435-0f0b934d9305.png",
+      "reviewReceipt": {
+        "sourceSha256": "c82248439ced37d946326dd266c8e44c363280a4898485570dcd16aba2a54875",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "carpet-red--02",
@@ -438,7 +651,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-7e0ebbf7-96cf-4db4-89f7-0cbac73d6f74.png"
+      "generatedFile": "exec-7e0ebbf7-96cf-4db4-89f7-0cbac73d6f74.png",
+      "reviewReceipt": {
+        "sourceSha256": "70c022019e5afaf757c679def0fa1b7657aec973e1b3b54da906555fd16e4e95",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "carpet-red--03",
@@ -471,7 +700,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-96c900ca-93b1-4064-8213-e49f88873955.png"
+      "generatedFile": "exec-96c900ca-93b1-4064-8213-e49f88873955.png",
+      "reviewReceipt": {
+        "sourceSha256": "0043fda24a7aebc55f064560ed7d235c2dc7447a100afe77c91c4bfb517ee239",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "carpet-red--04",
@@ -504,7 +749,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-c866c9d1-5924-47ad-96fc-cfd25ed7f5cc.png"
+      "generatedFile": "exec-c866c9d1-5924-47ad-96fc-cfd25ed7f5cc.png",
+      "reviewReceipt": {
+        "sourceSha256": "47e65f568c3af442e7a4bf07dae3a48a3cecf80302c097656c1e4f27a13a9620",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "carpet-red--05",
@@ -537,7 +798,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-bcadcb04-dc3c-4c18-9e2b-1500aae07270.png"
+      "generatedFile": "exec-bcadcb04-dc3c-4c18-9e2b-1500aae07270.png",
+      "reviewReceipt": {
+        "sourceSha256": "eaa9c745b52537e485aab51ba7bb81f7b11108ae096ae4ea232f796a4c3076af",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "pencil-house--02",
@@ -570,7 +847,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 3,
-      "generatedFile": "exec-353aa7d6-5f85-4c8f-b7a7-021ac016e248.png"
+      "generatedFile": "exec-353aa7d6-5f85-4c8f-b7a7-021ac016e248.png",
+      "reviewReceipt": {
+        "sourceSha256": "94c3c36b003d944eaa194a81f0f3d8549fb76e34b172b7fd596d24a0b0083270",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "pencil-house--03",
@@ -603,7 +896,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-549f03ed-b2de-4292-b62d-77e6c2755e40.png"
+      "generatedFile": "exec-549f03ed-b2de-4292-b62d-77e6c2755e40.png",
+      "reviewReceipt": {
+        "sourceSha256": "04b7941413b5469cfbdcca0eedbdc61acccb692bb17891858a0bd9bc3d263fe3",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "pencil-house--04",
@@ -636,7 +945,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-6603b967-9aff-4062-acf4-bc5be6285ffd.png"
+      "generatedFile": "exec-6603b967-9aff-4062-acf4-bc5be6285ffd.png",
+      "reviewReceipt": {
+        "sourceSha256": "ce52ef79cb03c92b29f63437ea87cba9c96bf8b85ec0230d01d2f9157beaba2a",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "pencil-house--05",
@@ -669,7 +994,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 1,
-      "generatedFile": "exec-20b76ba2-5f2d-4128-96b5-d3df85518536.png"
+      "generatedFile": "exec-20b76ba2-5f2d-4128-96b5-d3df85518536.png",
+      "reviewReceipt": {
+        "sourceSha256": "81810f08899ec19f6d0db588d7caa80e2c019d63726c4a83014222958e0015e4",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "spoon-days--02",
@@ -702,7 +1043,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 1,
-      "generatedFile": "exec-d3ee6e7b-6c33-4c6c-86f4-4ed9de6494d7.png"
+      "generatedFile": "exec-d3ee6e7b-6c33-4c6c-86f4-4ed9de6494d7.png",
+      "reviewReceipt": {
+        "sourceSha256": "68e948a03eddb6761f8b7eccc9d5a09dbc0afc50141e4ac4b3f114ecd1a9fdc3",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "spoon-days--03",
@@ -735,7 +1092,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-d61d3b99-a435-44c6-973a-7c0d85aed05a.png"
+      "generatedFile": "exec-d61d3b99-a435-44c6-973a-7c0d85aed05a.png",
+      "reviewReceipt": {
+        "sourceSha256": "5f827e58dbab066e28e4ce2995c0a57fff80742e4e577b3213403238c559276b",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "spoon-days--04",
@@ -768,7 +1141,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 1,
-      "generatedFile": "exec-2f6b72cc-9e78-4342-a585-1741dde0e236.png"
+      "generatedFile": "exec-2f6b72cc-9e78-4342-a585-1741dde0e236.png",
+      "reviewReceipt": {
+        "sourceSha256": "b3ae5603e73a4cb88db5deea1cc013f9d181e000e2568757fecd06f0613b93bb",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "spoon-days--05",
@@ -801,7 +1190,23 @@
       "width": 1536,
       "height": 1024,
       "actualSceneCount": 2,
-      "generatedFile": "exec-f664b153-4b64-4c6a-af74-94bfbf73a9c1.png"
+      "generatedFile": "exec-f664b153-4b64-4c6a-af74-94bfbf73a9c1.png",
+      "reviewReceipt": {
+        "sourceSha256": "c1367eb77f7e1e03f3f6d1b3646735ab94acea97f687a23d516f6b7c179db3c3",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "notebook-days--01",
@@ -835,7 +1240,24 @@
       "sourceSha256": "507313df097ff1fa369c8ef31160a1918c06ca1df09297242765be3420971c13",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 1
+      "actualSceneCount": 1,
+      "reviewReceipt": {
+        "sourceSha256": "507313df097ff1fa369c8ef31160a1918c06ca1df09297242765be3420971c13",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "family-xerox--01",
@@ -869,7 +1291,24 @@
       "sourceSha256": "9a8ef08a3412a09a78d1d190c952a70c71dcc321541d36c5fa43d6f37833ab5e",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 2
+      "actualSceneCount": 2,
+      "reviewReceipt": {
+        "sourceSha256": "9a8ef08a3412a09a78d1d190c952a70c71dcc321541d36c5fa43d6f37833ab5e",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "film-weekend--01",
@@ -903,7 +1342,24 @@
       "sourceSha256": "18db77a283a84c66622bb711b953b060f3850e46a936abb7164545eb537a54f7",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 3
+      "actualSceneCount": 3,
+      "reviewReceipt": {
+        "sourceSha256": "18db77a283a84c66622bb711b953b060f3850e46a936abb7164545eb537a54f7",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "wrapper-memories--01",
@@ -937,7 +1393,24 @@
       "sourceSha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 2
+      "actualSceneCount": 2,
+      "reviewReceipt": {
+        "sourceSha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "two-inks--01",
@@ -971,7 +1444,24 @@
       "sourceSha256": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799",
       "width": 1536,
       "height": 1024,
-      "actualSceneCount": 2
+      "actualSceneCount": 2,
+      "reviewReceipt": {
+        "sourceSha256": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+        "rootPilotAccepted": true
+      }
     },
     {
       "id": "notebook-days--02",
@@ -981,7 +1471,7 @@
       "note": "Маленький школьный отпечаток и крупная деталь руки с карандашом, без оценок цифрами.",
       "alt": "Школьный снимок и фотографическая деталь руки с карандашом.",
       "source": "originals/notebook-days--02.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint handwritten title \"Первая пятёрка\" upper LEFT, no numeric grades drawn anywhere. LEFT lower page one enlarged colour photographic contour detail of one natural child hand holding a plain sharpened pencil above blank paper, five normal fingers, no head and no extra arms. RIGHT middle outer page a small rectangular1990s film print of two calm schoolchildren sitting at a classroom desk, both complete heads, closed lips, plain clothes. A small loose blue pen underline below the print. Keep the pilot faint notebook grid and red LEFT margin, at least55percent clear. No paperairplane, giant portrait or pasted note text.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint handwritten title \"������ ������\" upper LEFT, no numeric grades drawn anywhere. LEFT lower page one enlarged colour photographic contour detail of one natural child hand holding a plain sharpened pencil above blank paper, five normal fingers, no head and no extra arms. RIGHT middle outer page a small rectangular1990s film print of two calm schoolchildren sitting at a classroom desk, both complete heads, closed lips, plain clothes. A small loose blue pen underline below the print. Keep the pilot faint notebook grid and red LEFT margin, at least55percent clear. No paperairplane, giant portrait or pasted note text.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -999,7 +1489,67 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "817ae2715815ec532c8000404c74b74c859080f0048543727dcc452ab0b963cf",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "plannedPrompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint handwritten title \"Первая пятёрка\" upper LEFT, no numeric grades drawn anywhere. LEFT lower page one enlarged colour photographic contour detail of one natural child hand holding a plain sharpened pencil above blank paper, five normal fingers, no head and no extra arms. RIGHT middle outer page a small rectangular1990s film print of two calm schoolchildren sitting at a classroom desk, both complete heads, closed lips, plain clothes. A small loose blue pen underline below the print. Keep the pilot faint notebook grid and red LEFT margin, at least55percent clear. No paperairplane, giant portrait or pasted note text.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "promptStatus": "exact_initial_sent_text_with_shell_encoding_loss",
+      "generatedFile": "exec-84d3dadb-cda2-43c7-b6b5-f23e503b7fa9.png",
+      "attempts": [
+        {
+          "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint handwritten title \"������ ������\" upper LEFT, no numeric grades drawn anywhere. LEFT lower page one enlarged colour photographic contour detail of one natural child hand holding a plain sharpened pencil above blank paper, five normal fingers, no head and no extra arms. RIGHT middle outer page a small rectangular1990s film print of two calm schoolchildren sitting at a classroom desk, both complete heads, closed lips, plain clothes. A small loose blue pen underline below the print. Keep the pilot faint notebook grid and red LEFT margin, at least55percent clear. No paperairplane, giant portrait or pasted note text.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+          "tool": "OpenAI built-in imagegen",
+          "generatedFile": "exec-ef7cfcee-b960-4f1d-85ae-4fd95efd3753.png",
+          "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--02-v1.png",
+          "sourceSha256": "9a530d87238c4c93450e560774b3a182f92670828bed02a6227c45e9b9db696e",
+          "accepted": false,
+          "reason": "incorrect_title_after_shell_encoding_loss"
+        },
+        {
+          "prompt": "Make a surgical lettering-only edit of this exact physical open notebook album. Keep the entire1536x1024 image, geometry, book, papergrid, both photographs, faces, hands, pencil, light, texture and line marks IDENTICAL. Replace ONLY the wrong blue handwritten title in the upper LEFT page. The title must read exactly in Cyrillic: «Первая пятёрка». No other words. Write Первая on the first line and пятёрка on the second line, in the SAME blue ballpoint handwriting style, same upper-left area. Do not write Будущая профессия. The letter ё must have two dots. Preserve all photographed people and objects unchanged; no cropping or new decoration. This is a typography correction only.",
+          "tool": "OpenAI built-in imagegen",
+          "generatedFile": "exec-84d3dadb-cda2-43c7-b6b5-f23e503b7fa9.png",
+          "source": "originals/notebook-days--02.png",
+          "sourceSha256": "817ae2715815ec532c8000404c74b74c859080f0048543727dcc452ab0b963cf",
+          "inputReference": {
+            "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--02-v1.png",
+            "sha256": "9a530d87238c4c93450e560774b3a182f92670828bed02a6227c45e9b9db696e"
+          },
+          "accepted": true,
+          "reason": "targeted_title_correction"
+        }
+      ],
+      "edits": [
+        {
+          "prompt": "Make a surgical lettering-only edit of this exact physical open notebook album. Keep the entire1536x1024 image, geometry, book, papergrid, both photographs, faces, hands, pencil, light, texture and line marks IDENTICAL. Replace ONLY the wrong blue handwritten title in the upper LEFT page. The title must read exactly in Cyrillic: «Первая пятёрка». No other words. Write Первая on the first line and пятёрка on the second line, in the SAME blue ballpoint handwriting style, same upper-left area. Do not write Будущая профессия. The letter ё must have two dots. Preserve all photographed people and objects unchanged; no cropping or new decoration. This is a typography correction only.",
+          "tool": "OpenAI built-in imagegen",
+          "inputReference": {
+            "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--02-v1.png",
+            "sha256": "9a530d87238c4c93450e560774b3a182f92670828bed02a6227c45e9b9db696e"
+          },
+          "source": "originals/notebook-days--02.png",
+          "sourceSha256": "817ae2715815ec532c8000404c74b74c859080f0048543727dcc452ab0b963cf",
+          "accepted": true
+        }
+      ],
+      "reviewReceipt": {
+        "sourceSha256": "817ae2715815ec532c8000404c74b74c859080f0048543727dcc452ab0b963cf",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "notebook-days--03",
@@ -1009,7 +1559,7 @@
       "note": "Две детские фигуры у края и один небольшой двор в прямоугольном отпечатке.",
       "alt": "Двое детей и небольшой снимок школьного двора.",
       "source": "originals/notebook-days--03.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"Большая перемена\" upper RIGHT. On LEFT lower outer page two medium-small full-body photographic cutouts of children standing side by side, one holds a plain notebook, other has a soft schoolbag, both whole figures and complete heads, calm closed lips, contained entirely x150..650. RIGHT lower outer page one small horizontal rectangular film print of an EMPTY school courtyard with a bench, no signage or people. A tiny blue pen chalk-like hop line near far right only. Grid stays faint, red margin left, center and upper fields clear60percent. No desk or paperairplane, no repeated pilot pose.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"������� ��������\" upper RIGHT. On LEFT lower outer page two medium-small full-body photographic cutouts of children standing side by side, one holds a plain notebook, other has a soft schoolbag, both whole figures and complete heads, calm closed lips, contained entirely x150..650. RIGHT lower outer page one small horizontal rectangular film print of an EMPTY school courtyard with a bench, no signage or people. A tiny blue pen chalk-like hop line near far right only. Grid stays faint, red margin left, center and upper fields clear60percent. No desk or paperairplane, no repeated pilot pose.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1027,7 +1577,67 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "7d55dfdca183c4988136da201ecbc2b8b9901a1069dbbc62d4ee0a8a69e86b31",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "plannedPrompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"Большая перемена\" upper RIGHT. On LEFT lower outer page two medium-small full-body photographic cutouts of children standing side by side, one holds a plain notebook, other has a soft schoolbag, both whole figures and complete heads, calm closed lips, contained entirely x150..650. RIGHT lower outer page one small horizontal rectangular film print of an EMPTY school courtyard with a bench, no signage or people. A tiny blue pen chalk-like hop line near far right only. Grid stays faint, red margin left, center and upper fields clear60percent. No desk or paperairplane, no repeated pilot pose.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "promptStatus": "exact_initial_sent_text_with_shell_encoding_loss",
+      "generatedFile": "exec-6d7a4d2a-b762-4acb-a905-0569df94f570.png",
+      "attempts": [
+        {
+          "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"������� ��������\" upper RIGHT. On LEFT lower outer page two medium-small full-body photographic cutouts of children standing side by side, one holds a plain notebook, other has a soft schoolbag, both whole figures and complete heads, calm closed lips, contained entirely x150..650. RIGHT lower outer page one small horizontal rectangular film print of an EMPTY school courtyard with a bench, no signage or people. A tiny blue pen chalk-like hop line near far right only. Grid stays faint, red margin left, center and upper fields clear60percent. No desk or paperairplane, no repeated pilot pose.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+          "tool": "OpenAI built-in imagegen",
+          "generatedFile": "exec-77d39418-027c-4383-b53e-9e139c5e3d0e.png",
+          "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--03-v1.png",
+          "sourceSha256": "72df624b73e57d88980ab67b1b835aa0873854d7404eb36794932d8c3e0f3a53",
+          "accepted": false,
+          "reason": "incorrect_title_after_shell_encoding_loss"
+        },
+        {
+          "prompt": "EDIT ONLY THE TITLE on this exact1536x1024 open school album. Replace the blue handwritten upper RIGHT title with exact Russian Cyrillic «Большая перемена». Two lines: first Большая, second перемена. It MUST NOT say Бумажный самолётик; remove that old title completely. Keep the same blue ballpoint handwriting. All book geometry, paper grid, child figures, their faces/hands/clothes, rectangular courtyard photograph, small pen marks, paper texture and shadows stay identical. Do not change anything else, no crop or new decoration.",
+          "tool": "OpenAI built-in imagegen",
+          "generatedFile": "exec-6d7a4d2a-b762-4acb-a905-0569df94f570.png",
+          "source": "originals/notebook-days--03.png",
+          "sourceSha256": "7d55dfdca183c4988136da201ecbc2b8b9901a1069dbbc62d4ee0a8a69e86b31",
+          "inputReference": {
+            "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--03-v1.png",
+            "sha256": "72df624b73e57d88980ab67b1b835aa0873854d7404eb36794932d8c3e0f3a53"
+          },
+          "accepted": true,
+          "reason": "targeted_title_correction"
+        }
+      ],
+      "edits": [
+        {
+          "prompt": "EDIT ONLY THE TITLE on this exact1536x1024 open school album. Replace the blue handwritten upper RIGHT title with exact Russian Cyrillic «Большая перемена». Two lines: first Большая, second перемена. It MUST NOT say Бумажный самолётик; remove that old title completely. Keep the same blue ballpoint handwriting. All book geometry, paper grid, child figures, their faces/hands/clothes, rectangular courtyard photograph, small pen marks, paper texture and shadows stay identical. Do not change anything else, no crop or new decoration.",
+          "tool": "OpenAI built-in imagegen",
+          "inputReference": {
+            "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--03-v1.png",
+            "sha256": "72df624b73e57d88980ab67b1b835aa0873854d7404eb36794932d8c3e0f3a53"
+          },
+          "source": "originals/notebook-days--03.png",
+          "sourceSha256": "7d55dfdca183c4988136da201ecbc2b8b9901a1069dbbc62d4ee0a8a69e86b31",
+          "accepted": true
+        }
+      ],
+      "reviewReceipt": {
+        "sourceSha256": "7d55dfdca183c4988136da201ecbc2b8b9901a1069dbbc62d4ee0a8a69e86b31",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "notebook-days--04",
@@ -1037,7 +1647,7 @@
       "note": "Один вид сверху на детский стол, отдельная вырезка стаканчика с карандашами.",
       "alt": "Фотография детского стола и стаканчик с карандашами.",
       "source": "originals/notebook-days--04.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"Урок рисования\" upper LEFT. LEFT lower page one medium-wide rectangular COLOUR film photograph seen directly overhead shows an ordinary child desk with two natural small hands drawing a simple house on blank paper, several plain pencils, no written words, head not in this photograph. RIGHT lower outer quarter one standalone enlarged photo contour cutout of a chipped glass cup holding six coloured pencils, entire cup visible, no brand. A loose blue pen line under the cup only. Faint square notebook grid and mutedred margin unchanged, spacious upper half and quiet gutter. No standing child, plane, huge face or3D craft.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: ����� ����������. Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"���� ���������\" upper LEFT. LEFT lower page one medium-wide rectangular COLOUR film photograph seen directly overhead shows an ordinary child desk with two natural small hands drawing a simple house on blank paper, several plain pencils, no written words, head not in this photograph. RIGHT lower outer quarter one standalone enlarged photo contour cutout of a chipped glass cup holding six coloured pencils, entire cup visible, no brand. A loose blue pen line under the cup only. Faint square notebook grid and mutedred margin unchanged, spacious upper half and quiet gutter. No standing child, plane, huge face or3D craft.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1055,7 +1665,67 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "6e88e05868b02b9a48681f2ebb19cfe44ca53c69dcfa9c8727dc32c7ffa1dd6e",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "plannedPrompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Урок рисования». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"Урок рисования\" upper LEFT. LEFT lower page one medium-wide rectangular COLOUR film photograph seen directly overhead shows an ordinary child desk with two natural small hands drawing a simple house on blank paper, several plain pencils, no written words, head not in this photograph. RIGHT lower outer quarter one standalone enlarged photo contour cutout of a chipped glass cup holding six coloured pencils, entire cup visible, no brand. A loose blue pen line under the cup only. Faint square notebook grid and mutedred margin unchanged, spacious upper half and quiet gutter. No standing child, plane, huge face or3D craft.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "promptStatus": "exact_initial_sent_text_with_shell_encoding_loss",
+      "generatedFile": "exec-b4d868d9-fdca-467d-94a5-14e27fb9bd53.png",
+      "attempts": [
+        {
+          "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: ����� ����������. Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"���� ���������\" upper LEFT. LEFT lower page one medium-wide rectangular COLOUR film photograph seen directly overhead shows an ordinary child desk with two natural small hands drawing a simple house on blank paper, several plain pencils, no written words, head not in this photograph. RIGHT lower outer quarter one standalone enlarged photo contour cutout of a chipped glass cup holding six coloured pencils, entire cup visible, no brand. A loose blue pen line under the cup only. Faint square notebook grid and mutedred margin unchanged, spacious upper half and quiet gutter. No standing child, plane, huge face or3D craft.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+          "tool": "OpenAI built-in imagegen",
+          "generatedFile": "exec-297c3d35-c52e-4868-a80e-509d90e2936e.png",
+          "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--04-v1.png",
+          "sourceSha256": "ceafe6c09c209d8b00c1fa3c5f91c72783c81458e57b55c26077d7d993d7b45d",
+          "accepted": false,
+          "reason": "incorrect_title_after_shell_encoding_loss"
+        },
+        {
+          "prompt": "EDIT ONLY THE TITLE on this exact1536x1024 open notebook album. Replace the wrong blue handwritten upper LEFT title with exact Russian Cyrillic «Урок рисования». Two lines are allowed: Урок / рисования. It MUST NOT say Мой университет; remove that old title completely. Keep the same blue ballpoint handwriting. Every other pixel-content stays visually identical: book geometry, paper grid, photograph of child hands drawing a house, pencil glass cutout, pen mark, paper texture and shadows. No changes to photographed hands or objects, no crop and no new decoration. Only the lettering correction.",
+          "tool": "OpenAI built-in imagegen",
+          "generatedFile": "exec-b4d868d9-fdca-467d-94a5-14e27fb9bd53.png",
+          "source": "originals/notebook-days--04.png",
+          "sourceSha256": "6e88e05868b02b9a48681f2ebb19cfe44ca53c69dcfa9c8727dc32c7ffa1dd6e",
+          "inputReference": {
+            "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--04-v1.png",
+            "sha256": "ceafe6c09c209d8b00c1fa3c5f91c72783c81458e57b55c26077d7d993d7b45d"
+          },
+          "accepted": true,
+          "reason": "targeted_title_correction"
+        }
+      ],
+      "edits": [
+        {
+          "prompt": "EDIT ONLY THE TITLE on this exact1536x1024 open notebook album. Replace the wrong blue handwritten upper LEFT title with exact Russian Cyrillic «Урок рисования». Two lines are allowed: Урок / рисования. It MUST NOT say Мой университет; remove that old title completely. Keep the same blue ballpoint handwriting. Every other pixel-content stays visually identical: book geometry, paper grid, photograph of child hands drawing a house, pencil glass cutout, pen mark, paper texture and shadows. No changes to photographed hands or objects, no crop and no new decoration. Only the lettering correction.",
+          "tool": "OpenAI built-in imagegen",
+          "inputReference": {
+            "source": "output/album-warm/five-spread-books-20261129/revisions/notebook-days--04-v1.png",
+            "sha256": "ceafe6c09c209d8b00c1fa3c5f91c72783c81458e57b55c26077d7d993d7b45d"
+          },
+          "source": "originals/notebook-days--04.png",
+          "sourceSha256": "6e88e05868b02b9a48681f2ebb19cfe44ca53c69dcfa9c8727dc32c7ffa1dd6e",
+          "accepted": true
+        }
+      ],
+      "reviewReceipt": {
+        "sourceSha256": "6e88e05868b02b9a48681f2ebb19cfe44ca53c69dcfa9c8727dc32c7ffa1dd6e",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "notebook-days--05",
@@ -1065,7 +1735,7 @@
       "note": "Низкая широкая вырезка школьной парты с детьми и пустое тетрадное поле.",
       "alt": "Дети за школьной партой на бумаге в мелкую клетку.",
       "source": "originals/notebook-days--05.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"На последней парте\" upper LEFT across two short lines, ALL text stays left ofx690. On RIGHT lower page ONE low, wide photographic contour-cut scene of two1990s schoolchildren sitting together behind a wooden schooldesk, both complete heads and desk fully on RIGHT x880..1430,y450..820; curious neutral closed lips, elbows rest naturally, ordinary knitclothes. LEFT lower quarter has a single plain blue ballpoint doodle of a closed notebook, no lettering or numbers. The photo desk is a single connected flat scanned cutout, not a3D object. Faint grid and red left margin continue; at least60percent paper free. No separate portrait or additional photos.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «На последней парте». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact blue ballpoint title \"На последней парте\" upper LEFT across two short lines, ALL text stays left ofx690. On RIGHT lower page ONE low, wide photographic contour-cut scene of two1990s schoolchildren sitting together behind a wooden schooldesk, both complete heads and desk fully on RIGHT x880..1430,y450..820; curious neutral closed lips, elbows rest naturally, ordinary knitclothes. LEFT lower quarter has a single plain blue ballpoint doodle of a closed notebook, no lettering or numbers. The photo desk is a single connected flat scanned cutout, not a3D object. Faint grid and red left margin continue; at least60percent paper free. No separate portrait or additional photos.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1083,7 +1753,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "76ba99725cf92dc5877e1955b10a9e5f52ec65d9e793567c2aff77cb193338a8",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1,
+      "generatedFile": "exec-144799a6-9943-4bc9-976b-08445acbdff4.png",
+      "reviewReceipt": {
+        "sourceSha256": "76ba99725cf92dc5877e1955b10a9e5f52ec65d9e793567c2aff77cb193338a8",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "family-xerox--02",
@@ -1093,7 +1784,7 @@
       "note": "Низкая широкая группа соседей и один маленький детский профиль, без газетных колонок.",
       "alt": "Семейная группа во дворе и небольшой детский профиль.",
       "source": "originals/family-xerox--02.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact old newspaper serif title \"Все во дворе\" upper RIGHT with one thin black rule. On LEFT lower page one low wide rectangular photocopied group print of FOUR ordinary neighbours, three adults and one child standing together in a modest1990s courtyard, full heads, closed mouths and gentle neutral faces, all within x140..680. RIGHT lower outer quarter one separate SMALL child profile photographic contour cutout, monochrome halftone with whole hair and chin. One small flat OCHRE circle fragment behind the far right profile, not a portraitmask. Warm newsprint60percent bare, no text columns, colourphotos, chair, notebook or redpaper. Keep subtle copy machine grain and readable faces.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Все во дворе». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact old newspaper serif title \"Все во дворе\" upper RIGHT with one thin black rule. On LEFT lower page one low wide rectangular photocopied group print of FOUR ordinary neighbours, three adults and one child standing together in a modest1990s courtyard, full heads, closed mouths and gentle neutral faces, all within x140..680. RIGHT lower outer quarter one separate SMALL child profile photographic contour cutout, monochrome halftone with whole hair and chin. One small flat OCHRE circle fragment behind the far right profile, not a portraitmask. Warm newsprint60percent bare, no text columns, colourphotos, chair, notebook or redpaper. Keep subtle copy machine grain and readable faces.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1111,7 +1802,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "bc74deb64feaeff9e75af254c6eda4c240d2a2457b5c3126977526c11329fbf0",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "generatedFile": "exec-98240efe-7818-47cb-807f-76d80ec88bd9.png",
+      "reviewReceipt": {
+        "sourceSha256": "bc74deb64feaeff9e75af254c6eda4c240d2a2457b5c3126977526c11329fbf0",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "family-xerox--03",
@@ -1121,7 +1833,7 @@
       "note": "Крупная растрированная рука с запиской и небольшой прямоугольный кухонный снимок.",
       "alt": "Рука с листком бумаги и маленький кухонный снимок.",
       "source": "originals/family-xerox--03.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact newspaper serif title \"Записки на кухне\" upper LEFT. LEFT lower outer page a large blackwhite halftone photographic detail of two natural adult hands holding a small blank rectangular note, all fingers normal, nothing written, full hands end beforex690. RIGHT upper middle area one small rectangular blackwhite print of a calm mother and child in an ordinary kitchen, complete heads. RIGHT lower corner has just one empty ochre torn rectangle, the sole colour. No giant person, chairs, photo frames across gutter or text beyond title. Warm newsprint and quiet copier texture remain, at least55percent background open.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Записки на кухне». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact newspaper serif title \"Записки на кухне\" upper LEFT. LEFT lower outer page a large blackwhite halftone photographic detail of two natural adult hands holding a small blank rectangular note, all fingers normal, nothing written, full hands end beforex690. RIGHT upper middle area one small rectangular blackwhite print of a calm mother and child in an ordinary kitchen, complete heads. RIGHT lower corner has just one empty ochre torn rectangle, the sole colour. No giant person, chairs, photo frames across gutter or text beyond title. Warm newsprint and quiet copier texture remain, at least55percent background open.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1139,7 +1851,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "c7501e4d1d64ab435d9efe070998d11f0955e7e8507fb19bce7bda584990b570",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "generatedFile": "exec-bdce3ca9-17de-4cd7-a83b-8d88a8bddb27.png",
+      "reviewReceipt": {
+        "sourceSha256": "c7501e4d1d64ab435d9efe070998d11f0955e7e8507fb19bce7bda584990b570",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "family-xerox--04",
@@ -1149,7 +1882,7 @@
       "note": "Фигурная вырезка взрослого с сетчатой сумкой и прямоугольная деталь яблок.",
       "alt": "Взрослый с авоськой и небольшой снимок яблок.",
       "source": "originals/family-xerox--04.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact newspaper serif title \"Субботний рынок\" upper LEFT, one short rule beneath. RIGHT lower outer page a medium full-body monochrome halftone photographic contour-cut older woman in a plain coat holding a string shopping bag with a few apples, quiet closed lips, whole head and shoes, inside x1000..1370. LEFT lower middle one small rectangular blackwhite closeup of THREE apples on a table, all apples intact. A small ochre paper square behind one corner of appleprint. This is flat photocopied paper, no3D net or real outside props. Generous warm newsprint negative space, no carpet, bus, notebook or gianthead.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Субботний рынок». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact newspaper serif title \"Субботний рынок\" upper LEFT, one short rule beneath. RIGHT lower outer page a medium full-body monochrome halftone photographic contour-cut older woman in a plain coat holding a string shopping bag with a few apples, quiet closed lips, whole head and shoes, inside x1000..1370. LEFT lower middle one small rectangular blackwhite closeup of THREE apples on a table, all apples intact. A small ochre paper square behind one corner of appleprint. This is flat photocopied paper, no3D net or real outside props. Generous warm newsprint negative space, no carpet, bus, notebook or gianthead.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1167,7 +1900,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "ae52b70697f1b87b9170850d4103b87bc0f68855e1d86937b5b3b0f2b6301dc3",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "generatedFile": "exec-c862972f-b764-4a70-9e3d-7e7103a5ae5b.png",
+      "reviewReceipt": {
+        "sourceSha256": "ae52b70697f1b87b9170850d4103b87bc0f68855e1d86937b5b3b0f2b6301dc3",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "family-xerox--05",
@@ -1177,7 +1931,7 @@
       "note": "Два узких фотоснимка разного размера и одна крупная вырезка старого чайника.",
       "alt": "Чёрно-белые домашние фотографии и вырезка чайника.",
       "source": "originals/family-xerox--05.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact newspaper serif title \"Домашняя хроника\" upper RIGHT. LEFT page has TWO narrow vertical rectangular blackwhite halftone family photographs placed at very different heights with a wide gap, a small adult by window print highleft and a lower shorter child at table print, all full heads and visible rectangular paper edges; no grid. RIGHT lower outer page one LARGE contour-cut monochrome old enamel tea kettle, complete spout, lid, handle and base, the photo object stands flat on a small ochre irregular paper shape. Nothing crosses gutter. At least50percent blank warm newsprint, only subtlecopygrain. No chair, huge person, colouredphoto or extra words.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Домашняя хроника». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact newspaper serif title \"Домашняя хроника\" upper RIGHT. LEFT page has TWO narrow vertical rectangular blackwhite halftone family photographs placed at very different heights with a wide gap, a small adult by window print highleft and a lower shorter child at table print, all full heads and visible rectangular paper edges; no grid. RIGHT lower outer page one LARGE contour-cut monochrome old enamel tea kettle, complete spout, lid, handle and base, the photo object stands flat on a small ochre irregular paper shape. Nothing crosses gutter. At least50percent blank warm newsprint, only subtlecopygrain. No chair, huge person, colouredphoto or extra words.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1195,17 +1949,38 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "65a0111839e7ec6e6aff9dc6961f4fb1b9ce807dba0b5e80ac56f0f332690100",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 3,
+      "generatedFile": "exec-4ab3a693-062b-4c0e-b438-054ecea155e7.png",
+      "reviewReceipt": {
+        "sourceSha256": "65a0111839e7ec6e6aff9dc6961f4fb1b9ce807dba0b5e80ac56f0f332690100",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "film-weekend--02",
       "albumId": "film-weekend",
       "page": 2,
       "title": "Утро на кухне",
-      "note": "Один крупный необрамлённый матовый кадр и две пустые рамки плёнки сбоку.",
-      "alt": "Крупный семейный снимок кухни рядом с пустым фрагментом фотоплёнки.",
+      "note": "Семейный матовый отпечаток и два пустых кадра плёнки на свободном сером поле.",
+      "alt": "Семейный снимок на кухне рядом с пустым вертикальным фрагментом фотоплёнки.",
       "source": "originals/film-weekend--02.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small quiet serif title \"Утро на кухне\" upper LEFT. RIGHT middle to lower page ONE LARGE matte rectangular colour1990s film photograph of mother, father and child at a small kitchen table, all heads completely inside x930..1420,y300..790, calm closed lips. LEFT lower outer page a narrow VERTICAL strip of flat black developed film with TWO EMPTY opaque dark frames, realistic small perforations and no numbers. No people in the left film, no frames cross gutter. Only one actual family scene, generous smooth lightgrey photo mount paper, one tiny tan tape tab away from faces. Do not retain the pilot long horizontal strip, no curledfilm or velvet.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Утро на кухне». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small quiet serif title \"Утро на кухне\" upper LEFT. RIGHT middle to lower page ONE LARGE matte rectangular colour1990s film photograph of mother, father and child at a small kitchen table, all heads completely inside x930..1420,y300..790, calm closed lips. LEFT lower outer page a narrow VERTICAL strip of flat black developed film with TWO EMPTY opaque dark frames, realistic small perforations and no numbers. No people in the left film, no frames cross gutter. Only one actual family scene, generous smooth lightgrey photo mount paper, one tiny tan tape tab away from faces. Do not retain the pilot long horizontal strip, no curledfilm or velvet.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1223,7 +1998,65 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "50bf8c161946528c23098aa3cdbc03f3ff2f7b24ac5a0ecb2f723b803c4cc90e",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1,
+      "attempts": [
+        {
+          "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Утро на кухне». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small quiet serif title \"Утро на кухне\" upper LEFT. RIGHT middle to lower page ONE LARGE matte rectangular colour1990s film photograph of mother, father and child at a small kitchen table, all heads completely inside x930..1420,y300..790, calm closed lips. LEFT lower outer page a narrow VERTICAL strip of flat black developed film with TWO EMPTY opaque dark frames, realistic small perforations and no numbers. No people in the left film, no frames cross gutter. Only one actual family scene, generous smooth lightgrey photo mount paper, one tiny tan tape tab away from faces. Do not retain the pilot long horizontal strip, no curledfilm or velvet.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+          "tool": "OpenAI built-in imagegen",
+          "generatedFile": "exec-05cca4d3-87ac-43a8-9881-620175103940.png",
+          "source": "output/album-warm/five-spread-books-20261129/revisions/film-weekend--02-v1.png",
+          "sourceSha256": "c5ecad202d791a3dcc5c589d8bc5943ce0f569fcaeabf6ad424ae0dafed00a4d",
+          "accepted": false,
+          "reason": "family_photo_too_near_center_fold"
+        },
+        {
+          "prompt": "Surgical layout edit of this exact1536x1024 open physical album. Keep book, grey paper, cover, gutterx768, camera, shadows, correct Cyrillic title «Утро на кухне» and empty vertical filmstrip all unchanged. ONLY shrink and translate the large rectangular family photograph so its ENTIRE rectangular white border fits on the RIGHT PAGE: target rectangle x865..1435,y350..710. Preserve the complete same photo content: mother, child and father, all three heads/hair, normal hands, cups/table. Do not crop this photo; SCALE it down proportionally. All photographed hair must end up at least100px RIGHT of gutter. Leave a wide plain grey gap beside the fold. Move the small tan tape tab with the photo upper-right corner. Do not add any people, words or decorations. The photo must no longer span the center fold.",
+          "tool": "OpenAI built-in imagegen",
+          "generatedFile": "exec-9ad9e85a-0324-4212-8132-4a25685b2d5f.png",
+          "source": "originals/film-weekend--02.png",
+          "sourceSha256": "50bf8c161946528c23098aa3cdbc03f3ff2f7b24ac5a0ecb2f723b803c4cc90e",
+          "inputReference": {
+            "source": "output/album-warm/five-spread-books-20261129/revisions/film-weekend--02-v1.png",
+            "sha256": "c5ecad202d791a3dcc5c589d8bc5943ce0f569fcaeabf6ad424ae0dafed00a4d"
+          },
+          "accepted": true,
+          "reason": "whole_photo_scaled_and_moved_to_right_page"
+        }
+      ],
+      "edits": [
+        {
+          "prompt": "Surgical layout edit of this exact1536x1024 open physical album. Keep book, grey paper, cover, gutterx768, camera, shadows, correct Cyrillic title «Утро на кухне» and empty vertical filmstrip all unchanged. ONLY shrink and translate the large rectangular family photograph so its ENTIRE rectangular white border fits on the RIGHT PAGE: target rectangle x865..1435,y350..710. Preserve the complete same photo content: mother, child and father, all three heads/hair, normal hands, cups/table. Do not crop this photo; SCALE it down proportionally. All photographed hair must end up at least100px RIGHT of gutter. Leave a wide plain grey gap beside the fold. Move the small tan tape tab with the photo upper-right corner. Do not add any people, words or decorations. The photo must no longer span the center fold.",
+          "tool": "OpenAI built-in imagegen",
+          "inputReference": {
+            "source": "output/album-warm/five-spread-books-20261129/revisions/film-weekend--02-v1.png",
+            "sha256": "c5ecad202d791a3dcc5c589d8bc5943ce0f569fcaeabf6ad424ae0dafed00a4d"
+          },
+          "source": "originals/film-weekend--02.png",
+          "sourceSha256": "50bf8c161946528c23098aa3cdbc03f3ff2f7b24ac5a0ecb2f723b803c4cc90e",
+          "accepted": true
+        }
+      ],
+      "generatedFile": "exec-9ad9e85a-0324-4212-8132-4a25685b2d5f.png",
+      "reviewReceipt": {
+        "sourceSha256": "50bf8c161946528c23098aa3cdbc03f3ff2f7b24ac5a0ecb2f723b803c4cc90e",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "film-weekend--03",
@@ -1233,7 +2066,7 @@
       "note": "Фигурная вырезка ребёнка и один вертикальный контактный диптих с пустыми полями.",
       "alt": "Детская вырезка рядом с двумя маленькими кадрами двора.",
       "source": "originals/film-weekend--03.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small serif title \"Кадр со двора\" upper LEFT. On LEFT lower outer page a medium photographic contour-cut1990s child holding a plain soft ball against the body, whole hair, arms and legs safe, quiet closed-mouth expression. RIGHT lower outer page ONE FLAT VERTICAL contactstrip with TWO rectangular colour family scenes: upper frame empty courtyard swing and lower frame father with child on a bench, all photographed heads complete. Black perforated contact border, no numbers, NO circularframes and no grid. Quiet gutter and wide upper lightgrey paper, tiny tan tape tab only at outer framecorner. No pilot horizontalband, gianthead or chair.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Кадр со двора». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small serif title \"Кадр со двора\" upper LEFT. On LEFT lower outer page a medium photographic contour-cut1990s child holding a plain soft ball against the body, whole hair, arms and legs safe, quiet closed-mouth expression. RIGHT lower outer page ONE FLAT VERTICAL contactstrip with TWO rectangular colour family scenes: upper frame empty courtyard swing and lower frame father with child on a bench, all photographed heads complete. Black perforated contact border, no numbers, NO circularframes and no grid. Quiet gutter and wide upper lightgrey paper, tiny tan tape tab only at outer framecorner. No pilot horizontalband, gianthead or chair.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1251,7 +2084,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "3e0a131c8665cfbc3dfd73ebf6a9f34e615f4d8f879ad1f5d5077d4752ef64fa",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 3,
+      "generatedFile": "exec-1e944328-3f99-4388-aafe-d1380781fe81.png",
+      "reviewReceipt": {
+        "sourceSha256": "3e0a131c8665cfbc3dfd73ebf6a9f34e615f4d8f879ad1f5d5077d4752ef64fa",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "film-weekend--04",
@@ -1261,7 +2115,7 @@
       "note": "Два снимка одного простого жеста с разным масштабом и маленькая деталь края плёнки.",
       "alt": "Два спокойных снимка семейного жеста на светлом фотокартоне.",
       "source": "originals/film-weekend--04.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small serif title \"Почти получилось\" upper RIGHT. TWO separate rectangular matte film photographs of ONE simple family action shown from two scales, not sequential animation: LEFT lower page a medium-wide print of mother tying a child plain scarf, both neutral closed-lip faces and complete heads; RIGHT lower outer quarter a SMALLER rectangular closeup of two natural adult hands with the same plain scarf, normal fingers and no face. One very short EMPTY flat film-edge fragment near outer LEFT bottom, no imageinside and no curled ribbon. Plenty lightgrey smooth photo card, at least55percent bare. No huge portrait or2x2 layout.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Почти получилось». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small serif title \"Почти получилось\" upper RIGHT. TWO separate rectangular matte film photographs of ONE simple family action shown from two scales, not sequential animation: LEFT lower page a medium-wide print of mother tying a child plain scarf, both neutral closed-lip faces and complete heads; RIGHT lower outer quarter a SMALLER rectangular closeup of two natural adult hands with the same plain scarf, normal fingers and no face. One very short EMPTY flat film-edge fragment near outer LEFT bottom, no imageinside and no curled ribbon. Plenty lightgrey smooth photo card, at least55percent bare. No huge portrait or2x2 layout.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1279,7 +2133,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "4d4d0b84c73281359d164e96e626a2749d098b432d938d130aff31eeed2642eb",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "generatedFile": "exec-0ff4fe38-7639-4b87-aa6f-b360a7905e8e.png",
+      "reviewReceipt": {
+        "sourceSha256": "4d4d0b84c73281359d164e96e626a2749d098b432d938d130aff31eeed2642eb",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "film-weekend--05",
@@ -1289,7 +2164,7 @@
       "note": "Один широкий семейный кадр справа, слева низкая вырезка фотоконверта.",
       "alt": "Большой семейный снимок и плоский конверт для фотоплёнки.",
       "source": "originals/film-weekend--05.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small serif title \"Последний кадр\" upper LEFT. RIGHT lower outer page ONE WIDE rectangular matte colour film photograph of a fictional1990s family of three sitting side by side on a courtyard bench, all heads and hands fully visible, neutral or tiny closed-lip smiles, complete white print border and thin black negative edge. LEFT lower outer page a flat buff photo lab envelope with open flap, one EMPTY dark film leader peeking out, no words on envelope or film, no second photograph. No hand sorting prints, no contact grid, no curledfilm. Wide quiet lightgrey upper background and center, no people near gutter.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Последний кадр». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact small serif title \"Последний кадр\" upper LEFT. RIGHT lower outer page ONE WIDE rectangular matte colour film photograph of a fictional1990s family of three sitting side by side on a courtyard bench, all heads and hands fully visible, neutral or tiny closed-lip smiles, complete white print border and thin black negative edge. LEFT lower outer page a flat buff photo lab envelope with open flap, one EMPTY dark film leader peeking out, no words on envelope or film, no second photograph. No hand sorting prints, no contact grid, no curledfilm. Wide quiet lightgrey upper background and center, no people near gutter.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1307,7 +2182,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "d3beee380a11d3508379918b03bcffe9c7b635b9f734b5d8c4d4b8765d35aae5",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1,
+      "generatedFile": "exec-bf3c5995-9b8a-43f2-96b9-72c55765c623.png",
+      "reviewReceipt": {
+        "sourceSha256": "d3beee380a11d3508379918b03bcffe9c7b635b9f734b5d8c4d4b8765d35aae5",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "wrapper-memories--02",
@@ -1317,7 +2213,7 @@
       "note": "Большая плоская упаковочная вырезка и один семейный снимок у полки.",
       "alt": "Фрагмент бытовой упаковки и небольшой кухонный семейный снимок.",
       "source": "originals/wrapper-memories--02.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact modest warmbrown serif title \"На кухонной полке\" upper RIGHT. LEFT lower outer page a LARGE flat irregular cut-paper fragment of vintage generic grocery wrapping paper with faded mutedblue diamonds and pale red stripe edges, NO lettering, logos, brands or illustrations of food, printedpapernotshinyfoil. RIGHT middle outer page ONE small rectangular1990s film photo of grandmother and child standing at a modest open kitchen shelf, complete heads and quiet closed mouths. One tiny redstriped wrapper scrap below the photo only. Paper butterycream predominates60percent, no giant person and no flower wallpaper. Do not retain pilot bowlchild or berry motifs.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «На кухонной полке». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact modest warmbrown serif title \"На кухонной полке\" upper RIGHT. LEFT lower outer page a LARGE flat irregular cut-paper fragment of vintage generic grocery wrapping paper with faded mutedblue diamonds and pale red stripe edges, NO lettering, logos, brands or illustrations of food, printedpapernotshinyfoil. RIGHT middle outer page ONE small rectangular1990s film photo of grandmother and child standing at a modest open kitchen shelf, complete heads and quiet closed mouths. One tiny redstriped wrapper scrap below the photo only. Paper butterycream predominates60percent, no giant person and no flower wallpaper. Do not retain pilot bowlchild or berry motifs.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1335,7 +2231,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "be9bf6510b724aa5550cad72649348173f65caa0578b7c40d8f989132c3f2a22",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1,
+      "generatedFile": "exec-1d221ef7-a431-4f2f-be1b-3593d01878ec.png",
+      "reviewReceipt": {
+        "sourceSha256": "be9bf6510b724aa5550cad72649348173f65caa0578b7c40d8f989132c3f2a22",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "wrapper-memories--03",
@@ -1345,7 +2262,7 @@
       "note": "Вырезка руки с ложкой варенья и один прямоугольный портрет за чаем.",
       "alt": "Рука с вареньем и спокойный семейный портрет.",
       "source": "originals/wrapper-memories--03.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact quiet warmbrown serif title \"Чай с вареньем\" upper LEFT. LEFT lower page ONE small rectangular colour film portrait of an ordinary grandmother seated at a tea table with calm closed lips, whole hair and shoulders. RIGHT lower outer page one enlarged photographic contour detail of ONE natural adult hand holding a plain spoon with a little raspberry jam over a small glass saucer, hand/fingers complete and physicallynormal, no extra hand, no face. A flat narrow faded red-and-cream striped wrapper scrap sits behind the portrait lowercorner, another tiny brown geometric scrap at far right, both unbranded and without words. Quiet butterycream background55-65percent, no giantchild, flowers or patterned fullpage.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Чай с вареньем». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact quiet warmbrown serif title \"Чай с вареньем\" upper LEFT. LEFT lower page ONE small rectangular colour film portrait of an ordinary grandmother seated at a tea table with calm closed lips, whole hair and shoulders. RIGHT lower outer page one enlarged photographic contour detail of ONE natural adult hand holding a plain spoon with a little raspberry jam over a small glass saucer, hand/fingers complete and physicallynormal, no extra hand, no face. A flat narrow faded red-and-cream striped wrapper scrap sits behind the portrait lowercorner, another tiny brown geometric scrap at far right, both unbranded and without words. Quiet butterycream background55-65percent, no giantchild, flowers or patterned fullpage.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1363,7 +2280,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "7dfbd8e6f4920b51914ea12a3ecf2d456a70cbdc4e18ab467246f780fbb0902f",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "generatedFile": "exec-7981a0e7-4465-4ca6-9d53-a0f2b28d7861.png",
+      "reviewReceipt": {
+        "sourceSha256": "7dfbd8e6f4920b51914ea12a3ecf2d456a70cbdc4e18ab467246f780fbb0902f",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "wrapper-memories--04",
@@ -1373,7 +2311,7 @@
       "note": "Взрослый и ребёнок с простой бумажной сумкой на свободном фоне, два обрывка упаковки.",
       "alt": "Семейные фигуры с бумажной сумкой и небрандированные упаковочные обрывки.",
       "source": "originals/wrapper-memories--04.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact modest warmbrown serif title \"После магазина\" upper RIGHT. LEFT lower outer page ONE connected medium full-body colour photo silhouette of a calm1990s adult woman and child, both with complete heads/shoes, holding a SINGLE simple brown paper grocerybag between them, tiny closed-lip expressions, no brands. RIGHT lower page contains just TWO flat loose wrapper scraps of DIFFERENT shapes: long narrow fadedred stripe paper and broad torn pale-blue diamond paper, no lettering, no photos. Keep near60percent butterycream background and clear gutter. No bus, notebook, spoon, bowl ofberries, repeated pilot flowerpaper or oversized head. Flat scissorscut edges only.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «После магазина». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact modest warmbrown serif title \"После магазина\" upper RIGHT. LEFT lower outer page ONE connected medium full-body colour photo silhouette of a calm1990s adult woman and child, both with complete heads/shoes, holding a SINGLE simple brown paper grocerybag between them, tiny closed-lip expressions, no brands. RIGHT lower page contains just TWO flat loose wrapper scraps of DIFFERENT shapes: long narrow fadedred stripe paper and broad torn pale-blue diamond paper, no lettering, no photos. Keep near60percent butterycream background and clear gutter. No bus, notebook, spoon, bowl ofberries, repeated pilot flowerpaper or oversized head. Flat scissorscut edges only.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1391,7 +2329,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "79d27e32779b3dcd6b044b54bd73e756c088fee97304578dbfd2a32cb3d59f1c",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1,
+      "generatedFile": "exec-67dda35d-9d93-4789-8109-eade3eec8cb2.png",
+      "reviewReceipt": {
+        "sourceSha256": "79d27e32779b3dcd6b044b54bd73e756c088fee97304578dbfd2a32cb3d59f1c",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "wrapper-memories--05",
@@ -1401,7 +2360,7 @@
       "note": "Один маленький детский профиль и плоский раскрытый фантик с фотографией чашки рядом.",
       "alt": "Небольшой детский профиль, раскрытый бумажный фантик и снимок чашки.",
       "source": "originals/wrapper-memories--05.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact modest warmbrown serif title \"Оставили фантик\" upper RIGHT. LEFT upper middle outer area one SMALL photographic child profile head-and-shoulders cutout with complete hair/chin and neutral closed lips; LEFT bottom a single large OPENED flat generic sweet wrapper, faded red geometric checks and buff paper reverse, no text, no shine. RIGHT lower outer page ONE small rectangular colour photograph of a plain chipped tea cup on a wooden kitchen table, no people and no brands. Two actual photo elements in total, quiet butterycream space at least55percent, no muralpattern or stickers. No giant face, filmstrip, oldbus or nestedphotomontage.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Оставили фантик». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact modest warmbrown serif title \"Оставили фантик\" upper RIGHT. LEFT upper middle outer area one SMALL photographic child profile head-and-shoulders cutout with complete hair/chin and neutral closed lips; LEFT bottom a single large OPENED flat generic sweet wrapper, faded red geometric checks and buff paper reverse, no text, no shine. RIGHT lower outer page ONE small rectangular colour photograph of a plain chipped tea cup on a wooden kitchen table, no people and no brands. Two actual photo elements in total, quiet butterycream space at least55percent, no muralpattern or stickers. No giant face, filmstrip, oldbus or nestedphotomontage.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1419,7 +2378,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "4ae3f5ed468bca3a26416c485ab587178d6d9d10bee5e7e6f83faa59a60ece94",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "generatedFile": "exec-a8b0e5ed-a3f7-49b2-94c4-4ba29456cc52.png",
+      "reviewReceipt": {
+        "sourceSha256": "4ae3f5ed468bca3a26416c485ab587178d6d9d10bee5e7e6f83faa59a60ece94",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "two-inks--02",
@@ -1429,7 +2409,7 @@
       "note": "Один ребёнок и крупный бумажный кораблик, отпечатанные разными красками.",
       "alt": "Детская вырезка и бумажный кораблик в двухкрасочном растре.",
       "source": "originals/two-inks--02.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact simple darkpetrolteal Cyrillic title \"Красный кораблик\" high RIGHT. LEFT lower outer page one medium photographic silhouette of a fictional1990s child looking down at a small paperboat in both hands, whole head and hands, quiet closed lips, printed in faded BRICK-RED monochrome halftone. RIGHT lower outer quarter a LARGE flat folded PAPER BOAT seen from above, printed in TEAL halftone as a simple paper object, no3Dpop-up or deep shadow. Two thin irregular mattepapercolour shards below, never cross a head. Bare SAND background60percent, tiny imperfect printregistration, no fullcolourphotos, gianthead, writinghands or toytrain. Keep same two inks and subtle readable halftone.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Красный кораблик». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact simple darkpetrolteal Cyrillic title \"Красный кораблик\" high RIGHT. LEFT lower outer page one medium photographic silhouette of a fictional1990s child looking down at a small paperboat in both hands, whole head and hands, quiet closed lips, printed in faded BRICK-RED monochrome halftone. RIGHT lower outer quarter a LARGE flat folded PAPER BOAT seen from above, printed in TEAL halftone as a simple paper object, no3Dpop-up or deep shadow. Two thin irregular mattepapercolour shards below, never cross a head. Bare SAND background60percent, tiny imperfect printregistration, no fullcolourphotos, gianthead, writinghands or toytrain. Keep same two inks and subtle readable halftone.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1447,17 +2427,38 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "ffff44d4781a81560aefc33e592351dc7ba19de0385110e84bf93d44982b80e9",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1,
+      "generatedFile": "exec-ec39875a-b6aa-4adb-8ed9-bd6859d5e882.png",
+      "reviewReceipt": {
+        "sourceSha256": "ffff44d4781a81560aefc33e592351dc7ba19de0385110e84bf93d44982b80e9",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "two-inks--03",
       "albumId": "two-inks",
       "page": 3,
       "title": "Летний силуэт",
-      "note": "Одна крупная семейная тень-фотосцена и маленькая ладонь с листком.",
-      "alt": "Семейная фотосцена и маленькая фотографическая деталь ладони.",
+      "note": "Семейная сцена у воды и ладонь с листком в двух печатных красках.",
+      "alt": "Семья стоит у воды рядом с растрированной вырезкой ладони с листком.",
       "source": "originals/two-inks--03.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact darkteal simple Cyrillic title \"Летний силуэт\" upper LEFT. LEFT lower page ONE wide rectangular photographic scene of two adults and a child standing in backlit summer light, clear calm profiles or backs, not featureless frightening masks, printed in PETROLTEAL monochrome halftone with a complete rectangular sand border. RIGHT lower outer corner ONE small contour-cut photo detail of a natural open adult palm holding a tiny leaf, normal five fingers, printed in FADED BRICK-RED halftone. Broad flat brickpaper corner highRIGHT and a low teal paper strip support the layout, large bare sand fields. No giant head, no family at table, no3Dcraft, no tiny text.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Летний силуэт». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact darkteal simple Cyrillic title \"Летний силуэт\" upper LEFT. LEFT lower page ONE wide rectangular photographic scene of two adults and a child standing in backlit summer light, clear calm profiles or backs, not featureless frightening masks, printed in PETROLTEAL monochrome halftone with a complete rectangular sand border. RIGHT lower outer corner ONE small contour-cut photo detail of a natural open adult palm holding a tiny leaf, normal five fingers, printed in FADED BRICK-RED halftone. Broad flat brickpaper corner highRIGHT and a low teal paper strip support the layout, large bare sand fields. No giant head, no family at table, no3Dcraft, no tiny text.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1475,7 +2476,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "d6d7568f2de125c9d5f0d0f4a9c28f0c81a79046310ca48d0d226e96ee12e23a",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "generatedFile": "exec-6de5d250-354e-4de0-ba60-0a4bbcc687f8.png",
+      "reviewReceipt": {
+        "sourceSha256": "d6d7568f2de125c9d5f0d0f4a9c28f0c81a79046310ca48d0d226e96ee12e23a",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "two-inks--04",
@@ -1485,7 +2507,7 @@
       "note": "Две ростовые семейные фигуры по внешним краям и широкая плоская цветная дорожка.",
       "alt": "Семейные фигуры по краям бумажного коллажа с цветной полосой.",
       "source": "originals/two-inks--04.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact darkteal simple Cyrillic title \"По дороге домой\" upper RIGHT over two short lines entirely right ofx875. On LEFT lower OUTER page a medium full-body photograph cutout of a1990s father holding a simple jacket, printed TEAL, whole figure and complete neutral closed-lip face. On RIGHT lower OUTER page a smaller full-body child holding a soft schoolbag, printed FADED BRICK-RED, whole head and shoes, quiet face. They face gently toward one another with no limbs crossing gutter. One broad flat torn teal-red paper path runs along LOW page margin only, no drawn map. At least60percent sand paper open, modest halftone and no actualfullcolour. No handscloseup, paperboat, toytrain or gianthead.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «По дороге домой». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact darkteal simple Cyrillic title \"По дороге домой\" upper RIGHT over two short lines entirely right ofx875. On LEFT lower OUTER page a medium full-body photograph cutout of a1990s father holding a simple jacket, printed TEAL, whole figure and complete neutral closed-lip face. On RIGHT lower OUTER page a smaller full-body child holding a soft schoolbag, printed FADED BRICK-RED, whole head and shoes, quiet face. They face gently toward one another with no limbs crossing gutter. One broad flat torn teal-red paper path runs along LOW page margin only, no drawn map. At least60percent sand paper open, modest halftone and no actualfullcolour. No handscloseup, paperboat, toytrain or gianthead.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1503,7 +2525,28 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "ae143c871769a1b7d1943684f057b3dd6d9f02becd189684a6a4a1fb36ee4ebe",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 2,
+      "generatedFile": "exec-ee5752b3-022e-4021-8508-17ad594e8e57.png",
+      "reviewReceipt": {
+        "sourceSha256": "ae143c871769a1b7d1943684f057b3dd6d9f02becd189684a6a4a1fb36ee4ebe",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     },
     {
       "id": "two-inks--05",
@@ -1513,7 +2556,7 @@
       "note": "Один широкий прямоугольный групповой кадр и пустые цветные поля разных размеров.",
       "alt": "Семейный групповой снимок в спокойном двухкрасочном печатном коллаже.",
       "source": "originals/two-inks--05.png",
-      "prompt": "Create the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact darkteal simple Cyrillic title \"Собрались вместе\" upper LEFT in two short lines. RIGHT lower page ONE wide rectangular matte family group print of FOUR fictional1990s people, two parents, grandmother and child together close on a bench, all four complete heads visible, calm closed-lip faces and normal hands, printed entirely PETROLTEAL monochrome halftone with an unprinted sand paperborder. LEFT lower quarter holds two flat EMPTY colourpaper rectangles of very different sizes, one fadedBRICK and one teal, slight imperfectregistration, no imagery inside. Keep half or more bare sand paper, quietgutter, no silhouettepeople, giantcutout, handscloseup or geometricwall ofdecoration.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
+      "prompt": "THE REQUIRED NEW RUSSIAN TITLE IS EXACTLY: «Собрались вместе». Erase the pilot old title completely. Render ONLY this new Cyrillic title with exact spelling, do not reuse or invent other title. This typography requirement is essential.\n\nCreate the next spread of the SAME physical album by editing Reference1. Opaque1536x1024, ONE single whole open book, not a contact sheet. Preserve EXACTLY pilot book outergeometry, camera overhead, scale, cover corners/material/colour, page block, paper boundaries/texture and gutterx768, same tabletop and soft shadow. Replace ALL old interior photos, title and decorative shapes, retain no pilot person/object unless explicitly described. Reference2 only reinforces collage language, do not copy identities or words.\n\nExact darkteal simple Cyrillic title \"Собрались вместе\" upper LEFT in two short lines. RIGHT lower page ONE wide rectangular matte family group print of FOUR fictional1990s people, two parents, grandmother and child together close on a bench, all four complete heads visible, calm closed-lip faces and normal hands, printed entirely PETROLTEAL monochrome halftone with an unprinted sand paperborder. LEFT lower quarter holds two flat EMPTY colourpaper rectangles of very different sizes, one fadedBRICK and one teal, slight imperfectregistration, no imagery inside. Keep half or more bare sand paper, quietgutter, no silhouettepeople, giantcutout, handscloseup or geometricwall ofdecoration.\n\nNew FICTIONAL ordinary late-Soviet/1990s people, printed filmgrain; faces neutral/reflective or tiny CLOSED-LIP smile, no teeth. Normal fingers and believable anatomy. Human cutouts actual contour; normal photos rectangular with entire head, never circular. Each whole head/face/hand/title must remain on ONE page, no important object in gutterbandx718..818. Keep40-70percent calm background. Only exact requested Cyrillic title, no extra letters, bodytext, dates, numbers, brands or logos. No audio/music/playbuttons, devices, UI, collagecontactsheet, elaborate3D, felt, embroidery, glitter, stickers, decorationpile or props outsidebook. Maintain SAME material language as pilot for coherent five-page book, while new arrangement is genuinely different.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "references": [
@@ -1531,7 +2574,30 @@
           "role": "style_reference"
         }
       ],
-      "accepted": false
+      "accepted": true,
+      "sourceSha256": "a173c8f3dbaad909320f7750f0b447ff9018c80dfd648a40964fa569e316adf6",
+      "width": 1536,
+      "height": 1024,
+      "actualSceneCount": 1,
+      "generatedFile": "exec-861ed333-a55d-4338-a72d-082d9cfd189d.png",
+      "reviewReceipt": {
+        "sourceSha256": "a173c8f3dbaad909320f7750f0b447ff9018c80dfd648a40964fa569e316adf6",
+        "result": "pass",
+        "reviewer": "Codex GPT atmosphere_concepts",
+        "individualFullResolutionViewed": true,
+        "finalFiveSpreadContactViewed": true,
+        "checks": [
+          "complete_physical_book",
+          "no_critical_face_or_hand_artifact_observed",
+          "readable_matching_cyrillic_title",
+          "heads_and_titles_clear_of_center_fold",
+          "coherent_book_material_and_camera",
+          "ordinary_photo_prints_rectangular"
+        ],
+        "reviewedAt": "2026-11-29T13:06:52.174629+00:00"
+      }
     }
-  ]
+  ],
+  "status": "complete",
+  "actualSceneCountDefinition": "Independent photographic scenes, including photographic cutouts of people, hands or household objects; paper craft props, empty film frames, decorations and photos nested inside another scene are excluded."
 }

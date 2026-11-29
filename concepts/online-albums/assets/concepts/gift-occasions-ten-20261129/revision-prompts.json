@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "mode": "OpenAI built-in imagegen",
+  "reference_paths_relative_to": "repository_root",
+  "entries": [
+    {
+      "id": "housewarming-paper-armchair",
+      "version": 2,
+      "reason": "Move the main rectangular photo completely onto the right page.",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-occasions-ten-20261129/revisions/06-housewarming-paper-armchair-v1.png"
+      ],
+      "prompt": "Edit this exact 1536x1024 open-book album image very locally, retaining its appearance. Correct ONLY the position and size of the large right-hand photo with the couple: its cream mount currently crosses the centre sewn gutter. Scale that entire rectangular photo and its border down proportionally, preserving the full image and both people, then place it wholly inside the RIGHT page, with a clear visible strip of clay paper at least 40 pixels wide between the binding at image x=760 and the photo's left edge at x>=800. The right edge of the print should remain inside x<=1430. Preserve its square corners. Do not crop off hands, faces or heads, do not put any image across the gutter. Keep every other element identical: all faces, their closed lips, colours, book, left photos, paper armchair, folded blanket, leaf, corner tab and exact Russian handwriting \"Теперь здесь дом\" and \"Место, где можно быть собой\". After shrinking, keep title and caption readable in the existing free areas. Fill the freed strip with the same solid clay page paper, showing the central sewn binding continuously. No new decorations or content. Output only this corrected full open-book image, all four corners visible, same 1536x1024 size."
+    },
+    {
+      "id": "baby-first-quiet-days",
+      "version": 2,
+      "reason": "Close the sleeping infant's lips gently in both photographs.",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-occasions-ten-20261129/revisions/08-baby-first-quiet-days-v1.png"
+      ],
+      "prompt": "Make a precise tiny correction to this exact 1536x1024 open-book baby album. In BOTH photographs featuring the sleeping baby, gently CLOSE the infant's lips into a natural relaxed sleeping mouth. No gap between lips, no visible mouth interior, no teeth, no smile, no puckering. Keep the same infant, nose, cheek shape, age, sleeping eyes, head position, skin, hands, light and expression otherwise. Do not change either adult face. Preserve EVERYTHING ELSE exactly: composition, three completely rectangular cream-mounted photographs, paper cradle, small tabs, mint page colour, fine grain, full book, all four corners, and exact Russian title \"Первые тихие дни\" and caption \"Знакомимся с нашим маленьким миром\". No other changes, no new text or details. Output the single corrected complete open-book image at the same 1536x1024."
+    },
+    {
+      "id": "easter-spring-light",
+      "version": 2,
+      "reason": "Move the main rectangular photo completely onto the right page.",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-occasions-ten-20261129/revisions/09-easter-spring-light-v1.png"
+      ],
+      "prompt": "Edit this exact 1536x1024 spring open-book image locally. Correct ONLY the size and position of the large horizontal photograph of grandmother and granddaughter on the right: its left cream mount currently crosses the sewn book binding. Scale the entire photograph AND its cream border down proportionally, keeping its full uncropped image and both people, and place it wholly on the RIGHT page: clear lilac paper at least 40 pixels between central binding at image x=760 and left photo edge at x>=800; keep right edge inside x<=1425. Preserve square corners, both faces, closed lips and all hands. Keep the complete central sewn binding visible and continuous; fill freed area with the identical uniform lilac paper. Preserve EVERY OTHER detail: the two left photographs, all existing people and still-life contents, the tiny paper narcissus and linen tag, the exact paper colour/texture, the book and all its corners, and exact Russian title \"Весна за столом\" and caption \"Собираемся на светлой стороне\". Reposition the slightly smaller right photo neatly between heading and small flower so no elements collide. No new objects, no changed lettering. Output only the corrected whole image at same 1536x1024."
+    }
+  ]
+}

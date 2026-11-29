@@ -1,0 +1,501 @@
+{
+  "schema": 1,
+  "kind": "incremental-project-source-snapshot",
+  "date": "2026-11-29",
+  "purpose": "Preserve current work requested by the user, including unique generated concepts and proof montages hidden by output ignore rules.",
+  "remote": "https://github.com/tvoydom056-boop/daval_msk",
+  "branch": "site/unified-work",
+  "visibility": "public",
+  "entries": [
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/71-red-catalogue.png",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/71-red-catalogue.png",
+      "original_sha256": "2e882e54e254de2ceafde27e7f91a10a011cfdec384bc1f7ffb656912c65a3e4",
+      "original_bytes": 2435199,
+      "treatment": "original-generated-binary",
+      "published_sha256": "2e882e54e254de2ceafde27e7f91a10a011cfdec384bc1f7ffb656912c65a3e4",
+      "published_bytes": 2435199,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/72-biography-margins.png",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/72-biography-margins.png",
+      "original_sha256": "697e5f01a085622b0fdf0c5d0be001ae43e8bce8dcc890c7514e4a71b814e847",
+      "original_bytes": 2044404,
+      "treatment": "original-generated-binary",
+      "published_sha256": "697e5f01a085622b0fdf0c5d0be001ae43e8bce8dcc890c7514e4a71b814e847",
+      "published_bytes": 2044404,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/73-family-exhibition.png",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/73-family-exhibition.png",
+      "original_sha256": "2f5f4c732f01010975eb4da8afb4acc730b4377f8c32c90bd6a1d051dd2c8d75",
+      "original_bytes": 2383682,
+      "treatment": "original-generated-binary",
+      "published_sha256": "2f5f4c732f01010975eb4da8afb4acc730b4377f8c32c90bd6a1d051dd2c8d75",
+      "published_bytes": 2383682,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/74-person-and-time.png",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/74-person-and-time.png",
+      "original_sha256": "f3da1d331c273662dc32aa49bcc9cf0333fecc0bd36ce5f67e2afb9011abf5a1",
+      "original_bytes": 1863286,
+      "treatment": "original-generated-binary",
+      "published_sha256": "f3da1d331c273662dc32aa49bcc9cf0333fecc0bd36ce5f67e2afb9011abf5a1",
+      "published_bytes": 1863286,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/75-quiet-index.png",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/75-quiet-index.png",
+      "original_sha256": "a28720961bff299cd576064018f3b4fbb4f0aae61b2087d9302f2be3019fd99f",
+      "original_bytes": 2182925,
+      "treatment": "original-generated-binary",
+      "published_sha256": "a28720961bff299cd576064018f3b4fbb4f0aae61b2087d9302f2be3019fd99f",
+      "published_bytes": 2182925,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/66-family-case.png",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/66-family-case.png",
+      "original_sha256": "d01d6b33400143a7ec30d86cc7d2f0d67b2d7792daaeea418a32cd31b1bd9a53",
+      "original_bytes": 2814112,
+      "treatment": "original-generated-binary",
+      "published_sha256": "d01d6b33400143a7ec30d86cc7d2f0d67b2d7792daaeea418a32cd31b1bd9a53",
+      "published_bytes": 2814112,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/67-life-museum.png",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/67-life-museum.png",
+      "original_sha256": "7290a6027f7bffe0f8d2653d37f3647dc520e79fb521f92afbc9e225edc3fa99",
+      "original_bytes": 2757249,
+      "treatment": "original-generated-binary",
+      "published_sha256": "7290a6027f7bffe0f8d2653d37f3647dc520e79fb521f92afbc9e225edc3fa99",
+      "published_bytes": 2757249,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/68-face-and-margins.png",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/68-face-and-margins.png",
+      "original_sha256": "a876c82b9049834478cd4bb4e984503a480ea5907d713fceaaa660a05938055f",
+      "original_bytes": 2114472,
+      "treatment": "original-generated-binary",
+      "published_sha256": "a876c82b9049834478cd4bb4e984503a480ea5907d713fceaaa660a05938055f",
+      "published_bytes": 2114472,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/69-layers-of-time.png",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/69-layers-of-time.png",
+      "original_sha256": "024159e49f7de04e6d76761904d31644d6ca7687b407346eec14b3c6bb5d5855",
+      "original_bytes": 2515967,
+      "treatment": "original-generated-binary",
+      "published_sha256": "024159e49f7de04e6d76761904d31644d6ca7687b407346eec14b3c6bb5d5855",
+      "published_bytes": 2515967,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/70-personal-chronicle.png",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/70-personal-chronicle.png",
+      "original_sha256": "fb86b72f270bdbc0524db94ecbf6f76d1b4b24659301bd580b4bff66dca427da",
+      "original_bytes": 2292322,
+      "treatment": "original-generated-binary",
+      "published_sha256": "fb86b72f270bdbc0524db94ecbf6f76d1b4b24659301bd580b4bff66dca427da",
+      "published_bytes": 2292322,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/povod-idea-three-2026-11-29/71-secret-envelope.png",
+      "git_path": "output/album-warm/povod-idea-three-2026-11-29/71-secret-envelope.png",
+      "original_sha256": "942b9ea174a3cb2b8a37597aac996fecab9f3fc9835bf8d9560ca8f3ba4f17b2",
+      "original_bytes": 2437698,
+      "treatment": "original-generated-binary",
+      "published_sha256": "942b9ea174a3cb2b8a37597aac996fecab9f3fc9835bf8d9560ca8f3ba4f17b2",
+      "published_bytes": 2437698,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/povod-idea-three-2026-11-29/72-unfolded-story.png",
+      "git_path": "output/album-warm/povod-idea-three-2026-11-29/72-unfolded-story.png",
+      "original_sha256": "b1eb14202b2fd598c419b53d5950bf51ec2b5216ee9a093856f1e513ee06156f",
+      "original_bytes": 2280972,
+      "treatment": "original-generated-binary",
+      "published_sha256": "b1eb14202b2fd598c419b53d5950bf51ec2b5216ee9a093856f1e513ee06156f",
+      "published_bytes": 2280972,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/povod-idea-three-2026-11-29/73-between-the-lines-v2.png",
+      "git_path": "output/album-warm/povod-idea-three-2026-11-29/73-between-the-lines-v2.png",
+      "original_sha256": "db9100bb1abd057bf3f51914ae4c976de1af0bebb38e70d4145d2daf1ae4ca8b",
+      "original_bytes": 2337098,
+      "treatment": "original-generated-binary",
+      "published_sha256": "db9100bb1abd057bf3f51914ae4c976de1af0bebb38e70d4145d2daf1ae4ca8b",
+      "published_bytes": 2337098,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/all-fifty-current.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/all-fifty-current.jpg",
+      "original_sha256": "69f43142ad402523a1db1f6bc6ee0bbc3ffb41b5e6c882c311f16344afeb9205",
+      "original_bytes": 1232916,
+      "treatment": "original-generated-binary",
+      "published_sha256": "69f43142ad402523a1db1f6bc6ee0bbc3ffb41b5e6c882c311f16344afeb9205",
+      "published_bytes": 1232916,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/dark-velvet-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/dark-velvet-five-contact.jpg",
+      "original_sha256": "78d0c9f857ac218fd64eba2f28d4d201e41a8b65cd2e2e1e9c8fcacc92fb8eb1",
+      "original_bytes": 334748,
+      "treatment": "original-generated-binary",
+      "published_sha256": "78d0c9f857ac218fd64eba2f28d4d201e41a8b65cd2e2e1e9c8fcacc92fb8eb1",
+      "published_bytes": 334748,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/family-date-ribbon-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/family-date-ribbon-five-contact.jpg",
+      "original_sha256": "69e9878b2ebf8ffe6eda4ff4f5aca1c42fd5a62b7a9b8914ed9413bb3c1bd4cd",
+      "original_bytes": 361645,
+      "treatment": "original-generated-binary",
+      "published_sha256": "69e9878b2ebf8ffe6eda4ff4f5aca1c42fd5a62b7a9b8914ed9413bb3c1bd4cd",
+      "published_bytes": 361645,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/family-xerox-contact5.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/family-xerox-contact5.jpg",
+      "original_sha256": "efc49c55442a1e2e9808b9ee370f519eb7f02fca18ecd7a3eb1097e5f2e3f9b3",
+      "original_bytes": 209027,
+      "treatment": "original-generated-binary",
+      "published_sha256": "efc49c55442a1e2e9808b9ee370f519eb7f02fca18ecd7a3eb1097e5f2e3f9b3",
+      "published_bytes": 209027,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/film-weekend-contact5.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/film-weekend-contact5.jpg",
+      "original_sha256": "7ad24d2430add214364f3e48af69461dce4a70c71f8ae15c29f023f79be77f4c",
+      "original_bytes": 185794,
+      "treatment": "original-generated-binary",
+      "published_sha256": "7ad24d2430add214364f3e48af69461dce4a70c71f8ae15c29f023f79be77f4c",
+      "published_bytes": 185794,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/inventory-of-precious-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/inventory-of-precious-five-contact.jpg",
+      "original_sha256": "28d59a8d96bf3c5c01f2a1e907e5dd3dad541f01e3c95ad2001da716c46d1dc6",
+      "original_bytes": 384063,
+      "treatment": "original-generated-binary",
+      "published_sha256": "28d59a8d96bf3c5c01f2a1e907e5dd3dad541f01e3c95ad2001da716c46d1dc6",
+      "published_bytes": 384063,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/letter-between-years-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/letter-between-years-five-contact.jpg",
+      "original_sha256": "f408875a4c041c124de5e519a374f3dd157bcadc9c75f990c5e6f802623e3b83",
+      "original_bytes": 336642,
+      "treatment": "original-generated-binary",
+      "published_sha256": "f408875a4c041c124de5e519a374f3dd157bcadc9c75f990c5e6f802623e3b83",
+      "published_bytes": 336642,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/notebook-days-contact5.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/notebook-days-contact5.jpg",
+      "original_sha256": "c946dbb3ad56821950d0e1bcea900cf807b1ae14156f36d7c2c4335413e483d0",
+      "original_bytes": 205016,
+      "treatment": "original-generated-binary",
+      "published_sha256": "c946dbb3ad56821950d0e1bcea900cf807b1ae14156f36d7c2c4335413e483d0",
+      "published_bytes": 205016,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/photo-reverse-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/photo-reverse-five-contact.jpg",
+      "original_sha256": "7717e67a79382b3be53092c55c76fde11d8feb6957ad9c09a28e9ef819c01a72",
+      "original_bytes": 343185,
+      "treatment": "original-generated-binary",
+      "published_sha256": "7717e67a79382b3be53092c55c76fde11d8feb6957ad9c09a28e9ef819c01a72",
+      "published_bytes": 343185,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/root-archive-five.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/root-archive-five.jpg",
+      "original_sha256": "ab4b61e27e518063aaa52d23a3a48edda9c3025f52496f8dbd36f97b63da78cf",
+      "original_bytes": 784158,
+      "treatment": "original-generated-binary",
+      "published_sha256": "ab4b61e27e518063aaa52d23a3a48edda9c3025f52496f8dbd36f97b63da78cf",
+      "published_bytes": 784158,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/root-celebrations-five.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/root-celebrations-five.jpg",
+      "original_sha256": "ecc816b57187505bd9630d6c1fca7a0ded291504ae5a01977717bcc38f5fd89f",
+      "original_bytes": 846020,
+      "treatment": "original-generated-binary",
+      "published_sha256": "ecc816b57187505bd9630d6c1fca7a0ded291504ae5a01977717bcc38f5fd89f",
+      "published_bytes": 846020,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/root-childhood-five.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/root-childhood-five.jpg",
+      "original_sha256": "e383fa582d72be2ba96ea43a48840de9e1dcd698a3247da3d8ac1c77fb98445f",
+      "original_bytes": 806249,
+      "treatment": "original-generated-binary",
+      "published_sha256": "e383fa582d72be2ba96ea43a48840de9e1dcd698a3247da3d8ac1c77fb98445f",
+      "published_bytes": 806249,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/root-fabric-five.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/root-fabric-five.jpg",
+      "original_sha256": "dfce2feec6efc7518b90d9ba328ddd1b6d0afa28eb56f2d4d2ff18c7bab4ed9f",
+      "original_bytes": 856301,
+      "treatment": "original-generated-binary",
+      "published_sha256": "dfce2feec6efc7518b90d9ba328ddd1b6d0afa28eb56f2d4d2ff18c7bab4ed9f",
+      "published_bytes": 856301,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/root-garden-five.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/root-garden-five.jpg",
+      "original_sha256": "f1ffef5b869531b33a60f4b807d8705737cb69efaca65b6a234db7b5b00f0799",
+      "original_bytes": 829872,
+      "treatment": "original-generated-binary",
+      "published_sha256": "f1ffef5b869531b33a60f4b807d8705737cb69efaca65b6a234db7b5b00f0799",
+      "published_bytes": 829872,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/root-travel-five.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/root-travel-five.jpg",
+      "original_sha256": "291e05fd33ba4abf515eb5152aaeb6843270d5a7bc2784c188f00aa5140b65bb",
+      "original_bytes": 851318,
+      "treatment": "original-generated-binary",
+      "published_sha256": "291e05fd33ba4abf515eb5152aaeb6843270d5a7bc2784c188f00aa5140b65bb",
+      "published_bytes": 851318,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/two-inks-contact5.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/two-inks-contact5.jpg",
+      "original_sha256": "ee9c3c7a3ab5b5c7ad82fb7f9c87ae3437f1086bccf3676f66d3ab7b6375e29a",
+      "original_bytes": 224592,
+      "treatment": "original-generated-binary",
+      "published_sha256": "ee9c3c7a3ab5b5c7ad82fb7f9c87ae3437f1086bccf3676f66d3ab7b6375e29a",
+      "published_bytes": 224592,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/wrapper-memories-contact5.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/wrapper-memories-contact5.jpg",
+      "original_sha256": "d555195ee1eaeaa8e5c6cb98b5a2a1c3a00d5472355cd909ec2e5edb972d7d96",
+      "original_bytes": 220036,
+      "treatment": "original-generated-binary",
+      "published_sha256": "d555195ee1eaeaa8e5c6cb98b5a2a1c3a00d5472355cd909ec2e5edb972d7d96",
+      "published_bytes": 220036,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/nostalgic-collage-trials-20261129/duotone-contact.jpg",
+      "git_path": "output/album-warm/nostalgic-collage-trials-20261129/duotone-contact.jpg",
+      "original_sha256": "e509fac1602a7ae6c64d21aebb532d8c2104d122d6532f1988137756245ebe88",
+      "original_bytes": 2868824,
+      "treatment": "original-generated-binary",
+      "published_sha256": "e509fac1602a7ae6c64d21aebb532d8c2104d122d6532f1988137756245ebe88",
+      "published_bytes": 2868824,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/nostalgic-collage-trials-20261129/floral-contact.jpg",
+      "git_path": "output/album-warm/nostalgic-collage-trials-20261129/floral-contact.jpg",
+      "original_sha256": "138f6a0e209afe8d8f4996212e8cbf9927fff87b9f59e4a34c98d631154dc83f",
+      "original_bytes": 282646,
+      "treatment": "original-generated-binary",
+      "published_sha256": "138f6a0e209afe8d8f4996212e8cbf9927fff87b9f59e4a34c98d631154dc83f",
+      "published_bytes": 282646,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/asset-qa.json",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/asset-qa.json",
+      "original_sha256": "f26171e9b431a6acfcdbf268075a2785e65c0e02269e2ad37a1c587637bc5d0f",
+      "original_bytes": 917,
+      "treatment": "original-project-metadata",
+      "published_sha256": "f26171e9b431a6acfcdbf268075a2785e65c0e02269e2ad37a1c587637bc5d0f",
+      "published_bytes": 917,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/manifest.json",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/manifest.json",
+      "original_sha256": "1c1f9415f9b97783762ee004291ffce43143803965845fff21fdcf0c55c0b623",
+      "original_bytes": 4315,
+      "treatment": "original-project-metadata",
+      "published_sha256": "f01f1e52929c64b937af4569820dbd4bbed1146e80a44b89668929f793a83bbf",
+      "published_bytes": 4202,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/prompts.json",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/prompts.json",
+      "original_sha256": "f67446869b80bf249edab3bc2f034302c6123045a9313bdd4e31b3539dcb0f09",
+      "original_bytes": 33942,
+      "treatment": "original-project-metadata",
+      "published_sha256": "f67446869b80bf249edab3bc2f034302c6123045a9313bdd4e31b3539dcb0f09",
+      "published_bytes": 33942,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/README.md",
+      "git_path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/README.md",
+      "original_sha256": "79f82b844625f99b1f0d33dc52fdb53895ab258def33f1c84b6f873559e97626",
+      "original_bytes": 2638,
+      "treatment": "original-project-metadata",
+      "published_sha256": "a0ef371cf7fe00359ca21970b1bc6694834d334245b4d8ac7ea04086cbb86e99",
+      "published_bytes": 2621,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/asset-qa.json",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/asset-qa.json",
+      "original_sha256": "66d57e4fcdf71f67c2ca6061f96082a64d83caa0d748307c2fad997549628e15",
+      "original_bytes": 695,
+      "treatment": "original-project-metadata",
+      "published_sha256": "a8c54fb3528e0099053952041bff3781beb2278c3053fe414d107ed3aeb25d51",
+      "published_bytes": 666,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/manifest.json",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/manifest.json",
+      "original_sha256": "b0bc3f8619bc3bc8b0d5c4f5ebf0d72b2741ff6c7a350c693e5560a6a2e3a261",
+      "original_bytes": 2763,
+      "treatment": "original-project-metadata",
+      "published_sha256": "0951bee180483ca17781b56110869d17e75a9c4b79c9109c95ce785bc719181e",
+      "published_bytes": 2688,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/prompts.json",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/prompts.json",
+      "original_sha256": "f6dc7e4d4f268827f192d8e4ede9e7a8b9395b5baebf1e5257815c846cafc9f8",
+      "original_bytes": 32980,
+      "treatment": "original-project-metadata",
+      "published_sha256": "f6dc7e4d4f268827f192d8e4ede9e7a8b9395b5baebf1e5257815c846cafc9f8",
+      "published_bytes": 32980,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/README.md",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/README.md",
+      "original_sha256": "65a4f1e56dad8d40b07b81e23285f16edb5fed9ed06c3f746c27f9e443a94593",
+      "original_bytes": 1866,
+      "treatment": "original-project-metadata",
+      "published_sha256": "808e98b5a468d93ab3020521c89f54fa7f8c76a77a4327f929bac3283d7ff8fa",
+      "published_bytes": 1851,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/sources.json",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/sources.json",
+      "original_sha256": "c697214aeb25b2d85b4aa4eee0d96644678469f206eba074d4782fea79e2a864",
+      "original_bytes": 3191,
+      "treatment": "original-project-metadata",
+      "published_sha256": "c697214aeb25b2d85b4aa4eee0d96644678469f206eba074d4782fea79e2a864",
+      "published_bytes": 3191,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/SOURCES.md",
+      "git_path": "output/album-warm/letopis-pinterest-new-2026-11-29/SOURCES.md",
+      "original_sha256": "aff006723d08bc20c90e20dba2afd5f5d95d4be28424cdeff25ce4c01dbfe3d9",
+      "original_bytes": 3286,
+      "treatment": "original-project-metadata",
+      "published_sha256": "aff006723d08bc20c90e20dba2afd5f5d95d4be28424cdeff25ce4c01dbfe3d9",
+      "published_bytes": 3286,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/povod-idea-three-2026-11-29/manifest.json",
+      "git_path": "output/album-warm/povod-idea-three-2026-11-29/manifest.json",
+      "original_sha256": "c56a2c9ea21d23fe7c98714b1d053205a07f6d4f3e3cbfe66b85a55e218cde61",
+      "original_bytes": 2809,
+      "treatment": "original-project-metadata",
+      "published_sha256": "b5158c3f9870ac703fe119ea10caeddee21405e3d49e695572d0d4b002f6ad36",
+      "published_bytes": 2758,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/povod-idea-three-2026-11-29/PROMPTS.json",
+      "git_path": "output/album-warm/povod-idea-three-2026-11-29/PROMPTS.json",
+      "original_sha256": "d87644f7ddf2c4807e35e8bc26e63d797f477e4673d16903b243fcb1540ff2ac",
+      "original_bytes": 13125,
+      "treatment": "original-project-metadata",
+      "published_sha256": "c1062022b05b6d91aa8bfca1867cb3a91e32a3a54a28c9e21dccad8627e10f62",
+      "published_bytes": 13075,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/povod-idea-three-2026-11-29/QA.json",
+      "git_path": "output/album-warm/povod-idea-three-2026-11-29/QA.json",
+      "original_sha256": "3cbbd196b8a47615d34bbf951aafeff0f82d84a7b1c0f87f0255c91c96c95058",
+      "original_bytes": 1662,
+      "treatment": "original-project-metadata",
+      "published_sha256": "def47faa648bc24d9c08a5e3a3127df5e369ff87b503aed44f4c06e71491bcfc",
+      "published_bytes": 1605,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/povod-idea-three-2026-11-29/README.md",
+      "git_path": "output/album-warm/povod-idea-three-2026-11-29/README.md",
+      "original_sha256": "6765bbbaaedb00bd94f43022645d209cfbc19351652cc2c005793c20d5630260",
+      "original_bytes": 2657,
+      "treatment": "original-project-metadata",
+      "published_sha256": "43f456a894dd17d542bfa7ca9c41c1f34d42d55fe151a040e23f0d42adebc131",
+      "published_bytes": 2638,
+      "sha256_scope": "staged Git blob bytes"
+    },
+    {
+      "source": "output/album-warm/povod-idea-three-2026-11-29/RESULTS.md",
+      "git_path": "output/album-warm/povod-idea-three-2026-11-29/RESULTS.md",
+      "original_sha256": "d00615c9d7f8891a600b68eec4f8f2e1bdaa12e4dc18c663ced02f1e8b5a224d",
+      "original_bytes": 3855,
+      "treatment": "original-project-metadata",
+      "published_sha256": "f9657b28cbc7b53516849bacbd1108cdfb26b5701b58891739b1d7e2d7358ef3",
+      "published_bytes": 3844,
+      "sha256_scope": "staged Git blob bytes"
+    }
+  ],
+  "zip_checks": [
+    {
+      "source": "output/album-warm/letopis-museum-portrait-five-2026-11-29/letopis-museum-portrait-five-concepts.zip",
+      "png_members": 5,
+      "all_png_members_preserved": true,
+      "published": false
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/letopis-pinterest-new-concepts.zip",
+      "png_members": 5,
+      "all_png_members_preserved": true,
+      "published": false
+    }
+  ],
+  "notes": [
+    "Raw user-ref PNG, generation-sources.local.json, browser profiles, logs, caches and dependencies remain local.",
+    "Sanitized copies remove private absolute paths; original local files are untouched.",
+    "Binary originals are registered at their existing project paths.",
+    "This is a source checkpoint, not a new browser acceptance or site deployment."
+  ]
+}

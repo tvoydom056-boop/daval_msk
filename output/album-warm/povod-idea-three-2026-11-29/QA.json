@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "head": "1796039",
+  "branch": "site/album-five-spreads",
+  "fileCount": 3,
+  "allDecoded": true,
+  "allUnique": true,
+  "generator": "built-in image_gen",
+  "initialGenerations": 3,
+  "targetedTextEdits": 1,
+  "visualReferencesUsedForInitialGenerations": false,
+  "visualReview": {
+    "method": "Root inspected all3 individually via native generated output and local view_image; corrected73 rechecked",
+    "observations": [
+      "Distinct envelope, unfolded strip and translucent vellum compositions",
+      "Calm faces, no visible teeth or audio blocks",
+      "Plain light surrounding surfaces with stronger object/ink accents",
+      "73 uses final corrected wording and-v2 file"
+    ],
+    "limits": "Static PNGs, no underlying website behaviours implemented"
+  },
+  "entries": [
+    {
+      "number": 71,
+      "file": "71-secret-envelope.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "bytes": 2437698,
+      "sha256": "942b9ea174a3cb2b8a37597aac996fecab9f3fc9835bf8d9560ca8f3ba4f17b2",
+      "decoded": true
+    },
+    {
+      "number": 72,
+      "file": "72-unfolded-story.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "bytes": 2280972,
+      "sha256": "b1eb14202b2fd598c419b53d5950bf51ec2b5216ee9a093856f1e513ee06156f",
+      "decoded": true
+    },
+    {
+      "number": 73,
+      "file": "73-between-the-lines-v2.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "bytes": 2337098,
+      "sha256": "db9100bb1abd057bf3f51914ae4c976de1af0bebb38e70d4145d2daf1ae4ca8b",
+      "decoded": true
+    }
+  ]
+}

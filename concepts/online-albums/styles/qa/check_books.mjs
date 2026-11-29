@@ -377,11 +377,12 @@ try{
   baselineRaw=await fs.readFile(baselinePath);baseline=JSON.parse(baselineRaw.toString('utf8'));
   const valid=await check('complete multi-spread registry and original first spreads',async()=>{
     assert(manifest.schemaVersion===3&&manifest.complete===true&&Array.isArray(manifest.missing)&&!manifest.missing.length,'Requires complete schema3 manifest');
-    assert(Array.isArray(concepts)&&concepts.length===manifest.expectedAlbumCount&&concepts.length>=35,'Album quantity disagrees with chosen expansion');
-    assert(manifest.expectedSpreadCount===concepts.length*5&&manifest.readyAlbumCount===concepts.length&&manifest.readySpreadCount===concepts.length*5,'Incomplete album/spread counts');
+    assert(Array.isArray(concepts)&&concepts.length===40&&manifest.expectedAlbumCount===40,'Requires the agreed forty albums');
+    assert(manifest.expectedSpreadCount===200&&manifest.readyAlbumCount===40&&manifest.readySpreadCount===200,'Requires two hundred accepted spreads');
     same(multiset(families.map(f=>f.id)),multiset(familyIds),'Expected six original families plus retro');
     assert(new Set(concepts.map(c=>c.id)).size===concepts.length,'Duplicate album IDs');
     for(const family of familyIds.filter(id=>id!=='retro'))assert(concepts.filter(c=>c.family===family).length===5,'Original family count changed');
+    assert(concepts.filter(c=>c.family==='retro').length===10,'Requires ten new retro albums');
     assert(Array.isArray(baseline.protectedFiles)&&baseline.protectedFiles.length===140,'Requires complete140-file baseline');
     const originalIds=baseline.protectedFiles.filter(e=>/styles\/assets\/art-20261129\/originals\/[^/]+\.png$/.test(e.path)).map(e=>path.basename(e.path,'.png'));
     assert(originalIds.length===30&&originalIds.every(id=>concepts.some(c=>c.id===id)),'An original album is absent from baseline or data');

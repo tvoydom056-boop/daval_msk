@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-29",
+  "query": "personal archive graphic design",
+  "method": "Pinterest guest search opened with CUA; six actually loaded public thumbnail URLs inspected as image pages in the same browser",
+  "accessLimit": "Full Pinterest search/pins blocked by login modal; original pin URLs/authorship not obtained; web fetch of thumbnails failed. Only actual235/236px thumbnails were reviewed. No login, guessed original-size URLs, remote media downloads or copying of reference people.",
+  "entries": [
+    {
+      "id": "p1",
+      "url": "https://i.pinimg.com/236x/de/b2/8e/deb28e074a295fdac9c15b058583264a.jpg",
+      "observation": "Тёмный графит, кремовые накладные листы, оранжевые полиграфические акценты, архивный коллаж",
+      "width": 235,
+      "height": 333,
+      "verifiedVia": "CUA direct view of public thumbnail loaded by Pinterest search"
+    },
+    {
+      "id": "p2",
+      "url": "https://i.pinimg.com/236x/f0/1b/66/f01b66be89da5b935d6d2cabe1a59f68.jpg",
+      "observation": "Белый постер PERSONAL ARCHIVES: тонкая крупная антиква и компактная группа старых фотографий внизу",
+      "width": 235,
+      "height": 294,
+      "verifiedVia": "CUA direct view of public thumbnail loaded by Pinterest search"
+    },
+    {
+      "id": "p3",
+      "url": "https://i.pinimg.com/236x/5b/b8/78/5bb878187682a6e9ed6d959e85a7c42d.jpg",
+      "observation": "Минималистичный белый сайт, центральный ЧБ-портрет, аннотации в полях и небольшие цветные теги",
+      "width": 236,
+      "height": 314,
+      "verifiedVia": "CUA direct view of public thumbnail loaded by Pinterest search"
+    },
+    {
+      "id": "p4",
+      "url": "https://i.pinimg.com/236x/c0/80/93/c0809362929350ddf360b374797844fe.jpg",
+      "observation": "Women's Audio Archive: светло-серый фон, красный заголовок, строгая сетка прямоугольных архивных носителей",
+      "width": 236,
+      "height": 236,
+      "verifiedVia": "CUA direct view of public thumbnail loaded by Pinterest search"
+    },
+    {
+      "id": "p5",
+      "url": "https://i.pinimg.com/236x/2f/ed/d1/2fedd195865fd1ba2476e88710a57ee1.jpg",
+      "observation": "GRID DAILY 01-05: узкие вертикальные полосы разных постеров; кремовый, серо-голубой, охра, чёрный, олива",
+      "width": 236,
+      "height": 314,
+      "verifiedVia": "CUA direct view of public thumbnail loaded by Pinterest search"
+    },
+    {
+      "id": "p6",
+      "url": "https://i.pinimg.com/236x/85/64/07/8564070e37bb410265e34dfac5326b18.jpg",
+      "observation": "Светлый длинный фотоколлаж, машинописные блоки, контурная графика, белые поля и бледно-зелёный низ",
+      "width": 236,
+      "height": 419,
+      "verifiedVia": "CUA direct view of public thumbnail loaded by Pinterest search"
+    }
+  ]
+}

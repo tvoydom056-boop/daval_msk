@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "status": "concept-candidates",
+  "mode": "OpenAI built-in imagegen",
+  "count": 10,
+  "fictional_people": true,
+  "reference_paths_relative_to": "repository_root",
+  "source_branch_at_start": "site/album-five-spreads",
+  "source_head": "17960391e2d2e0271e57268bcdaf4102cb702703",
+  "scope": "Ten static single-spread gift album concepts for different celebrations. No application code changes.",
+  "entries": [
+    {
+      "id": "birthday-wish-fold",
+      "title": "Ещё один тёплый год",
+      "occasion": "День рождения",
+      "direction": "Сливочно-жёлтый, кобальтовые чернила и складная открытка",
+      "file": "01-birthday-wish-fold.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/03-gift-to-you-with-warmth.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2770390,
+      "sha256": "9d7013fbd91d1cea7206e08c2d918fb009569162a430c740cc0a1be923467f37",
+      "prompt_file": "prompts.json",
+      "prompt_id": "birthday-wish-fold",
+      "generation_output_id": "exec-014fe0c2-3663-48a1-831b-61de62f0967f.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "accepted_version": 1,
+      "visible_clear_faces_reviewed": 3,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true
+    },
+    {
+      "id": "anniversary-paper-bridge",
+      "title": "Вместе, год за годом",
+      "occasion": "Годовщина свадьбы или отношений",
+      "direction": "Дымчатая слива и маленький складной мостик",
+      "file": "02-anniversary-paper-bridge.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/01-christmas-paper-star.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2853456,
+      "sha256": "3b4e65d72bcf5de0d6bb04d8ada91f35e316c8088c343c79aef3228fe724b6aa",
+      "prompt_file": "prompts.json",
+      "prompt_id": "anniversary-paper-bridge",
+      "generation_output_id": "exec-adc27580-c69a-4de4-a6e6-4bd19eb1626f.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "accepted_version": 1,
+      "visible_clear_faces_reviewed": 4,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true
+    },
+    {
+      "id": "mother-iris-hands",
+      "title": "Мамины ладони",
+      "occasion": "День матери или 8 Марта",
+      "direction": "Серо-шалфейный, пыльная роза и бумажный ирис",
+      "file": "03-mother-iris-hands.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/03-gift-to-you-with-warmth.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2917934,
+      "sha256": "8a734cd15d37f8e207c9c4188a3f95e9b77e248a2f4d78b5e80e8c8a3d5e532a",
+      "prompt_file": "prompts.json",
+      "prompt_id": "mother-iris-hands",
+      "generation_output_id": "exec-72ae5d2d-b76b-4576-9d5e-f9e25dfe0817.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "accepted_version": 1,
+      "visible_clear_faces_reviewed": 3,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true
+    },
+    {
+      "id": "father-paper-plane",
+      "title": "Рядом с папой",
+      "occasion": "День отца или 23 февраля",
+      "direction": "Тёплый песочный, петроль и бумажный самолёт",
+      "file": "04-father-paper-plane.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/02-new-year-first-morning.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2723534,
+      "sha256": "7f45177a5777d73fefa04862070dca5967403ae019982b38f93c9c024b13c73c",
+      "prompt_file": "prompts.json",
+      "prompt_id": "father-paper-plane",
+      "generation_output_id": "exec-a7f7e9d4-6995-49ba-bceb-53b7b84b1644.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "accepted_version": 1,
+      "visible_clear_faces_reviewed": 4,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true
+    },
+    {
+      "id": "teacher-first-line",
+      "title": "Спасибо за начало",
+      "occasion": "День учителя или выпускной",
+      "direction": "Молочный лист, чернильно-синий карандаш и охра",
+      "file": "05-teacher-first-line.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/02-new-year-first-morning.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2736009,
+      "sha256": "f896623775bb9aaff2a31180405fa8cae3e1b501c5432e4255fcebd5cc9a1f1f",
+      "prompt_file": "prompts.json",
+      "prompt_id": "teacher-first-line",
+      "generation_output_id": "exec-abd41a15-4eb3-4aeb-9daa-fd4432e15e99.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "accepted_version": 1,
+      "visible_clear_faces_reviewed": 3,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true
+    },
+    {
+      "id": "housewarming-paper-armchair",
+      "title": "Теперь здесь дом",
+      "occasion": "Новоселье",
+      "direction": "Пыльная глина и складное бумажное кресло",
+      "file": "06-housewarming-paper-armchair.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/03-gift-to-you-with-warmth.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2587828,
+      "sha256": "b18dcf3289727224f93be54fed89928508673878ad1c2a0903e884da43a65c94",
+      "prompt_file": "prompts.json",
+      "prompt_id": "housewarming-paper-armchair",
+      "generation_output_id": "exec-df62929d-77b3-4ded-a392-29b508aa47de.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "previous_versions": [
+        {
+          "version": 1,
+          "file": "revisions/06-housewarming-paper-armchair-v1.png",
+          "bytes": 2887129,
+          "sha256": "517a5eb01c6ebcf950b111ebe3c13abf706589161a9fa58bf6e1c0cc8c6e2e6c",
+          "generation_output_id": "exec-e249ec04-ab08-4c8f-b154-498d6c9d1c6d.png",
+          "issue": "Move the main rectangular photo completely onto the right page."
+        }
+      ],
+      "accepted_version": 2,
+      "revision_prompt_file": "revision-prompts.json",
+      "revision_prompt_id": "housewarming-paper-armchair",
+      "revision_project_references": [
+        "concepts/online-albums/assets/concepts/gift-occasions-ten-20261129/revisions/06-housewarming-paper-armchair-v1.png"
+      ],
+      "visible_clear_faces_reviewed": 3,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true
+    },
+    {
+      "id": "valentine-shared-rhythm",
+      "title": "В нашем ритме",
+      "occasion": "День влюблённых",
+      "direction": "Приглушённый серо-розовый и переплетённые бумажные ленты",
+      "file": "07-valentine-shared-rhythm.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/03-gift-to-you-with-warmth.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2909968,
+      "sha256": "8c0184d49c3b36c711af293cf4b0b24b2e32f3b06ccb08e5020e6fa143209040",
+      "prompt_file": "prompts.json",
+      "prompt_id": "valentine-shared-rhythm",
+      "generation_output_id": "exec-1e04a5c0-72a1-45dd-afed-d739af336165.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "accepted_version": 1,
+      "visible_clear_faces_reviewed": 4,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true,
+      "visual_review_note": "Only clear foreground faces counted. Distant background figures have no assessable mouth detail."
+    },
+    {
+      "id": "baby-first-quiet-days",
+      "title": "Первые тихие дни",
+      "occasion": "Рождение ребёнка или крестины",
+      "direction": "Мягкая мята и бумажная колыбель",
+      "file": "08-baby-first-quiet-days.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/02-new-year-first-morning.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2255034,
+      "sha256": "3eb8353a4dbebf89f0a1f5f00b91931110e076cf1a34b48a253259ca22d962ea",
+      "prompt_file": "prompts.json",
+      "prompt_id": "baby-first-quiet-days",
+      "generation_output_id": "exec-06b05bc0-e120-478e-b715-ada66e74f01c.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "previous_versions": [
+        {
+          "version": 1,
+          "file": "revisions/08-baby-first-quiet-days-v1.png",
+          "bytes": 2699099,
+          "sha256": "d5a5a8535020f56c1fd3f9d0fc0d9ab579f46d80f6ab42d118683495960a9a90",
+          "generation_output_id": "exec-41ec051b-5769-429a-a009-c7481b75c009.png",
+          "issue": "Close the sleeping infant's lips gently in both photographs."
+        }
+      ],
+      "accepted_version": 2,
+      "revision_prompt_file": "revision-prompts.json",
+      "revision_prompt_id": "baby-first-quiet-days",
+      "revision_project_references": [
+        "concepts/online-albums/assets/concepts/gift-occasions-ten-20261129/revisions/08-baby-first-quiet-days-v1.png"
+      ],
+      "visible_clear_faces_reviewed": 4,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true
+    },
+    {
+      "id": "easter-spring-light",
+      "title": "Весна за столом",
+      "occasion": "Пасха или весенний семейный праздник",
+      "direction": "Светлая сирень, молочный нарцисс и льняная бирка",
+      "file": "09-easter-spring-light.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/03-gift-to-you-with-warmth.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2620775,
+      "sha256": "346897c4dd2da9ad88d15c932137701b175efbd81fe5867d5420dfb6f004ae5c",
+      "prompt_file": "prompts.json",
+      "prompt_id": "easter-spring-light",
+      "generation_output_id": "exec-b1cb6eb5-2d1f-4d68-a54c-0361a1e4394a.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "previous_versions": [
+        {
+          "version": 1,
+          "file": "revisions/09-easter-spring-light-v1.png",
+          "bytes": 2843172,
+          "sha256": "40aa68402e90f1d8da443e3aff4d97ba1acd9422dbac554fa4bb0afb143176c1",
+          "generation_output_id": "exec-411a585b-77e1-4652-854e-c2107ffdb65f.png",
+          "issue": "Move the main rectangular photo completely onto the right page."
+        }
+      ],
+      "accepted_version": 2,
+      "revision_prompt_file": "revision-prompts.json",
+      "revision_prompt_id": "easter-spring-light",
+      "revision_project_references": [
+        "concepts/online-albums/assets/concepts/gift-occasions-ten-20261129/revisions/09-easter-spring-light-v1.png"
+      ],
+      "visible_clear_faces_reviewed": 3,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true
+    },
+    {
+      "id": "retirement-paper-easel",
+      "title": "Время для своего",
+      "occasion": "Выход на пенсию или юбилей",
+      "direction": "Тёмный сине-петрольный и небольшой бумажный мольберт",
+      "file": "10-retirement-paper-easel.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/gift-holidays-three-20261129/01-christmas-paper-star.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2823667,
+      "sha256": "99de6d49eaa0529c851b91a752999dbd2455972a6e5711275eae845b0ec9df02",
+      "prompt_file": "prompts.json",
+      "prompt_id": "retirement-paper-easel",
+      "generation_output_id": "exec-fcac8125-59c3-41d9-b13f-f95ed75cc8a8.png",
+      "root_visual_review": "PASS",
+      "independent_visual_review": "PASS",
+      "accepted_version": 1,
+      "visible_clear_faces_reviewed": 3,
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true,
+      "visual_review_note": "Only clear foreground faces counted. Distant background figures have no assessable mouth detail."
+    }
+  ],
+  "verification": {
+    "date": "2026-11-29",
+    "branch_at_finish": "site/album-collage-trials",
+    "head_at_finish": "17960391e2d2e0271e57268bcdaf4102cb702703",
+    "png_decode_dimensions_unique_sha": "PASS",
+    "png_count": 10,
+    "png_bytes": 27198595,
+    "previous_versions_preserved": 3,
+    "json_reference_paths_readme_links": "PASS",
+    "personal_paths_long_dashes_trailing_spaces": "PASS",
+    "root_visual_review_all_ten": "PASS",
+    "independent_gpt_visual_review_all_ten": "PASS",
+    "independent_gpt_recheck_three_revisions": "PASS",
+    "application_browser_checks": "not run; application code unchanged"
+  }
+}

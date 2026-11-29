@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "reviewer": "Codex GPT atmosphere_concepts",
+  "scope": "Read-only review of current tracked and untracked task bytes relative to starting f9de8b6; includes lifecycle cancellation, stale commit guards, page sides and schema3 preparation",
+  "sourceHashes": {
+    "atlas.js": "1fa2f94a34284d174026883b61152c5ad00ae2d0c157be0955e75fa1e96e85a3",
+    "book-turn.js": "db126bf48bf61b4c1838b83ba600ec73ccf206fb936bc20dac154197ca632488",
+    "prepare_books.py": "ce2de45fe72e97707d3adaad3d65b45c6ef0c1e8f828790cf67aa6c6ece26806"
+  },
+  "findings": [
+    {
+      "severity": "P2",
+      "file": "prepare_books.py",
+      "problem": "Accepted sourceSha256 was not checked against source bytes before encoding",
+      "resolution": "Mandatory sourceSha256 equality guard added before Pillow",
+      "verification": "Negative fixture with64zero SHA raises ValueError before decoding and encoding; independently reproduced after correction",
+      "status": "RESOLVED"
+    }
+  ],
+  "remainingConcreteP1P2": [],
+  "limitations": [
+    "Static review only",
+    "Full runtime results are recorded separately in verification.json"
+  ]
+}

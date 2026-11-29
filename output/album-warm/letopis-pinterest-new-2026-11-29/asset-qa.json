@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "count": 5,
+  "numbers": "66-70",
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "allDecoded": true,
+  "uniqueHashes": 5,
+  "noDuplicateOfPrevious65": true,
+  "originalBytesPreserved": true,
+  "referenceFilesAndSourceMappingsValid": true,
+  "visualReview": {
+    "root": [
+      66,
+      67,
+      69,
+      70
+    ],
+    "independentGpt": [
+      68
+    ],
+    "scope": "Both complete sections, readable name/date/headings, natural fictional faces, distinct composition, no prior sprite/window design, no funeral/book cliches. Not automated OCR or website behavior."
+  },
+  "zipEntries": 5,
+  "zipCrcValid": true,
+  "zipBytes": 12494734
+}

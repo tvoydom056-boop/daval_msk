@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "status": "Five new static design directions, not implemented websites",
+  "sources": "sources.json",
+  "researchLimit": "Only original235/236px public thumbnails observed; full pins/authorship not available; no reference-image downloads",
+  "entries": [
+    {
+      "number": 66,
+      "title": "Семейное дело",
+      "file": "66-family-case.png",
+      "sourceIds": [
+        "p1",
+        "p2"
+      ],
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2814112,
+      "sha256": "d01d6b33400143a7ec30d86cc7d2f0d67b2d7792daaeea418a32cd31b1bd9a53",
+      "origin": "Built-in image_gen, 2026-11-29; textual interpretation of CUA-observed public Pinterest thumbnails; only fictional project photos as image inputs"
+    },
+    {
+      "number": 67,
+      "title": "Музей одной жизни",
+      "file": "67-life-museum.png",
+      "sourceIds": [
+        "p4"
+      ],
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2757249,
+      "sha256": "7290a6027f7bffe0f8d2653d37f3647dc520e79fb521f92afbc9e225edc3fa99",
+      "origin": "Built-in image_gen, 2026-11-29; textual interpretation of CUA-observed public Pinterest thumbnails; only fictional project photos as image inputs"
+    },
+    {
+      "number": 68,
+      "title": "Лицо и поля",
+      "file": "68-face-and-margins.png",
+      "sourceIds": [
+        "p3"
+      ],
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2114472,
+      "sha256": "a876c82b9049834478cd4bb4e984503a480ea5907d713fceaaa660a05938055f",
+      "origin": "Built-in image_gen, 2026-11-29; textual interpretation of CUA-observed public Pinterest thumbnails; only fictional project photos as image inputs"
+    },
+    {
+      "number": 69,
+      "title": "Слои времени",
+      "file": "69-layers-of-time.png",
+      "sourceIds": [
+        "p5"
+      ],
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2515967,
+      "sha256": "024159e49f7de04e6d76761904d31644d6ca7687b407346eec14b3c6bb5d5855",
+      "origin": "Built-in image_gen, 2026-11-29; textual interpretation of CUA-observed public Pinterest thumbnails; only fictional project photos as image inputs"
+    },
+    {
+      "number": 70,
+      "title": "Личная хроника",
+      "file": "70-personal-chronicle.png",
+      "sourceIds": [
+        "p6",
+        "p2"
+      ],
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2292322,
+      "sha256": "fb86b72f270bdbc0524db94ecbf6f76d1b4b24659301bd580b4bff66dca427da",
+      "origin": "Built-in image_gen, 2026-11-29; textual interpretation of CUA-observed public Pinterest thumbnails; only fictional project photos as image inputs"
+    }
+  ]
+}

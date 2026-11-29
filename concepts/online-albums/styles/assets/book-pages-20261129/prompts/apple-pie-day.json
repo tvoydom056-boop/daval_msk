@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "albumId": "apple-pie-day",
+  "entries": [
+    {
+      "id": "apple-pie-day--02",
+      "albumId": "apple-pie-day",
+      "page": 2,
+      "title": "Яблочный сбор",
+      "note": "Одна панорамная фотография сбора яблок и спокойные поля пергаментной бумаги.",
+      "alt": "Пергаментный альбом с красной клетчатой тканью: одна широкая фотография бабушки и ребёнка в яблоневом саду, по краям яблоки и листья.",
+      "source": "originals/apple-pie-day--02.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/apple-pie-day.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Buff baking-parchment paper, crumpled warm cream edges, rustic red checked kitchen cloth, apple-leaf accents and a rust-red fabric binding. Match the same baking-book camera, tabletop, light and outer page rectangle.\nONE panoramic rectangular photograph across the lower two-thirds of both leaves. Grandmother and child calmly gather apples in the LEFT x220..610, another parent stands quietly at RIGHT x1110..1330. All complete heads/hair well below the photo border with visible sky/foliage overhead. Middle x708..828 contains only orchard background and an apple basket, no heads. Wide unfilled parchment band above, a modest red gingham fold at lower edge and two pressed apple leaves. No separate cake/rolling-pin photos from Image1.\nNEW PAGE TITLE: 'Яблочный сбор'. Replace all previous titles with exactly this title. Render this exact title in compact lettering matching the reference on the upper LEFT leaf, entirely within x160..650. Title layout: Яблочный сбор. Slash means line break, NEVER print slash. Keep100px or more clear from the spine; no letter may enter x708..828. All complete heads/hair outside x708..828; the upper one-fifth of every people photograph must be visible background above all hair. Use wider photographic framing, NO cropped crowns or tight face crops. All faces calm with CLOSED lips, no teeth. Ordinary photographs RECTANGULAR; only described child cutouts allowed. No new circles, no UI, page numbers, extra captions or paragraphs. Exact same whole3:2 book/camera.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 1,
+      "sourceSha256": "9c41ae143e374890514baa9a6cb9c61042d3552dd1a7ff467819725333e783fc",
+      "review": {
+        "actualPhotoSceneCount": 1,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    },
+    {
+      "id": "apple-pie-day--03",
+      "albumId": "apple-pie-day",
+      "page": 3,
+      "title": "Мерная чашка",
+      "note": "Три кадра подготовки к выпечке подвешены на тонкой кухонной бечёвке.",
+      "alt": "Книга из тёплого пергамента: три прямоугольных снимка рук с мукой и мерной чашкой, бабушки с ребёнком и нарезанных яблок; красная ткань остаётся сдержанной подложкой.",
+      "source": "originals/apple-pie-day--03.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/apple-pie-day.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Buff baking-parchment paper, crumpled warm cream edges, rustic red checked kitchen cloth, apple-leaf accents and a rust-red fabric binding. Match the same baking-book camera, tabletop, light and outer page rectangle.\nTHREE ordinary rectangular photos mounted in a loose hanging arrangement along one thin kitchen twine: LEFT one larger macro of two hands pouring flour into an enamel measuring cup, no head; RIGHT upper one modest landscape picture of grandmother and child calmly checking the bowl, complete heads with generous background above; RIGHT lower a SMALL detail of neatly sliced apples. Change sizes and vertical positions rather than a uniform grid. The center is quiet parchment, red cloth only at two outer corners, no giant pie photograph.\nNEW PAGE TITLE: 'Мерная чашка'. Replace all previous titles with exactly this title. Render this exact title in compact lettering matching the reference on the upper RIGHT leaf, entirely within x900..1380. Title layout: Мерная чашка. Slash means line break, NEVER print slash. Keep100px or more clear from the spine; no letter may enter x708..828. All complete heads/hair outside x708..828; the upper one-fifth of every people photograph must be visible background above all hair. Use wider photographic framing, NO cropped crowns or tight face crops. All faces calm with CLOSED lips, no teeth. Ordinary photographs RECTANGULAR; only described child cutouts allowed. No new circles, no UI, page numbers, extra captions or paragraphs. Exact same whole3:2 book/camera.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "948f1a31ecb7f10bea995d37fd68c696ea32f5c76dbc567aeeb5f29f1369af00",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    },
+    {
+      "id": "apple-pie-day--04",
+      "albumId": "apple-pie-day",
+      "page": 4,
+      "title": "Тёплый кусочек",
+      "note": "Небольшой кадр пирога и семейная сцена за чаем окружены свободной бумагой.",
+      "alt": "Пергаментный альбом: слева маленькая фотография кусочка яблочного пирога и сложенный лист рецепта без текста, справа фотография бабушки с ребёнком за чаем.",
+      "source": "originals/apple-pie-day--04.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/apple-pie-day.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Buff baking-parchment paper, crumpled warm cream edges, rustic red checked kitchen cloth, apple-leaf accents and a rust-red fabric binding. Match the same baking-book camera, tabletop, light and outer page rectangle.\nTWO photographic scenes only. LEFT a small rectangular macro print of a cut apple-pie slice on a plate; beside it a dimensional folded BLANK recipe-paper sheet, apple leaf and a little kitchen string as real objects. RIGHT one medium landscape rectangular print of grandmother and child sitting quietly with tea and pie, small CLOSED-lip smiles and full heads/hair inside x1040..1350. Leave generous open parchment at the gutter, use a narrow red-gingham cloth strip rather than a full page of portraits. No written recipe or extra text.\nNEW PAGE TITLE: 'Тёплый кусочек'. Replace all previous titles with exactly this title. Render this exact title in compact lettering matching the reference on the upper LEFT leaf, entirely within x160..650. Title layout: Тёплый / кусочек. Slash means line break, NEVER print slash. Keep100px or more clear from the spine; no letter may enter x708..828. All complete heads/hair outside x708..828; the upper one-fifth of every people photograph must be visible background above all hair. Use wider photographic framing, NO cropped crowns or tight face crops. All faces calm with CLOSED lips, no teeth. Ordinary photographs RECTANGULAR; only described child cutouts allowed. No new circles, no UI, page numbers, extra captions or paragraphs. Exact same whole3:2 book/camera.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 2,
+      "sourceSha256": "315c957ad105acf7389d47a513816252c0116be56885a2dcad89f0f7bd1b343d",
+      "review": {
+        "actualPhotoSceneCount": 2,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    },
+    {
+      "id": "apple-pie-day--05",
+      "albumId": "apple-pie-day",
+      "page": 5,
+      "title": "До новой встречи",
+      "note": "Два маленьких кадра уборки и одна большая спокойная сцена кухни завершают историю.",
+      "alt": "Кухонная книга: слева два небольших прямоугольных снимка рук, складывающих салфетку и убирающих миску, справа большая фотография взрослого и ребёнка с чистым полотенцем.",
+      "source": "originals/apple-pie-day--05.png",
+      "references": [
+        "concepts/online-albums/styles/assets/art-20261129/originals/apple-pie-day.png"
+      ],
+      "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Buff baking-parchment paper, crumpled warm cream edges, rustic red checked kitchen cloth, apple-leaf accents and a rust-red fabric binding. Match the same baking-book camera, tabletop, light and outer page rectangle.\nTHREE scenes. LEFT two SMALL ordinary rectangular detail prints at different angles: hands folding a linen napkin and hands washing an enamel mixing bowl, no heads. RIGHT one larger portrait-oriented rectangular photograph of a parent and child quietly putting a clean tea towel away in the kitchen, all full heads inside x1050..1330 with background above. Lower left has a small physical parchment parcel tied with string, perhaps a pie slice inside but no writing. Warm red checked cloth and crumpled parchment, plenty of breathing room, no extra cake hero image.\nNEW PAGE TITLE: 'До новой встречи'. Replace all previous titles with exactly this title. Render this exact title in compact lettering matching the reference on the upper RIGHT leaf, entirely within x900..1380. Title layout: До / новой встречи. Slash means line break, NEVER print slash. Keep100px or more clear from the spine; no letter may enter x708..828. All complete heads/hair outside x708..828; the upper one-fifth of every people photograph must be visible background above all hair. Use wider photographic framing, NO cropped crowns or tight face crops. All faces calm with CLOSED lips, no teeth. Ordinary photographs RECTANGULAR; only described child cutouts allowed. No new circles, no UI, page numbers, extra captions or paragraphs. Exact same whole3:2 book/camera.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "18508eb59f64ebae3400d2f9ebb502e8bd7d5764c39499accb3fb543b82705a5",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
+    }
+  ]
+}

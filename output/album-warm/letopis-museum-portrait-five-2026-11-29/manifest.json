@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-29",
+  "status": "Five static raster design variations 71-75, based on selected concepts 67/68; not implemented websites",
+  "referenceBase": "../../..",
+  "prompts": "prompts.json",
+  "entries": [
+    {
+      "number": 71,
+      "title": "Красный каталог",
+      "file": "71-red-catalogue.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2435199,
+      "sha256": "2e882e54e254de2ceafde27e7f91a10a011cfdec384bc1f7ffb656912c65a3e4",
+      "basis": [
+        67,
+        68
+      ],
+      "references": [
+        "output/album-warm/letopis-pinterest-new-2026-11-29/67-life-museum.png",
+        "output/album-warm/letopis-pinterest-new-2026-11-29/68-face-and-margins.png",
+        "letopis/assets/img/family-1985.jpg",
+        "letopis/assets/img/nikolay-bw.jpg",
+        "letopis/assets/img/bridge-1967.jpg"
+      ],
+      "origin": "Built-in image_gen, 2026-11-29; five design variations based on selected concepts 67/68 and fictional project photographs"
+    },
+    {
+      "number": 72,
+      "title": "Поля биографии",
+      "file": "72-biography-margins.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2044404,
+      "sha256": "697e5f01a085622b0fdf0c5d0be001ae43e8bce8dcc890c7514e4a71b814e847",
+      "basis": [
+        68,
+        67
+      ],
+      "references": [
+        "output/album-warm/letopis-pinterest-new-2026-11-29/67-life-museum.png",
+        "output/album-warm/letopis-pinterest-new-2026-11-29/68-face-and-margins.png",
+        "letopis/assets/img/family-1985.jpg",
+        "letopis/assets/img/nikolay-bw.jpg",
+        "letopis/assets/img/bridge-1967.jpg"
+      ],
+      "origin": "Built-in image_gen, 2026-11-29; five design variations based on selected concepts 67/68 and fictional project photographs"
+    },
+    {
+      "number": 73,
+      "title": "Семейная экспозиция",
+      "file": "73-family-exhibition.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2383682,
+      "sha256": "2f5f4c732f01010975eb4da8afb4acc730b4377f8c32c90bd6a1d051dd2c8d75",
+      "basis": [
+        67,
+        68
+      ],
+      "references": [
+        "output/album-warm/letopis-pinterest-new-2026-11-29/67-life-museum.png",
+        "output/album-warm/letopis-pinterest-new-2026-11-29/68-face-and-margins.png",
+        "letopis/assets/img/family-1985.jpg",
+        "letopis/assets/img/nikolay-bw.jpg",
+        "letopis/assets/img/bridge-1967.jpg"
+      ],
+      "origin": "Built-in image_gen, 2026-11-29; five design variations based on selected concepts 67/68 and fictional project photographs"
+    },
+    {
+      "number": 74,
+      "title": "Человек и время",
+      "file": "74-person-and-time.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1863286,
+      "sha256": "f3da1d331c273662dc32aa49bcc9cf0333fecc0bd36ce5f67e2afb9011abf5a1",
+      "basis": [
+        68,
+        67
+      ],
+      "references": [
+        "output/album-warm/letopis-pinterest-new-2026-11-29/67-life-museum.png",
+        "output/album-warm/letopis-pinterest-new-2026-11-29/68-face-and-margins.png",
+        "letopis/assets/img/family-1985.jpg",
+        "letopis/assets/img/nikolay-bw.jpg",
+        "letopis/assets/img/bridge-1967.jpg"
+      ],
+      "origin": "Built-in image_gen, 2026-11-29; five design variations based on selected concepts 67/68 and fictional project photographs"
+    },
+    {
+      "number": 75,
+      "title": "Тихая картотека",
+      "file": "75-quiet-index.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2182925,
+      "sha256": "a28720961bff299cd576064018f3b4fbb4f0aae61b2087d9302f2be3019fd99f",
+      "basis": [
+        67,
+        68
+      ],
+      "references": [
+        "output/album-warm/letopis-pinterest-new-2026-11-29/67-life-museum.png",
+        "output/album-warm/letopis-pinterest-new-2026-11-29/68-face-and-margins.png",
+        "letopis/assets/img/family-1985.jpg",
+        "letopis/assets/img/nikolay-bw.jpg",
+        "letopis/assets/img/bridge-1967.jpg"
+      ],
+      "origin": "Built-in image_gen, 2026-11-29; five design variations based on selected concepts 67/68 and fictional project photographs"
+    }
+  ]
+}

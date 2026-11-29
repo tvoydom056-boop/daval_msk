@@ -1,5 +1,7 @@
 # Индивидуальные альбомные развороты: проверка 29.11.2026
 
+Архив одноразворотной версии до расширения до 40 альбомов по пять страниц. Её 88/88 не подтверждают текущий код. Исторические SHA находятся в [SINGLE-SPREAD-verification.json](SINGLE-SPREAD-verification.json); новый полный прогон описан в [RESULTS.md](RESULTS.md).
+
 ## Текущая версия
 
 Новая реализация заменяет отклонённые однотипные DOM-композиции. На странице 30 отдельных полных иллюстраций, по одному развороту на концепцию. Все 30 ID и шесть семейств сохранены. Ветка `site/album-art-redesign`, HEAD `f9de8b63c27c317242d5aba712fc7efbcb6b2994` плюс незакоммиченные изменения этой задачи.
@@ -24,7 +26,7 @@ Root просмотрел каждый из 30 исходных PNG. Незав�
 
 ## Воспроизведение и версия
 
-[Проверенная версия](verification.json). Полный выполненный запуск:
+[Проверенная версия](SINGLE-SPREAD-verification.json). Полный выполненный запуск:
 
 ```text
 node concepts/online-albums/styles/qa/check_atlas.mjs --url http://127.0.0.1:8773/concepts/online-albums/styles/ --playwright-module <существующий Playwright 1.62.1> --baseline output/album-warm/individual-art-20261129/baseline.json --output output/album-warm/individual-art-20261129/qa-final

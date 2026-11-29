@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "scope": "Static artwork review of20new fabric spreads and five complete album contact sheets",
+  "reviewer": "Codex GPT root",
+  "status": "PASS",
+  "sourceCount": 20,
+  "albumCount": 5,
+  "userApproval": false,
+  "entries": [
+    {
+      "id": "first-stitches--02",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png",
+      "sourceSha256": "62dfd1b23f7fafa77a746131b4ae3886595c921a892594b8f5c4907c058ffc90",
+      "actualSceneCount": 2,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json"
+    },
+    {
+      "id": "first-stitches--03",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png",
+      "sourceSha256": "398945df9087d19c1f74f48d2589a3a8f4f0638267f50bf96d9b8af4aeba27e7",
+      "actualSceneCount": 1,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json"
+    },
+    {
+      "id": "first-stitches--04",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png",
+      "sourceSha256": "8ef9111a941b2eaf51afb667b72286c03d174c6fa488d7c15a18e37cb55e4f01",
+      "actualSceneCount": 3,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json"
+    },
+    {
+      "id": "first-stitches--05",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png",
+      "sourceSha256": "69749b7021c6d56ffbb95977d7e1a090b76fea052b3332c445caf331431cde22",
+      "actualSceneCount": 1,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/first-stitches.json"
+    },
+    {
+      "id": "striped-summer--02",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--02.png",
+      "sourceSha256": "31c561886edaee08863bd2b8d15c139ec713beab8b7b6973b2b97656239f11b0",
+      "actualSceneCount": 3,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/striped-summer.json"
+    },
+    {
+      "id": "striped-summer--03",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--03.png",
+      "sourceSha256": "da613cc9917f195570cd9d7d486701cc1a01365a5042043f312edff270679286",
+      "actualSceneCount": 2,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/striped-summer.json"
+    },
+    {
+      "id": "striped-summer--04",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--04.png",
+      "sourceSha256": "098e806dbe5e2bdf57cac2462fd5f26237b4b51412169c8a3f3dd55cfdac3df3",
+      "actualSceneCount": 1,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/striped-summer.json"
+    },
+    {
+      "id": "striped-summer--05",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--05.png",
+      "sourceSha256": "1ea95e01a3b50a87e0745e46f432ea4e22156eb10d208f71cabeb950ae45c32e",
+      "actualSceneCount": 2,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/striped-summer.json"
+    },
+    {
+      "id": "threads-of-generations--02",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--02.png",
+      "sourceSha256": "ad5433414812e09d927bcd2f15a7b44e4c5136c24f39a95dc1fe64e89db3f35a",
+      "actualSceneCount": 3,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/threads-of-generations.json"
+    },
+    {
+      "id": "threads-of-generations--03",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--03.png",
+      "sourceSha256": "a3239b663fc0cf3778e0c9d2e27749b19f2d95f4e722845130d423517f661425",
+      "actualSceneCount": 2,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/threads-of-generations.json"
+    },
+    {
+      "id": "threads-of-generations--04",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--04.png",
+      "sourceSha256": "f7945b83f5c18192858c769c57d47999b9a61b511a10dc358d5a0a17ed7b9e31",
+      "actualSceneCount": 1,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/threads-of-generations.json"
+    },
+    {
+      "id": "threads-of-generations--05",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--05.png",
+      "sourceSha256": "87a517bca5e07e02caf1cf89e6fb1a267388bfa13e70886057eca850b7bc9c6d",
+      "actualSceneCount": 2,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/threads-of-generations.json"
+    },
+    {
+      "id": "lucky-loop--02",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lucky-loop--02.png",
+      "sourceSha256": "e912e5eccd0117ba7a6d0464cc59216c9b2c31684605e58a90125f258c0dadcd",
+      "actualSceneCount": 3,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/lucky-loop.json"
+    },
+    {
+      "id": "lucky-loop--03",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lucky-loop--03.png",
+      "sourceSha256": "a2d7eaa1cdada233a0ce84a1f860638e5f624b3eb1603f9278df5e70086350cd",
+      "actualSceneCount": 1,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/lucky-loop.json"
+    },
+    {
+      "id": "lucky-loop--04",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lucky-loop--04.png",
+      "sourceSha256": "3b961dfdd99df3a7d2f94e524f3d8731750225cd74711762c6da01e1da96b919",
+      "actualSceneCount": 3,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/lucky-loop.json"
+    },
+    {
+      "id": "lucky-loop--05",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lucky-loop--05.png",
+      "sourceSha256": "58f1de4bc94674ec3f987b42181ccde0449a2c95610ae48aff68317b45b2442e",
+      "actualSceneCount": 2,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/lucky-loop.json"
+    },
+    {
+      "id": "lace-sunday--02",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lace-sunday--02.png",
+      "sourceSha256": "75d8303a6b31a0455f6ecaaac4385f872daf5f9a0440e5988dfea3935c0fbfe2",
+      "actualSceneCount": 2,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/lace-sunday.json"
+    },
+    {
+      "id": "lace-sunday--03",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lace-sunday--03.png",
+      "sourceSha256": "93042c8648cbe7690c1b031cf4431b909fb6fbdae5a98ab2f01b0ba04e329a58",
+      "actualSceneCount": 1,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/lace-sunday.json"
+    },
+    {
+      "id": "lace-sunday--04",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lace-sunday--04.png",
+      "sourceSha256": "ed509b0da174e7e356745422c228e54b0b41b0af0ab2456bf9354b2ee88b0e8d",
+      "actualSceneCount": 3,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/lace-sunday.json"
+    },
+    {
+      "id": "lace-sunday--05",
+      "source": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lace-sunday--05.png",
+      "sourceSha256": "16e92b8edeb193f6ebc4e524cd1dab6ad45ee23c5e18290776fa6af5b265775e",
+      "actualSceneCount": 2,
+      "individualNativeReview": "PASS",
+      "fiveSpreadComparison": "PASS",
+      "promptRegistry": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/lace-sunday.json"
+    }
+  ],
+  "contact": {
+    "projectPath": "output/album-warm/five-spread-books-20261129/root-fabric-five.jpg",
+    "sha256": "dfce2feec6efc7518b90d9ba328ddd1b6d0afa28eb56f2d4d2ff18c7bab4ed9f"
+  },
+  "checks": [
+    "Whole open book and consistent material",
+    "Distinct composition and scene scale across five spreads",
+    "Quiet natural expressions in new photography",
+    "Titles and faces clear of the center fold",
+    "Whole hair silhouettes in portrait prints"
+  ],
+  "independentReview": {
+    "reviewer": "Codex GPT atmosphere_concepts",
+    "scope": "Five-book contact and native lucky02,striped03,threads05",
+    "resolvedFinding": "Lucky02 clipped hair in both right prints was corrected using built-in imagegen; reviewer rechecked e912e5ec."
+  },
+  "limitations": [
+    "GPT review is not user approval",
+    "This receipt does not claim browser or physical print verification"
+  ]
+}

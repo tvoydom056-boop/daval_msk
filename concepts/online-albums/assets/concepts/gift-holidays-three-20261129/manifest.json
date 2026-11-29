@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "status": "concept-candidates",
+  "mode": "OpenAI built-in imagegen",
+  "count": 3,
+  "fictional_people": true,
+  "reference_paths_relative_to": "repository_root",
+  "source_branch_at_start": "site/album-five-spreads",
+  "source_head": "17960391e2d2e0271e57268bcdaf4102cb702703",
+  "scope": "Three static single-spread gift album concepts: Christmas, New Year and universal personal celebration. No live UI changes.",
+  "entries": [
+    {
+      "id": "christmas-paper-star",
+      "title": "Тихое Рождество",
+      "direction": "Приглушённая хвоя, молочная бумага и складная звезда",
+      "occasion": "Рождество",
+      "file": "01-christmas-paper-star.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/coloured-paper-ten-20261129/01-teal-harbour.png",
+        "concepts/online-albums/assets/concepts/coloured-paper-ten-20261129/05-rose-near-heart.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2825420,
+      "sha256": "c48304e5e316b189cda92efae0cde9b1aeb46d461863f159187eea7c28912614",
+      "prompt_file": "prompts.json",
+      "prompt_id": "christmas-paper-star",
+      "generation_output_id": "exec-119ba9cb-174a-4fac-9e8d-5bd6795ee337.png",
+      "root_visual_review": "PASS",
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true,
+      "independent_visual_review": "PASS",
+      "visible_closed_mouth_faces_reviewed": 4,
+      "review_scope": [
+        "full spread",
+        "every visible mouth",
+        "all rectangular photo frames",
+        "both Russian inscriptions",
+        "page colour and decoration density",
+        "no audio or UI",
+        "no critical visual defects"
+      ]
+    },
+    {
+      "id": "new-year-first-morning",
+      "title": "Первое утро года",
+      "direction": "Морозный голубой, тонкое серебро и бумажное окошко",
+      "occasion": "Новый год",
+      "file": "02-new-year-first-morning.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/coloured-paper-ten-20261129/01-teal-harbour.png",
+        "concepts/online-albums/assets/concepts/coloured-paper-ten-20261129/05-rose-near-heart.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2918922,
+      "sha256": "43d3fb032bd8eed98f9601157bbed29b8a8e8760984694d374095eb4fc513848",
+      "prompt_file": "prompts.json",
+      "prompt_id": "new-year-first-morning",
+      "generation_output_id": "exec-2a11a1f0-19a6-4035-b244-86d5f23f6a27.png",
+      "root_visual_review": "PASS",
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true,
+      "independent_visual_review": "PASS",
+      "visible_closed_mouth_faces_reviewed": 5,
+      "review_scope": [
+        "full spread",
+        "every visible mouth",
+        "all rectangular photo frames",
+        "both Russian inscriptions",
+        "page colour and decoration density",
+        "no audio or UI",
+        "no critical visual defects"
+      ]
+    },
+    {
+      "id": "gift-to-you-with-warmth",
+      "title": "Тебе, с теплом",
+      "direction": "Пыльный абрикос и маленький раскрытый бумажный подарок",
+      "occasion": "День рождения, годовщина и другие личные праздники",
+      "file": "03-gift-to-you-with-warmth.png",
+      "project_references": [
+        "concepts/online-albums/assets/concepts/coloured-paper-ten-20261129/01-teal-harbour.png",
+        "concepts/online-albums/assets/concepts/coloured-paper-ten-20261129/05-rose-near-heart.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2992080,
+      "sha256": "1b98567b9ba9d5fd6414a47146abe5e8290e62d4a80bb3d4e08e8be3911fe259",
+      "prompt_file": "prompts.json",
+      "prompt_id": "gift-to-you-with-warmth",
+      "generation_output_id": "exec-626d95bd-1da7-4fa4-b2b5-3f3ff45f4e23.png",
+      "root_visual_review": "PASS",
+      "all_photos_rectangular": true,
+      "calm_closed_mouth_faces": true,
+      "solid_muted_coloured_pages": true,
+      "no_audio": true,
+      "independent_visual_review": "PASS",
+      "visible_closed_mouth_faces_reviewed": 3,
+      "review_scope": [
+        "full spread",
+        "every visible mouth",
+        "all rectangular photo frames",
+        "both Russian inscriptions",
+        "page colour and decoration density",
+        "no audio or UI",
+        "no critical visual defects"
+      ]
+    }
+  ],
+  "verification": {
+    "date": "2026-11-29",
+    "checked_head": "17960391e2d2e0271e57268bcdaf4102cb702703",
+    "png_decode_dimensions_unique_sha": "PASS",
+    "json_reference_paths_readme_links": "PASS",
+    "personal_paths_long_dashes_trailing_spaces": "PASS",
+    "root_visual_review_all_three": "PASS",
+    "independent_gpt_visual_review_all_three": "PASS",
+    "application_browser_checks": "not run; no application code changed"
+  }
+}

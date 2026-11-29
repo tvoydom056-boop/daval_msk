@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "status": "pass",
+  "direction": "floral",
+  "acceptedGpt": true,
+  "userApproval": false,
+  "reviewer": "Codex GPT atmosphere_concepts",
+  "reviewedAt": "2026-11-29T15:07:01.197137+00:00",
+  "reference": {
+    "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/wrapper-memories--01.png",
+    "sha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+    "role": "approved_existing_style_reference",
+    "fictional_people": true
+  },
+  "sourceCount": 5,
+  "tool": "OpenAI built-in imagegen",
+  "nativeViewedBeforeCanonicalCopy": 5,
+  "canonicalUnchangedCopies": 5,
+  "contactViewed": true,
+  "contactProjectPath": "output/album-warm/nostalgic-collage-trials-20261129/floral-contact.jpg",
+  "contactSha256": "138f6a0e209afe8d8f4996212e8cbf9927fff87b9f59e4a34c98d631154dc83f",
+  "promptCatalogSha256": "ee15122fbf7cd7b4b0908b92b31ab1d4e1ed869cbd2f0c30761d2fcb562bea78",
+  "images": [
+    {
+      "id": "floral-01",
+      "title": "Чай после прогулки",
+      "source": "originals/01.png",
+      "sourceSha256": "65af42075b81877da868bce71886454a7e5012489458d2ee351ee606d49063b2",
+      "actualSceneCount": 3,
+      "acceptedGpt": true,
+      "userApproval": false,
+      "review": "Whole book, heads/hair, hands, Cyrillic title and fold visually checked at native resolution."
+    },
+    {
+      "id": "floral-02",
+      "title": "Лето у бабушки",
+      "source": "originals/02.png",
+      "sourceSha256": "24eb157fd8e80b7f393489633650ec3e5c41cf47b12c40df80793ff49db18dd5",
+      "actualSceneCount": 2,
+      "acceptedGpt": true,
+      "userApproval": false,
+      "review": "Whole hair and shoes, normal jar grip, both rectangular print head contours, exact Cyrillic title and safe fold viewed native."
+    },
+    {
+      "id": "floral-03",
+      "title": "Мамин выходной",
+      "source": "originals/03.png",
+      "sourceSha256": "d1070f30fc436facdd465fe4c8d7281ac7bc5f2706c09637a1dea42e15a6cf45",
+      "actualSceneCount": 3,
+      "acceptedGpt": true,
+      "userApproval": false,
+      "review": "Large natural head silhouette at upper right, two rectangular domestic scenes, readable exact title; no critical head/hand/fold artifact observed native."
+    },
+    {
+      "id": "floral-04",
+      "title": "У старого серванта",
+      "source": "originals/04.png",
+      "sourceSha256": "07473bfd1068bae919e6b205384ce7553fd240a40b9ef920480bb3438c1791de",
+      "actualSceneCount": 4,
+      "acceptedGpt": true,
+      "userApproval": false,
+      "review": "Separate full-body sibling silhouettes, four complete adult heads in family print, porcelain print intact; title/fold/heads nativePASS."
+    },
+    {
+      "id": "floral-05",
+      "title": "Суббота на даче",
+      "source": "originals/05.png",
+      "sourceSha256": "d37a6fef216a069063d1078dc5041963bf49e9fbed240ec4ae1c78d32ee94d67",
+      "actualSceneCount": 3,
+      "acceptedGpt": true,
+      "userApproval": false,
+      "review": "Connected seated father/child silhouette, two substantial rectangular country scenes, whole hair/headroom, believable hands, exact title and safe fold viewed native."
+    }
+  ],
+  "checks": [
+    "whole physical open book and complete cover edges",
+    "all ordinary photo prints rectangular; cutouts follow natural silhouettes",
+    "whole heads/hair and no face at gutter",
+    "closed-lip neutral or very small smile; no visible teeth",
+    "readable exact Cyrillic headings",
+    "no critical hand/anatomy artifact observed",
+    "five different major compositions in shared nostalgic paper language",
+    "no UI/audio or external publication"
+  ],
+  "compositionComparison": [
+    "01 large grandmother left with two substantial scenes right",
+    "02 one large courtyard print left with full-body child right",
+    "03 upper-right adult portrait with unequal diagonal domestic prints",
+    "04 two sibling silhouettes on outer edges, family print and porcelain still life",
+    "05 low connected father-child cutout and two large country scenes"
+  ],
+  "corrections": [],
+  "limitations": [
+    "GPT visual acceptance of static concept trials; user selection is pending."
+  ]
+}

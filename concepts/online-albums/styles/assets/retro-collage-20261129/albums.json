@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "draft",
+  "status": "complete",
   "albums": [
     {
       "id": "courtyard-blue",
@@ -20,7 +20,8 @@
           "note": "Крупная спокойная детская вырезка, небольшой билет и низкий фрагмент панельного дома.",
           "alt": "Разворот с фигурной вырезкой ребёнка и чёрно-белым панельным домом на серо-синей бумаге.",
           "source": "originals/courtyard-blue--01.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
         },
         {
           "id": "courtyard-blue--02",
@@ -29,7 +30,8 @@
           "note": "Автобус в нижней полосе, билет и один семейный снимок на свободном синем поле.",
           "alt": "Старый автобус, бумажный билет и прямоугольная семейная фотография.",
           "source": "originals/courtyard-blue--02.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "0845ce37fca616989c169262e478d980a0adb5ca35f56bf55b1cf70df5c88234"
         },
         {
           "id": "courtyard-blue--03",
@@ -38,7 +40,8 @@
           "note": "Архитектурный фрагмент и один домашний портрет, много чистой бумаги.",
           "alt": "Вырезка окна жилого дома и семейный портрет рядом.",
           "source": "originals/courtyard-blue--03.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "d6adf211b9405b02c8e2c6779be8ae11786c146eac13bc3293194e4d65c5103e"
         },
         {
           "id": "courtyard-blue--04",
@@ -47,7 +50,8 @@
           "note": "Ростовая вырезка школьника соседствует с одним маленьким снимком знакомого двора.",
           "alt": "Спокойный ребёнок со школьной сумкой и небольшой прямоугольный снимок двора.",
           "source": "originals/courtyard-blue--04.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "9a6ab9855c3cd59e06f3f8ec5b4adea09fc91b78a3e14da05baf0d11eeb8d7d2"
         },
         {
           "id": "courtyard-blue--05",
@@ -56,7 +60,8 @@
           "note": "Семейная вырезка сгруппирована справа, маленький фасад остаётся слева.",
           "alt": "Семья у дома в бумажном коллаже с синими акцентами.",
           "source": "originals/courtyard-blue--05.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "acd93402b5cf9fd8e24a776642e5e6aa0c022ebd3be4abd60fb08779315a23dd"
         }
       ],
       "pageBounds": {
@@ -65,7 +70,15 @@
         "right": 0.951,
         "bottom": 0.935,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
     },
     {
       "id": "cream-notes",
@@ -85,7 +98,8 @@
           "note": "Одна сидящая фигура с чашкой и небольшая группа книг внизу, свободное кремовое поле.",
           "alt": "Фотографическая вырезка женщины с чашкой рядом с книгами на кремовой бумаге.",
           "source": "originals/cream-notes--01.png",
-          "actualSceneCount": 1
+          "actualSceneCount": 1,
+          "sourceSha256": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a"
         },
         {
           "id": "cream-notes--02",
@@ -94,7 +108,8 @@
           "note": "Маленькая прямоугольная фотография семьи и отдельно увеличенная вырезка чашки.",
           "alt": "Небольшой семейный снимок и крупная фотографическая чашка.",
           "source": "originals/cream-notes--02.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "bcd1d70db12722101bac4b4c10455d9710770c5d0f50c2313bcfe5384e375e45"
         },
         {
           "id": "cream-notes--03",
@@ -103,7 +118,8 @@
           "note": "Ростовая семейная вырезка с сумками и маленький кадр у поезда.",
           "alt": "Семья с дорожными сумками и один небольшой снимок поезда.",
           "source": "originals/cream-notes--03.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "d6224ccdbb245da2708df20a8900557da176e71936673f2a6027e8f0860ae714"
         },
         {
           "id": "cream-notes--04",
@@ -112,7 +128,8 @@
           "note": "Снимок совместного чтения и отдельная детская вырезка с рисунком.",
           "alt": "Прямоугольная фотография чтения и ребёнок с бумажным рисунком.",
           "source": "originals/cream-notes--04.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "39ac082576c82de6cb9e7b90390bc5980da8d9944e5ef9066c8a3f0b13d28f2d"
         },
         {
           "id": "cream-notes--05",
@@ -121,7 +138,8 @@
           "note": "Плоский конверт с двумя видимыми отпечатками и крупная деталь рук.",
           "alt": "Открытый бумажный конверт с фотографиями и снимок рук.",
           "source": "originals/cream-notes--05.png",
-          "actualSceneCount": 3
+          "actualSceneCount": 3,
+          "sourceSha256": "c82248439ced37d946326dd266c8e44c363280a4898485570dcd16aba2a54875"
         }
       ],
       "pageBounds": {
@@ -130,7 +148,15 @@
         "right": 0.954,
         "bottom": 0.904,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ]
     },
     {
       "id": "carpet-red",
@@ -150,7 +176,8 @@
           "note": "Чёрно-белая ростовая вырезка женщины в пальто и маленький снимок старого автобуса.",
           "alt": "Фигурная вырезка женщины в пальто, старый автобус и небольшой бордовый ковровый фрагмент.",
           "source": "originals/carpet-red--01.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85"
         },
         {
           "id": "carpet-red--02",
@@ -159,7 +186,8 @@
           "note": "Вырезка серванта соседствует с цветным детским портретом, не закрывая свободный фон.",
           "alt": "Старый сервант и спокойная детская вырезка на бумажной странице.",
           "source": "originals/carpet-red--02.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "70c022019e5afaf757c679def0fa1b7657aec973e1b3b54da906555fd16e4e95"
         },
         {
           "id": "carpet-red--03",
@@ -168,7 +196,8 @@
           "note": "Узкий семейный снимок и крупная фотографическая деталь рук с цветами.",
           "alt": "Семейный снимок и вырезка рук с небольшим букетом.",
           "source": "originals/carpet-red--03.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "0043fda24a7aebc55f064560ed7d235c2dc7447a100afe77c91c4bfb517ee239"
         },
         {
           "id": "carpet-red--04",
@@ -177,7 +206,8 @@
           "note": "Вырезка старого телевизора и один обычный семейный кадр.",
           "alt": "Бумажный коллаж со старым телевизором и семейной фотографией.",
           "source": "originals/carpet-red--04.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "47e65f568c3af442e7a4bf07dae3a48a3cecf80302c097656c1e4f27a13a9620"
         },
         {
           "id": "carpet-red--05",
@@ -186,7 +216,8 @@
           "note": "Низкая полоса старого автобуса и семейная фигура с сумкой на кремовом поле.",
           "alt": "Старый автобус и семья с сумкой в спокойном бумажном коллаже.",
           "source": "originals/carpet-red--05.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "eaa9c745b52537e485aab51ba7bb81f7b11108ae096ae4ea232f796a4c3076af"
         }
       ],
       "pageBounds": {
@@ -195,7 +226,15 @@
         "right": 0.964,
         "bottom": 0.927,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
     },
     {
       "id": "pencil-house",
@@ -215,7 +254,8 @@
           "note": "Ребёнок со спины дорисовывает большой контур дома рядом с двумя диагональными бумажными полями.",
           "alt": "Монохромная детская вырезка продолжает карандашную линию нарисованного дома.",
           "source": "originals/pencil-house--01.png",
-          "actualSceneCount": 1
+          "actualSceneCount": 1,
+          "sourceSha256": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c"
         },
         {
           "id": "pencil-house--02",
@@ -224,7 +264,8 @@
           "note": "Крупный спокойный профиль и нарисованные окна с двумя обычными прямоугольными отпечатками.",
           "alt": "Детский профиль и карандашные окна с небольшими фотографиями.",
           "source": "originals/pencil-house--02.png",
-          "actualSceneCount": 3
+          "actualSceneCount": 3,
+          "sourceSha256": "94c3c36b003d944eaa194a81f0f3d8549fb76e34b172b7fd596d24a0b0083270"
         },
         {
           "id": "pencil-house--03",
@@ -233,7 +274,8 @@
           "note": "Ростовая вырезка ребёнка с мелом, небольшой снимок старых кед и нарисованные классики.",
           "alt": "Ребёнок рисует мелом классики рядом с прямоугольным снимком старых кед.",
           "source": "originals/pencil-house--03.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "04b7941413b5469cfbdcca0eedbdc61acccb692bb17891858a0bd9bc3d263fe3"
         },
         {
           "id": "pencil-house--04",
@@ -242,7 +284,8 @@
           "note": "Прямоугольное фото за столом и одна увеличенная деталь линейки и рук.",
           "alt": "Снимок взрослого за столом и крупная деталь рук с линейкой.",
           "source": "originals/pencil-house--04.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "ce52ef79cb03c92b29f63437ea87cba9c96bf8b85ec0230d01d2f9157beaba2a"
         },
         {
           "id": "pencil-house--05",
@@ -251,7 +294,8 @@
           "note": "Семейная вырезка стоит на одной нарисованной линии, большое свободное серое поле.",
           "alt": "Семейные фигуры на карандашной линии рядом с простым рисунком дома.",
           "source": "originals/pencil-house--05.png",
-          "actualSceneCount": 1
+          "actualSceneCount": 1,
+          "sourceSha256": "81810f08899ec19f6d0db588d7caa80e2c019d63726c4a83014222958e0015e4"
         }
       ],
       "pageBounds": {
@@ -260,7 +304,15 @@
         "right": 0.959,
         "bottom": 0.917,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        1,
+        3,
+        2,
+        2,
+        1
+      ]
     },
     {
       "id": "spoon-days",
@@ -280,7 +332,8 @@
           "note": "Одна крупная детская голова с синей ложкой на носу внизу справа и много белого фона.",
           "alt": "Крупная цветная вырезка ребёнка с синей ложкой на носу и спокойным забавным выражением.",
           "source": "originals/spoon-days--01.png",
-          "actualSceneCount": 1
+          "actualSceneCount": 1,
+          "sourceSha256": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba"
         },
         {
           "id": "spoon-days--02",
@@ -289,7 +342,8 @@
           "note": "Одна небольшая ростовая фигура в слишком большой шапке слева, несколько простых синих штрихов.",
           "alt": "Ребёнок в большой шапке на свободной белой странице.",
           "source": "originals/spoon-days--02.png",
-          "actualSceneCount": 1
+          "actualSceneCount": 1,
+          "sourceSha256": "68e948a03eddb6761f8b7eccc9d5a09dbc0afc50141e4ac4b3f114ecd1a9fdc3"
         },
         {
           "id": "spoon-days--03",
@@ -298,7 +352,8 @@
           "note": "Маленький прямоугольный снимок двоих за столом и одна отдельная синяя ложка.",
           "alt": "Спокойные дети за чаем и вырезка синей ложки.",
           "source": "originals/spoon-days--03.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "5f827e58dbab066e28e4ce2995c0a57fff80742e4e577b3213403238c559276b"
         },
         {
           "id": "spoon-days--04",
@@ -307,7 +362,8 @@
           "note": "Одна ростовая вырезка с руками за спиной и пара линий синей ручкой.",
           "alt": "Ребёнок с руками за спиной на белом фоне с простыми синими линиями.",
           "source": "originals/spoon-days--04.png",
-          "actualSceneCount": 1
+          "actualSceneCount": 1,
+          "sourceSha256": "b3ae5603e73a4cb88db5deea1cc013f9d181e000e2568757fecd06f0613b93bb"
         },
         {
           "id": "spoon-days--05",
@@ -316,7 +372,8 @@
           "note": "Две разновозрастные фотографические головы по диагонали с короткой синей подписью.",
           "alt": "Два спокойных семейных портрета разных возрастов на белой бумаге.",
           "source": "originals/spoon-days--05.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "c1367eb77f7e1e03f3f6d1b3646735ab94acea97f687a23d516f6b7c179db3c3"
         }
       ],
       "pageBounds": {
@@ -325,7 +382,15 @@
         "right": 0.97,
         "bottom": 0.908,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ]
     },
     {
       "id": "notebook-days",
@@ -345,7 +410,8 @@
           "note": "Детская вырезка за столом и увеличенный бумажный самолётик на тетрадном поле.",
           "alt": "Ребёнок за столом рядом с плоской вырезкой бумажного самолётика.",
           "source": "originals/notebook-days--01.png",
-          "actualSceneCount": 1
+          "actualSceneCount": 1,
+          "sourceSha256": "507313df097ff1fa369c8ef31160a1918c06ca1df09297242765be3420971c13"
         },
         {
           "id": "notebook-days--02",
@@ -353,7 +419,9 @@
           "title": "Первая пятёрка",
           "note": "Маленький школьный отпечаток и крупная деталь руки с карандашом, без оценок цифрами.",
           "alt": "Школьный снимок и фотографическая деталь руки с карандашом.",
-          "source": "originals/notebook-days--02.png"
+          "source": "originals/notebook-days--02.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "817ae2715815ec532c8000404c74b74c859080f0048543727dcc452ab0b963cf"
         },
         {
           "id": "notebook-days--03",
@@ -361,7 +429,9 @@
           "title": "Большая перемена",
           "note": "Две детские фигуры у края и один небольшой двор в прямоугольном отпечатке.",
           "alt": "Двое детей и небольшой снимок школьного двора.",
-          "source": "originals/notebook-days--03.png"
+          "source": "originals/notebook-days--03.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "7d55dfdca183c4988136da201ecbc2b8b9901a1069dbbc62d4ee0a8a69e86b31"
         },
         {
           "id": "notebook-days--04",
@@ -369,7 +439,9 @@
           "title": "Урок рисования",
           "note": "Один вид сверху на детский стол, отдельная вырезка стаканчика с карандашами.",
           "alt": "Фотография детского стола и стаканчик с карандашами.",
-          "source": "originals/notebook-days--04.png"
+          "source": "originals/notebook-days--04.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "6e88e05868b02b9a48681f2ebb19cfe44ca53c69dcfa9c8727dc32c7ffa1dd6e"
         },
         {
           "id": "notebook-days--05",
@@ -377,7 +449,9 @@
           "title": "На последней парте",
           "note": "Низкая широкая вырезка школьной парты с детьми и пустое тетрадное поле.",
           "alt": "Дети за школьной партой на бумаге в мелкую клетку.",
-          "source": "originals/notebook-days--05.png"
+          "source": "originals/notebook-days--05.png",
+          "actualSceneCount": 1,
+          "sourceSha256": "76ba99725cf92dc5877e1955b10a9e5f52ec65d9e793567c2aff77cb193338a8"
         }
       ],
       "pageBounds": {
@@ -386,7 +460,15 @@
         "right": 0.962,
         "bottom": 0.921,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ]
     },
     {
       "id": "family-xerox",
@@ -406,7 +488,8 @@
           "note": "Растровый семейный снимок и большая вырезка домашнего стула с одним охристым акцентом.",
           "alt": "Чёрно-белый семейный отпечаток и вырезка стула на газетной бумаге.",
           "source": "originals/family-xerox--01.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "9a8ef08a3412a09a78d1d190c952a70c71dcc321541d36c5fa43d6f37833ab5e"
         },
         {
           "id": "family-xerox--02",
@@ -414,7 +497,9 @@
           "title": "Все во дворе",
           "note": "Низкая широкая группа соседей и один маленький детский профиль, без газетных колонок.",
           "alt": "Семейная группа во дворе и небольшой детский профиль.",
-          "source": "originals/family-xerox--02.png"
+          "source": "originals/family-xerox--02.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "bc74deb64feaeff9e75af254c6eda4c240d2a2457b5c3126977526c11329fbf0"
         },
         {
           "id": "family-xerox--03",
@@ -422,7 +507,9 @@
           "title": "Записки на кухне",
           "note": "Крупная растрированная рука с запиской и небольшой прямоугольный кухонный снимок.",
           "alt": "Рука с листком бумаги и маленький кухонный снимок.",
-          "source": "originals/family-xerox--03.png"
+          "source": "originals/family-xerox--03.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "c7501e4d1d64ab435d9efe070998d11f0955e7e8507fb19bce7bda584990b570"
         },
         {
           "id": "family-xerox--04",
@@ -430,7 +517,9 @@
           "title": "Субботний рынок",
           "note": "Фигурная вырезка взрослого с сетчатой сумкой и прямоугольная деталь яблок.",
           "alt": "Взрослый с авоськой и небольшой снимок яблок.",
-          "source": "originals/family-xerox--04.png"
+          "source": "originals/family-xerox--04.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "ae52b70697f1b87b9170850d4103b87bc0f68855e1d86937b5b3b0f2b6301dc3"
         },
         {
           "id": "family-xerox--05",
@@ -438,7 +527,9 @@
           "title": "Домашняя хроника",
           "note": "Два узких фотоснимка разного размера и одна крупная вырезка старого чайника.",
           "alt": "Чёрно-белые домашние фотографии и вырезка чайника.",
-          "source": "originals/family-xerox--05.png"
+          "source": "originals/family-xerox--05.png",
+          "actualSceneCount": 3,
+          "sourceSha256": "65a0111839e7ec6e6aff9dc6961f4fb1b9ce807dba0b5e80ac56f0f332690100"
         }
       ],
       "pageBounds": {
@@ -447,7 +538,15 @@
         "right": 0.966,
         "bottom": 0.92,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ]
     },
     {
       "id": "film-weekend",
@@ -467,15 +566,18 @@
           "note": "Одна плоская контактная полоса с тремя семейными сценами и пустым кадром у сгиба.",
           "alt": "Три семейные сцены в одной горизонтальной полосе фотоплёнки.",
           "source": "originals/film-weekend--01.png",
-          "actualSceneCount": 3
+          "actualSceneCount": 3,
+          "sourceSha256": "18db77a283a84c66622bb711b953b060f3850e46a936abb7164545eb537a54f7"
         },
         {
           "id": "film-weekend--02",
           "page": 2,
           "title": "Утро на кухне",
-          "note": "Один крупный необрамлённый матовый кадр и две пустые рамки плёнки сбоку.",
-          "alt": "Крупный семейный снимок кухни рядом с пустым фрагментом фотоплёнки.",
-          "source": "originals/film-weekend--02.png"
+          "note": "Семейный матовый отпечаток и два пустых кадра плёнки на свободном сером поле.",
+          "alt": "Семейный снимок на кухне рядом с пустым вертикальным фрагментом фотоплёнки.",
+          "source": "originals/film-weekend--02.png",
+          "actualSceneCount": 1,
+          "sourceSha256": "50bf8c161946528c23098aa3cdbc03f3ff2f7b24ac5a0ecb2f723b803c4cc90e"
         },
         {
           "id": "film-weekend--03",
@@ -483,7 +585,9 @@
           "title": "Кадр со двора",
           "note": "Фигурная вырезка ребёнка и один вертикальный контактный диптих с пустыми полями.",
           "alt": "Детская вырезка рядом с двумя маленькими кадрами двора.",
-          "source": "originals/film-weekend--03.png"
+          "source": "originals/film-weekend--03.png",
+          "actualSceneCount": 3,
+          "sourceSha256": "3e0a131c8665cfbc3dfd73ebf6a9f34e615f4d8f879ad1f5d5077d4752ef64fa"
         },
         {
           "id": "film-weekend--04",
@@ -491,7 +595,9 @@
           "title": "Почти получилось",
           "note": "Два снимка одного простого жеста с разным масштабом и маленькая деталь края плёнки.",
           "alt": "Два спокойных снимка семейного жеста на светлом фотокартоне.",
-          "source": "originals/film-weekend--04.png"
+          "source": "originals/film-weekend--04.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "4d4d0b84c73281359d164e96e626a2749d098b432d938d130aff31eeed2642eb"
         },
         {
           "id": "film-weekend--05",
@@ -499,7 +605,9 @@
           "title": "Последний кадр",
           "note": "Один широкий семейный кадр справа, слева низкая вырезка фотоконверта.",
           "alt": "Большой семейный снимок и плоский конверт для фотоплёнки.",
-          "source": "originals/film-weekend--05.png"
+          "source": "originals/film-weekend--05.png",
+          "actualSceneCount": 1,
+          "sourceSha256": "d3beee380a11d3508379918b03bcffe9c7b635b9f734b5d8c4d4b8765d35aae5"
         }
       ],
       "pageBounds": {
@@ -508,7 +616,15 @@
         "right": 0.967,
         "bottom": 0.92,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        3,
+        1,
+        3,
+        2,
+        1
+      ]
     },
     {
       "id": "wrapper-memories",
@@ -528,7 +644,8 @@
           "note": "Небольшая детская вырезка с пиалой ягод и семейный отпечаток рядом с двумя тонкими фантиками.",
           "alt": "Ребёнок с ягодами и маленький семейный снимок с бумажными фантиками.",
           "source": "originals/wrapper-memories--01.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4"
         },
         {
           "id": "wrapper-memories--02",
@@ -536,7 +653,9 @@
           "title": "На кухонной полке",
           "note": "Большая плоская упаковочная вырезка и один семейный снимок у полки.",
           "alt": "Фрагмент бытовой упаковки и небольшой кухонный семейный снимок.",
-          "source": "originals/wrapper-memories--02.png"
+          "source": "originals/wrapper-memories--02.png",
+          "actualSceneCount": 1,
+          "sourceSha256": "be9bf6510b724aa5550cad72649348173f65caa0578b7c40d8f989132c3f2a22"
         },
         {
           "id": "wrapper-memories--03",
@@ -544,7 +663,9 @@
           "title": "Чай с вареньем",
           "note": "Вырезка руки с ложкой варенья и один прямоугольный портрет за чаем.",
           "alt": "Рука с вареньем и спокойный семейный портрет.",
-          "source": "originals/wrapper-memories--03.png"
+          "source": "originals/wrapper-memories--03.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "7dfbd8e6f4920b51914ea12a3ecf2d456a70cbdc4e18ab467246f780fbb0902f"
         },
         {
           "id": "wrapper-memories--04",
@@ -552,7 +673,9 @@
           "title": "После магазина",
           "note": "Взрослый и ребёнок с простой бумажной сумкой на свободном фоне, два обрывка упаковки.",
           "alt": "Семейные фигуры с бумажной сумкой и небрандированные упаковочные обрывки.",
-          "source": "originals/wrapper-memories--04.png"
+          "source": "originals/wrapper-memories--04.png",
+          "actualSceneCount": 1,
+          "sourceSha256": "79d27e32779b3dcd6b044b54bd73e756c088fee97304578dbfd2a32cb3d59f1c"
         },
         {
           "id": "wrapper-memories--05",
@@ -560,7 +683,9 @@
           "title": "Оставили фантик",
           "note": "Один маленький детский профиль и плоский раскрытый фантик с фотографией чашки рядом.",
           "alt": "Небольшой детский профиль, раскрытый бумажный фантик и снимок чашки.",
-          "source": "originals/wrapper-memories--05.png"
+          "source": "originals/wrapper-memories--05.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "4ae3f5ed468bca3a26416c485ab587178d6d9d10bee5e7e6f83faa59a60ece94"
         }
       ],
       "pageBounds": {
@@ -569,7 +694,15 @@
         "right": 0.959,
         "bottom": 0.924,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
     },
     {
       "id": "two-inks",
@@ -589,7 +722,8 @@
           "note": "Двухкрасочная деталь рук и маленькая вырезка ребёнка с игрушкой на плоских цветных обрывках.",
           "alt": "Растровые руки и небольшая детская фигура в двухкрасочном бумажном коллаже.",
           "source": "originals/two-inks--01.png",
-          "actualSceneCount": 2
+          "actualSceneCount": 2,
+          "sourceSha256": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799"
         },
         {
           "id": "two-inks--02",
@@ -597,15 +731,19 @@
           "title": "Красный кораблик",
           "note": "Один ребёнок и крупный бумажный кораблик, отпечатанные разными красками.",
           "alt": "Детская вырезка и бумажный кораблик в двухкрасочном растре.",
-          "source": "originals/two-inks--02.png"
+          "source": "originals/two-inks--02.png",
+          "actualSceneCount": 1,
+          "sourceSha256": "ffff44d4781a81560aefc33e592351dc7ba19de0385110e84bf93d44982b80e9"
         },
         {
           "id": "two-inks--03",
           "page": 3,
           "title": "Летний силуэт",
-          "note": "Одна крупная семейная тень-фотосцена и маленькая ладонь с листком.",
-          "alt": "Семейная фотосцена и маленькая фотографическая деталь ладони.",
-          "source": "originals/two-inks--03.png"
+          "note": "Семейная сцена у воды и ладонь с листком в двух печатных красках.",
+          "alt": "Семья стоит у воды рядом с растрированной вырезкой ладони с листком.",
+          "source": "originals/two-inks--03.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "d6d7568f2de125c9d5f0d0f4a9c28f0c81a79046310ca48d0d226e96ee12e23a"
         },
         {
           "id": "two-inks--04",
@@ -613,7 +751,9 @@
           "title": "По дороге домой",
           "note": "Две ростовые семейные фигуры по внешним краям и широкая плоская цветная дорожка.",
           "alt": "Семейные фигуры по краям бумажного коллажа с цветной полосой.",
-          "source": "originals/two-inks--04.png"
+          "source": "originals/two-inks--04.png",
+          "actualSceneCount": 2,
+          "sourceSha256": "ae143c871769a1b7d1943684f057b3dd6d9f02becd189684a6a4a1fb36ee4ebe"
         },
         {
           "id": "two-inks--05",
@@ -621,7 +761,9 @@
           "title": "Собрались вместе",
           "note": "Один широкий прямоугольный групповой кадр и пустые цветные поля разных размеров.",
           "alt": "Семейный групповой снимок в спокойном двухкрасочном печатном коллаже.",
-          "source": "originals/two-inks--05.png"
+          "source": "originals/two-inks--05.png",
+          "actualSceneCount": 1,
+          "sourceSha256": "a173c8f3dbaad909320f7750f0b447ff9018c80dfd648a40964fa569e316adf6"
         }
       ],
       "pageBounds": {
@@ -630,7 +772,15 @@
         "right": 0.957,
         "bottom": 0.921,
         "gutter": 0.5
-      }
+      },
+      "status": "complete",
+      "actualSceneCounts": [
+        2,
+        1,
+        2,
+        2,
+        1
+      ]
     }
   ]
 }

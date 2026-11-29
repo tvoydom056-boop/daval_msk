@@ -1,0 +1,991 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-29",
+  "reviewer": "GPT Codex worker project_album_context",
+  "scope": [
+    "individual-full-PNG",
+    "five-page-contact-comparison"
+  ],
+  "userApproval": false,
+  "basis": "Frozen reviewed per-output records, verified against current PNG bytes before binding acceptance.",
+  "frozenReviewStates": [
+    {
+      "id": "garden-travel-state",
+      "sha256": "613e7145beb01397e4666315d98fac221e50cb535e85a4e61796efdfe9f8a55e",
+      "entryCount": 40
+    },
+    {
+      "id": "archive-state",
+      "sha256": "d3554034fc78a6ed329033a063589f917c80dec188893e541c6e8e29b54647d2",
+      "entryCount": 20
+    }
+  ],
+  "entryCount": 60,
+  "albumCount": 15,
+  "entries": [
+    {
+      "id": "dacha-calendar--02",
+      "albumId": "dacha-calendar",
+      "page": 2,
+      "source": "originals/dacha-calendar--02.png",
+      "sourceSha256": "b6a6f316ace2f44b3e6b8a9a361c7f6cf33bedf4a05f3424bda07efc06fbfdc7",
+      "bytes": 3320635,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "dacha-calendar--03",
+      "albumId": "dacha-calendar",
+      "page": 3,
+      "source": "originals/dacha-calendar--03.png",
+      "sourceSha256": "4eda76455c9479c7d86ba3890c1687dd085168441cee4b7e8cc08bbba029d08c",
+      "bytes": 3183888,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "dacha-calendar--04",
+      "albumId": "dacha-calendar",
+      "page": 4,
+      "source": "originals/dacha-calendar--04.png",
+      "sourceSha256": "bd82c51bed09bc05966abc60d80232ad767b9aafddf1add3e842d0985770d201",
+      "bytes": 3319909,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "dacha-calendar--05",
+      "albumId": "dacha-calendar",
+      "page": 5,
+      "source": "originals/dacha-calendar--05.png",
+      "sourceSha256": "0ee060ebc9980563b0f0c2d70dc126af4c74c07b472329cad79305b2fe9ccf1d",
+      "bytes": 3258792,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "dark-velvet--02",
+      "albumId": "dark-velvet",
+      "page": 2,
+      "source": "originals/dark-velvet--02.png",
+      "sourceSha256": "1be03aff45153b8ba32881583f5276569f97b95dfb1b42192d37850f9cad56a8",
+      "bytes": 2869912,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "dark-velvet--03",
+      "albumId": "dark-velvet",
+      "page": 3,
+      "source": "originals/dark-velvet--03.png",
+      "sourceSha256": "adf55c2ae218b4f7bee1a75d4bfe7fb50718e7a629a717240eb1f9204492ad90",
+      "bytes": 2821128,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "dark-velvet--04",
+      "albumId": "dark-velvet",
+      "page": 4,
+      "source": "originals/dark-velvet--04.png",
+      "sourceSha256": "1beec2c25e44c6af9b0b340cdfd06c7ae7846a32b9f7c2c9d136a4c1541d1222",
+      "bytes": 2868479,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "dark-velvet--05",
+      "albumId": "dark-velvet",
+      "page": 5,
+      "source": "originals/dark-velvet--05.png",
+      "sourceSha256": "8707ce07443f239078d45b0e6889808c3609946aed6bd26d8460d556a91be38a",
+      "bytes": 2866076,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "family-date-ribbon--02",
+      "albumId": "family-date-ribbon",
+      "page": 2,
+      "source": "originals/family-date-ribbon--02.png",
+      "sourceSha256": "7547e1356c509ceb92fac64606e1738a994bf9d0712fe731156faf8e285cc703",
+      "bytes": 3148508,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "family-date-ribbon--03",
+      "albumId": "family-date-ribbon",
+      "page": 3,
+      "source": "originals/family-date-ribbon--03.png",
+      "sourceSha256": "fd375a5befd12606ef77b4f318106589c5a52fdbbbd3e30d2b398857fdae03b3",
+      "bytes": 3083323,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "family-date-ribbon--04",
+      "albumId": "family-date-ribbon",
+      "page": 4,
+      "source": "originals/family-date-ribbon--04.png",
+      "sourceSha256": "1646767fff4dd37adf33943a06ea7b6d8a65508c7b2999f5a14a4b8b6a63c71b",
+      "bytes": 3151349,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "family-date-ribbon--05",
+      "albumId": "family-date-ribbon",
+      "page": 5,
+      "source": "originals/family-date-ribbon--05.png",
+      "sourceSha256": "889dd818aa470a0c9ba2846daf36b98f5e779b3dfc5892ad1c2442c0d36d2442",
+      "bytes": 3157156,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "good-round-day--02",
+      "albumId": "good-round-day",
+      "page": 2,
+      "source": "originals/good-round-day--02.png",
+      "sourceSha256": "dd81ecac3e8440d9b138838fd5ab1c0d36ab0ab9e63ad2270d947c9493f3cbcb",
+      "bytes": 2989239,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "good-round-day--03",
+      "albumId": "good-round-day",
+      "page": 3,
+      "source": "originals/good-round-day--03.png",
+      "sourceSha256": "ca7eed34ea4d717d7e6ee08aa31b3c0a8476b21c0f03c39d4c78e12b2c58043e",
+      "bytes": 3015952,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "good-round-day--04",
+      "albumId": "good-round-day",
+      "page": 4,
+      "source": "originals/good-round-day--04.png",
+      "sourceSha256": "8ab9b871b6ad77dc21faca1061a87dcd387dbdbd3c605fca49a3579be0238843",
+      "bytes": 2981773,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "good-round-day--05",
+      "albumId": "good-round-day",
+      "page": 5,
+      "source": "originals/good-round-day--05.png",
+      "sourceSha256": "cb5389033da628bee5fcaa4e6f4c31ce0f4a7a882d9286c4c0839b34aaaea9f5",
+      "bytes": 3069754,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "inventory-of-precious--02",
+      "albumId": "inventory-of-precious",
+      "page": 2,
+      "source": "originals/inventory-of-precious--02.png",
+      "sourceSha256": "15c898f1d13078d7e8788273406553802fea22928c1b70288ecdd704ee30f6d7",
+      "bytes": 3346471,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "inventory-of-precious--03",
+      "albumId": "inventory-of-precious",
+      "page": 3,
+      "source": "originals/inventory-of-precious--03.png",
+      "sourceSha256": "848a792d99f4ef4e00e1867571223a7921db6c8d21f8066a4c34b3d7706f5aaa",
+      "bytes": 3342026,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "inventory-of-precious--04",
+      "albumId": "inventory-of-precious",
+      "page": 4,
+      "source": "originals/inventory-of-precious--04.png",
+      "sourceSha256": "6bf2306021667bc222ff99465991f55427b2e3853e8539ae7e9d52f2713aff7c",
+      "bytes": 3228145,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "inventory-of-precious--05",
+      "albumId": "inventory-of-precious",
+      "page": 5,
+      "source": "originals/inventory-of-precious--05.png",
+      "sourceSha256": "9d7766f26ef6bb9002c2d43664fca9ada26ecd647588867ef6a8d283ce5d1bc9",
+      "bytes": 3424353,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "letter-between-years--02",
+      "albumId": "letter-between-years",
+      "page": 2,
+      "source": "originals/letter-between-years--02.png",
+      "sourceSha256": "ede4275d74a96fa2f6f5a1ac3080bff5acc6d5dbe2e758c9a02162bfa955b347",
+      "bytes": 2964750,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "letter-between-years--03",
+      "albumId": "letter-between-years",
+      "page": 3,
+      "source": "originals/letter-between-years--03.png",
+      "sourceSha256": "b899a038fc96c972a72ff3e4837cfd69bf04118421576dd5ece83c3aa3b6a55a",
+      "bytes": 3013099,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "letter-between-years--04",
+      "albumId": "letter-between-years",
+      "page": 4,
+      "source": "originals/letter-between-years--04.png",
+      "sourceSha256": "1a68168fbb0948948a4d9fca5021eb396f55752df1285aac07f2ef183fb06e24",
+      "bytes": 3003962,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "letter-between-years--05",
+      "albumId": "letter-between-years",
+      "page": 5,
+      "source": "originals/letter-between-years--05.png",
+      "sourceSha256": "fc9508e01749eb935484c23d3ea1e67235829462230f1316981d089695aea34c",
+      "bytes": 3016478,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "linen-suitcase--02",
+      "albumId": "linen-suitcase",
+      "page": 2,
+      "source": "originals/linen-suitcase--02.png",
+      "sourceSha256": "c995ee8f05d2869deb48103b6c046fc6b6890ab2837a9a4e29641fec5e5cf3d0",
+      "bytes": 3389684,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "linen-suitcase--03",
+      "albumId": "linen-suitcase",
+      "page": 3,
+      "source": "originals/linen-suitcase--03.png",
+      "sourceSha256": "b89a0ce3cb6143d7f08406d928ea847bb57fcd916c1eb09dd257cbcb2cbdc920",
+      "bytes": 3541792,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "linen-suitcase--04",
+      "albumId": "linen-suitcase",
+      "page": 4,
+      "source": "originals/linen-suitcase--04.png",
+      "sourceSha256": "a34f6f720ae6f1fb8f1d4944c8ccdd6b8f568a29148de15ce57c655d9bf11302",
+      "bytes": 3364568,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "linen-suitcase--05",
+      "albumId": "linen-suitcase",
+      "page": 5,
+      "source": "originals/linen-suitcase--05.png",
+      "sourceSha256": "0f2a084fed4ffa22af3614b7e6df8242f1fe522afbe9c346d0f9fd6c70c81e21",
+      "bytes": 3436725,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "open-air-morning--02",
+      "albumId": "open-air-morning",
+      "page": 2,
+      "source": "originals/open-air-morning--02.png",
+      "sourceSha256": "45014bb4efc1fab50811f149162da229f999e4c63affdafa0a47851747ce8ea3",
+      "bytes": 3197325,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "open-air-morning--03",
+      "albumId": "open-air-morning",
+      "page": 3,
+      "source": "originals/open-air-morning--03.png",
+      "sourceSha256": "0d9ef57e127ef97086e21b9a4c3afc2b7c1a76909d2a1b21a1af55dee7f62c22",
+      "bytes": 3370869,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "open-air-morning--04",
+      "albumId": "open-air-morning",
+      "page": 4,
+      "source": "originals/open-air-morning--04.png",
+      "sourceSha256": "5440ef3c443dcf9ae691234f04f3c7cc4502c6b384b0b72082858a306711b2bb",
+      "bytes": 3315289,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "open-air-morning--05",
+      "albumId": "open-air-morning",
+      "page": 5,
+      "source": "originals/open-air-morning--05.png",
+      "sourceSha256": "24a6a589ffaa97f228b38420379878e334de2f0dc59c3cd392fe047f5de9b1f9",
+      "bytes": 3240729,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "photo-reverse--02",
+      "albumId": "photo-reverse",
+      "page": 2,
+      "source": "originals/photo-reverse--02.png",
+      "sourceSha256": "bb89df1a9e4d171e38faa4df38f47029253807bb5b497a14db347d608eaf97a8",
+      "bytes": 2922078,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "photo-reverse--03",
+      "albumId": "photo-reverse",
+      "page": 3,
+      "source": "originals/photo-reverse--03.png",
+      "sourceSha256": "f9bd240ea7ae5becaf80866f84e8b4033c450001ebca024b75c641f9f2907845",
+      "bytes": 3255982,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "photo-reverse--04",
+      "albumId": "photo-reverse",
+      "page": 4,
+      "source": "originals/photo-reverse--04.png",
+      "sourceSha256": "8a50c350dc6ad95f491ad713b9386be59b90c1f5a8e47943d4fff31a2996fedd",
+      "bytes": 3066285,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "photo-reverse--05",
+      "albumId": "photo-reverse",
+      "page": 5,
+      "source": "originals/photo-reverse--05.png",
+      "sourceSha256": "d7465d4ce871ae6bddc24153dc8c804b832e040474edcc7a63fc93eeb0255510",
+      "bytes": 2865100,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "road-home--02",
+      "albumId": "road-home",
+      "page": 2,
+      "source": "originals/road-home--02.png",
+      "sourceSha256": "718cf934ca4b60bef0be6f11499a2d042b2827ebc984d6c1804fb694f3650a91",
+      "bytes": 3155533,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "road-home--03",
+      "albumId": "road-home",
+      "page": 3,
+      "source": "originals/road-home--03.png",
+      "sourceSha256": "868981dede83aef683760f0d08845328867bf0fcb540ec0574000e6abeeb037a",
+      "bytes": 3248275,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "road-home--04",
+      "albumId": "road-home",
+      "page": 4,
+      "source": "originals/road-home--04.png",
+      "sourceSha256": "2f84f7944a8fc46d40e24206cded4287452b32300ddbae0df1fa489ca8ab8efd",
+      "bytes": 3360733,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "road-home--05",
+      "albumId": "road-home",
+      "page": 5,
+      "source": "originals/road-home--05.png",
+      "sourceSha256": "033d33ddad7a9091f5078847179efb7e31b8cc7c489d5a26904c80fa89bd9f46",
+      "bytes": 3316711,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "shore-between-pages--02",
+      "albumId": "shore-between-pages",
+      "page": 2,
+      "source": "originals/shore-between-pages--02.png",
+      "sourceSha256": "65cf23da6b365a7da8c45133a1cf2b639d9d53118de1b418838a6dd0e751917f",
+      "bytes": 2983595,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "shore-between-pages--03",
+      "albumId": "shore-between-pages",
+      "page": 3,
+      "source": "originals/shore-between-pages--03.png",
+      "sourceSha256": "53944bd706d2a795ffd9874482def16cc3390546fb5b6979bf0af4755e112cdc",
+      "bytes": 2985424,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "shore-between-pages--04",
+      "albumId": "shore-between-pages",
+      "page": 4,
+      "source": "originals/shore-between-pages--04.png",
+      "sourceSha256": "71af7c6ceb16d57a61284d6dec3da9bb6cf2107014e25563e7d5d732292a6c6e",
+      "bytes": 2963829,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "shore-between-pages--05",
+      "albumId": "shore-between-pages",
+      "page": 5,
+      "source": "originals/shore-between-pages--05.png",
+      "sourceSha256": "5fc41203aa13ab899dd82f9ef9818d9bc3dbca328724f22095b8f15883b68146",
+      "bytes": 2915891,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "summer-herbs--02",
+      "albumId": "summer-herbs",
+      "page": 2,
+      "source": "originals/summer-herbs--02.png",
+      "sourceSha256": "16a91248edc523a7e497a8dd9ffceaf2790ca8c34d88c8cfb964732db77426b2",
+      "bytes": 3013314,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "summer-herbs--03",
+      "albumId": "summer-herbs",
+      "page": 3,
+      "source": "originals/summer-herbs--03.png",
+      "sourceSha256": "d9da2bfca34ee3866f4ac500b58b43e6bdb87322c2dbf5417fbc6d25bb69a0e4",
+      "bytes": 3031534,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "summer-herbs--04",
+      "albumId": "summer-herbs",
+      "page": 4,
+      "source": "originals/summer-herbs--04.png",
+      "sourceSha256": "4609ddf96576cc9f8c0e821107249eee64ffa83e8f6961ebcd273ff346dc7ba3",
+      "bytes": 3048540,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "summer-herbs--05",
+      "albumId": "summer-herbs",
+      "page": 5,
+      "source": "originals/summer-herbs--05.png",
+      "sourceSha256": "dc61a1ddf24c92d7ef36123ebeba3b4ba80c06f842392a7ec2f8c19fd07a497a",
+      "bytes": 2977171,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "summer-pockets--02",
+      "albumId": "summer-pockets",
+      "page": 2,
+      "source": "originals/summer-pockets--02.png",
+      "sourceSha256": "9b02543ddcb240a07f5e171ede5c5669272afea8f431e38eb6cae40709501622",
+      "bytes": 2981301,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "summer-pockets--03",
+      "albumId": "summer-pockets",
+      "page": 3,
+      "source": "originals/summer-pockets--03.png",
+      "sourceSha256": "2a3b7c7979b2320023fb1713b6c722a7e2e77983715d01c4a92b485189b427e7",
+      "bytes": 2940515,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "summer-pockets--04",
+      "albumId": "summer-pockets",
+      "page": 4,
+      "source": "originals/summer-pockets--04.png",
+      "sourceSha256": "345850046a149749ec62dbaf37919ed159cd0bd343acfe7b06ce702d90eed7d1",
+      "bytes": 2981550,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "summer-pockets--05",
+      "albumId": "summer-pockets",
+      "page": 5,
+      "source": "originals/summer-pockets--05.png",
+      "sourceSha256": "5673b9b78ef65a1121600d1ac7fd1e21b5fcb917e5a792b52bf7eac38c28b9ff",
+      "bytes": 2911337,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "sunny-windowsill--02",
+      "albumId": "sunny-windowsill",
+      "page": 2,
+      "source": "originals/sunny-windowsill--02.png",
+      "sourceSha256": "cbf71bd98fd660f3cf3b69f317ece099f65274a8b336dfc60e44f861a52fd168",
+      "bytes": 2867991,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "sunny-windowsill--03",
+      "albumId": "sunny-windowsill",
+      "page": 3,
+      "source": "originals/sunny-windowsill--03.png",
+      "sourceSha256": "3fa2a3a1ba73df4c35a1f7d22bb2e369c95596b195e3f04808bba9fbfb14b0a3",
+      "bytes": 3198372,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "sunny-windowsill--04",
+      "albumId": "sunny-windowsill",
+      "page": 4,
+      "source": "originals/sunny-windowsill--04.png",
+      "sourceSha256": "24b1516eb3570125326cca0805f8725f505236f73d00ac93120985afeb41a9a4",
+      "bytes": 3279236,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "sunny-windowsill--05",
+      "albumId": "sunny-windowsill",
+      "page": 5,
+      "source": "originals/sunny-windowsill--05.png",
+      "sourceSha256": "07a2bf9e42b8f7b136a4f0b2e86f04036fa6227c86645a371b8229a08141dfa8",
+      "bytes": 2708755,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "train-windows--02",
+      "albumId": "train-windows",
+      "page": 2,
+      "source": "originals/train-windows--02.png",
+      "sourceSha256": "340db3ee7f2d736e67d79209e8f1d11faf695f832e98f954807c2ea0e595f319",
+      "bytes": 3354866,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "train-windows--03",
+      "albumId": "train-windows",
+      "page": 3,
+      "source": "originals/train-windows--03.png",
+      "sourceSha256": "b5e384a25f7b14ee1101cbf2458c19d349e8b7cd20c1f3c25da80fcc329a1a4e",
+      "bytes": 3578070,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "train-windows--04",
+      "albumId": "train-windows",
+      "page": 4,
+      "source": "originals/train-windows--04.png",
+      "sourceSha256": "ec463eb81684803e3c614b91af5eda512e16d34cf3de749c6d1201d6f090ca19",
+      "bytes": 3464746,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    },
+    {
+      "id": "train-windows--05",
+      "albumId": "train-windows",
+      "page": 5,
+      "source": "originals/train-windows--05.png",
+      "sourceSha256": "bb13f8f8cfb7e4f7d20054ef5b727164b3332bc9c8b6733198822894463f8bf3",
+      "bytes": 3405213,
+      "width": 1536,
+      "height": 1024,
+      "scope": [
+        "individual-full-PNG",
+        "five-page-contact-comparison"
+      ],
+      "accepted": true,
+      "userApproval": false
+    }
+  ],
+  "limits": [
+    "GPT visual acceptance does not represent user approval.",
+    "Reader animation and final browser QA are outside this receipt."
+  ]
+}

@@ -16,9 +16,26 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Cream fibrous paper, soft pale-blue watercolor washes and pigment hand/foot stamps, delicate golden-yellow stitched thread with a small blue gauze scrap and the same muted blue cloth binding. Warm, light and airy.\nLEFT one medium landscape rectangular print of a toddler carefully stepping between two seated parents, all complete heads and hair within x160..650, calm attentive closed mouths. RIGHT two small separated rectangular detail prints: first shoes, then an adult hand gently holding a child's hand. THREE scenes. Connect them with a restrained yellow stitched trail and a few pale-blue watercolor marks, not a large puddle-foot cutout from Image1. Open cream paper at center.\nONLY exact Russian page title: “Шаг за шагом”. Put it in one or two short lines on the upper RIGHT leaf, modest readable lettering that matches the reference ink/thread, entirely within x900..1380. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.\nNEW PAGE TITLE: 'Шаг за шагом'. Replace all previous titles with exactly this title. Keep every complete head and all hair at least40px INSIDE every photo border as well as60px from the center gutter. No cropped crowns, no tight face crops.\nCOMPACT TITLE LAYOUT: Шаг за шагом. Slash means line break only, never print the slash. Keep the whole title in its requested box, do not enlarge it toward the spine. In every photograph with people, use a wider camera view and leave the upper one-fifth of the photo as visible background above every complete head and hair; no hair touching a photo border.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false,
-      "status": "planned",
-      "plannedPhotoSceneCount": 3
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "c505ff531364d2c23a8a67e26b2a0b12cdec209373d06828fa3cc4521d851068",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/yellow-thread--02-v1.png",
+          "reason": "Corrected composition or full head/title clearance",
+          "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET. Make one safety correction ONLY inside the large LEFT family photograph: zoom out its family group by about12%, keeping everyone and the original scene, so every complete head and ALL hair are comfortably inside x200..665 and there is photographic background around them. The mother's rightmost bun/hair must end before x665, leaving over100px to the center spine x768. Keep the toddler taking the same supported step, natural hands and calm closed lips. Preserve the left photograph's exact outer paper frame, both right detail photographs, the exact title “Шаг за шагом”, all paper/watercolor/gauze/yellow stitches, blue binding, camera/table/light and every other part unchanged. Same complete1536x1024 whole book.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
     },
     {
       "id": "yellow-thread--03",
@@ -34,9 +51,17 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Cream fibrous paper, soft pale-blue watercolor washes and pigment hand/foot stamps, delicate golden-yellow stitched thread with a small blue gauze scrap and the same muted blue cloth binding. Warm, light and airy.\nRIGHT one large ordinary rectangular photograph of a quiet child holding up blue-pigment palms after painting at a cream table, complete head wholly x1100..1320, lips closed. LEFT mostly blank fibrous paper with two pale-blue HANDPRINT stamps and a tiny yellow stitched sun outline. ONE photographic scene only. No footprints, no photo grid, no circular aperture. Retain the delicate gauze and watercolor/stitched material identity, with ample breathing room.\nONLY exact Russian page title: “Солнечные ладони”. Put it in one or two short lines on the upper LEFT leaf, modest readable lettering that matches the reference ink/thread, entirely within x160..650. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.\nNEW PAGE TITLE: 'Солнечные ладони'. Replace all previous titles with exactly this title. Keep every complete head and all hair at least40px INSIDE every photo border as well as60px from the center gutter. No cropped crowns, no tight face crops.\nCOMPACT TITLE LAYOUT: Солнечные / ладони. Slash means line break only, never print the slash. Keep the whole title in its requested box, do not enlarge it toward the spine. In every photograph with people, use a wider camera view and leave the upper one-fifth of the photo as visible background above every complete head and hair; no hair touching a photo border.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false,
-      "status": "planned",
-      "plannedPhotoSceneCount": 1
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 1,
+      "sourceSha256": "6dcb0dca67a733929c46b265f6b982fd1530644d732e194fa24148d8e5e57e16",
+      "review": {
+        "actualPhotoSceneCount": 1,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
     },
     {
       "id": "yellow-thread--04",
@@ -52,9 +77,17 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Cream fibrous paper, soft pale-blue watercolor washes and pigment hand/foot stamps, delicate golden-yellow stitched thread with a small blue gauze scrap and the same muted blue cloth binding. Warm, light and airy.\nLEFT two modest rectangular prints loosely mounted at different heights: a quiet child looking at a fallen leaf, then a detail of a small shoe on a low garden step. RIGHT a full-body PRINTED-PHOTO child cutout walking attentively with a small wooden pull-toy, lips closed, entire head/hair x1100..1280. THREE scenes. A pale-blue watercolor path and thin yellow stitched route connect them; not the large watery foot from Image1, and no circular masks.\nONLY exact Russian page title: “Маленький маршрут”. Put it in one or two short lines on the upper RIGHT leaf, modest readable lettering that matches the reference ink/thread, entirely within x900..1380. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.\nNEW PAGE TITLE: 'Маленький маршрут'. Replace all previous titles with exactly this title. Keep every complete head and all hair at least40px INSIDE every photo border as well as60px from the center gutter. No cropped crowns, no tight face crops.\nCOMPACT TITLE LAYOUT: Маленький / маршрут. Slash means line break only, never print the slash. Keep the whole title in its requested box, do not enlarge it toward the spine. In every photograph with people, use a wider camera view and leave the upper one-fifth of the photo as visible background above every complete head and hair; no hair touching a photo border.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false,
-      "status": "planned",
-      "plannedPhotoSceneCount": 3
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "716fb13998d12f5068bb58410f137f4f871b1bdbe3d945c00b177f732a90daa0",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
     },
     {
       "id": "yellow-thread--05",
@@ -70,9 +103,17 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Cream fibrous paper, soft pale-blue watercolor washes and pigment hand/foot stamps, delicate golden-yellow stitched thread with a small blue gauze scrap and the same muted blue cloth binding. Warm, light and airy.\nRIGHT one medium rectangular landscape photo of a parent holding a sleeping child at home after a walk, complete heads x1080..1330 and closed eyes/lips, ordinary tender pose. LEFT lower area one small rectangular macro print of hands folding a soft cream blanket beside tiny shoes. TWO scenes only. Let a large quiet expanse of fibrous paper dominate the center, a pale-blue watercolor crescent near upper left and one delicate yellow thread curve. No extra portraits or giant footprint motif.\nONLY exact Russian page title: “После прогулки”. Put it in one or two short lines on the upper LEFT leaf, modest readable lettering that matches the reference ink/thread, entirely within x160..650. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.\nNEW PAGE TITLE: 'После прогулки'. Replace all previous titles with exactly this title. Keep every complete head and all hair at least40px INSIDE every photo border as well as60px from the center gutter. No cropped crowns, no tight face crops.\nCOMPACT TITLE LAYOUT: После / прогулки. Slash means line break only, never print the slash. Keep the whole title in its requested box, do not enlarge it toward the spine. In every photograph with people, use a wider camera view and leave the upper one-fifth of the photo as visible background above every complete head and hair; no hair touching a photo border.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false,
-      "status": "planned",
-      "plannedPhotoSceneCount": 2
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 2,
+      "sourceSha256": "4f2a11f9df82d0378c1feaeb15b0a36461c6bff3281ccdb06cade8dac1b46e30",
+      "review": {
+        "actualPhotoSceneCount": 2,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
     }
   ]
 }

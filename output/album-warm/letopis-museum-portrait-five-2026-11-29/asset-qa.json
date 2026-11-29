@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-29",
+  "count": 5,
+  "numbers": "71-75",
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "allDecoded": true,
+  "uniqueHashes": 5,
+  "noDuplicateOfBasis67And68": true,
+  "basisFileHashesVerified": true,
+  "referencesExist": true,
+  "uniqueReferenceFiles": 5,
+  "pngBytesNotWritten": true,
+  "zipEntries": 5,
+  "zipCrcValid": true,
+  "zipEntriesMatchManifestSha": true,
+  "zipBytes": 10910114,
+  "visualReview": {
+    "root": [
+      71,
+      72,
+      73,
+      74
+    ],
+    "independentGpt": [
+      75
+    ],
+    "result": "PASS",
+    "scope": "Full two-section composition, readable core Russian copy/name/dates, natural fictional faces, no funeral/sprite/book motifs or fabricated quotes. Not OCR or functional website validation."
+  },
+  "scope": "PNG decoding, dimensions, hashes, reference paths and ZIP integrity; no browser or website behavior testing.",
+  "originalBytesPreserved": true
+}

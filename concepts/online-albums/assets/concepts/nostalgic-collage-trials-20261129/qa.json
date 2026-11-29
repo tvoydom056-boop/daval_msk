@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "status": "PASS",
+  "sourceCount": 10,
+  "uniqueSourceCount": 10,
+  "nativeDimensions": [
+    1536,
+    1024
+  ],
+  "sourceHashes": {
+    "floral/originals/01.png": "65af42075b81877da868bce71886454a7e5012489458d2ee351ee606d49063b2",
+    "floral/originals/02.png": "24eb157fd8e80b7f393489633650ec3e5c41cf47b12c40df80793ff49db18dd5",
+    "floral/originals/03.png": "d1070f30fc436facdd465fe4c8d7281ac7bc5f2706c09637a1dea42e15a6cf45",
+    "floral/originals/04.png": "07473bfd1068bae919e6b205384ce7553fd240a40b9ef920480bb3438c1791de",
+    "floral/originals/05.png": "d37a6fef216a069063d1078dc5041963bf49e9fbed240ec4ae1c78d32ee94d67",
+    "duotone/originals/01.png": "261b1ee7905b4b6fb4816d0d414bd66e9a002ad78374176aac2fc0bf311d8bb3",
+    "duotone/originals/02.png": "931ba4b0ae330d36e5ccfd32a03a87a0000eae3646d8a4d4ffa0f9ec6cd92c62",
+    "duotone/originals/03.png": "4e5bd65eb6d321afdb7bedf854fbfeab5d5b681b5078f8fd04b2f0fe844c3ceb",
+    "duotone/originals/04.png": "af9a0e2c950fb9794639ecd6f35658df684bd9176b0e3501340711f832e36b6a",
+    "duotone/originals/05.png": "a195a44df10789215a433107b00591e83540b5329970099a79973c456507c46b"
+  },
+  "protectedStartingAtlasFiles": 644,
+  "startingAtlasChanged": [],
+  "primaryNativeReview": "All10 PNG individually viewed by assigned GPT artists; root compared both five-image groups",
+  "independentReview": {
+    "path": "independent-review.json",
+    "sha256": "cecfc9d93f4c9396dccf73c6b57eedcb152f648b639f1b6ec3c653414f191b93",
+    "userApproval": false
+  },
+  "comparison": {
+    "path": "comparison-10.jpg",
+    "sha256": "001583e9d276d9e875f806759486ae16a75c601d4d6c2b1370c71da52c85b251"
+  },
+  "scope": "Static PNG validation and artwork review only; no new browser/runtime PASS claimed",
+  "limitations": [
+    "Trial directions awaiting user selection",
+    "Some title/photo border margins in duotone02-04 are tighter than the conservative60px prompt guide; faces/titles do not cross the fold",
+    "No editor, page animation, print or PDF checks for these static trials"
+  ],
+  "branch": "site/album-collage-trials",
+  "noPublication": true,
+  "textChecks": {
+    "relativeCollectionLinks": "PASS",
+    "noPrivateAbsolutePaths": "PASS",
+    "noLiteralLongDashes": "PASS",
+    "noTrailingSpacesOrTabs": "PASS",
+    "gitDiffCheck": "PASS with normal repository Windows line-ending settings"
+  }
+}

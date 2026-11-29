@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "status": "pass",
+  "scope": "static_source_artwork_review",
+  "reviewer": "Codex GPT atmosphere_concepts",
+  "reviewedAt": "2026-11-29T13:06:52.174629+00:00",
+  "albumCount": 10,
+  "sourceCount": 50,
+  "sourceDimensions": [
+    1536,
+    1024
+  ],
+  "sourceHashes": {
+    "courtyard-blue--01": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed",
+    "cream-notes--01": "20468deddd83e237d8e76daf790ad21fc5e664284eec2975b229a89dd4c9342a",
+    "carpet-red--01": "972224f51d25560ce2698dc920c98e0cf01c5ef7f5143fe5156fb6e4cd6c5b85",
+    "pencil-house--01": "5a90f50e9bc3122354b4c2f32ba98c85d88ed0a89159aa5d496516b06d3b959c",
+    "spoon-days--01": "d2105f451d1fd4ffab2e7e414b407a3d11d96e4be8b70baccb9c040f4cd663ba",
+    "courtyard-blue--02": "0845ce37fca616989c169262e478d980a0adb5ca35f56bf55b1cf70df5c88234",
+    "courtyard-blue--03": "d6adf211b9405b02c8e2c6779be8ae11786c146eac13bc3293194e4d65c5103e",
+    "courtyard-blue--04": "9a6ab9855c3cd59e06f3f8ec5b4adea09fc91b78a3e14da05baf0d11eeb8d7d2",
+    "courtyard-blue--05": "acd93402b5cf9fd8e24a776642e5e6aa0c022ebd3be4abd60fb08779315a23dd",
+    "cream-notes--02": "bcd1d70db12722101bac4b4c10455d9710770c5d0f50c2313bcfe5384e375e45",
+    "cream-notes--03": "d6224ccdbb245da2708df20a8900557da176e71936673f2a6027e8f0860ae714",
+    "cream-notes--04": "39ac082576c82de6cb9e7b90390bc5980da8d9944e5ef9066c8a3f0b13d28f2d",
+    "cream-notes--05": "c82248439ced37d946326dd266c8e44c363280a4898485570dcd16aba2a54875",
+    "carpet-red--02": "70c022019e5afaf757c679def0fa1b7657aec973e1b3b54da906555fd16e4e95",
+    "carpet-red--03": "0043fda24a7aebc55f064560ed7d235c2dc7447a100afe77c91c4bfb517ee239",
+    "carpet-red--04": "47e65f568c3af442e7a4bf07dae3a48a3cecf80302c097656c1e4f27a13a9620",
+    "carpet-red--05": "eaa9c745b52537e485aab51ba7bb81f7b11108ae096ae4ea232f796a4c3076af",
+    "pencil-house--02": "94c3c36b003d944eaa194a81f0f3d8549fb76e34b172b7fd596d24a0b0083270",
+    "pencil-house--03": "04b7941413b5469cfbdcca0eedbdc61acccb692bb17891858a0bd9bc3d263fe3",
+    "pencil-house--04": "ce52ef79cb03c92b29f63437ea87cba9c96bf8b85ec0230d01d2f9157beaba2a",
+    "pencil-house--05": "81810f08899ec19f6d0db588d7caa80e2c019d63726c4a83014222958e0015e4",
+    "spoon-days--02": "68e948a03eddb6761f8b7eccc9d5a09dbc0afc50141e4ac4b3f114ecd1a9fdc3",
+    "spoon-days--03": "5f827e58dbab066e28e4ce2995c0a57fff80742e4e577b3213403238c559276b",
+    "spoon-days--04": "b3ae5603e73a4cb88db5deea1cc013f9d181e000e2568757fecd06f0613b93bb",
+    "spoon-days--05": "c1367eb77f7e1e03f3f6d1b3646735ab94acea97f687a23d516f6b7c179db3c3",
+    "notebook-days--01": "507313df097ff1fa369c8ef31160a1918c06ca1df09297242765be3420971c13",
+    "family-xerox--01": "9a8ef08a3412a09a78d1d190c952a70c71dcc321541d36c5fa43d6f37833ab5e",
+    "film-weekend--01": "18db77a283a84c66622bb711b953b060f3850e46a936abb7164545eb537a54f7",
+    "wrapper-memories--01": "dacfca9c7d90548969fa2fdd4c37d09fdfe703e206712ba89f915da3dbe241d4",
+    "two-inks--01": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799",
+    "notebook-days--02": "817ae2715815ec532c8000404c74b74c859080f0048543727dcc452ab0b963cf",
+    "notebook-days--03": "7d55dfdca183c4988136da201ecbc2b8b9901a1069dbbc62d4ee0a8a69e86b31",
+    "notebook-days--04": "6e88e05868b02b9a48681f2ebb19cfe44ca53c69dcfa9c8727dc32c7ffa1dd6e",
+    "notebook-days--05": "76ba99725cf92dc5877e1955b10a9e5f52ec65d9e793567c2aff77cb193338a8",
+    "family-xerox--02": "bc74deb64feaeff9e75af254c6eda4c240d2a2457b5c3126977526c11329fbf0",
+    "family-xerox--03": "c7501e4d1d64ab435d9efe070998d11f0955e7e8507fb19bce7bda584990b570",
+    "family-xerox--04": "ae52b70697f1b87b9170850d4103b87bc0f68855e1d86937b5b3b0f2b6301dc3",
+    "family-xerox--05": "65a0111839e7ec6e6aff9dc6961f4fb1b9ce807dba0b5e80ac56f0f332690100",
+    "film-weekend--02": "50bf8c161946528c23098aa3cdbc03f3ff2f7b24ac5a0ecb2f723b803c4cc90e",
+    "film-weekend--03": "3e0a131c8665cfbc3dfd73ebf6a9f34e615f4d8f879ad1f5d5077d4752ef64fa",
+    "film-weekend--04": "4d4d0b84c73281359d164e96e626a2749d098b432d938d130aff31eeed2642eb",
+    "film-weekend--05": "d3beee380a11d3508379918b03bcffe9c7b635b9f734b5d8c4d4b8765d35aae5",
+    "wrapper-memories--02": "be9bf6510b724aa5550cad72649348173f65caa0578b7c40d8f989132c3f2a22",
+    "wrapper-memories--03": "7dfbd8e6f4920b51914ea12a3ecf2d456a70cbdc4e18ab467246f780fbb0902f",
+    "wrapper-memories--04": "79d27e32779b3dcd6b044b54bd73e756c088fee97304578dbfd2a32cb3d59f1c",
+    "wrapper-memories--05": "4ae3f5ed468bca3a26416c485ab587178d6d9d10bee5e7e6f83faa59a60ece94",
+    "two-inks--02": "ffff44d4781a81560aefc33e592351dc7ba19de0385110e84bf93d44982b80e9",
+    "two-inks--03": "d6d7568f2de125c9d5f0d0f4a9c28f0c81a79046310ca48d0d226e96ee12e23a",
+    "two-inks--04": "ae143c871769a1b7d1943684f057b3dd6d9f02becd189684a6a4a1fb36ee4ebe",
+    "two-inks--05": "a173c8f3dbaad909320f7750f0b447ff9018c80dfd648a40964fa569e316adf6"
+  },
+  "metadataHashes": {
+    "albums.json": "72d7cd27b569ef30f30c2db05c128f28e5a12bd138013e677371a1e5253586e6",
+    "prompts.json": "07ddc0bce0ea9da8a0cddb22f8453e5711179833fe3a7fa0d92854d6e3dd09ae"
+  },
+  "albumReviews": [
+    {
+      "id": "courtyard-blue",
+      "actualSceneCounts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pageBounds": {
+        "left": 0.051,
+        "top": 0.073,
+        "right": 0.951,
+        "bottom": 0.935,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/courtyard-blue-contact5.jpg",
+      "contactSha256": "99b47cb29ff358ce6e8713f2ef803944e00f31352cb2ae196cb9227036b3275b",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "cream-notes",
+      "actualSceneCounts": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pageBounds": {
+        "left": 0.047,
+        "top": 0.095,
+        "right": 0.954,
+        "bottom": 0.904,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/cream-notes-contact5.jpg",
+      "contactSha256": "8f958c57e49d293f23da43aa9703024ff9129f17522ef6b8fbbcfcb94fdbb19c",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "carpet-red",
+      "actualSceneCounts": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pageBounds": {
+        "left": 0.037,
+        "top": 0.089,
+        "right": 0.964,
+        "bottom": 0.927,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/carpet-red-contact5.jpg",
+      "contactSha256": "ec0eedc833618db556d8e8c8a3c1b1440c4d3e320a58680de73e12eccd530fe5",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "pencil-house",
+      "actualSceneCounts": [
+        1,
+        3,
+        2,
+        2,
+        1
+      ],
+      "pageBounds": {
+        "left": 0.045,
+        "top": 0.077,
+        "right": 0.959,
+        "bottom": 0.917,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/pencil-house-contact5.jpg",
+      "contactSha256": "8448ac6ccf17bca23d96dfdc4b80351cd66cb89720c123186689afe49e12797f",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "spoon-days",
+      "actualSceneCounts": [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      "pageBounds": {
+        "left": 0.033,
+        "top": 0.093,
+        "right": 0.97,
+        "bottom": 0.908,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/spoon-days-contact5.jpg",
+      "contactSha256": "64e61670b3d3f55c3da6bada5194b832ecf5b9cf316ae40c5d40311f0bfcb4a0",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "notebook-days",
+      "actualSceneCounts": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "pageBounds": {
+        "left": 0.038,
+        "top": 0.085,
+        "right": 0.962,
+        "bottom": 0.921,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/notebook-days-contact5.jpg",
+      "contactSha256": "c946dbb3ad56821950d0e1bcea900cf807b1ae14156f36d7c2c4335413e483d0",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "family-xerox",
+      "actualSceneCounts": [
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "pageBounds": {
+        "left": 0.034,
+        "top": 0.088,
+        "right": 0.966,
+        "bottom": 0.92,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/family-xerox-contact5.jpg",
+      "contactSha256": "efc49c55442a1e2e9808b9ee370f519eb7f02fca18ecd7a3eb1097e5f2e3f9b3",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "film-weekend",
+      "actualSceneCounts": [
+        3,
+        1,
+        3,
+        2,
+        1
+      ],
+      "pageBounds": {
+        "left": 0.032,
+        "top": 0.083,
+        "right": 0.967,
+        "bottom": 0.92,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/film-weekend-contact5.jpg",
+      "contactSha256": "7ad24d2430add214364f3e48af69461dce4a70c71f8ae15c29f023f79be77f4c",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "wrapper-memories",
+      "actualSceneCounts": [
+        2,
+        1,
+        2,
+        1,
+        2
+      ],
+      "pageBounds": {
+        "left": 0.04,
+        "top": 0.078,
+        "right": 0.959,
+        "bottom": 0.924,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/wrapper-memories-contact5.jpg",
+      "contactSha256": "d555195ee1eaeaa8e5c6cb98b5a2a1c3a00d5472355cd909ec2e5edb972d7d96",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    },
+    {
+      "id": "two-inks",
+      "actualSceneCounts": [
+        2,
+        1,
+        2,
+        2,
+        1
+      ],
+      "pageBounds": {
+        "left": 0.04,
+        "top": 0.079,
+        "right": 0.957,
+        "bottom": 0.921,
+        "gutter": 0.5
+      },
+      "contact": "output/album-warm/five-spread-books-20261129/two-inks-contact5.jpg",
+      "contactSha256": "ee9c3c7a3ab5b5c7ad82fb7f9c87ae3437f1086bccf3676f66d3ab7b6375e29a",
+      "individualSourcesViewed": 5,
+      "result": "pass"
+    }
+  ],
+  "contact50": "output/album-warm/five-spread-books-20261129/all-fifty-current.jpg",
+  "contact50Sha256": "69f43142ad402523a1db1f6bc6ee0bbc3ffb41b5e6c882c311f16344afeb9205",
+  "corrections": [
+    {
+      "ids": [
+        "notebook-days--02",
+        "notebook-days--03",
+        "notebook-days--04"
+      ],
+      "kind": "exact_title_edits",
+      "provenance": "prompts.json attempts retain actual first sent text; plannedPrompt separate; accepted edit and input SHA retained"
+    },
+    {
+      "ids": [
+        "film-weekend--02"
+      ],
+      "kind": "family_photo_moved_off_fold",
+      "provenance": "prompts.json attempts and edits retain exact prompts and input SHA"
+    }
+  ],
+  "secondReviewerPilotReceipt": {
+    "reviewer": "Codex GPT pinterest_archive_editorial",
+    "ids": [
+      "notebook-days--01",
+      "family-xerox--01",
+      "film-weekend--01",
+      "wrapper-memories--01",
+      "two-inks--01"
+    ],
+    "method": "each native source and contact viewed separately",
+    "result": "pass",
+    "findings": "No critical face/anatomy/title/book/gutter artifact; material and composition differences confirmed."
+  },
+  "limitations": [
+    "Static source artwork reviewed; browser page turning and mobile zoom are checked by root QA separately.",
+    "pageBounds are visually reviewed estimates for the common paper surface of each five-spread book.",
+    "Xerox chair lower photo cut and intentional empty film frames were accepted as noncritical artistic decisions."
+  ]
+}

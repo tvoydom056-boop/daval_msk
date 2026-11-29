@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "status": "reviewed",
+  "scope": "Five colour edits of B1-B5 with unchanged photographic scenes and collage layout; natural photography and reference blue/cream/grey paper palette",
+  "entries": [
+    {
+      "id": "natural-colour-01",
+      "label": "N1",
+      "fromLabel": "B1",
+      "title": "Из цветной бумаги",
+      "source": "originals/01.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "acceptedGpt": true,
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/01.png",
+        "sha256": "261b1ee7905b4b6fb4816d0d414bd66e9a002ad78374176aac2fc0bf311d8bb3"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "prompt": "Use case: style-transfer / natural photographic recolouring of an existing finished album. INPUT IMAGE1 is the EDIT TARGET: preserve its exact open-book silhouette, camera, framing, spine, paper-layer shapes, collage geometry, photo locations and sizes, people, facial features, poses, gestures, clothes shapes, objects, density and Russian lettering. INPUT IMAGE2 is ONLY a COLOUR/TONE REFERENCE, not a content/layout/identity reference. Do not transplant its building, child, ticket or composition into Image1. Change the teal-and-brick two-ink monochrome treatment of Image1 into normal believable matte family-photo colours matching the quiet palette of Image2: natural skin with gentle pink/beige undertones, real brown hair, ordinary navy/denim/plum/beige clothing, neutral grey architecture, subdued natural greens and warm wood. Photographic areas must look like colour snapshots from the1990s, with modest film grain, not green/rust ink prints, not a sepia filter, not globally blue-tinted faces, not HDR. Keep photographs softly aged but properly coloured. Preserve the cream/off-white paper and its tactile fibre texture. Convert large teal/rust decorative paper areas into the muted medium blue, soft blue-grey and cream tones seen in Image2; small natural red/brown details inside photographs may remain. Typography becomes charcoal on cream and ivory on blue as appropriate, in the same font, same exact wording and position as Image1. Book edge may become worn blue-grey, same shape. REMOVE two-colour halftone-dot treatment from people/photos while preserving the paper's natural texture. Expressions, closed lips, hair outlines, hands and identities stay unchanged. No extra decoration, photos, captions, logos, borders, UI or audio elements. Full book remains visible, landscape3:2 1536x1024. This is a colour edit of the SAME collage, not a new design.\n\nSPECIFIC COLOUR NOTES:\nGive the large folding hands normal warm skin colour; normal light paper in their hands. The cutout boy has the natural muted blue/plum/green1990s jacket and natural face of a colour snapshot, without changing his identity or outline. The two kitchen/family photographs have natural skin, clothing, plant greens, soft wood and cream walls. The little airplane and torn paper accents become muted blue.\n\nKEEP EXACT RUSSIAN TITLE: «Из цветной бумаги». Preserve all existing lettering without adding any words.",
+      "sourceSha256": "0121208be1b77773f28353fadb319d9a43646565fba9fbf5fafefd3a2e2b3cd9",
+      "width": 1536,
+      "height": 1024,
+      "generatedFile": "exec-5baa12d9-ecaf-4580-a422-027607d7b947.png",
+      "nativeReview": "PASS: natural photographic colours, reference blue/cream/grey paper palette, original composition and scenes retained, calm closed lips, readable unchanged title, complete hair and book edges"
+    },
+    {
+      "id": "natural-colour-02",
+      "label": "N2",
+      "fromLabel": "B2",
+      "title": "Двор нашего дома",
+      "source": "originals/02.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "acceptedGpt": true,
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/02.png",
+        "sha256": "931ba4b0ae330d36e5ccfd32a03a87a0000eae3646d8a4d4ffa0f9ec6cd92c62"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "prompt": "Use case: style-transfer / natural photographic recolouring of an existing finished album. INPUT IMAGE1 is the EDIT TARGET: preserve its exact open-book silhouette, camera, framing, spine, paper-layer shapes, collage geometry, photo locations and sizes, people, facial features, poses, gestures, clothes shapes, objects, density and Russian lettering. INPUT IMAGE2 is ONLY a COLOUR/TONE REFERENCE, not a content/layout/identity reference. Do not transplant its building, child, ticket or composition into Image1. Change the teal-and-brick two-ink monochrome treatment of Image1 into normal believable matte family-photo colours matching the quiet palette of Image2: natural skin with gentle pink/beige undertones, real brown hair, ordinary navy/denim/plum/beige clothing, neutral grey architecture, subdued natural greens and warm wood. Photographic areas must look like colour snapshots from the1990s, with modest film grain, not green/rust ink prints, not a sepia filter, not globally blue-tinted faces, not HDR. Keep photographs softly aged but properly coloured. Preserve the cream/off-white paper and its tactile fibre texture. Convert large teal/rust decorative paper areas into the muted medium blue, soft blue-grey and cream tones seen in Image2; small natural red/brown details inside photographs may remain. Typography becomes charcoal on cream and ivory on blue as appropriate, in the same font, same exact wording and position as Image1. Book edge may become worn blue-grey, same shape. REMOVE two-colour halftone-dot treatment from people/photos while preserving the paper's natural texture. Expressions, closed lips, hair outlines, hands and identities stay unchanged. No extra decoration, photos, captions, logos, borders, UI or audio elements. Full book remains visible, landscape3:2 1536x1024. This is a colour edit of the SAME collage, not a new design.\n\nSPECIFIC COLOUR NOTES:\nThe courtyard stays subdued and documentary: neutral grey concrete and modest believable foliage, no teal monochrome. The two family portrait prints and standing boy use natural skin and clothing colours. The large rust title band and bottom paper wedge become muted medium-blue; title remains ivory and wording/placement unchanged.\n\nKEEP EXACT RUSSIAN TITLE: «Двор нашего дома». Preserve all existing lettering without adding any words.",
+      "sourceSha256": "ad35527c7592b5c32db778383e88417f52a4136c1ce7c15f93210150a2a64db7",
+      "width": 1536,
+      "height": 1024,
+      "generatedFile": "exec-af849d05-3294-4043-b2e4-0c7133f6e4e3.png",
+      "nativeReview": "PASS: natural photographic colours, reference blue/cream/grey paper palette, original composition and scenes retained, calm closed lips, readable unchanged title, complete hair and book edges"
+    },
+    {
+      "id": "natural-colour-03",
+      "label": "N3",
+      "fromLabel": "B3",
+      "title": "После уроков",
+      "source": "originals/03.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "acceptedGpt": true,
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/03.png",
+        "sha256": "4e5bd65eb6d321afdb7bedf854fbfeab5d5b681b5078f8fd04b2f0fe844c3ceb"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "prompt": "Use case: style-transfer / natural photographic recolouring of an existing finished album. INPUT IMAGE1 is the EDIT TARGET: preserve its exact open-book silhouette, camera, framing, spine, paper-layer shapes, collage geometry, photo locations and sizes, people, facial features, poses, gestures, clothes shapes, objects, density and Russian lettering. INPUT IMAGE2 is ONLY a COLOUR/TONE REFERENCE, not a content/layout/identity reference. Do not transplant its building, child, ticket or composition into Image1. Change the teal-and-brick two-ink monochrome treatment of Image1 into normal believable matte family-photo colours matching the quiet palette of Image2: natural skin with gentle pink/beige undertones, real brown hair, ordinary navy/denim/plum/beige clothing, neutral grey architecture, subdued natural greens and warm wood. Photographic areas must look like colour snapshots from the1990s, with modest film grain, not green/rust ink prints, not a sepia filter, not globally blue-tinted faces, not HDR. Keep photographs softly aged but properly coloured. Preserve the cream/off-white paper and its tactile fibre texture. Convert large teal/rust decorative paper areas into the muted medium blue, soft blue-grey and cream tones seen in Image2; small natural red/brown details inside photographs may remain. Typography becomes charcoal on cream and ivory on blue as appropriate, in the same font, same exact wording and position as Image1. Book edge may become worn blue-grey, same shape. REMOVE two-colour halftone-dot treatment from people/photos while preserving the paper's natural texture. Expressions, closed lips, hair outlines, hands and identities stay unchanged. No extra decoration, photos, captions, logos, borders, UI or audio elements. Full book remains visible, landscape3:2 1536x1024. This is a colour edit of the SAME collage, not a new design.\n\nSPECIFIC COLOUR NOTES:\nThe large child portrait, mother/child homework photograph, and blackboard child photograph all gain normal skin/hair/clothing colours. Blackboard stays believable dark green, pencil case and satchel natural blue/brown, exercise paper cream with ordinary blue/grey lines. Decorative paper shifts to muted blue/grey instead of rust/teal.\n\nKEEP EXACT RUSSIAN TITLE: «После уроков». Preserve all existing lettering without adding any words.",
+      "sourceSha256": "4f76fe78cafbbbe9e45ba22bec29d2f77936169a406a26d8cf73d15b99305adf",
+      "width": 1536,
+      "height": 1024,
+      "generatedFile": "exec-4576e95e-9faa-4632-bf11-8a1267d01308.png",
+      "nativeReview": "PASS: natural photographic colours, reference blue/cream/grey paper palette, original composition and scenes retained, calm closed lips, readable unchanged title, complete hair and book edges"
+    },
+    {
+      "id": "natural-colour-04",
+      "label": "N4",
+      "fromLabel": "B4",
+      "title": "Поезд к бабушке",
+      "source": "originals/04.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "acceptedGpt": true,
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/04.png",
+        "sha256": "af9a0e2c950fb9794639ecd6f35658df684bd9176b0e3501340711f832e36b6a"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "prompt": "Use case: style-transfer / natural photographic recolouring of an existing finished album. INPUT IMAGE1 is the EDIT TARGET: preserve its exact open-book silhouette, camera, framing, spine, paper-layer shapes, collage geometry, photo locations and sizes, people, facial features, poses, gestures, clothes shapes, objects, density and Russian lettering. INPUT IMAGE2 is ONLY a COLOUR/TONE REFERENCE, not a content/layout/identity reference. Do not transplant its building, child, ticket or composition into Image1. Change the teal-and-brick two-ink monochrome treatment of Image1 into normal believable matte family-photo colours matching the quiet palette of Image2: natural skin with gentle pink/beige undertones, real brown hair, ordinary navy/denim/plum/beige clothing, neutral grey architecture, subdued natural greens and warm wood. Photographic areas must look like colour snapshots from the1990s, with modest film grain, not green/rust ink prints, not a sepia filter, not globally blue-tinted faces, not HDR. Keep photographs softly aged but properly coloured. Preserve the cream/off-white paper and its tactile fibre texture. Convert large teal/rust decorative paper areas into the muted medium blue, soft blue-grey and cream tones seen in Image2; small natural red/brown details inside photographs may remain. Typography becomes charcoal on cream and ivory on blue as appropriate, in the same font, same exact wording and position as Image1. Book edge may become worn blue-grey, same shape. REMOVE two-colour halftone-dot treatment from people/photos while preserving the paper's natural texture. Expressions, closed lips, hair outlines, hands and identities stay unchanged. No extra decoration, photos, captions, logos, borders, UI or audio elements. Full book remains visible, landscape3:2 1536x1024. This is a colour edit of the SAME collage, not a new design.\n\nSPECIFIC COLOUR NOTES:\nThe train scene gains believable neutral grey/blue/green paint and natural platform surroundings; the ticket-holding hand has ordinary skin. Grandmother, mother and child photographs gain natural skin, hair and muted everyday clothing colours. Preserve all train, ticket and rail details/positions. The lower rust paper strip becomes quiet medium-blue, suitcase remains a natural grey-blue or brown.\n\nKEEP EXACT RUSSIAN TITLE: «Поезд к бабушке». Preserve all existing lettering without adding any words.",
+      "sourceSha256": "579825bd59366bf34c25b980f8fe97e6660cb001389ec500695a051ed65141cb",
+      "width": 1536,
+      "height": 1024,
+      "generatedFile": "exec-104b40c3-9f52-43c8-afea-c355e47cd1f4.png",
+      "nativeReview": "PASS: natural photographic colours, reference blue/cream/grey paper palette, original composition and scenes retained, calm closed lips, readable unchanged title, complete hair and book edges"
+    },
+    {
+      "id": "natural-colour-05",
+      "label": "N5",
+      "fromLabel": "B5",
+      "title": "Наш выходной",
+      "source": "originals/05.png",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "acceptedGpt": true,
+      "input": {
+        "projectPath": "concepts/online-albums/assets/concepts/nostalgic-collage-trials-20261129/duotone/originals/05.png",
+        "sha256": "a195a44df10789215a433107b00591e83540b5329970099a79973c456507c46b"
+      },
+      "paletteReference": {
+        "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+        "sha256": "4c37003aeb6e0758f1970baf590baa29299dba90993f7aa824de3564598d57ed"
+      },
+      "prompt": "Use case: style-transfer / natural photographic recolouring of an existing finished album. INPUT IMAGE1 is the EDIT TARGET: preserve its exact open-book silhouette, camera, framing, spine, paper-layer shapes, collage geometry, photo locations and sizes, people, facial features, poses, gestures, clothes shapes, objects, density and Russian lettering. INPUT IMAGE2 is ONLY a COLOUR/TONE REFERENCE, not a content/layout/identity reference. Do not transplant its building, child, ticket or composition into Image1. Change the teal-and-brick two-ink monochrome treatment of Image1 into normal believable matte family-photo colours matching the quiet palette of Image2: natural skin with gentle pink/beige undertones, real brown hair, ordinary navy/denim/plum/beige clothing, neutral grey architecture, subdued natural greens and warm wood. Photographic areas must look like colour snapshots from the1990s, with modest film grain, not green/rust ink prints, not a sepia filter, not globally blue-tinted faces, not HDR. Keep photographs softly aged but properly coloured. Preserve the cream/off-white paper and its tactile fibre texture. Convert large teal/rust decorative paper areas into the muted medium blue, soft blue-grey and cream tones seen in Image2; small natural red/brown details inside photographs may remain. Typography becomes charcoal on cream and ivory on blue as appropriate, in the same font, same exact wording and position as Image1. Book edge may become worn blue-grey, same shape. REMOVE two-colour halftone-dot treatment from people/photos while preserving the paper's natural texture. Expressions, closed lips, hair outlines, hands and identities stay unchanged. No extra decoration, photos, captions, logos, borders, UI or audio elements. Full book remains visible, landscape3:2 1536x1024. This is a colour edit of the SAME collage, not a new design.\n\nSPECIFIC COLOUR NOTES:\nThe large sofa family photo and grandmother reading to the child gain natural skin, hair and clothing colours. Plaid upholstery may keep a restrained natural brown/red fabric colour inside the photographs; it must not tint faces. Kettle is natural worn metal, houseplant subdued green, books plausible blue/brown. Decorative paper and illustrated window marks use reference blue/grey, no duotone.\n\nKEEP EXACT RUSSIAN TITLE: «Наш выходной». Preserve all existing lettering without adding any words.",
+      "sourceSha256": "cb0686d00909969dd1883ed004f137fff1c0a77e852933c9af4ca5aa3dd99dcc",
+      "width": 1536,
+      "height": 1024,
+      "generatedFile": "exec-76da17de-040e-4eaf-ae6c-8730129d7214.png",
+      "nativeReview": "PASS: natural photographic colours, reference blue/cream/grey paper palette, original composition and scenes retained, calm closed lips, readable unchanged title, complete hair and book edges"
+    }
+  ]
+}

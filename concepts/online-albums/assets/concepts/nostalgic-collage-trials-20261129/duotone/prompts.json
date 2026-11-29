@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "series": "duotone",
+  "tool": "OpenAI built-in imagegen",
+  "reference": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/two-inks--01.png",
+  "basePrompt": "Create ONE complete open handmade photo album, top-down, landscape3:2 1536x1024, all four outer book edges visible and center gutter x768. Reference Image1 defines the tactile cream paper, green cloth book edge, muted teal plus brick-red TWO-INK halftone print aesthetic, vintage1990s domestic photography, rough flat torn-paper geometry. This is a NEW FINISHED trial composition, not a screenshot, not a UI or contact sheet. Solve the overly empty pages in Image1 by adding MEANINGFUL photographic and drawn story fragments, not random decoration. Aim60-70percent of the page area as a deliberate composition of photography, cutouts, colored paper and local pen marks; keep modest breathing gaps around every element and a clear center fold. Ordinary photographs are RECTANGULAR printed photographs; silhouette cutouts, when requested, have natural complete head/hair/neck/body, never a geometric face-mask. All people fictional, candid neutral attentive expressions or very small CLOSED-LIP smiles; no visible teeth, no ecstatic laughing. No crucial title, face, hair contour or hand on the fold; keep heads and titles at least60px away from the gutter and show headroom inside prints. Photo faces and hands anatomically natural. Same warm aged paper, limited teal/rust inks, thin grain, restrained local pencil drawing, no all-over pattern, no new decorative flowers. No audio, no play/voice controls, no logos, no brands, no fake paragraphs or long captions. Only the exact short Russian title requested below, entirely on one leaf, perfectly legible. Each image is one complete album spread, no surrounding website panels or buttons.",
+  "entries": [
+    {
+      "id": "duotone-01",
+      "title": "Из цветной бумаги",
+      "source": "originals/01.png",
+      "direction": "This is the closest filled alternative to Image1: preserve the large teal boy with toy trolley on the lowerRIGHT and the brick-red folding hands on lowerLEFT. Title upperLEFT. Fill the empty center/upperRIGHT with TWO differently sized rectangular teal halftone family photographs: mother helping a child fold paper above, an old kitchen table seen from the side below it. Keep photographs fully on the right leaf, boy overlaps only their empty corner, never faces. Add a small torn graph-paper scrap with a simple child-drawn house and a rust paper airplane on the left, below the title. The two extra prints occupy a real substantial area, not postage stamps. No flowers, no added faces at the gutter.",
+      "accepted": true,
+      "prompt": "Create ONE complete open handmade photo album, top-down, landscape3:2 1536x1024, all four outer book edges visible and center gutter x768. Reference Image1 defines the tactile cream paper, green cloth book edge, muted teal plus brick-red TWO-INK halftone print aesthetic, vintage1990s domestic photography, rough flat torn-paper geometry. This is a NEW FINISHED trial composition, not a screenshot, not a UI or contact sheet. Solve the overly empty pages in Image1 by adding MEANINGFUL photographic and drawn story fragments, not random decoration. Aim60-70percent of the page area as a deliberate composition of photography, cutouts, colored paper and local pen marks; keep modest breathing gaps around every element and a clear center fold. Ordinary photographs are RECTANGULAR printed photographs; silhouette cutouts, when requested, have natural complete head/hair/neck/body, never a geometric face-mask. All people fictional, candid neutral attentive expressions or very small CLOSED-LIP smiles; no visible teeth, no ecstatic laughing. No crucial title, face, hair contour or hand on the fold; keep heads and titles at least60px away from the gutter and show headroom inside prints. Photo faces and hands anatomically natural. Same warm aged paper, limited teal/rust inks, thin grain, restrained local pencil drawing, no all-over pattern, no new decorative flowers. No audio, no play/voice controls, no logos, no brands, no fake paragraphs or long captions. Only the exact short Russian title requested below, entirely on one leaf, perfectly legible. Each image is one complete album spread, no surrounding website panels or buttons.\n\nNEW TRIAL DIRECTION:\nThis is the closest filled alternative to Image1: preserve the large teal boy with toy trolley on the lowerRIGHT and the brick-red folding hands on lowerLEFT. Title upperLEFT. Fill the empty center/upperRIGHT with TWO differently sized rectangular teal halftone family photographs: mother helping a child fold paper above, an old kitchen table seen from the side below it. Keep photographs fully on the right leaf, boy overlaps only their empty corner, never faces. Add a small torn graph-paper scrap with a simple child-drawn house and a rust paper airplane on the left, below the title. The two extra prints occupy a real substantial area, not postage stamps. No flowers, no added faces at the gutter.\n\nEXACT RUSSIAN TITLE: «Из цветной бумаги». Replace the reference title with exactly this title. No other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "sourceSha256": "261b1ee7905b4b6fb4816d0d414bd66e9a002ad78374176aac2fc0bf311d8bb3",
+      "width": 1536,
+      "height": 1024,
+      "photographicSceneCount": 4,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/two-inks--01.png",
+          "sha256": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799"
+        }
+      ],
+      "generatedFile": "exec-f7552a9f-0ca2-472f-915b-39408b658dfe.png",
+      "nativeReview": "PASS: whole book, legible title, calm closed lips, complete hair contours, denser meaningful composition, no face or title crosses the fold"
+    },
+    {
+      "id": "duotone-02",
+      "title": "Двор нашего дома",
+      "source": "originals/02.png",
+      "direction": "Different macro-layout: a broad rectangular warm-gray/teal photograph of an ordinary1990s courtyard forms the UPPER band across the spread, only empty pavement/architecture crosses the gutter. Title lowerLEFT on a rust torn-paper block, with TWO small rectangular family scenes side-by-side below the courtyard on the LEFT (mother at doorway, grandparents sitting). A tall teal photographic cutout of a quiet child holding a ball occupies lowerRIGHT. Beside the child: pencil hopscotch squares, a tiny unbranded bus ticket and one brick-red pencil sun. Every portrait is safely away from the gutter. This is an inhabited domestic courtyard, no harsh dystopia, no theatrical grin. Four photo/cutout scenes total.",
+      "accepted": true,
+      "prompt": "Create ONE complete open handmade photo album, top-down, landscape3:2 1536x1024, all four outer book edges visible and center gutter x768. Reference Image1 defines the tactile cream paper, green cloth book edge, muted teal plus brick-red TWO-INK halftone print aesthetic, vintage1990s domestic photography, rough flat torn-paper geometry. This is a NEW FINISHED trial composition, not a screenshot, not a UI or contact sheet. Solve the overly empty pages in Image1 by adding MEANINGFUL photographic and drawn story fragments, not random decoration. Aim60-70percent of the page area as a deliberate composition of photography, cutouts, colored paper and local pen marks; keep modest breathing gaps around every element and a clear center fold. Ordinary photographs are RECTANGULAR printed photographs; silhouette cutouts, when requested, have natural complete head/hair/neck/body, never a geometric face-mask. All people fictional, candid neutral attentive expressions or very small CLOSED-LIP smiles; no visible teeth, no ecstatic laughing. No crucial title, face, hair contour or hand on the fold; keep heads and titles at least60px away from the gutter and show headroom inside prints. Photo faces and hands anatomically natural. Same warm aged paper, limited teal/rust inks, thin grain, restrained local pencil drawing, no all-over pattern, no new decorative flowers. No audio, no play/voice controls, no logos, no brands, no fake paragraphs or long captions. Only the exact short Russian title requested below, entirely on one leaf, perfectly legible. Each image is one complete album spread, no surrounding website panels or buttons.\n\nNEW TRIAL DIRECTION:\nDifferent macro-layout: a broad rectangular warm-gray/teal photograph of an ordinary1990s courtyard forms the UPPER band across the spread, only empty pavement/architecture crosses the gutter. Title lowerLEFT on a rust torn-paper block, with TWO small rectangular family scenes side-by-side below the courtyard on the LEFT (mother at doorway, grandparents sitting). A tall teal photographic cutout of a quiet child holding a ball occupies lowerRIGHT. Beside the child: pencil hopscotch squares, a tiny unbranded bus ticket and one brick-red pencil sun. Every portrait is safely away from the gutter. This is an inhabited domestic courtyard, no harsh dystopia, no theatrical grin. Four photo/cutout scenes total.\n\nEXACT RUSSIAN TITLE: «Двор нашего дома». Replace the reference title with exactly this title. No other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "sourceSha256": "931ba4b0ae330d36e5ccfd32a03a87a0000eae3646d8a4d4ffa0f9ec6cd92c62",
+      "width": 1536,
+      "height": 1024,
+      "photographicSceneCount": 4,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/two-inks--01.png",
+          "sha256": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799"
+        }
+      ],
+      "generatedFile": "exec-1a1e8036-5959-4006-9370-582acbcdc961.png",
+      "nativeReview": "PASS: whole book, legible title, calm closed lips, complete hair contours, denser meaningful composition, no face or title crosses the fold"
+    },
+    {
+      "id": "duotone-03",
+      "title": "После уроков",
+      "source": "originals/03.png",
+      "direction": "Different macro-layout: large rectangular photograph of calm mother and schoolchild doing homework occupies the LOWER HALF of LEFT page, one teal child head-and-shoulders photographic cutout above it near the outer edge, short title upperRIGHT. On RIGHT use a diagonal ascending pair of rectangular prints (child at blackboard; close-up pencil case and exercise book) balanced by a large torn local ruled-paper sheet with a simple pencil drawing of the school facade. One brick-red folded-corner paper scrap and teal schoolbag cutout near lowerRIGHT. Avoid a generic symmetric grid, and fill both upper and lower areas meaningfully. Full hair outlines and closed lips in every portrait. Four photo/cutout scenes total.",
+      "accepted": true,
+      "prompt": "Create ONE complete open handmade photo album, top-down, landscape3:2 1536x1024, all four outer book edges visible and center gutter x768. Reference Image1 defines the tactile cream paper, green cloth book edge, muted teal plus brick-red TWO-INK halftone print aesthetic, vintage1990s domestic photography, rough flat torn-paper geometry. This is a NEW FINISHED trial composition, not a screenshot, not a UI or contact sheet. Solve the overly empty pages in Image1 by adding MEANINGFUL photographic and drawn story fragments, not random decoration. Aim60-70percent of the page area as a deliberate composition of photography, cutouts, colored paper and local pen marks; keep modest breathing gaps around every element and a clear center fold. Ordinary photographs are RECTANGULAR printed photographs; silhouette cutouts, when requested, have natural complete head/hair/neck/body, never a geometric face-mask. All people fictional, candid neutral attentive expressions or very small CLOSED-LIP smiles; no visible teeth, no ecstatic laughing. No crucial title, face, hair contour or hand on the fold; keep heads and titles at least60px away from the gutter and show headroom inside prints. Photo faces and hands anatomically natural. Same warm aged paper, limited teal/rust inks, thin grain, restrained local pencil drawing, no all-over pattern, no new decorative flowers. No audio, no play/voice controls, no logos, no brands, no fake paragraphs or long captions. Only the exact short Russian title requested below, entirely on one leaf, perfectly legible. Each image is one complete album spread, no surrounding website panels or buttons.\n\nNEW TRIAL DIRECTION:\nDifferent macro-layout: large rectangular photograph of calm mother and schoolchild doing homework occupies the LOWER HALF of LEFT page, one teal child head-and-shoulders photographic cutout above it near the outer edge, short title upperRIGHT. On RIGHT use a diagonal ascending pair of rectangular prints (child at blackboard; close-up pencil case and exercise book) balanced by a large torn local ruled-paper sheet with a simple pencil drawing of the school facade. One brick-red folded-corner paper scrap and teal schoolbag cutout near lowerRIGHT. Avoid a generic symmetric grid, and fill both upper and lower areas meaningfully. Full hair outlines and closed lips in every portrait. Four photo/cutout scenes total.\n\nEXACT RUSSIAN TITLE: «После уроков». Replace the reference title with exactly this title. No other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "sourceSha256": "4e5bd65eb6d321afdb7bedf854fbfeab5d5b681b5078f8fd04b2f0fe844c3ceb",
+      "width": 1536,
+      "height": 1024,
+      "photographicSceneCount": 4,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/two-inks--01.png",
+          "sha256": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799"
+        }
+      ],
+      "generatedFile": "exec-a93a8754-751d-4e36-947b-15c4cc2aebf4.png",
+      "nativeReview": "PASS: whole book, legible title, calm closed lips, complete hair contours, denser meaningful composition, no face or title crosses the fold"
+    },
+    {
+      "id": "duotone-04",
+      "title": "Поезд к бабушке",
+      "source": "originals/04.png",
+      "direction": "Different macro-layout: tall rectangular snapshot of mother and child resting quietly in a simple1990s train compartment on RIGHT, safely inset from fold; title at topLEFT. LEFT contains a descending cluster of THREE smaller rectangular snapshots: exterior commuter train, hand holding a plain train ticket, grandmother waiting on a leafy platform. A broad brick-red paper strip runs horizontally only at the bottom like a route, with a teal pencil sketch of railway lines and a modest suitcase silhouette. One real-looking ticket fragment has only tiny indistinct texture, no invented legible itinerary/addresses. Colors teal/rust, NOT modern travel advertising. Four photographic scenes, filled travel-journal density with room between them.",
+      "accepted": true,
+      "prompt": "Create ONE complete open handmade photo album, top-down, landscape3:2 1536x1024, all four outer book edges visible and center gutter x768. Reference Image1 defines the tactile cream paper, green cloth book edge, muted teal plus brick-red TWO-INK halftone print aesthetic, vintage1990s domestic photography, rough flat torn-paper geometry. This is a NEW FINISHED trial composition, not a screenshot, not a UI or contact sheet. Solve the overly empty pages in Image1 by adding MEANINGFUL photographic and drawn story fragments, not random decoration. Aim60-70percent of the page area as a deliberate composition of photography, cutouts, colored paper and local pen marks; keep modest breathing gaps around every element and a clear center fold. Ordinary photographs are RECTANGULAR printed photographs; silhouette cutouts, when requested, have natural complete head/hair/neck/body, never a geometric face-mask. All people fictional, candid neutral attentive expressions or very small CLOSED-LIP smiles; no visible teeth, no ecstatic laughing. No crucial title, face, hair contour or hand on the fold; keep heads and titles at least60px away from the gutter and show headroom inside prints. Photo faces and hands anatomically natural. Same warm aged paper, limited teal/rust inks, thin grain, restrained local pencil drawing, no all-over pattern, no new decorative flowers. No audio, no play/voice controls, no logos, no brands, no fake paragraphs or long captions. Only the exact short Russian title requested below, entirely on one leaf, perfectly legible. Each image is one complete album spread, no surrounding website panels or buttons.\n\nNEW TRIAL DIRECTION:\nDifferent macro-layout: tall rectangular snapshot of mother and child resting quietly in a simple1990s train compartment on RIGHT, safely inset from fold; title at topLEFT. LEFT contains a descending cluster of THREE smaller rectangular snapshots: exterior commuter train, hand holding a plain train ticket, grandmother waiting on a leafy platform. A broad brick-red paper strip runs horizontally only at the bottom like a route, with a teal pencil sketch of railway lines and a modest suitcase silhouette. One real-looking ticket fragment has only tiny indistinct texture, no invented legible itinerary/addresses. Colors teal/rust, NOT modern travel advertising. Four photographic scenes, filled travel-journal density with room between them.\n\nEXACT RUSSIAN TITLE: «Поезд к бабушке». Replace the reference title with exactly this title. No other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "sourceSha256": "af9a0e2c950fb9794639ecd6f35658df684bd9176b0e3501340711f832e36b6a",
+      "width": 1536,
+      "height": 1024,
+      "photographicSceneCount": 4,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/two-inks--01.png",
+          "sha256": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799"
+        }
+      ],
+      "generatedFile": "exec-9821a0bf-1c41-4963-a853-06c041cff982.png",
+      "nativeReview": "PASS: whole book, legible title, calm closed lips, complete hair contours, denser meaningful composition, no face or title crosses the fold"
+    },
+    {
+      "id": "duotone-05",
+      "title": "Наш выходной",
+      "source": "originals/05.png",
+      "direction": "Different macro-layout: quiet asymmetrical domestic constellation with a large rectangular family sofa photograph on upperLEFT (three people with neutral relaxed faces), and a large cutout of a seated grandmother reading to a small child on lowerRIGHT, both bodies entirely on right leaf. Title lowerLEFT on a cream cut-paper label. UpperRIGHT has TWO stacked rectangular close-up photographs of an old kettle and a sunny houseplant, combined with a local blue-ruled-paper scrap and a child-drawn curtain/window. One brick-red tablecloth strip and a single teal book shape make the secondary connections; no decorative sprinkle. Four photographic/cutout scenes, fill the previously barren upperRIGHT area, no face/head/hair hidden by a layer or cropped by a print border.",
+      "accepted": true,
+      "prompt": "Create ONE complete open handmade photo album, top-down, landscape3:2 1536x1024, all four outer book edges visible and center gutter x768. Reference Image1 defines the tactile cream paper, green cloth book edge, muted teal plus brick-red TWO-INK halftone print aesthetic, vintage1990s domestic photography, rough flat torn-paper geometry. This is a NEW FINISHED trial composition, not a screenshot, not a UI or contact sheet. Solve the overly empty pages in Image1 by adding MEANINGFUL photographic and drawn story fragments, not random decoration. Aim60-70percent of the page area as a deliberate composition of photography, cutouts, colored paper and local pen marks; keep modest breathing gaps around every element and a clear center fold. Ordinary photographs are RECTANGULAR printed photographs; silhouette cutouts, when requested, have natural complete head/hair/neck/body, never a geometric face-mask. All people fictional, candid neutral attentive expressions or very small CLOSED-LIP smiles; no visible teeth, no ecstatic laughing. No crucial title, face, hair contour or hand on the fold; keep heads and titles at least60px away from the gutter and show headroom inside prints. Photo faces and hands anatomically natural. Same warm aged paper, limited teal/rust inks, thin grain, restrained local pencil drawing, no all-over pattern, no new decorative flowers. No audio, no play/voice controls, no logos, no brands, no fake paragraphs or long captions. Only the exact short Russian title requested below, entirely on one leaf, perfectly legible. Each image is one complete album spread, no surrounding website panels or buttons.\n\nNEW TRIAL DIRECTION:\nDifferent macro-layout: quiet asymmetrical domestic constellation with a large rectangular family sofa photograph on upperLEFT (three people with neutral relaxed faces), and a large cutout of a seated grandmother reading to a small child on lowerRIGHT, both bodies entirely on right leaf. Title lowerLEFT on a cream cut-paper label. UpperRIGHT has TWO stacked rectangular close-up photographs of an old kettle and a sunny houseplant, combined with a local blue-ruled-paper scrap and a child-drawn curtain/window. One brick-red tablecloth strip and a single teal book shape make the secondary connections; no decorative sprinkle. Four photographic/cutout scenes, fill the previously barren upperRIGHT area, no face/head/hair hidden by a layer or cropped by a print border.\n\nEXACT RUSSIAN TITLE: «Наш выходной». Replace the reference title with exactly this title. No other words.",
+      "tool": "OpenAI built-in imagegen",
+      "fictional_people": true,
+      "userApproval": false,
+      "sourceSha256": "a195a44df10789215a433107b00591e83540b5329970099a79973c456507c46b",
+      "width": 1536,
+      "height": 1024,
+      "photographicSceneCount": 4,
+      "references": [
+        {
+          "projectPath": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/two-inks--01.png",
+          "sha256": "68d761fbe7658b88332e6730eb7045ea428ae34cc6ae20dda534cfd6b8181799"
+        }
+      ],
+      "generatedFile": "exec-aed3d167-9d32-415b-a489-149f111044d2.png",
+      "nativeReview": "PASS: whole book, legible title, calm closed lips, complete hair contours, denser meaningful composition, no face or title crosses the fold"
+    }
+  ]
+}

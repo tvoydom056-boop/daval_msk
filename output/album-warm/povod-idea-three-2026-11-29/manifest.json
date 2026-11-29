@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "generator": "built-in image_gen",
+  "visualReferencesUsed": false,
+  "audio": false,
+  "generationType": "new original concepts from scratch",
+  "status": "Три концепции с самостоятельной идеей: сюрприз, рассказ на сгибах, прозрачные слои",
+  "entries": [
+    {
+      "number": 71,
+      "id": "71-secret-envelope",
+      "title": "Открой, это тебе",
+      "theme": "Сюрприз",
+      "conceptLogic": "Вся страница раскрывается из большого личного конверта",
+      "direction": "Кобальтовый конверт, молочно-белое письмо и выразительная чёрная типографика",
+      "variant": "71",
+      "file": "71-secret-envelope.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица с закрытым ртом, без видимых зубов",
+      "audio": false
+    },
+    {
+      "number": 72,
+      "id": "72-unfolded-story",
+      "title": "История на сгибах",
+      "theme": "Раскладушка",
+      "conceptLogic": "Одна длинная бумажная лента разворачивает три связанных эпизода",
+      "direction": "Пространственная бумажная композиция, тёплый белый и апельсиновый акцент",
+      "variant": "72",
+      "file": "72-unfolded-story.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица с закрытым ртом, без видимых зубов",
+      "audio": false
+    },
+    {
+      "number": 73,
+      "id": "73-between-the-lines",
+      "title": "Что видят близкие",
+      "theme": "Прозрачные страницы",
+      "conceptLogic": "Полупрозрачные листы открывают личные смыслы под большим портретом",
+      "direction": "Калька, большой портрет и спокойный винный акцент",
+      "variant": "73",
+      "file": "73-between-the-lines-v2.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица с закрытым ртом, без видимых зубов",
+      "audio": false,
+      "initialDraftFile": "qa/drafts/73-between-the-lines.png",
+      "textCorrected": true
+    }
+  ]
+}

@@ -120,6 +120,8 @@ def prepare_image(entry, folder, prompt_file):
         raise ValueError('Missing generation provenance: ' + identity)
     source = safe_path(folder, entry['source'])
     raw = source.read_bytes()
+    if not isinstance(entry.get('sourceSha256'), str) or entry['sourceSha256'] != sha(raw):
+        raise ValueError('Accepted original differs from reviewed source: ' + identity)
     with Image.open(io.BytesIO(raw)) as image:
         image.load()
         if image.format != 'PNG' or image.mode not in ['RGB', 'RGBA'] or image.width * 2 != image.height * 3:

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "Codex GPT root",
+  "scope": "Individual native image views and five-composition comparison",
+  "status": "PASS",
+  "userApproval": false,
+  "entries": [
+    {
+      "id": "duotone-01",
+      "sourceSha256": "261b1ee7905b4b6fb4816d0d414bd66e9a002ad78374176aac2fc0bf311d8bb3",
+      "status": "PASS"
+    },
+    {
+      "id": "duotone-02",
+      "sourceSha256": "931ba4b0ae330d36e5ccfd32a03a87a0000eae3646d8a4d4ffa0f9ec6cd92c62",
+      "status": "PASS"
+    },
+    {
+      "id": "duotone-03",
+      "sourceSha256": "4e5bd65eb6d321afdb7bedf854fbfeab5d5b681b5078f8fd04b2f0fe844c3ceb",
+      "status": "PASS"
+    },
+    {
+      "id": "duotone-04",
+      "sourceSha256": "af9a0e2c950fb9794639ecd6f35658df684bd9176b0e3501340711f832e36b6a",
+      "status": "PASS"
+    },
+    {
+      "id": "duotone-05",
+      "sourceSha256": "a195a44df10789215a433107b00591e83540b5329970099a79973c456507c46b",
+      "status": "PASS"
+    }
+  ],
+  "contact": "output/album-warm/nostalgic-collage-trials-20261129/duotone-contact.jpg",
+  "limitations": [
+    "Static trial directions, not five-page production books",
+    "Some title/photo border margins are smaller than the60px prompt guide; no essential face or title crosses the fold",
+    "No browser/runtime change in this task"
+  ]
+}

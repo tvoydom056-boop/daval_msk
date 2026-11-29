@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "status": "reviewed_static_trials",
+  "conceptCount": 10,
+  "groups": [
+    {
+      "id": "floral",
+      "labels": "A1-A5",
+      "count": 5
+    },
+    {
+      "id": "duotone",
+      "labels": "B1-B5",
+      "count": 5
+    }
+  ],
+  "generator": "OpenAI built-in imagegen",
+  "userApproval": false,
+  "concepts": [
+    {
+      "id": "floral-01",
+      "label": "A1",
+      "series": "floral",
+      "title": "Чай после прогулки",
+      "source": "floral/originals/01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2887919,
+      "sha256": "65af42075b81877da868bce71886454a7e5012489458d2ee351ee606d49063b2",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "floral/prompts.json",
+        "entryId": "floral-01",
+        "entrySha256": "c212d13ccbc7e410043b6b67b4cfaa13c00d2f2863dcfbc5dac0b73bf015874f"
+      }
+    },
+    {
+      "id": "floral-02",
+      "label": "A2",
+      "series": "floral",
+      "title": "Лето у бабушки",
+      "source": "floral/originals/02.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2807451,
+      "sha256": "24eb157fd8e80b7f393489633650ec3e5c41cf47b12c40df80793ff49db18dd5",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "floral/prompts.json",
+        "entryId": "floral-02",
+        "entrySha256": "417755ea567a21c60d93bdd2e4442ddf4e837a395f62f8c7e834104c0f329e07"
+      }
+    },
+    {
+      "id": "floral-03",
+      "label": "A3",
+      "series": "floral",
+      "title": "Мамин выходной",
+      "source": "floral/originals/03.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2787104,
+      "sha256": "d1070f30fc436facdd465fe4c8d7281ac7bc5f2706c09637a1dea42e15a6cf45",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "floral/prompts.json",
+        "entryId": "floral-03",
+        "entrySha256": "5f0e731600f672ee5f9eb85f59cedf5618f9e0ecf1df87dcc02cee809a11bd97"
+      }
+    },
+    {
+      "id": "floral-04",
+      "label": "A4",
+      "series": "floral",
+      "title": "У старого серванта",
+      "source": "floral/originals/04.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2736889,
+      "sha256": "07473bfd1068bae919e6b205384ce7553fd240a40b9ef920480bb3438c1791de",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "floral/prompts.json",
+        "entryId": "floral-04",
+        "entrySha256": "924dd77d8c86d3d862c388e9729766fbf268fc3a969b9bfe60e21579e9e299c9"
+      }
+    },
+    {
+      "id": "floral-05",
+      "label": "A5",
+      "series": "floral",
+      "title": "Суббота на даче",
+      "source": "floral/originals/05.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2931415,
+      "sha256": "d37a6fef216a069063d1078dc5041963bf49e9fbed240ec4ae1c78d32ee94d67",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "floral/prompts.json",
+        "entryId": "floral-05",
+        "entrySha256": "90af2bab0c0e9d905862380a4746185aa264b8f70ca8cfe86d136c430e0a86e5"
+      }
+    },
+    {
+      "id": "duotone-01",
+      "label": "B1",
+      "series": "duotone",
+      "title": "Из цветной бумаги",
+      "source": "duotone/originals/01.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3146870,
+      "sha256": "261b1ee7905b4b6fb4816d0d414bd66e9a002ad78374176aac2fc0bf311d8bb3",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "duotone/prompts.json",
+        "entryId": "duotone-01",
+        "entrySha256": "f52ee0407ea5fb82c5a65d253bc14a28ec67f1ad4de3da4f1647b89e83ae3562"
+      }
+    },
+    {
+      "id": "duotone-02",
+      "label": "B2",
+      "series": "duotone",
+      "title": "Двор нашего дома",
+      "source": "duotone/originals/02.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3355175,
+      "sha256": "931ba4b0ae330d36e5ccfd32a03a87a0000eae3646d8a4d4ffa0f9ec6cd92c62",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "duotone/prompts.json",
+        "entryId": "duotone-02",
+        "entrySha256": "aa38c47655475d82da987795961da3ea9161d8d868f1e86d103d2e47cb4056b2"
+      }
+    },
+    {
+      "id": "duotone-03",
+      "label": "B3",
+      "series": "duotone",
+      "title": "После уроков",
+      "source": "duotone/originals/03.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3165011,
+      "sha256": "4e5bd65eb6d321afdb7bedf854fbfeab5d5b681b5078f8fd04b2f0fe844c3ceb",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "duotone/prompts.json",
+        "entryId": "duotone-03",
+        "entrySha256": "e16d67e8cb2032820eb4a73361892b8828f80f9c9c53e7b57ab35cba53df5add"
+      }
+    },
+    {
+      "id": "duotone-04",
+      "label": "B4",
+      "series": "duotone",
+      "title": "Поезд к бабушке",
+      "source": "duotone/originals/04.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3258836,
+      "sha256": "af9a0e2c950fb9794639ecd6f35658df684bd9176b0e3501340711f832e36b6a",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "duotone/prompts.json",
+        "entryId": "duotone-04",
+        "entrySha256": "a82406bf8f08f3b0360e9b937e56528728e4cc16caa780d6bd7887ad98cf3791"
+      }
+    },
+    {
+      "id": "duotone-05",
+      "label": "B5",
+      "series": "duotone",
+      "title": "Наш выходной",
+      "source": "duotone/originals/05.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3316470,
+      "sha256": "a195a44df10789215a433107b00591e83540b5329970099a79973c456507c46b",
+      "tool": "OpenAI built-in imagegen",
+      "fictionalPeople": true,
+      "userApproval": false,
+      "promptRef": {
+        "path": "duotone/prompts.json",
+        "entryId": "duotone-05",
+        "entrySha256": "a99ff0a9ea1d899326a672d73a8286c8a1a89d3ff8f9d5ea82a4e6e4a8b46aba"
+      }
+    }
+  ],
+  "technicalComparison": {
+    "path": "comparison-10.jpg",
+    "sha256": "001583e9d276d9e875f806759486ae16a75c601d4d6c2b1370c71da52c85b251",
+    "bytes": 3022398,
+    "width": 2200,
+    "height": 3880,
+    "method": "Only proportional resizing and labelled side-by-side arrangement; source PNG bytes unchanged"
+  },
+  "productScope": "Ten single-spread trial concepts, not ten five-page production books. Existing40-book site unchanged."
+}

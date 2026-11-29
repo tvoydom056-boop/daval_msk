@@ -79,6 +79,12 @@
           "tool": "OpenAI built-in imagegen",
           "inputSha256": "5a0494d7e5b635c61fb42acb1becc6bf99d616548f2c2bd960225d82d7ffb8cf",
           "retainedInput": "output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--05-v1.png"
+        },
+        {
+          "prompt": "Precision edit of this whole open book1536x1024. Preserve book framing/binding/camera, paper, entire right page with the correct title 'После яблок', door and all decor. Make only the LEFT rectangular family-table photograph visibly SMALLER: its entire printed outer border must be x115..655 and y300..730. Scale/recompose the four people inside that one smaller print; every head and hairstyle must be completely inside x150..630. Grandmother's rightmost hair must be x630, leaving a broad140px empty PAPER margin before gutter x768. Treat the photograph as a physical flat print with FOUR straight rectangular edges, preserve natural calm family faces and apple-pie scene. Replace released space with matching plain cream handmade paper. No new photos or new text. Do not move the center spine or resize the whole book.",
+          "tool": "OpenAI built-in imagegen",
+          "inputSha256": "d222e2dc2aa8413d8ec70834af780d9ab7c88192c8da97cb3d8637510e0a5915",
+          "retainedInput": "output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--05-v2.png"
         }
       ]
     }

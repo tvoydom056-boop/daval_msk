@@ -1,0 +1,2395 @@
+{
+  "date": "2026-11-29T15:49:31.037022+04:00",
+  "scope": "10 final personal album gift-page PNG concepts 61-70 listed in manifest.json. qa/drafts excluded. Static image render, image content and metadata only; no functionality of the pictured websites is tested.",
+  "method": "Pillow Image.open + Image.load for the 10 final PNGs; exact dimensions; full-file SHA-256; final manifest/prompt/reference consistency; read-only SHA and byte-length comparison of only the paths listed in qa/catalog-baseline.json. No unrelated directories scanned.",
+  "headAtCheck": "e55f502b4380d5c905e453fa81bc7e57eafe087c",
+  "branchAtCheck": "site/album-five-spreads",
+  "fileCount": 10,
+  "checks": {
+    "manifestContainsOnlyNumbers61Through70": true,
+    "10DistinctFinalFiles": true,
+    "all10PngDecoded": true,
+    "all10Exactly887x1774": true,
+    "all10UniqueSha256": true,
+    "promptMetadataMatchesAll10FinalEntries": true,
+    "62And64UseFinalV2Files": true,
+    "noDraftsAreFinal": true,
+    "allReferencesExist": true,
+    "referenceIsApprovedLightAlbumStructure": true,
+    "all10DeclareNoAudio": true,
+    "all10DecorativeBudgetsAtMost2": true,
+    "allBaseline213FamilyPngsPreserved": true,
+    "allBaseline15ManifestFilesPreserved": true,
+    "protected50And10ManifestEntriesExactlyPreserved": true,
+    "new10NotExactDuplicatesOfBaseline213": true,
+    "currentManifestAndPromptsUnchangedDuringCheck": true
+  },
+  "passed": true,
+  "independentVisualReview": {
+    "performedBy": "recover_generation subagent",
+    "method": "Direct individual view_image inspection of all 10 final PNGs, including v2 files for 62 and 64. Separate from Pillow and SHA checks.",
+    "all10IndividuallyReviewed": true,
+    "lightNearlyUniformBackgroundAndPagesInAll10": true,
+    "albumRecognizableInAll10": true,
+    "darkFabricPlaidTornClutterObserved": false,
+    "decorRestrainedInAll10": true,
+    "visibleTeethOrBroadLaughterObserved": false,
+    "audioElementsObserved": false,
+    "obviousBrokenOrNonsensicalRussianObserved": false,
+    "blockingIssues": [],
+    "entries": [
+      {
+        "number": 61,
+        "file": "61-one-plus-two.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One outlined star and one blue bookmark.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Calm birthday portraits, readable dedication."
+      },
+      {
+        "number": 62,
+        "file": "62-panorama-spread-v2.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One leaf.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Panorama across an open spread; final v2 copy reads coherently."
+      },
+      {
+        "number": 63,
+        "file": "63-paired-portraits.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One outlined heart and one pink bookmark.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Two calm facing portraits on clean white pages."
+      },
+      {
+        "number": 64,
+        "file": "64-four-winter-moments-v2.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One small pine sprig.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Four quiet family moments; final v2 captions read coherently."
+      },
+      {
+        "number": 65,
+        "file": "65-letter-and-photo.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One small paperclip.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Written dedication and one main portrait; separate hands/photo scene below."
+      },
+      {
+        "number": 66,
+        "file": "66-diagonal-pair.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One pale petal.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Two diagonal photos and short notes with spacious white margins."
+      },
+      {
+        "number": 67,
+        "file": "67-three-frames.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One bookmark.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Three aligned moments; generous empty space."
+      },
+      {
+        "number": 68,
+        "file": "68-vertical-journey.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One pale blue tab.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Three vertical photo moments beside a mostly empty title page."
+      },
+      {
+        "number": 69,
+        "file": "69-quiet-frontispiece.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "One faint initial letter.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Frontispiece album with a single main portrait and short dedication."
+      },
+      {
+        "number": 70,
+        "file": "70-light-accordion.png",
+        "lightNearlyUniformBackground": true,
+        "lightNearlyUniformAlbumPages": true,
+        "albumRecognizable": true,
+        "darkFabricOrPlaidOrTornPileObserved": false,
+        "decorRestrained": true,
+        "decorationNote": "No separate decorative object; coloured spine is part of album structure.",
+        "calmFacesWithoutVisibleTeeth": true,
+        "audioElementsObserved": false,
+        "obviousBrokenRussianObserved": false,
+        "compositionNote": "Recognizable light accordion album with three clear panels."
+      }
+    ]
+  },
+  "rootVisualObservation": {
+    "source": "Parent agent reported personally reviewing all 10 concepts and both targeted edits for 62 and 64. This is a separate reported visual observation, not a result of Pillow.",
+    "all10And2EditsReviewed": true
+  },
+  "entries": [
+    {
+      "number": 61,
+      "file": "61-one-plus-two.png",
+      "bytes": 1475988,
+      "sha256": "abc4a5e4d4a02de99d2ee296b8dc935b971a43bd2f66c326a462bc26b3be6b84",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 62,
+      "file": "62-panorama-spread-v2.png",
+      "bytes": 1932619,
+      "sha256": "918a1c15a6748a6f0b04b0e0b510094cd708cd0c39edc1f7c525d7864b319f9c",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 63,
+      "file": "63-paired-portraits.png",
+      "bytes": 1496207,
+      "sha256": "b48f050a4a1aff016b1fa2964336fa605fd7e8c79065b2724af8e724f3faecf6",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 64,
+      "file": "64-four-winter-moments-v2.png",
+      "bytes": 1787914,
+      "sha256": "8fe1efcfe224e6f5bec88aff1db30f9242d4b3a38441a973949aadef38984749",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 65,
+      "file": "65-letter-and-photo.png",
+      "bytes": 1597382,
+      "sha256": "2374c26dafde4863d7854ded1583a7cac320dcbff3944f788d27d302d896c60f",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 66,
+      "file": "66-diagonal-pair.png",
+      "bytes": 1460261,
+      "sha256": "e7f3d8ecae60a1f89157e2b513668c8335d32a6f8007160c216adf6e3815a47f",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 67,
+      "file": "67-three-frames.png",
+      "bytes": 1337472,
+      "sha256": "d8e0cf9b9bc5bcd5b7f95391ca87f64c959634324aea02d8bb2b6806a36572e4",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 68,
+      "file": "68-vertical-journey.png",
+      "bytes": 1522576,
+      "sha256": "512173f516ba2ad097d7325fd022ca018711f59946ca25a972c40db1ef90e2f4",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 69,
+      "file": "69-quiet-frontispiece.png",
+      "bytes": 1370293,
+      "sha256": "9c6cdb8e7d344f53e889cafc8095d23510f0fb2b478d7c3522e39d63dfbc153e",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 70,
+      "file": "70-light-accordion.png",
+      "bytes": 1310894,
+      "sha256": "8967e7b9f9b808e72c3bf089b03f43b3f1ebce0c8d0cfad09635dd1e3f7b4e4a",
+      "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    }
+  ],
+  "references": [
+    {
+      "file": "../design-studies-2026-11-28/30-light-photolab.png",
+      "exists": true,
+      "sha256": "84b2332165b87ad2f4e201b10e95635329c908560fe9fb5fbd4f1ac860692d48"
+    }
+  ],
+  "baselinePreservation": {
+    "familyCounts": {
+      "album_references": 56,
+      "occasion_sites": 10,
+      "calm_travel": 6,
+      "occasion_styles": 8,
+      "bright_five": 5,
+      "povod_soft_five": 5,
+      "letopis_paper_three": 3,
+      "povod_ten_directions": 50,
+      "letopis_thirty": 30,
+      "letopis_twenty_more": 20,
+      "letopis_panel_five": 5,
+      "letopis_sprite_five": 5,
+      "povod_time_receipts": 10
+    },
+    "fileCount": 213,
+    "manifestFileCount": 15,
+    "protectedManifestEntries": [
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/manifest.json",
+        "expectedEntryCount": 50,
+        "actualEntryCount": 50,
+        "entriesExactlyMatch": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/manifest.json",
+        "expectedEntryCount": 10,
+        "actualEntryCount": 10,
+        "entriesExactlyMatch": true
+      }
+    ],
+    "files": [
+      {
+        "path": "output/album-warm/bright-five-2026-11-29/01-birthday-cobalt.png",
+        "exists": true,
+        "expectedSha256": "1093761c4529a603a0754fef7ea18a2763db45e426bc1079010193b81a35b449",
+        "expectedBytes": 2694755,
+        "sha256": "1093761c4529a603a0754fef7ea18a2763db45e426bc1079010193b81a35b449",
+        "bytes": 2694755,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/bright-five-2026-11-29/02-travel-turquoise.png",
+        "exists": true,
+        "expectedSha256": "39d12045d98d9e734c22189db3d5d3e156faccc4525580e6e77bf29b56a90a53",
+        "expectedBytes": 2862363,
+        "sha256": "39d12045d98d9e734c22189db3d5d3e156faccc4525580e6e77bf29b56a90a53",
+        "bytes": 2862363,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/bright-five-2026-11-29/03-valentine-coral.png",
+        "exists": true,
+        "expectedSha256": "d64460797f8f92e35a4214947e92cffd24a8b93fbfd51350b2ae142d78dafbdb",
+        "expectedBytes": 2651033,
+        "sha256": "d64460797f8f92e35a4214947e92cffd24a8b93fbfd51350b2ae142d78dafbdb",
+        "bytes": 2651033,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/bright-five-2026-11-29/04-graduation-lime.png",
+        "exists": true,
+        "expectedSha256": "b2243f8296cf4e4a367c530762ead5140290a2f537975426d87dc9c16f4dfaf1",
+        "expectedBytes": 2715851,
+        "sha256": "b2243f8296cf4e4a367c530762ead5140290a2f537975426d87dc9c16f4dfaf1",
+        "bytes": 2715851,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/bright-five-2026-11-29/05-new-year-orange.png",
+        "exists": true,
+        "expectedSha256": "245e5f0af74596526465616e890142536a21adda3119a12d1a5cea50347736e6",
+        "expectedBytes": 2557065,
+        "sha256": "245e5f0af74596526465616e890142536a21adda3119a12d1a5cea50347736e6",
+        "bytes": 2557065,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/calm-travel-2026-11-28/01-classic-olive.png",
+        "exists": true,
+        "expectedSha256": "a75784195e3bd75cd9f1c46ea388c96cabcc1c0ee4ad9d7aa3c8f957f3258061",
+        "expectedBytes": 2615419,
+        "sha256": "a75784195e3bd75cd9f1c46ea388c96cabcc1c0ee4ad9d7aa3c8f957f3258061",
+        "bytes": 2615419,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/calm-travel-2026-11-28/02-light-photobook.png",
+        "exists": true,
+        "expectedSha256": "c8a25121ac8a2d61a1b8ea2d576429a37a5005aeabce51ac996ab32f6f6209ad",
+        "expectedBytes": 2316319,
+        "sha256": "c8a25121ac8a2d61a1b8ea2d576429a37a5005aeabce51ac996ab32f6f6209ad",
+        "bytes": 2316319,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/calm-travel-2026-11-28/03-cinema-terracotta.png",
+        "exists": true,
+        "expectedSha256": "6d38247ea699c6e3223f858274db4313e4d6d7f17cc4cd18456bdd1936c98989",
+        "expectedBytes": 2609246,
+        "sha256": "6d38247ea699c6e3223f858274db4313e4d6d7f17cc4cd18456bdd1936c98989",
+        "bytes": 2609246,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/calm-travel-2026-11-28/04-photo-essay.png",
+        "exists": true,
+        "expectedSha256": "bf13123f2fe29f101735d86b1f1ef5456e1cd7912a972651549f97cab9e0d351",
+        "expectedBytes": 2607019,
+        "sha256": "bf13123f2fe29f101735d86b1f1ef5456e1cd7912a972651549f97cab9e0d351",
+        "bytes": 2607019,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/calm-travel-2026-11-28/05-route-journal.png",
+        "exists": true,
+        "expectedSha256": "c8fd8dbe1095af8b33d3fbf9765ccd0756dcb3dff446e0b21c80515d30b27387",
+        "expectedBytes": 2662240,
+        "sha256": "c8fd8dbe1095af8b33d3fbf9765ccd0756dcb3dff446e0b21c80515d30b27387",
+        "bytes": 2662240,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/calm-travel-2026-11-28/06-postcard-pages.png",
+        "exists": true,
+        "expectedSha256": "983512a49cf0eb5725c03509378f357b81664d797880dc01b95c8c06366102eb",
+        "expectedBytes": 2581490,
+        "sha256": "983512a49cf0eb5725c03509378f357b81664d797880dc01b95c8c06366102eb",
+        "bytes": 2581490,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/01-detstvo-ot-ruki.png",
+        "exists": true,
+        "expectedSha256": "bd126b382c8b9215cf4f7419259ae28bc19344c9deb66acd571b31f016f2422c",
+        "expectedBytes": 3067336,
+        "sha256": "bd126b382c8b9215cf4f7419259ae28bc19344c9deb66acd571b31f016f2422c",
+        "bytes": 3067336,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/02-dom-iz-vyrezok.png",
+        "exists": true,
+        "expectedSha256": "d3f1e6804ace8b333a347c318b4ca1da2ce31d857ff37a04e7636c75203d401b",
+        "expectedBytes": 3106963,
+        "sha256": "d3f1e6804ace8b333a347c318b4ca1da2ce31d857ff37a04e7636c75203d401b",
+        "bytes": 3106963,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/03-leto-v-kletochku.png",
+        "exists": true,
+        "expectedSha256": "8a01bdb52c36ac9305560767cdaa6ab3414707963aa6579a21ec899a20601935",
+        "expectedBytes": 3144032,
+        "sha256": "8a01bdb52c36ac9305560767cdaa6ab3414707963aa6579a21ec899a20601935",
+        "bytes": 3144032,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/04-korobka-s-fotografiyami.png",
+        "exists": true,
+        "expectedSha256": "c1b3a405ed2f19a5d4e9c402ecbce740965f271a6c10e25ff4d5fd7b371a1943",
+        "expectedBytes": 3078748,
+        "sha256": "c1b3a405ed2f19a5d4e9c402ecbce740965f271a6c10e25ff4d5fd7b371a1943",
+        "bytes": 3078748,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/05-pisma-iz-doma.png",
+        "exists": true,
+        "expectedSha256": "91cd527cdc57516b5fe965a8257caf8a4e13cff5a510f189b5735aa164b22f3e",
+        "expectedBytes": 3206306,
+        "sha256": "91cd527cdc57516b5fe965a8257caf8a4e13cff5a510f189b5735aa164b22f3e",
+        "bytes": 3206306,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/06-krasnaya-nit.png",
+        "exists": true,
+        "expectedSha256": "49b63b72ca41a6eb9cb852051b010b676e17996732e3cfa89f4dcf8969b6c3e5",
+        "expectedBytes": 3213116,
+        "sha256": "49b63b72ca41a6eb9cb852051b010b676e17996732e3cfa89f4dcf8969b6c3e5",
+        "bytes": 3213116,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/07-zvezdnoe-detstvo.png",
+        "exists": true,
+        "expectedSha256": "087161cd1dd7bd9438016c4e8efd761855b15bcac8cf99d5e20c254262a4a33d",
+        "expectedBytes": 3486342,
+        "sha256": "087161cd1dd7bd9438016c4e8efd761855b15bcac8cf99d5e20c254262a4a33d",
+        "bytes": 3486342,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/08-dachnyi-gerbarii.png",
+        "exists": true,
+        "expectedSha256": "4e4cd5b09200b3bd7ad928348409d19d96e4029af763249c4ab3ec24c86f9afd",
+        "expectedBytes": 3253295,
+        "sha256": "4e4cd5b09200b3bd7ad928348409d19d96e4029af763249c4ab3ec24c86f9afd",
+        "bytes": 3253295,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/09-kino-pro-nas.png",
+        "exists": true,
+        "expectedSha256": "e7d7d18a929145d88d74269f174f4a37e30b9c7741b8b3b905f204dd29fd3f3e",
+        "expectedBytes": 3091592,
+        "sha256": "e7d7d18a929145d88d74269f174f4a37e30b9c7741b8b3b905f204dd29fd3f3e",
+        "bytes": 3091592,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/10-putevye-zapiski.png",
+        "exists": true,
+        "expectedSha256": "82da271dea1df3e7ead84175954e3b3a19bb2ff54f3307cde99c521ba4a6c3e9",
+        "expectedBytes": 3132175,
+        "sha256": "82da271dea1df3e7ead84175954e3b3a19bb2ff54f3307cde99c521ba4a6c3e9",
+        "bytes": 3132175,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/11-sittsevaya-pamyat.png",
+        "exists": true,
+        "expectedSha256": "d8c36d2ad7a64b18f4b2e6c1e2f87e74dda55f2d6b955332c959131ed0d613ce",
+        "expectedBytes": 3689284,
+        "sha256": "d8c36d2ad7a64b18f4b2e6c1e2f87e74dda55f2d6b955332c959131ed0d613ce",
+        "bytes": 3689284,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/12-maminy-retsepty.png",
+        "exists": true,
+        "expectedSha256": "5244b476d252086dd55d879d2ee19ee0005deb155e00b82cb3fe73074323a380",
+        "expectedBytes": 3216047,
+        "sha256": "5244b476d252086dd55d879d2ee19ee0005deb155e00b82cb3fe73074323a380",
+        "bytes": 3216047,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/13-dlinnoe-voskresene.png",
+        "exists": true,
+        "expectedSha256": "d4d3d99d070a10139b90b58489c6c22926c1f9c0473cf1d73ba9cc26ef2ac89a",
+        "expectedBytes": 3098930,
+        "sha256": "d4d3d99d070a10139b90b58489c6c22926c1f9c0473cf1d73ba9cc26ef2ac89a",
+        "bytes": 3098930,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/14-litsa-nashei-semyi.png",
+        "exists": true,
+        "expectedSha256": "2ef15844e13e83477cf96adbb60bfbe8889215bddabbe2f5a640a7e3740b6c47",
+        "expectedBytes": 3232236,
+        "sha256": "2ef15844e13e83477cf96adbb60bfbe8889215bddabbe2f5a640a7e3740b6c47",
+        "bytes": 3232236,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/15-dom-s-istoriyami.png",
+        "exists": true,
+        "expectedSha256": "1e74d54d18f3400956eb1ff4ea838b2fbfad260f94f92164649ef05b4f55ab63",
+        "expectedBytes": 3358011,
+        "sha256": "1e74d54d18f3400956eb1ff4ea838b2fbfad260f94f92164649ef05b4f55ab63",
+        "bytes": 3358011,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/16-prazdnik-dlya-svoikh.png",
+        "exists": true,
+        "expectedSha256": "09cf1398e41f623a70a407f718520ec2d380b74320dd74a56bcd4710913486a3",
+        "expectedBytes": 3048188,
+        "sha256": "09cf1398e41f623a70a407f718520ec2d380b74320dd74a56bcd4710913486a3",
+        "bytes": 3048188,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/17-chetyre-vremeni-doma.png",
+        "exists": true,
+        "expectedSha256": "96dce66bfd169aed8e53a73c6a59711b1a562e37507f824d5a90da660b2900ad",
+        "expectedBytes": 3405227,
+        "sha256": "96dce66bfd169aed8e53a73c6a59711b1a562e37507f824d5a90da660b2900ad",
+        "bytes": 3405227,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/18-kak-my-rosli.png",
+        "exists": true,
+        "expectedSha256": "477ff08067ee1681f18451b2dcc6110b07fd71a8c453969b857b45339ddf9087",
+        "expectedBytes": 3115343,
+        "sha256": "477ff08067ee1681f18451b2dcc6110b07fd71a8c453969b857b45339ddf9087",
+        "bytes": 3115343,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/19-malenkie-sokrovishcha.png",
+        "exists": true,
+        "expectedSha256": "0ab1650b316b5c9ab852ed2c9d83da24a3c4b19bbaa8fbff77b31d643f269d15",
+        "expectedBytes": 3284578,
+        "sha256": "0ab1650b316b5c9ab852ed2c9d83da24a3c4b19bbaa8fbff77b31d643f269d15",
+        "bytes": 3284578,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/20-svetloe-na-temnom.png",
+        "exists": true,
+        "expectedSha256": "72ae90a24fce3e19605d36659175c825d70676401a11b6131733595624688d78",
+        "expectedBytes": 3206763,
+        "sha256": "72ae90a24fce3e19605d36659175c825d70676401a11b6131733595624688d78",
+        "bytes": 3206763,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/21-sunny-childhood.png",
+        "exists": true,
+        "expectedSha256": "764773694acc20c8dbad93f6fb92439c8d157b330831c9c0ad3780a0694558e6",
+        "expectedBytes": 3058431,
+        "sha256": "764773694acc20c8dbad93f6fb92439c8d157b330831c9c0ad3780a0694558e6",
+        "bytes": 3058431,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/22-little-discoveries.png",
+        "exists": true,
+        "expectedSha256": "fecfe5b7e2e6f7c2cfba484885b67634c70da5781b1518133cd787dd3e90ffb3",
+        "expectedBytes": 3042644,
+        "sha256": "fecfe5b7e2e6f7c2cfba484885b67634c70da5781b1518133cd787dd3e90ffb3",
+        "bytes": 3042644,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/23-watercolour-days.png",
+        "exists": true,
+        "expectedSha256": "3f2e8733d185beafb48e38c9bdd6880958a40a7dc1c3b167274806c97c4995ef",
+        "expectedBytes": 2967057,
+        "sha256": "3f2e8733d185beafb48e38c9bdd6880958a40a7dc1c3b167274806c97c4995ef",
+        "bytes": 2967057,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/24-courtyard-summer.png",
+        "exists": true,
+        "expectedSha256": "a0cb3a4fd3dd0eccce16b2328b325a7466da05c2e47f241e7195d4ac0e7485c0",
+        "expectedBytes": 3194516,
+        "sha256": "a0cb3a4fd3dd0eccce16b2328b325a7466da05c2e47f241e7195d4ac0e7485c0",
+        "bytes": 3194516,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/25-home-movie.png",
+        "exists": true,
+        "expectedSha256": "775d7bf0ad125aacc7231dd54106489e74fc30f442a7d0530ddb57c81e9274a1",
+        "expectedBytes": 3231363,
+        "sha256": "775d7bf0ad125aacc7231dd54106489e74fc30f442a7d0530ddb57c81e9274a1",
+        "bytes": 3231363,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/26-paper-relatives.png",
+        "exists": true,
+        "expectedSha256": "dd90e15708acc1be662b1d77dd93cb4caf8fa3547944cd71f4ab0c3a56eda640",
+        "expectedBytes": 3542600,
+        "sha256": "dd90e15708acc1be662b1d77dd93cb4caf8fa3547944cd71f4ab0c3a56eda640",
+        "bytes": 3542600,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/27-under-one-sky.png",
+        "exists": true,
+        "expectedSha256": "6ba2f66c6ffe1964e00cfad4a22ef0cfa459ce2c8afdde43faedbed705f3c765",
+        "expectedBytes": 3330233,
+        "sha256": "6ba2f66c6ffe1964e00cfad4a22ef0cfa459ce2c8afdde43faedbed705f3c765",
+        "bytes": 3330233,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/28-patchwork-sky.png",
+        "exists": true,
+        "expectedSha256": "ab44931dfc49317cbcc52e0b12447d2c8311ddce8b54b6b8078bf84bad6afe29",
+        "expectedBytes": 3672739,
+        "sha256": "ab44931dfc49317cbcc52e0b12447d2c8311ddce8b54b6b8078bf84bad6afe29",
+        "bytes": 3672739,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/29-sun-on-blue.png",
+        "exists": true,
+        "expectedSha256": "654fd383857adfeef20ae96bd75aad61bcf5bba4d8a743aec86586359988c4e5",
+        "expectedBytes": 3220228,
+        "sha256": "654fd383857adfeef20ae96bd75aad61bcf5bba4d8a743aec86586359988c4e5",
+        "bytes": 3220228,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/30-light-photolab.png",
+        "exists": true,
+        "expectedSha256": "84b2332165b87ad2f4e201b10e95635329c908560fe9fb5fbd4f1ac860692d48",
+        "expectedBytes": 2927419,
+        "sha256": "84b2332165b87ad2f4e201b10e95635329c908560fe9fb5fbd4f1ac860692d48",
+        "bytes": 2927419,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/31-fireside-photo-box.png",
+        "exists": true,
+        "expectedSha256": "4a491a13d452b92c5eed8aa92270c87e38bbfa5f8fec5b4a1230415435bc9ef9",
+        "expectedBytes": 3082551,
+        "sha256": "4a491a13d452b92c5eed8aa92270c87e38bbfa5f8fec5b4a1230415435bc9ef9",
+        "bytes": 3082551,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/32-sunny-drawer.png",
+        "exists": true,
+        "expectedSha256": "42473f38749ded9ee1a8b6590160877f0b6d73a14f35c6ba13f444648bcb5644",
+        "expectedBytes": 3155609,
+        "sha256": "42473f38749ded9ee1a8b6590160877f0b6d73a14f35c6ba13f444648bcb5644",
+        "bytes": 3155609,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/33-letters-in-margins.png",
+        "exists": true,
+        "expectedSha256": "bcf354fb3144b41ec69dac13088dbfc9b7eca0e96a64ef7261fb9842966ce57f",
+        "expectedBytes": 3082914,
+        "sha256": "bcf354fb3144b41ec69dac13088dbfc9b7eca0e96a64ef7261fb9842966ce57f",
+        "bytes": 3082914,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/34-warm-home-post.png",
+        "exists": true,
+        "expectedSha256": "6ed31b1404553fae72f72a2f78509dc07029eb866a37a9b7aa04debfdcd61d6d",
+        "expectedBytes": 3227513,
+        "sha256": "6ed31b1404553fae72f72a2f78509dc07029eb866a37a9b7aa04debfdcd61d6d",
+        "bytes": 3227513,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/35-evening-letters.png",
+        "exists": true,
+        "expectedSha256": "18a47becf425be212b41df810a30bfeb16750fd71864f0774314bd94a502649b",
+        "expectedBytes": 3227810,
+        "sha256": "18a47becf425be212b41df810a30bfeb16750fd71864f0774314bd94a502649b",
+        "bytes": 3227810,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/36-coast-spread.png",
+        "exists": true,
+        "expectedSha256": "58a7e4bee3b7349aeb0f29db441fabb7c12c007b7177057cef99b4da09bd0062",
+        "expectedBytes": 2945884,
+        "sha256": "58a7e4bee3b7349aeb0f29db441fabb7c12c007b7177057cef99b4da09bd0062",
+        "bytes": 2945884,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/37-family-atlas.png",
+        "exists": true,
+        "expectedSha256": "20dde0bc8e8cbfd31dd832ed93b171a6deb3852358029a0c351763f3009c325b",
+        "expectedBytes": 3345920,
+        "sha256": "20dde0bc8e8cbfd31dd832ed93b171a6deb3852358029a0c351763f3009c325b",
+        "bytes": 3345920,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/38-journey-magazine.png",
+        "exists": true,
+        "expectedSha256": "70d11a1b8c50937645ce7b27ccb270a221c6fc1e8ecfb8a32804b87678990acb",
+        "expectedBytes": 3058519,
+        "sha256": "70d11a1b8c50937645ce7b27ccb270a221c6fc1e8ecfb8a32804b87678990acb",
+        "bytes": 3058519,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/39-linen-quiet.png",
+        "exists": true,
+        "expectedSha256": "5d8551beff777f0d8e099431c322804edefd2459d1d750c5ad3e1bb95254b44b",
+        "expectedBytes": 3831474,
+        "sha256": "5d8551beff777f0d8e099431c322804edefd2459d1d750c5ad3e1bb95254b44b",
+        "bytes": 3831474,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/40-calico-yard.png",
+        "exists": true,
+        "expectedSha256": "72cf91c73762b674dd9583d5f217703b689442fa32f06bbfcbc2fb276f260d2b",
+        "expectedBytes": 3683501,
+        "sha256": "72cf91c73762b674dd9583d5f217703b689442fa32f06bbfcbc2fb276f260d2b",
+        "bytes": 3683501,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/41-soft-silhouettes.png",
+        "exists": true,
+        "expectedSha256": "54cb2792d74a17e1746a250209f5f0baed6031601167c8b6e26ba3bbcd446ca8",
+        "expectedBytes": 3677620,
+        "sha256": "54cb2792d74a17e1746a250209f5f0baed6031601167c8b6e26ba3bbcd446ca8",
+        "bytes": 3677620,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/42-blue-kitchen-notebook.png",
+        "exists": true,
+        "expectedSha256": "3f69b9e2adf3e276e41cabb17ebf803f2aaf441faac6010640fd639900da68c9",
+        "expectedBytes": 3072391,
+        "sha256": "3f69b9e2adf3e276e41cabb17ebf803f2aaf441faac6010640fd639900da68c9",
+        "bytes": 3072391,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/43-heirloom-recipes.png",
+        "exists": true,
+        "expectedSha256": "118b3c4c62c371344886844e79fcd10ea8e5ae9ece2a4aaf2938523a34738950",
+        "expectedBytes": 3296361,
+        "sha256": "118b3c4c62c371344886844e79fcd10ea8e5ae9ece2a4aaf2938523a34738950",
+        "bytes": 3296361,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/44-sunday-cooking-journal.png",
+        "exists": true,
+        "expectedSha256": "2847d9d59f2cc7cb58c42c1c1049f02dfdaca54747358005cb7e2d013fd2f547",
+        "expectedBytes": 2817844,
+        "sha256": "2847d9d59f2cc7cb58c42c1c1049f02dfdaca54747358005cb7e2d013fd2f547",
+        "bytes": 2817844,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/45-coloured-paper-home.png",
+        "exists": true,
+        "expectedSha256": "0a428f7ec53730d1eb3c79d2488f86f187eed79c894899f0abc86f0fdf0f9075",
+        "expectedBytes": 3339319,
+        "sha256": "0a428f7ec53730d1eb3c79d2488f86f187eed79c894899f0abc86f0fdf0f9075",
+        "bytes": 3339319,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/46-secret-windows.png",
+        "exists": true,
+        "expectedSha256": "0cdc1e10415134205e0d1a047c8d84293dfb8d8ef24c1dc109a10b1e1fa14462",
+        "expectedBytes": 3182710,
+        "sha256": "0cdc1e10415134205e0d1a047c8d84293dfb8d8ef24c1dc109a10b1e1fa14462",
+        "bytes": 3182710,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/47-painted-family-home.png",
+        "exists": true,
+        "expectedSha256": "b1876be67eeae26b536cfdd18641ef9da0bd980c19a7428b10307928d6590bb8",
+        "expectedBytes": 3432832,
+        "sha256": "b1876be67eeae26b536cfdd18641ef9da0bd980c19a7428b10307928d6590bb8",
+        "bytes": 3432832,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/48-invitation-to-table.png",
+        "exists": true,
+        "expectedSha256": "59ea0a885b636211f84d248e9843d6065035acbedbf62e0ac9d0104920d8eb26",
+        "expectedBytes": 2951940,
+        "sha256": "59ea0a885b636211f84d248e9843d6065035acbedbf62e0ac9d0104920d8eb26",
+        "bytes": 2951940,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/49-paper-garland-party.png",
+        "exists": true,
+        "expectedSha256": "5ca9067e9cabeca96ad3debab2b3d1fec7852f8f83931e0e3cd5460c4ac09879",
+        "expectedBytes": 3020565,
+        "sha256": "5ca9067e9cabeca96ad3debab2b3d1fec7852f8f83931e0e3cd5460c4ac09879",
+        "bytes": 3020565,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/50-party-on-film.png",
+        "exists": true,
+        "expectedSha256": "14b38710f2f8a6bebdc181b351b9a9884b6e807105524f5750b6c47802ca722e",
+        "expectedBytes": 2550502,
+        "sha256": "14b38710f2f8a6bebdc181b351b9a9884b6e807105524f5750b6c47802ca722e",
+        "bytes": 2550502,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/51-family-card-index.png",
+        "exists": true,
+        "expectedSha256": "78f9a544885078e330d055786cd72a49513f9f11cbda22e519e007ee4d652822",
+        "expectedBytes": 3189772,
+        "sha256": "78f9a544885078e330d055786cd72a49513f9f11cbda22e519e007ee4d652822",
+        "bytes": 3189772,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/52-memories-under-vellum.png",
+        "exists": true,
+        "expectedSha256": "d8447f47ffe6fcadb2a1ae9ef68c7f3137859e3ad4ea66df2d06178987e72d56",
+        "expectedBytes": 2964016,
+        "sha256": "d8447f47ffe6fcadb2a1ae9ef68c7f3137859e3ad4ea66df2d06178987e72d56",
+        "bytes": 2964016,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/53-patchwork-keepsakes.png",
+        "exists": true,
+        "expectedSha256": "4af7a099d795cf9750299eb3aaed14e75f037488fbeb84bd2d12f1b580626d6d",
+        "expectedBytes": 3582229,
+        "sha256": "4af7a099d795cf9750299eb3aaed14e75f037488fbeb84bd2d12f1b580626d6d",
+        "bytes": 3582229,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/54-chalk-on-charcoal.png",
+        "exists": true,
+        "expectedSha256": "aefa09f0de81f0d146d0e1d8508e467f955d68a15c3298c92d73e97726d07e6d",
+        "expectedBytes": 3080063,
+        "sha256": "aefa09f0de81f0d146d0e1d8508e467f955d68a15c3298c92d73e97726d07e6d",
+        "bytes": 3080063,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/55-chocolate-family-chronicle.png",
+        "exists": true,
+        "expectedSha256": "c644d11faec6137072af67a3b87b5b5d4fdb8e8fae95f92cb73a3859c235a0ac",
+        "expectedBytes": 3135817,
+        "sha256": "c644d11faec6137072af67a3b87b5b5d4fdb8e8fae95f92cb73a3859c235a0ac",
+        "bytes": 3135817,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/56-blue-velvet-evening.png",
+        "exists": true,
+        "expectedSha256": "1d1ad9a44313489e667f4ba0a6ef4f42301f370d72622e41cadc933ab6689458",
+        "expectedBytes": 3174755,
+        "sha256": "1d1ad9a44313489e667f4ba0a6ef4f42301f370d72622e41cadc933ab6689458",
+        "bytes": 3174755,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-panel-five-2026-11-29/51-facing-windows.png",
+        "exists": true,
+        "expectedSha256": "108c98f28b262c8624af39d54e8d2785746a7f0b472cf6aebd4d826bf161f355",
+        "expectedBytes": 2593501,
+        "sha256": "108c98f28b262c8624af39d54e8d2785746a7f0b472cf6aebd4d826bf161f355",
+        "bytes": 2593501,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-panel-five-2026-11-29/52-blue-quarter.png",
+        "exists": true,
+        "expectedSha256": "26681c81d78d03ff536136b297881a8fe06676d96774f849f57025d094bc6001",
+        "expectedBytes": 3257639,
+        "sha256": "26681c81d78d03ff536136b297881a8fe06676d96774f849f57025d094bc6001",
+        "bytes": 3257639,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-panel-five-2026-11-29/53-route-home.png",
+        "exists": true,
+        "expectedSha256": "bc8f0f5d280e1d6a1494e7e64e0b8c95493b1447bd86b7e00abff52f373e5ff9",
+        "expectedBytes": 3011435,
+        "sha256": "bc8f0f5d280e1d6a1494e7e64e0b8c95493b1447bd86b7e00abff52f373e5ff9",
+        "bytes": 3011435,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-panel-five-2026-11-29/54-build-a-home.png",
+        "exists": true,
+        "expectedSha256": "7f3b0245b55acc644ca570a33d18086b0291b02e8859902bd9c6d4876298d2f1",
+        "expectedBytes": 3052016,
+        "sha256": "7f3b0245b55acc644ca570a33d18086b0291b02e8859902bd9c6d4876298d2f1",
+        "bytes": 3052016,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-panel-five-2026-11-29/55-yard-letters.png",
+        "exists": true,
+        "expectedSha256": "a7297aa54ad59a2a1c7b3995e749f0ce15fc66e32f08b7d8971361d581f32421",
+        "expectedBytes": 3031087,
+        "sha256": "a7297aa54ad59a2a1c7b3995e749f0ce15fc66e32f08b7d8971361d581f32421",
+        "bytes": 3031087,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-paper-three-2026-11-29/01-warm-blue.png",
+        "exists": true,
+        "expectedSha256": "6e9e4c5e45ed919847c3bdb104956c5dddfc22b6c6f4afdd2a16e4f02170d581",
+        "expectedBytes": 3110809,
+        "sha256": "6e9e4c5e45ed919847c3bdb104956c5dddfc22b6c6f4afdd2a16e4f02170d581",
+        "bytes": 3110809,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-paper-three-2026-11-29/02-documentary-red.png",
+        "exists": true,
+        "expectedSha256": "7ce1acd2f256e7694b833a3347e29caa51cd0a0c5980bdd30a499a86712407ff",
+        "expectedBytes": 3104975,
+        "sha256": "7ce1acd2f256e7694b833a3347e29caa51cd0a0c5980bdd30a499a86712407ff",
+        "bytes": 3104975,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-paper-three-2026-11-29/03-quiet-collage.png",
+        "exists": true,
+        "expectedSha256": "9ef88ab02cf5e20111adc0e56fca50b2088a6914624abc5bd2d8ec268208fae8",
+        "expectedBytes": 2451187,
+        "sha256": "9ef88ab02cf5e20111adc0e56fca50b2088a6914624abc5bd2d8ec268208fae8",
+        "bytes": 2451187,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-sprite-five-2026-11-29/56-courtyard-on-sill.png",
+        "exists": true,
+        "expectedSha256": "cd86b92f6132f1ca0d00a47e070baf9130c792c375d3e1cdeb454b2cb63e2f42",
+        "expectedBytes": 2592054,
+        "sha256": "cd86b92f6132f1ca0d00a47e070baf9130c792c375d3e1cdeb454b2cb63e2f42",
+        "bytes": 2592054,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-sprite-five-2026-11-29/57-tram-of-memory.png",
+        "exists": true,
+        "expectedSha256": "b731241f0ed992e9d81186e4087e4b2d1a396fc0e051db32364ec7dea56540db",
+        "expectedBytes": 2473149,
+        "sha256": "b731241f0ed992e9d81186e4087e4b2d1a396fc0e051db32364ec7dea56540db",
+        "bytes": 2473149,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-sprite-five-2026-11-29/58-memory-kiosk.png",
+        "exists": true,
+        "expectedSha256": "6ad3f52294ae9830ce09604661cd6739c3100573da8ed4724306be5be90060e3",
+        "expectedBytes": 2576635,
+        "sha256": "6ad3f52294ae9830ce09604661cd6739c3100573da8ed4724306be5be90060e3",
+        "bytes": 2576635,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-sprite-five-2026-11-29/59-display-of-time.png",
+        "exists": true,
+        "expectedSha256": "ab5f744f473deb4a10e04a5acbb9c6ecac3617eada080b195e32e6f0b2b39bc2",
+        "expectedBytes": 2454936,
+        "sha256": "ab5f744f473deb4a10e04a5acbb9c6ecac3617eada080b195e32e6f0b2b39bc2",
+        "bytes": 2454936,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-sprite-five-2026-11-29/60-our-little-quarter.png",
+        "exists": true,
+        "expectedSha256": "570162a517b8d0b48811411a3eba37de2559c046c39eb84b1523129a4ea180d8",
+        "expectedBytes": 2564070,
+        "sha256": "570162a517b8d0b48811411a3eba37de2559c046c39eb84b1523129a4ea180d8",
+        "bytes": 2564070,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/01-archive-wall.png",
+        "exists": true,
+        "expectedSha256": "a75661f8377737732171990d4da41d2de49b3a44580f4021b2e37fa865bf5e55",
+        "expectedBytes": 3146597,
+        "sha256": "a75661f8377737732171990d4da41d2de49b3a44580f4021b2e37fa865bf5e55",
+        "bytes": 3146597,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/02-newspaper.png",
+        "exists": true,
+        "expectedSha256": "c9e2c1bb04fe309b994296171e05b7c5588fe7476d1913ea27d7be0ef4c2c04b",
+        "expectedBytes": 3245612,
+        "sha256": "c9e2c1bb04fe309b994296171e05b7c5588fe7476d1913ea27d7be0ef4c2c04b",
+        "bytes": 3245612,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/03-white-gallery.png",
+        "exists": true,
+        "expectedSha256": "18527539548b6badbacfdf384b4fb1f33f4d34aa59ae173e7aca067243bc59da",
+        "expectedBytes": 1622383,
+        "sha256": "18527539548b6badbacfdf384b4fb1f33f4d34aa59ae173e7aca067243bc59da",
+        "bytes": 1622383,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/04-silver-print.png",
+        "exists": true,
+        "expectedSha256": "c8e6c7ec249c72563368593bdaf55c83ba5c2998bdcb087f7c20d40daa5879f5",
+        "expectedBytes": 2669212,
+        "sha256": "c8e6c7ec249c72563368593bdaf55c83ba5c2998bdcb087f7c20d40daa5879f5",
+        "bytes": 2669212,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/05-tracing-memory.png",
+        "exists": true,
+        "expectedSha256": "c309fed763f707f09a857468f9fb5235ec1397ebfbdd906e783b5d551aa271dd",
+        "expectedBytes": 2809919,
+        "sha256": "c309fed763f707f09a857468f9fb5235ec1397ebfbdd906e783b5d551aa271dd",
+        "bytes": 2809919,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/06-spoken-memory.png",
+        "exists": true,
+        "expectedSha256": "1c386b658520be6a65dbad9709a4244ad04b2c0c6a6adc484fd21de6559ccd82",
+        "expectedBytes": 2293316,
+        "sha256": "1c386b658520be6a65dbad9709a4244ad04b2c0c6a6adc484fd21de6559ccd82",
+        "bytes": 2293316,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/07-xerography.png",
+        "exists": true,
+        "expectedSha256": "d7425eb044211dc3c463adb732ad651700934e6b79aec0a038a9fad6d936c4d4",
+        "expectedBytes": 3945800,
+        "sha256": "d7425eb044211dc3c463adb732ad651700934e6b79aec0a038a9fad6d936c4d4",
+        "bytes": 3945800,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/08-linen-archive.png",
+        "exists": true,
+        "expectedSha256": "caa09dac1e94c4247de6022b8768b873cd11cc33a651862b1d9f232fd638ea42",
+        "expectedBytes": 3262097,
+        "sha256": "caa09dac1e94c4247de6022b8768b873cd11cc33a651862b1d9f232fd638ea42",
+        "bytes": 3262097,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/09-documentary-frame.png",
+        "exists": true,
+        "expectedSha256": "c50656cf5abfcf6f6a9a004e562c3ed0394ad6a34e05b6d888ddc9115eca7988",
+        "expectedBytes": 2507416,
+        "sha256": "c50656cf5abfcf6f6a9a004e562c3ed0394ad6a34e05b6d888ddc9115eca7988",
+        "bytes": 2507416,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/10-drypoint.png",
+        "exists": true,
+        "expectedSha256": "ece780a4b1d4b0fddde05f3e453ef1710377e628fd1e6eab99dd0c85516ad618",
+        "expectedBytes": 3314616,
+        "sha256": "ece780a4b1d4b0fddde05f3e453ef1710377e628fd1e6eab99dd0c85516ad618",
+        "bytes": 3314616,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/11-open-door.png",
+        "exists": true,
+        "expectedSha256": "9575fb99f1d0ce8b182583d9f9cd4867977557062019f5807c2736d4338b78b3",
+        "expectedBytes": 2874952,
+        "sha256": "9575fb99f1d0ce8b182583d9f9cd4867977557062019f5807c2736d4338b78b3",
+        "bytes": 2874952,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/12-one-object.png",
+        "exists": true,
+        "expectedSha256": "f69fcba3489d57c77fc37ca050c2fe51dace39ee383953288aaa1d3549af09e5",
+        "expectedBytes": 2436750,
+        "sha256": "f69fcba3489d57c77fc37ca050c2fe51dace39ee383953288aaa1d3549af09e5",
+        "bytes": 2436750,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/13-human-city.png",
+        "exists": true,
+        "expectedSha256": "1c399a7fa3c0248458132bd8049bd2b45fe537c7bcb96571ca452399709edce6",
+        "expectedBytes": 2921404,
+        "sha256": "1c399a7fa3c0248458132bd8049bd2b45fe537c7bcb96571ca452399709edce6",
+        "bytes": 2921404,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/14-road-home.png",
+        "exists": true,
+        "expectedSha256": "9a2328958a885640d652e3a8041045fd1942d32ccfcb3f99fe1b87542e94fa40",
+        "expectedBytes": 3052106,
+        "sha256": "9a2328958a885640d652e3a8041045fd1942d32ccfcb3f99fe1b87542e94fa40",
+        "bytes": 3052106,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/15-warm-walls.png",
+        "exists": true,
+        "expectedSha256": "c64600b339dd2b02d1f939df097ed78483cbced8d8afb6617afa4cf954624e0a",
+        "expectedBytes": 2873299,
+        "sha256": "c64600b339dd2b02d1f939df097ed78483cbced8d8afb6617afa4cf954624e0a",
+        "bytes": 2873299,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/16-life-work.png",
+        "exists": true,
+        "expectedSha256": "a6296d5434c7a9f5b1c036d21049caee4a637ef1e47b05419af52ce70b42ffd1",
+        "expectedBytes": 2860194,
+        "sha256": "a6296d5434c7a9f5b1c036d21049caee4a637ef1e47b05419af52ce70b42ffd1",
+        "bytes": 2860194,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/17-reflection.png",
+        "exists": true,
+        "expectedSha256": "67417a5653d12d648984842e43a6243ff3bd55db8f407fe43e6d9281e00481b8",
+        "expectedBytes": 2220807,
+        "sha256": "67417a5653d12d648984842e43a6243ff3bd55db8f407fe43e6d9281e00481b8",
+        "bytes": 2220807,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/18-family-table.png",
+        "exists": true,
+        "expectedSha256": "09d353c6639576e915dee3622b6f8ac0e5ec31567fd7dc772f195e6082070dc9",
+        "expectedBytes": 2802056,
+        "sha256": "09d353c6639576e915dee3622b6f8ac0e5ec31567fd7dc772f195e6082070dc9",
+        "bytes": 2802056,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/19-quiet-garden.png",
+        "exists": true,
+        "expectedSha256": "d6c906e4251f3fcd9a3bf3dffd029b3bf3700f27efad7f859ea3a21705fb5851",
+        "expectedBytes": 2888069,
+        "sha256": "d6c906e4251f3fcd9a3bf3dffd029b3bf3700f27efad7f859ea3a21705fb5851",
+        "bytes": 2888069,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/20-family-broadcast.png",
+        "exists": true,
+        "expectedSha256": "1ba2fca7ec554d4683808a46e07f3fe37e27c3dc8afc3148993a95ffd7ee7cc9",
+        "expectedBytes": 2590246,
+        "sha256": "1ba2fca7ec554d4683808a46e07f3fe37e27c3dc8afc3148993a95ffd7ee7cc9",
+        "bytes": 2590246,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/21-cyanotype.png",
+        "exists": true,
+        "expectedSha256": "3d165b033c1953454d88c3f70d883a8be8b1b4c9bce6fe119260b49275ed367c",
+        "expectedBytes": 3047401,
+        "sha256": "3d165b033c1953454d88c3f70d883a8be8b1b4c9bce6fe119260b49275ed367c",
+        "bytes": 3047401,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/22-cherry-velvet.png",
+        "exists": true,
+        "expectedSha256": "09e806459bdffdd97bb46e94a7a0bfd038dc7bd929594af674c767399d272dc3",
+        "expectedBytes": 2291973,
+        "sha256": "09e806459bdffdd97bb46e94a7a0bfd038dc7bd929594af674c767399d272dc3",
+        "bytes": 2291973,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/23-risograph.png",
+        "exists": true,
+        "expectedSha256": "63c5d8822961ba2cc88205a45fb3994ae184390699cb79c4c4e5f5d045479f96",
+        "expectedBytes": 3685032,
+        "sha256": "63c5d8822961ba2cc88205a45fb3994ae184390699cb79c4c4e5f5d045479f96",
+        "bytes": 3685032,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/24-milk-porcelain.png",
+        "exists": true,
+        "expectedSha256": "4f0432c1d2a23105f6e16f1086f7518051a6fa6308b2e719fdc0e754dbed6e30",
+        "expectedBytes": 2581730,
+        "sha256": "4f0432c1d2a23105f6e16f1086f7518051a6fa6308b2e719fdc0e754dbed6e30",
+        "bytes": 2581730,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/25-window-light.png",
+        "exists": true,
+        "expectedSha256": "40d4ea6f98ba11dc9ca1844cf6ccc4898a56f19b0edd6c323ef23b2fb997b1a4",
+        "expectedBytes": 2380338,
+        "sha256": "40d4ea6f98ba11dc9ca1844cf6ccc4898a56f19b0edd6c323ef23b2fb997b1a4",
+        "bytes": 2380338,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/26-midcentury-home.png",
+        "exists": true,
+        "expectedSha256": "015656aca89d148d71d96d19df7c9baf8e2caa083ed6315833f7ca2b0748721a",
+        "expectedBytes": 2627826,
+        "sha256": "015656aca89d148d71d96d19df7c9baf8e2caa083ed6315833f7ca2b0748721a",
+        "bytes": 2627826,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/27-horizon.png",
+        "exists": true,
+        "expectedSha256": "808ad0fe2977c928721f0ffab35882f44aed1e50781ffcb99295fa3db0d0316f",
+        "expectedBytes": 2287511,
+        "sha256": "808ad0fe2977c928721f0ffab35882f44aed1e50781ffcb99295fa3db0d0316f",
+        "bytes": 2287511,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/28-archive-tabs.png",
+        "exists": true,
+        "expectedSha256": "0efe479249e9c6c51c81a155059b093d5c61c950dad5dd806ac1349b1c13126c",
+        "expectedBytes": 2827650,
+        "sha256": "0efe479249e9c6c51c81a155059b093d5c61c950dad5dd806ac1349b1c13126c",
+        "bytes": 2827650,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/29-blind-emboss.png",
+        "exists": true,
+        "expectedSha256": "c5b00d12485dac0c0407e8261aafc613d0febc0181dc02d5714c1225be3d9280",
+        "expectedBytes": 2745889,
+        "sha256": "c5b00d12485dac0c0407e8261aafc613d0febc0181dc02d5714c1225be3d9280",
+        "bytes": 2745889,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/30-woven-home.png",
+        "exists": true,
+        "expectedSha256": "6a24460cdb400659c0358b4dbc7d07b6e320faebe0010bd4e2d426e66303c302",
+        "expectedBytes": 3443221,
+        "sha256": "6a24460cdb400659c0358b4dbc7d07b6e320faebe0010bd4e2d426e66303c302",
+        "bytes": 3443221,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/31-home-section.png",
+        "exists": true,
+        "expectedSha256": "4cd8ca001714a4a4c47d4862ae48c21dd847bd6035cfd2be653e8da7fcc37c10",
+        "expectedBytes": 2715146,
+        "sha256": "4cd8ca001714a4a4c47d4862ae48c21dd847bd6035cfd2be653e8da7fcc37c10",
+        "bytes": 2715146,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/32-human-constellation.png",
+        "exists": true,
+        "expectedSha256": "182789f48b599656e1f33afaa1a8c1a5a340dc9dc25d2cff17f733198f85e2ce",
+        "expectedBytes": 2389821,
+        "sha256": "182789f48b599656e1f33afaa1a8c1a5a340dc9dc25d2cff17f733198f85e2ce",
+        "bytes": 2389821,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/33-character-geometry.png",
+        "exists": true,
+        "expectedSha256": "3dcb665af575c4209a88b5343af65471a7dd46a33bf92212c2895501b34fd0b1",
+        "expectedBytes": 2280102,
+        "sha256": "3dcb665af575c4209a88b5343af65471a7dd46a33bf92212c2895501b34fd0b1",
+        "bytes": 2280102,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/34-photo-booth.png",
+        "exists": true,
+        "expectedSha256": "45e53f4f71a1927b749c3581ab6ab886ab27499168472804d548a75c3064fe96",
+        "expectedBytes": 1936860,
+        "sha256": "45e53f4f71a1927b749c3581ab6ab886ab27499168472804d548a75c3064fe96",
+        "bytes": 1936860,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/35-letter-margins.png",
+        "exists": true,
+        "expectedSha256": "5ea24c508886b70929c8439b1ac5c05ce3a41c9bb4891a9d5ed50e3bb2ecba9c",
+        "expectedBytes": 3027424,
+        "sha256": "5ea24c508886b70929c8439b1ac5c05ce3a41c9bb4891a9d5ed50e3bb2ecba9c",
+        "bytes": 3027424,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/36-chalk-notes.png",
+        "exists": true,
+        "expectedSha256": "f9388dfe1a9536c2e6d0c186aaccbc87fcd94e4de418c1ee2122cad3b35c1d35",
+        "expectedBytes": 2972186,
+        "sha256": "f9388dfe1a9536c2e6d0c186aaccbc87fcd94e4de418c1ee2122cad3b35c1d35",
+        "bytes": 2972186,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/37-postal-route.png",
+        "exists": true,
+        "expectedSha256": "307e7a3902969e68eef7f57734f1e6effaf135cfa91bb827f4ffed39196671d3",
+        "expectedBytes": 2826891,
+        "sha256": "307e7a3902969e68eef7f57734f1e6effaf135cfa91bb827f4ffed39196671d3",
+        "bytes": 2826891,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/38-point-and-line.png",
+        "exists": true,
+        "expectedSha256": "6713b0bb455f63361f571a1fd96dd7b86f3bd1bdafe041c71e0875d0f2369277",
+        "expectedBytes": 2096857,
+        "sha256": "6713b0bb455f63361f571a1fd96dd7b86f3bd1bdafe041c71e0875d0f2369277",
+        "bytes": 2096857,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/39-home-internet.png",
+        "exists": true,
+        "expectedSha256": "7c4c6af3347a7ad918f4b9d4725d85850fb97905cd1f2636ce38f338b9926b37",
+        "expectedBytes": 2481854,
+        "sha256": "7c4c6af3347a7ad918f4b9d4725d85850fb97905cd1f2636ce38f338b9926b37",
+        "bytes": 2481854,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/40-light-table.png",
+        "exists": true,
+        "expectedSha256": "a076379b0a7f3b7d2efede2d855bb84e1e453ea181ffb86147075927f2f2a486",
+        "expectedBytes": 2305691,
+        "sha256": "a076379b0a7f3b7d2efede2d855bb84e1e453ea181ffb86147075927f2f2a486",
+        "bytes": 2305691,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/41-silk-line.png",
+        "exists": true,
+        "expectedSha256": "92adb230271a73b65c2b89f4ecd196ae03965351f952eb2987e34c6f289b5ad4",
+        "expectedBytes": 2486996,
+        "sha256": "92adb230271a73b65c2b89f4ecd196ae03965351f952eb2987e34c6f289b5ad4",
+        "bytes": 2486996,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/42-stone-mosaic.png",
+        "exists": true,
+        "expectedSha256": "38f2f50b1baca79966552d20482eb60ae8786ee3bf229f93dbf80060a08a9b2a",
+        "expectedBytes": 2944295,
+        "sha256": "38f2f50b1baca79966552d20482eb60ae8786ee3bf229f93dbf80060a08a9b2a",
+        "bytes": 2944295,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/43-watercolor-air.png",
+        "exists": true,
+        "expectedSha256": "a34b4bc1bbfec757b5749d109b0e63c6e0e2076ea911f3188868c5700fa9d713",
+        "expectedBytes": 2278495,
+        "sha256": "a34b4bc1bbfec757b5749d109b0e63c6e0e2076ea911f3188868c5700fa9d713",
+        "bytes": 2278495,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/44-colored-glass.png",
+        "exists": true,
+        "expectedSha256": "95c29164d8d36e2f85f52f9d1090d05fd8e9880b9c604c7803d96d16a26958ac",
+        "expectedBytes": 2655652,
+        "sha256": "95c29164d8d36e2f85f52f9d1090d05fd8e9880b9c604c7803d96d16a26958ac",
+        "bytes": 2655652,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/45-paper-stage-v2.png",
+        "exists": true,
+        "expectedSha256": "3d458497b66c497b44d2429caa375abbba0b518ed9337cdb0b52854a82cd62d9",
+        "expectedBytes": 2609254,
+        "sha256": "3d458497b66c497b44d2429caa375abbba0b518ed9337cdb0b52854a82cd62d9",
+        "bytes": 2609254,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/46-letters-and-faces.png",
+        "exists": true,
+        "expectedSha256": "b5296ebb3a0e3a4fffc0870cf2e0c496dbf65ab7c9752d8c861ddca26ecc8fbf",
+        "expectedBytes": 2142120,
+        "sha256": "b5296ebb3a0e3a4fffc0870cf2e0c496dbf65ab7c9752d8c861ddca26ecc8fbf",
+        "bytes": 2142120,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/47-ink-and-brush.png",
+        "exists": true,
+        "expectedSha256": "edf4c58000ec37d6b3eb0b7973d43f915ac8383b01e13a49aa83b2107aec8834",
+        "expectedBytes": 2789837,
+        "sha256": "edf4c58000ec37d6b3eb0b7973d43f915ac8383b01e13a49aa83b2107aec8834",
+        "bytes": 2789837,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/48-night-window.png",
+        "exists": true,
+        "expectedSha256": "60938ceee4a1ebe16bc0fa8cefea6dbea31a637176394224d275a45688d60067",
+        "expectedBytes": 2517789,
+        "sha256": "60938ceee4a1ebe16bc0fa8cefea6dbea31a637176394224d275a45688d60067",
+        "bytes": 2517789,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/49-panoramic-story.png",
+        "exists": true,
+        "expectedSha256": "a4e2b35ec00b6a41d72f6569139064ebefa4c75ca283f7bbf0c90c16b33bdc18",
+        "expectedBytes": 2446342,
+        "sha256": "a4e2b35ec00b6a41d72f6569139064ebefa4c75ca283f7bbf0c90c16b33bdc18",
+        "bytes": 2446342,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/50-time-index.png",
+        "exists": true,
+        "expectedSha256": "e8855b81b64995e0668dfa112ab35ff8f704a089c26dddbcaf9afbc766a08a9c",
+        "expectedBytes": 2171183,
+        "sha256": "e8855b81b64995e0668dfa112ab35ff8f704a089c26dddbcaf9afbc766a08a9c",
+        "bytes": 2171183,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/01-birthday-a.png",
+        "exists": true,
+        "expectedSha256": "5a06094a6535851394a22def326fb68d0d9946f64b3c81319dfefa39aa9259cb",
+        "expectedBytes": 3140778,
+        "sha256": "5a06094a6535851394a22def326fb68d0d9946f64b3c81319dfefa39aa9259cb",
+        "bytes": 3140778,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/02-birthday-b.png",
+        "exists": true,
+        "expectedSha256": "07fb3932855b191dd693e11281c72990ac1d403180ad5cdea421ed37f2b49dbd",
+        "expectedBytes": 3447026,
+        "sha256": "07fb3932855b191dd693e11281c72990ac1d403180ad5cdea421ed37f2b49dbd",
+        "bytes": 3447026,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/03-valentine-a.png",
+        "exists": true,
+        "expectedSha256": "acfeb850f51213ff6e764c8aa67b0c2da27d7ad14d5f16af25484242f501906c",
+        "expectedBytes": 3211942,
+        "sha256": "acfeb850f51213ff6e764c8aa67b0c2da27d7ad14d5f16af25484242f501906c",
+        "bytes": 3211942,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/04-valentine-b.png",
+        "exists": true,
+        "expectedSha256": "01418a7d5d53778d5a01e8e695cfd92cfeba38a6c624c9dfe9663e4e2c290a39",
+        "expectedBytes": 3216547,
+        "sha256": "01418a7d5d53778d5a01e8e695cfd92cfeba38a6c624c9dfe9663e4e2c290a39",
+        "bytes": 3216547,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/05-wedding-a.png",
+        "exists": true,
+        "expectedSha256": "ab4fa92e19bc7cd74ff6f9d20dd9d44099caab308f75d7c585fb7f72a607e5b9",
+        "expectedBytes": 3041214,
+        "sha256": "ab4fa92e19bc7cd74ff6f9d20dd9d44099caab308f75d7c585fb7f72a607e5b9",
+        "bytes": 3041214,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/06-wedding-b.png",
+        "exists": true,
+        "expectedSha256": "0bc9066da55d1cb9709c3f3fb6e53659cdbe56906b635693305e2f7d49da19a2",
+        "expectedBytes": 3147423,
+        "sha256": "0bc9066da55d1cb9709c3f3fb6e53659cdbe56906b635693305e2f7d49da19a2",
+        "bytes": 3147423,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/07-travel-a.png",
+        "exists": true,
+        "expectedSha256": "1e2ca84393e9e4b3eb002f7e0ba84aab93b541f8b792ba0fb4b4356c14f8cd98",
+        "expectedBytes": 3287617,
+        "sha256": "1e2ca84393e9e4b3eb002f7e0ba84aab93b541f8b792ba0fb4b4356c14f8cd98",
+        "bytes": 3287617,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/08-travel-b.png",
+        "exists": true,
+        "expectedSha256": "704e820a60838b513dfe25622c19190e2d6aa0105909623a9885fefab15fc4ac",
+        "expectedBytes": 3450351,
+        "sha256": "704e820a60838b513dfe25622c19190e2d6aa0105909623a9885fefab15fc4ac",
+        "bytes": 3450351,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/09-new-year-a.png",
+        "exists": true,
+        "expectedSha256": "6c0d3ef8eceba5cddca127310e44312a457df4d12ae3c1d547545b64d7a890bf",
+        "expectedBytes": 3344623,
+        "sha256": "6c0d3ef8eceba5cddca127310e44312a457df4d12ae3c1d547545b64d7a890bf",
+        "bytes": 3344623,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/10-new-year-b.png",
+        "exists": true,
+        "expectedSha256": "8c7a54de6945b06eab3aece0b78157396324012808844cf98b668f664b4172c5",
+        "expectedBytes": 3416857,
+        "sha256": "8c7a54de6945b06eab3aece0b78157396324012808844cf98b668f664b4172c5",
+        "bytes": 3416857,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/01-birthday-risograph.png",
+        "exists": true,
+        "expectedSha256": "e1455a2061137015abb0ea4dd9f1e6794020e3f1eafa35d0df272177e34c244d",
+        "expectedBytes": 3253929,
+        "sha256": "e1455a2061137015abb0ea4dd9f1e6794020e3f1eafa35d0df272177e34c244d",
+        "bytes": 3253929,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/02-valentine-washi.png",
+        "exists": true,
+        "expectedSha256": "2975bab3c1a2d1413b99c71ee9e05377eaa57431c00e745b0f24ab2406ee4bcd",
+        "expectedBytes": 2850719,
+        "sha256": "2975bab3c1a2d1413b99c71ee9e05377eaa57431c00e745b0f24ab2406ee4bcd",
+        "bytes": 2850719,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/03-march-eight-embroidery.png",
+        "exists": true,
+        "expectedSha256": "58ef63fee315ba3ea85de273a27d09aec639fc7d38d21215351ea9ebf233a399",
+        "expectedBytes": 4000497,
+        "sha256": "58ef63fee315ba3ea85de273a27d09aec639fc7d38d21215351ea9ebf233a399",
+        "bytes": 4000497,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/04-wedding-newspaper.png",
+        "exists": true,
+        "expectedSha256": "7c1ffacad99431d2b531383eef03f035b9859c49581bcd2e1305f283d9136765",
+        "expectedBytes": 2888633,
+        "sha256": "7c1ffacad99431d2b531383eef03f035b9859c49581bcd2e1305f283d9136765",
+        "bytes": 2888633,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/05-anniversary-vinyl.png",
+        "exists": true,
+        "expectedSha256": "ac887b2117d43b44b73ece651107084ddba7a3d650c2fc3078fb1ad7d07cfe6e",
+        "expectedBytes": 3052056,
+        "sha256": "ac887b2117d43b44b73ece651107084ddba7a3d650c2fc3078fb1ad7d07cfe6e",
+        "bytes": 3052056,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/06-graduation-silver.png",
+        "exists": true,
+        "expectedSha256": "159f1055fdaae337fce1693b3aab66bf01f1054d8d88e0c24ab81e2564cf13ff",
+        "expectedBytes": 2844111,
+        "sha256": "159f1055fdaae337fce1693b3aab66bf01f1054d8d88e0c24ab81e2564cf13ff",
+        "bytes": 2844111,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/07-jubilee-home-museum.png",
+        "exists": true,
+        "expectedSha256": "e8deae691b86c88038d6d5aa6e5914b179bee396b18021eeb18fa489b272b615",
+        "expectedBytes": 2713491,
+        "sha256": "e8deae691b86c88038d6d5aa6e5914b179bee396b18021eeb18fa489b272b615",
+        "bytes": 2713491,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/08-new-year-paper-theatre.png",
+        "exists": true,
+        "expectedSha256": "41247c139635cc2541122a4da18c63fe11116454d6b137e68304a03e04125f4c",
+        "expectedBytes": 3053295,
+        "sha256": "41247c139635cc2541122a4da18c63fe11116454d6b137e68304a03e04125f4c",
+        "bytes": 3053295,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-soft-five-2026-11-29/01-warm-coral.png",
+        "exists": true,
+        "expectedSha256": "a046252471ca13fc5c0f4f74329d80e6677507fe51e56ab510393713f6b26b95",
+        "expectedBytes": 2181129,
+        "sha256": "a046252471ca13fc5c0f4f74329d80e6677507fe51e56ab510393713f6b26b95",
+        "bytes": 2181129,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-soft-five-2026-11-29/02-editorial-paper.png",
+        "exists": true,
+        "expectedSha256": "44282dedafe02e13d10dfb3f9fb9466865043e697d4a69236d5db7a26659cd66",
+        "expectedBytes": 2043094,
+        "sha256": "44282dedafe02e13d10dfb3f9fb9466865043e697d4a69236d5db7a26659cd66",
+        "bytes": 2043094,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-soft-five-2026-11-29/03-soft-retro.png",
+        "exists": true,
+        "expectedSha256": "c22d97dada801e3b3bb55b17c134ff3805bd0e008997b0e5c7f0e89a2c7d728b",
+        "expectedBytes": 2226039,
+        "sha256": "c22d97dada801e3b3bb55b17c134ff3805bd0e008997b0e5c7f0e89a2c7d728b",
+        "bytes": 2226039,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-soft-five-2026-11-29/04-linen-craft.png",
+        "exists": true,
+        "expectedSha256": "50655c067bf691e3d0e83696a12d6cf6edd1b46b67a9b6b8d3d06b35d24c9b74",
+        "expectedBytes": 2322972,
+        "sha256": "50655c067bf691e3d0e83696a12d6cf6edd1b46b67a9b6b8d3d06b35d24c9b74",
+        "bytes": 2322972,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-soft-five-2026-11-29/05-peach-photostudio.png",
+        "exists": true,
+        "expectedSha256": "49921b28b30e2c1d91b11ec8e1100e117b96597a071a5d42eacd530a889c6518",
+        "expectedBytes": 2093479,
+        "sha256": "49921b28b30e2c1d91b11ec8e1100e117b96597a071a5d42eacd530a889c6518",
+        "bytes": 2093479,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/01-swiss-photojournal.png",
+        "exists": true,
+        "expectedSha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6",
+        "expectedBytes": 1895615,
+        "sha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6",
+        "bytes": 1895615,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/02-midnight-cinema.png",
+        "exists": true,
+        "expectedSha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12",
+        "expectedBytes": 2040104,
+        "sha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12",
+        "bytes": 2040104,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/03-fashion-editorial.png",
+        "exists": true,
+        "expectedSha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008",
+        "expectedBytes": 2015316,
+        "sha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008",
+        "bytes": 2015316,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/04-geometric-modernism.png",
+        "exists": true,
+        "expectedSha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f",
+        "expectedBytes": 1872854,
+        "sha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f",
+        "bytes": 1872854,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/05-living-garden.png",
+        "exists": true,
+        "expectedSha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760",
+        "expectedBytes": 2062753,
+        "sha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760",
+        "bytes": 2062753,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/06-comic-story.png",
+        "exists": true,
+        "expectedSha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1",
+        "expectedBytes": 2513316,
+        "sha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1",
+        "bytes": 2513316,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/07-memory-map.png",
+        "exists": true,
+        "expectedSha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6",
+        "expectedBytes": 2394229,
+        "sha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6",
+        "bytes": 2394229,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/08-soft-3d.png",
+        "exists": true,
+        "expectedSha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2",
+        "expectedBytes": 2056438,
+        "sha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2",
+        "bytes": 2056438,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/09-ceramic-mosaic.png",
+        "exists": true,
+        "expectedSha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110",
+        "expectedBytes": 2563967,
+        "sha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110",
+        "bytes": 2563967,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/10-message-story.png",
+        "exists": true,
+        "expectedSha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc",
+        "expectedBytes": 2013969,
+        "sha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc",
+        "bytes": 2013969,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/11-blueprint-house.png",
+        "exists": true,
+        "expectedSha256": "3650e0f56197eb1254819e8ad6d4f2e98067409abe36107652e0026adf225759",
+        "expectedBytes": 2045766,
+        "sha256": "3650e0f56197eb1254819e8ad6d4f2e98067409abe36107652e0026adf225759",
+        "bytes": 2045766,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/12-magnetic-board.png",
+        "exists": true,
+        "expectedSha256": "c5ec4effe55968936d990d3d48634dbd92c6e8d72fad9ceda5c535e99ee55157",
+        "expectedBytes": 2186006,
+        "sha256": "c5ec4effe55968936d990d3d48634dbd92c6e8d72fad9ceda5c535e99ee55157",
+        "bytes": 2186006,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/13-stained-glass.png",
+        "exists": true,
+        "expectedSha256": "8c4358307e6ece05124dbf67cbe0940b9ce40ca1c8fa4817911d1f9fc57f448c",
+        "expectedBytes": 2238783,
+        "sha256": "8c4358307e6ece05124dbf67cbe0940b9ce40ca1c8fa4817911d1f9fc57f448c",
+        "bytes": 2238783,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/14-postal-stamp.png",
+        "exists": true,
+        "expectedSha256": "c5e080d5a694e0401e46848fc6bd10d6eceb612e04edbf6b89d5fd2a5196c4da",
+        "expectedBytes": 2023579,
+        "sha256": "c5e080d5a694e0401e46848fc6bd10d6eceb612e04edbf6b89d5fd2a5196c4da",
+        "bytes": 2023579,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/15-amber-terminal.png",
+        "exists": true,
+        "expectedSha256": "b856c7dc882c46d8139ead4722ea9a202c25342f9695e299b5a708423928731b",
+        "expectedBytes": 2213552,
+        "sha256": "b856c7dc882c46d8139ead4722ea9a202c25342f9695e299b5a708423928731b",
+        "bytes": 2213552,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/16-linocut.png",
+        "exists": true,
+        "expectedSha256": "6432f8aa906b8675b452122a3a423b9f89cde3effed549b27a9f9c26baac5175",
+        "expectedBytes": 2778992,
+        "sha256": "6432f8aa906b8675b452122a3a423b9f89cde3effed549b27a9f9c26baac5175",
+        "bytes": 2778992,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/17-varsity-team.png",
+        "exists": true,
+        "expectedSha256": "d4557f965c6f2b9e9e34be665a4336b3ed7ab2e4860ff29a29e424b32725ae93",
+        "expectedBytes": 2146718,
+        "sha256": "d4557f965c6f2b9e9e34be665a4336b3ed7ab2e4860ff29a29e424b32725ae93",
+        "bytes": 2146718,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/18-isometric-studio.png",
+        "exists": true,
+        "expectedSha256": "10460c88107e5ccf80b8bf26ea5b51c37b52372fa9e716de28efe0a21e50d903",
+        "expectedBytes": 1828920,
+        "sha256": "10460c88107e5ccf80b8bf26ea5b51c37b52372fa9e716de28efe0a21e50d903",
+        "bytes": 1828920,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/19-velvet-foil.png",
+        "exists": true,
+        "expectedSha256": "0023e4042c0b40ee97d191b427a76a7288f6ae7cc09236821852b1b801dc07aa",
+        "expectedBytes": 2126997,
+        "sha256": "0023e4042c0b40ee97d191b427a76a7288f6ae7cc09236821852b1b801dc07aa",
+        "bytes": 2126997,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/20-pixel-adventure.png",
+        "exists": true,
+        "expectedSha256": "8a054a3f82a0eb34d0a41d0ca4cfd6b3b2d7691c6fe5e922ba8b6d72aa63913e",
+        "expectedBytes": 2287979,
+        "sha256": "8a054a3f82a0eb34d0a41d0ca4cfd6b3b2d7691c6fe5e922ba8b6d72aa63913e",
+        "bytes": 2287979,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/21-photo-lab.png",
+        "exists": true,
+        "expectedSha256": "6429b842301703405521dbed619f0377c2847cdcefe779be824f88a839ca1281",
+        "expectedBytes": 2020145,
+        "sha256": "6429b842301703405521dbed619f0377c2847cdcefe779be824f88a839ca1281",
+        "bytes": 2020145,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/22-glass-prism.png",
+        "exists": true,
+        "expectedSha256": "33d73d2b964465b7bd7574736e96171e70900fcbb70037955c181d5797a6aed4",
+        "expectedBytes": 1918113,
+        "sha256": "33d73d2b964465b7bd7574736e96171e70900fcbb70037955c181d5797a6aed4",
+        "bytes": 1918113,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/23-meaning-builder.png",
+        "exists": true,
+        "expectedSha256": "70ee0f290c96ecbb48c880dc8516aadddcb1087e262cb56b2970f327fd27d158",
+        "expectedBytes": 1866168,
+        "sha256": "70ee0f290c96ecbb48c880dc8516aadddcb1087e262cb56b2970f327fd27d158",
+        "bytes": 1866168,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/24-memory-calendar.png",
+        "exists": true,
+        "expectedSha256": "c0cfefc54488c92b146146c023b599e13c309999f713af07c541ba510774204f",
+        "expectedBytes": 1615697,
+        "sha256": "c0cfefc54488c92b146146c023b599e13c309999f713af07c541ba510774204f",
+        "bytes": 1615697,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/25-coastal-lighthouse.png",
+        "exists": true,
+        "expectedSha256": "2f12a1ef45de78ebd22cd4033dc08733e9eda71c378d079d9ccc04900e2cc811",
+        "expectedBytes": 1939164,
+        "sha256": "2f12a1ef45de78ebd22cd4033dc08733e9eda71c378d079d9ccc04900e2cc811",
+        "bytes": 1939164,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/26-surreal-door.png",
+        "exists": true,
+        "expectedSha256": "37b68232d6ae658c2a56bf1cf93d163033eb9198ddbc5241d1c8f8ffc811ec03",
+        "expectedBytes": 2122246,
+        "sha256": "37b68232d6ae658c2a56bf1cf93d163033eb9198ddbc5241d1c8f8ffc811ec03",
+        "bytes": 2122246,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/27-photo-booth.png",
+        "exists": true,
+        "expectedSha256": "3093cd0d697888882434b09145c3dca69a69d4bd1255e095fe03b745ee7f48d6",
+        "expectedBytes": 2093464,
+        "sha256": "3093cd0d697888882434b09145c3dca69a69d4bd1255e095fe03b745ee7f48d6",
+        "bytes": 2093464,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/28-concrete-brutalism.png",
+        "exists": true,
+        "expectedSha256": "95bca03f5406fc04a5ac15295c12c4f35176a126fbda895e60974c0763fb0995",
+        "expectedBytes": 2479841,
+        "sha256": "95bca03f5406fc04a5ac15295c12c4f35176a126fbda895e60974c0763fb0995",
+        "bytes": 2479841,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/29-optical-fold.png",
+        "exists": true,
+        "expectedSha256": "2887be193fe26402f9531ccfad755347fe2c8fe996997d36b2cfd1ee748d1705",
+        "expectedBytes": 1890864,
+        "sha256": "2887be193fe26402f9531ccfad755347fe2c8fe996997d36b2cfd1ee748d1705",
+        "bytes": 1890864,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/30-star-map.png",
+        "exists": true,
+        "expectedSha256": "a3d44fa8754dd8da3924bcc7ba92fa5b1d027a10900b049249cd1c74ec4fd177",
+        "expectedBytes": 1899038,
+        "sha256": "a3d44fa8754dd8da3924bcc7ba92fa5b1d027a10900b049249cd1c74ec4fd177",
+        "bytes": 1899038,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/31-word-portrait.png",
+        "exists": true,
+        "expectedSha256": "c92c69dde977eecbbc8d60baacef58ec966c68fffd969cf4ee349e62e5b2d370",
+        "expectedBytes": 1586282,
+        "sha256": "c92c69dde977eecbbc8d60baacef58ec966c68fffd969cf4ee349e62e5b2d370",
+        "bytes": 1586282,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/32-recipe-of-closeness.png",
+        "exists": true,
+        "expectedSha256": "e820e67e5ad9aae7ef8c9846c77f25b2a56ccc217b5c4b2f6b9dadf5bacfcda4",
+        "expectedBytes": 2027577,
+        "sha256": "e820e67e5ad9aae7ef8c9846c77f25b2a56ccc217b5c4b2f6b9dadf5bacfcda4",
+        "bytes": 2027577,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/33-personal-dictionary.png",
+        "exists": true,
+        "expectedSha256": "c26b807c14f32acda5ef10254ad53a7ee2b77ba61777a3a7a216fa07b46d57d5",
+        "expectedBytes": 1869328,
+        "sha256": "c26b807c14f32acda5ef10254ad53a7ee2b77ba61777a3a7a216fa07b46d57d5",
+        "bytes": 1869328,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/34-inner-weather.png",
+        "exists": true,
+        "expectedSha256": "f00bb667fd9c454c27271cf2ff7805ad0b20cf3919e30adba1926b0d85ecac56",
+        "expectedBytes": 1849597,
+        "sha256": "f00bb667fd9c454c27271cf2ff7805ad0b20cf3919e30adba1926b0d85ecac56",
+        "bytes": 1849597,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/35-geology-of-time.png",
+        "exists": true,
+        "expectedSha256": "fa9a9ae5ee371f1229f9755efead3315988d5d3caaef4538d8666f992984f183",
+        "expectedBytes": 1800283,
+        "sha256": "fa9a9ae5ee371f1229f9755efead3315988d5d3caaef4538d8666f992984f183",
+        "bytes": 1800283,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/36-gallery-of-shadows.png",
+        "exists": true,
+        "expectedSha256": "40bdcd6d4c40fe3145ca6d8a84e9024789eaded96a36751c10e3ea7b99818be2",
+        "expectedBytes": 1992462,
+        "sha256": "40bdcd6d4c40fe3145ca6d8a84e9024789eaded96a36751c10e3ea7b99818be2",
+        "bytes": 1992462,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/37-space-age.png",
+        "exists": true,
+        "expectedSha256": "599f222a7f6c47c31f13f236dcf37ae8076748d8b58b2fb5b333ced4a02efcaa",
+        "expectedBytes": 2068139,
+        "sha256": "599f222a7f6c47c31f13f236dcf37ae8076748d8b58b2fb5b333ced4a02efcaa",
+        "bytes": 2068139,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/38-light-writing.png",
+        "exists": true,
+        "expectedSha256": "8d269c9b593cd583c13b38eca0abfa51a6e4ef602756e3a5e6018d712cfefa8f",
+        "expectedBytes": 2034334,
+        "sha256": "8d269c9b593cd583c13b38eca0abfa51a6e4ef602756e3a5e6018d712cfefa8f",
+        "bytes": 2034334,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/39-wood-inlay.png",
+        "exists": true,
+        "expectedSha256": "b5c9c08d19281849c8f69f8dbe762cfb2d2b80baffad0f4bff9b34a7ae84d810",
+        "expectedBytes": 2379915,
+        "sha256": "b5c9c08d19281849c8f69f8dbe762cfb2d2b80baffad0f4bff9b34a7ae84d810",
+        "bytes": 2379915,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/40-graphite-portrait.png",
+        "exists": true,
+        "expectedSha256": "edcd17c67eca907f729910e6b38f3042ab8298ef20decda0e17fa4d6af8d51cc",
+        "expectedBytes": 2352833,
+        "sha256": "edcd17c67eca907f729910e6b38f3042ab8298ef20decda0e17fa4d6af8d51cc",
+        "bytes": 2352833,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/41-warm-trace.png",
+        "exists": true,
+        "expectedSha256": "70b9040aa7e28cbf1ab36a82bac22cda9b9ec79624cb8c60222574de1e2c987b",
+        "expectedBytes": 1998008,
+        "sha256": "70b9040aa7e28cbf1ab36a82bac22cda9b9ec79624cb8c60222574de1e2c987b",
+        "bytes": 1998008,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+        "exists": true,
+        "expectedSha256": "69152d348a46fa2f29b6151abab531b19a6efefcfa46fa9182c417a07fe3e9ff",
+        "expectedBytes": 2101216,
+        "sha256": "69152d348a46fa2f29b6151abab531b19a6efefcfa46fa9182c417a07fe3e9ff",
+        "bytes": 2101216,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/43-personal-web.png",
+        "exists": true,
+        "expectedSha256": "b724707b3b17aecc60f040aa730c62136975ec290a383becdb84acd7bf2732bd",
+        "expectedBytes": 1638189,
+        "sha256": "b724707b3b17aecc60f040aa730c62136975ec290a383becdb84acd7bf2732bd",
+        "bytes": 1638189,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/44-shared-space.png",
+        "exists": true,
+        "expectedSha256": "04a0ba080a8f6c2764f351df534a7ec5c408777ea209e7e36a8532f9cdf46681",
+        "expectedBytes": 1765300,
+        "sha256": "04a0ba080a8f6c2764f351df534a7ec5c408777ea209e7e36a8532f9cdf46681",
+        "bytes": 1765300,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/45-time-workshop.png",
+        "exists": true,
+        "expectedSha256": "ddab34f7f986d39e5d716db31a9bd6f55992600b6165598c2a017beaccc718aa",
+        "expectedBytes": 1911361,
+        "sha256": "ddab34f7f986d39e5d716db31a9bd6f55992600b6165598c2a017beaccc718aa",
+        "bytes": 1911361,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/46-move-towards.png",
+        "exists": true,
+        "expectedSha256": "236d74cd34eacceb982fdf78075b70333eda413caca01ce1328e3843552fbdb7",
+        "expectedBytes": 1971924,
+        "sha256": "236d74cd34eacceb982fdf78075b70333eda413caca01ce1328e3843552fbdb7",
+        "bytes": 1971924,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/47-sand-relief.png",
+        "exists": true,
+        "expectedSha256": "fbc22a92386b6a4e11593675e83eadd00819c11d600eb117576ef159a5dacfff",
+        "expectedBytes": 2168270,
+        "sha256": "fbc22a92386b6a4e11593675e83eadd00819c11d600eb117576ef159a5dacfff",
+        "bytes": 2168270,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/48-frosted-light.png",
+        "exists": true,
+        "expectedSha256": "11fafde3c1c6a7556a812ea464e0c4886f550c4d8db2f57fc39c126e80083de5",
+        "expectedBytes": 2265692,
+        "sha256": "11fafde3c1c6a7556a812ea464e0c4886f550c4d8db2f57fc39c126e80083de5",
+        "bytes": 2265692,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/49-wax-pastel.png",
+        "exists": true,
+        "expectedSha256": "8c715c2501b670992c3c9b48f3bafa642d652d6f4fdca25931b2a5c74a668411",
+        "expectedBytes": 2223762,
+        "sha256": "8c715c2501b670992c3c9b48f3bafa642d652d6f4fdca25931b2a5c74a668411",
+        "bytes": 2223762,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/50-two-perspectives.png",
+        "exists": true,
+        "expectedSha256": "7695b6275b9df2da21b3235eec6390998d8dd74c7f2036dbf1026f11e836c69e",
+        "expectedBytes": 1998377,
+        "sha256": "7695b6275b9df2da21b3235eec6390998d8dd74c7f2036dbf1026f11e836c69e",
+        "bytes": 1998377,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/51-life-arc.png",
+        "exists": true,
+        "expectedSha256": "27b67898cbfff06e9fc57da644024b3331d53bd44b4703a35be16c41e060587f",
+        "expectedBytes": 2087545,
+        "sha256": "27b67898cbfff06e9fc57da644024b3331d53bd44b4703a35be16c41e060587f",
+        "bytes": 2087545,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/52-one-life-line.png",
+        "exists": true,
+        "expectedSha256": "0b6418537e88d2a44bd83395c0fb4a510904abf2f243c2743d783a188ed7acab",
+        "expectedBytes": 1916721,
+        "sha256": "0b6418537e88d2a44bd83395c0fb4a510904abf2f243c2743d783a188ed7acab",
+        "bytes": 1916721,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/53-four-ages.png",
+        "exists": true,
+        "expectedSha256": "eb7e530632866066b894191b402fc0d5d13d10424c54d9d9776260d2d97b1178",
+        "expectedBytes": 1941918,
+        "sha256": "eb7e530632866066b894191b402fc0d5d13d10424c54d9d9776260d2d97b1178",
+        "bytes": 1941918,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/54-rings-of-time.png",
+        "exists": true,
+        "expectedSha256": "78bd72d8df72ac74158c0eeb2273db6194d791429c8aaaae23b1d8a5620fa4d8",
+        "expectedBytes": 1983843,
+        "sha256": "78bd72d8df72ac74158c0eeb2273db6194d791429c8aaaae23b1d8a5620fa4d8",
+        "bytes": 1983843,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/55-now-and-a-life.png",
+        "exists": true,
+        "expectedSha256": "bba77d4622eda7a3411a9b7b8de65e69ccbb18c15bac48f4c8a7f2dea66c94da",
+        "expectedBytes": 2105617,
+        "sha256": "bba77d4622eda7a3411a9b7b8de65e69ccbb18c15bac48f4c8a7f2dea66c94da",
+        "bytes": 2105617,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/56-receipt-of-words.png",
+        "exists": true,
+        "expectedSha256": "3185f194dddaa2f39cffd84b7312c0b20e389d5360be2bee28eed8bf3f1d1742",
+        "expectedBytes": 1857605,
+        "sha256": "3185f194dddaa2f39cffd84b7312c0b20e389d5360be2bee28eed8bf3f1d1742",
+        "bytes": 1857605,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/57-blue-copy.png",
+        "exists": true,
+        "expectedSha256": "d849e0eb0d0d9aa079cc993252ed3aa813141e147097c0178af531c5ee3dc5bc",
+        "expectedBytes": 2271111,
+        "sha256": "d849e0eb0d0d9aa079cc993252ed3aa813141e147097c0178af531c5ee3dc5bc",
+        "bytes": 2271111,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/58-everyday-receipt.png",
+        "exists": true,
+        "expectedSha256": "0d977f47e100bdb0344768ca701b2e2d3eed5b0061dc0be4549c9d2081307f3f",
+        "expectedBytes": 2083586,
+        "sha256": "0d977f47e100bdb0344768ca701b2e2d3eed5b0061dc0be4549c9d2081307f3f",
+        "bytes": 2083586,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/59-receipt-of-moments-v2.png",
+        "exists": true,
+        "expectedSha256": "cc206dfdc633dcf455bed9a43e1c96dd84f89178a05a32842dbd5c39460669c0",
+        "expectedBytes": 2042690,
+        "sha256": "cc206dfdc633dcf455bed9a43e1c96dd84f89178a05a32842dbd5c39460669c0",
+        "bytes": 2042690,
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/60-paid-with-attention-v2.png",
+        "exists": true,
+        "expectedSha256": "9072c512e00e9610c44b08563b593d6b9d9fde875ccb4e3b66dce15c7571d81c",
+        "expectedBytes": 1906398,
+        "sha256": "9072c512e00e9610c44b08563b593d6b9d9fde875ccb4e3b66dce15c7571d81c",
+        "bytes": 1906398,
+        "matchesBaseline": true
+      }
+    ],
+    "manifests": [
+      {
+        "path": "output/album-warm/bright-five-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "d71dfe8ba4f88625bdff737ca2d18679eb8d94b9fcf7526f02c6f618c4f60bb4",
+        "sha256": "d71dfe8ba4f88625bdff737ca2d18679eb8d94b9fcf7526f02c6f618c4f60bb4",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/calm-travel-2026-11-28/manifest.json",
+        "exists": true,
+        "expectedSha256": "40cff5d5e27d99f536bfd6c4c138f02c95753f71197d17408a78ecf8873893b9",
+        "sha256": "40cff5d5e27d99f536bfd6c4c138f02c95753f71197d17408a78ecf8873893b9",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/PROMPTS-11-20.json",
+        "exists": true,
+        "expectedSha256": "3e3862e01962f69c8afde99302919a163eb5584b5e068e2cce12d148069680a1",
+        "sha256": "3e3862e01962f69c8afde99302919a163eb5584b5e068e2cce12d148069680a1",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/PROMPTS-21-56.json",
+        "exists": true,
+        "expectedSha256": "ebb02905bfdeaac45681447a1c15b181e54e06bf2bd6144f98606aa72c9194bd",
+        "sha256": "ebb02905bfdeaac45681447a1c15b181e54e06bf2bd6144f98606aa72c9194bd",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/design-studies-2026-11-28/PROMPTS.json",
+        "exists": true,
+        "expectedSha256": "17817f3a652f53c344083715b89b4a5892c9d71dcdd631bf9f4d47d503c040c3",
+        "sha256": "17817f3a652f53c344083715b89b4a5892c9d71dcdd631bf9f4d47d503c040c3",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-panel-five-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "61a4c015d8e9ff8741902aaae380d60a2907d57a60c3008c3c91edef6cbe644a",
+        "sha256": "61a4c015d8e9ff8741902aaae380d60a2907d57a60c3008c3c91edef6cbe644a",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-paper-three-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "767ee67baf73a71f612557b6d44f1801c3f34860af6a6778aedfc7b2649eb19e",
+        "sha256": "767ee67baf73a71f612557b6d44f1801c3f34860af6a6778aedfc7b2649eb19e",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-sprite-five-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "4234649235adf960b0ee78fde6e6c35cb24b52a5a5b43bddf46dc208bc0f0e9a",
+        "sha256": "4234649235adf960b0ee78fde6e6c35cb24b52a5a5b43bddf46dc208bc0f0e9a",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-thirty-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "90ec4ea64a019bc2d95b701bc0586048ff9293a9ab01ed972b1015a0a5087516",
+        "sha256": "90ec4ea64a019bc2d95b701bc0586048ff9293a9ab01ed972b1015a0a5087516",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/letopis-twenty-more-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "fe436bf00b06dd10ece63c3a7c5f477504575fee44228b067169b36d3af3e4ad",
+        "sha256": "fe436bf00b06dd10ece63c3a7c5f477504575fee44228b067169b36d3af3e4ad",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-sites-2026-11-28/manifest.json",
+        "exists": true,
+        "expectedSha256": "3a9e0c6dd5f7890ac53f09c1b437213fe6b7d2a0df3cbcf1f9e56490fc990792",
+        "sha256": "3a9e0c6dd5f7890ac53f09c1b437213fe6b7d2a0df3cbcf1f9e56490fc990792",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/occasion-styles-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "62a65b0a26e8eefeba547da9d4b807eb960b736652ef6a66d7d486857e981115",
+        "sha256": "62a65b0a26e8eefeba547da9d4b807eb960b736652ef6a66d7d486857e981115",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-soft-five-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "c8adc100c65d3f30cab9de9e0dbdac86e8fbb52fad6df6b19de247954604e04e",
+        "sha256": "c8adc100c65d3f30cab9de9e0dbdac86e8fbb52fad6df6b19de247954604e04e",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-ten-directions-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "d142ab3b200b57cc8c95e1ba0caec622209ba4ac905a55d6370aa3b7af912537",
+        "sha256": "d142ab3b200b57cc8c95e1ba0caec622209ba4ac905a55d6370aa3b7af912537",
+        "matchesBaseline": true
+      },
+      {
+        "path": "output/album-warm/povod-time-receipts-2026-11-29/manifest.json",
+        "exists": true,
+        "expectedSha256": "c32673ba678be84974c7860cb44843b6a2cbe4a8b0b8bf44b25006f5699dd800",
+        "sha256": "c32673ba678be84974c7860cb44843b6a2cbe4a8b0b8bf44b25006f5699dd800",
+        "matchesBaseline": true
+      }
+    ]
+  }
+}

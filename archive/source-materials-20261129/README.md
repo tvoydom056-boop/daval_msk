@@ -10,3 +10,5 @@ This inventory preserves project generations, drafts, source variants and proven
 - Repeated ZIP packaging, dependencies, model caches and operational logs are excluded. Existing tracked packs remain available.
 
 This is a preservation snapshot. Archived scripts, old interface versions and earlier QA reports are historical material; this operation does not establish that they currently run or pass browser checks. No website deployment is performed.
+
+The base manifest is pinned to its immutable `content_commit`. Generated files can receive later versions at the same paths; read their earlier bytes at that commit. New material captured during upload is recorded under `updates/`.

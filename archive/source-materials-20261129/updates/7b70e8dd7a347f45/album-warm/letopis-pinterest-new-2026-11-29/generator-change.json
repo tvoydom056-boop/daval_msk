@@ -1,0 +1,24 @@
+{
+  "backupSha256": {
+    "prebuild-build_view.py": "7ed7900802b3c1f059c5e1919d5cce173007f13eb154f91d2e7f2bd03a780d93",
+    "prebuild-index.html": "348db944829b30dc8aaaad4b63be0e7faa6fa04d74111ef06fb1dd5c3ce51f1c",
+    "prebuild-index-summary.json": "e5fb9049e0b1f2792fecfe88edba598d2288a88551795d96337f4152a0d2bee5"
+  },
+  "generatorAfterSha256": "ca622366eb1cbc2d725583732ba7a7cc41e0c3beefbc3f6f9ac459bf79aab8b3",
+  "generatorBytes": 34367,
+  "changes": [
+    "manifest block",
+    "category",
+    "ordering",
+    "media paths",
+    "portrait layout",
+    "view route",
+    "render toggle"
+  ],
+  "priority": -16,
+  "compile": "PASS",
+  "buildRun": false,
+  "previewsUnchanged": true,
+  "addedLines": 14,
+  "removedLines": 2
+}

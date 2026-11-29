@@ -1,0 +1,677 @@
+{
+  "schema": 1,
+  "kind": "incremental-project-preservation",
+  "date": "2026-11-29",
+  "snapshot_id": "6a394219fa5a9979",
+  "purpose": "Capture project output created or changed after the base preservation snapshot.",
+  "entries": [
+    {
+      "source": "output/album-warm/five-spread-books-20261129/all-ten-pilots.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/all-ten-pilots.jpg",
+      "original_sha256": "addd124258825e55aaedb213ebf73cc68130f0f72310dc758e8011ddb668caec",
+      "published_sha256": "addd124258825e55aaedb213ebf73cc68130f0f72310dc758e8011ddb668caec",
+      "original_bytes": 244076,
+      "published_bytes": 244076,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/all-ten-pilots.jpg",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/contacts/evening-kite.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/contacts/evening-kite.jpg",
+      "original_sha256": "64b9681aacda915d0268a8a32ef0c02b2acb2cc6e742898f957cc62f392fb8cf",
+      "published_sha256": "64b9681aacda915d0268a8a32ef0c02b2acb2cc6e742898f957cc62f392fb8cf",
+      "original_bytes": 212668,
+      "published_bytes": 212668,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/contacts/evening-kite.jpg",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/final-margin-edit-prompts.json",
+      "git_path": "archive/source-materials-20261129/updates/5409725ecfa027d1/album-warm/five-spread-books-20261129/final-margin-edit-prompts.json",
+      "original_sha256": "5409725ecfa027d19fcea61176f31190ab607d0762bfdc3936261e219a1dbf3f",
+      "published_sha256": "5409725ecfa027d19fcea61176f31190ab607d0762bfdc3936261e219a1dbf3f",
+      "original_bytes": 1817,
+      "published_bytes": 1817,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/final-margin-edit-prompts.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/linen-suitcase-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/linen-suitcase-five-contact.jpg",
+      "original_sha256": "1a1f05fbd38e57fd7c33eb66c7d999b4be60d2f35d8cfdee6975bacf15474981",
+      "published_sha256": "1a1f05fbd38e57fd7c33eb66c7d999b4be60d2f35d8cfdee6975bacf15474981",
+      "original_bytes": 401991,
+      "published_bytes": 401991,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/linen-suitcase-five-contact.jpg",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/linen-suitcase-review.json",
+      "git_path": "archive/source-materials-20261129/updates/516973d4b751ba4d/album-warm/five-spread-books-20261129/linen-suitcase-review.json",
+      "original_sha256": "516973d4b751ba4df6b5c229482d30f490d9789e629b9a9607de12f1bb2d5fbc",
+      "published_sha256": "c4dfc9929c27f316fa09202ae474102c713261df7c743737108f383ec1ac3c53",
+      "original_bytes": 1465,
+      "published_bytes": 1553,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/linen-suitcase-review.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/new-pilots-contact5.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/new-pilots-contact5.jpg",
+      "original_sha256": "ccd51282655b880a25ccf22ab9032aae243b6c15b51811f08d8116ad0e19b175",
+      "published_sha256": "ccd51282655b880a25ccf22ab9032aae243b6c15b51811f08d8116ad0e19b175",
+      "original_bytes": 223979,
+      "published_bytes": 223979,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/new-pilots-contact5.jpg",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/open-air-morning-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/open-air-morning-five-contact.jpg",
+      "original_sha256": "e18de67155c91e05ba164acce6a77e1ed2a265b4b19ccb32ee5c72ca8e99652d",
+      "published_sha256": "e18de67155c91e05ba164acce6a77e1ed2a265b4b19ccb32ee5c72ca8e99652d",
+      "original_bytes": 407320,
+      "published_bytes": 407320,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/open-air-morning-five-contact.jpg",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/open-air-morning-review.json",
+      "git_path": "archive/source-materials-20261129/updates/0a926cbecc3da2b2/album-warm/five-spread-books-20261129/open-air-morning-review.json",
+      "original_sha256": "0a926cbecc3da2b277d4766d417c1ea47b84afaa05cb8fbfac8dd5f88c96fd17",
+      "published_sha256": "603c992d41f8a9b4869d49ffad8fe2dced01e126ec673c2b1b2cc0a930f93253",
+      "original_bytes": 1443,
+      "published_bytes": 1531,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/open-air-morning-review.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--05-v2.png",
+      "git_path": "output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--05-v2.png",
+      "original_sha256": "d222e2dc2aa8413d8ec70834af780d9ab7c88192c8da97cb3d8637510e0a5915",
+      "published_sha256": "d222e2dc2aa8413d8ec70834af780d9ab7c88192c8da97cb3d8637510e0a5915",
+      "original_bytes": 2935923,
+      "published_bytes": 2935923,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--05-v2.png",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/revisions/train-windows--05-v1.png",
+      "git_path": "output/album-warm/five-spread-books-20261129/revisions/train-windows--05-v1.png",
+      "original_sha256": "b2504aff7a9e96d4baa1fa41ddd4db2e06c2c584c45c0c64c5eac868f093c30a",
+      "published_sha256": "b2504aff7a9e96d4baa1fa41ddd4db2e06c2c584c45c0c64c5eac868f093c30a",
+      "original_bytes": 3643239,
+      "published_bytes": 3643239,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/revisions/train-windows--05-v1.png",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/shore-between-pages-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/shore-between-pages-five-contact.jpg",
+      "original_sha256": "ff9637ad329d64caa32a8666c7b81dc1997ae3518547b152022c774d4ec8972e",
+      "published_sha256": "ff9637ad329d64caa32a8666c7b81dc1997ae3518547b152022c774d4ec8972e",
+      "original_bytes": 340949,
+      "published_bytes": 340949,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/shore-between-pages-five-contact.jpg",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/shore-between-pages-review.json",
+      "git_path": "archive/source-materials-20261129/updates/02ecc9f665310c51/album-warm/five-spread-books-20261129/shore-between-pages-review.json",
+      "original_sha256": "02ecc9f665310c51c32208ee48491904a2c1837d74ded21c1d64af94f01d6a21",
+      "published_sha256": "3cda3e0de62435b51feec5037746ca0fe3f5d068427c6b2d598a366f49339c4e",
+      "original_bytes": 1453,
+      "published_bytes": 1541,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/shore-between-pages-review.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/sunny-windowsill-review.json",
+      "git_path": "archive/source-materials-20261129/updates/d4f0f016f3b264a3/album-warm/five-spread-books-20261129/sunny-windowsill-review.json",
+      "original_sha256": "d4f0f016f3b264a369aca0456008ae356335a04640d1c3e442784f7d60a5d464",
+      "published_sha256": "e5c5f8d38e40796582a1d0a5ced727c74e982caebdeda86c601f9b6758b4dfcc",
+      "original_bytes": 1537,
+      "published_bytes": 1515,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/sunny-windowsill-review.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/train-windows-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/train-windows-five-contact.jpg",
+      "original_sha256": "bc3b5717ad0542ed9dc986558ef8f00f04f8c99af843359898236f8fbc98e59c",
+      "published_sha256": "bc3b5717ad0542ed9dc986558ef8f00f04f8c99af843359898236f8fbc98e59c",
+      "original_bytes": 375594,
+      "published_bytes": 375594,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/train-windows-five-contact.jpg",
+      "treatment": "original-generated-binary",
+      "sha256_scope": "binary-file-bytes"
+    },
+    {
+      "source": "output/album-warm/five-spread-books-20261129/train-windows-review.json",
+      "git_path": "archive/source-materials-20261129/updates/753d8932a6952c25/album-warm/five-spread-books-20261129/train-windows-review.json",
+      "original_sha256": "753d8932a6952c2596f6c154e2edbd2c422759f67dcac53ed042930494d3399e",
+      "published_sha256": "fe78ed465ade4122ec6e5b1ae5f5d6c4dff4fd8fb2e652e1ee90dd66d465f2b9",
+      "original_bytes": 1446,
+      "published_bytes": 1534,
+      "origin": "local-project-source/output/album-warm/five-spread-books-20261129/train-windows-review.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/generator-change.json",
+      "git_path": "archive/source-materials-20261129/updates/7b70e8dd7a347f45/album-warm/letopis-pinterest-new-2026-11-29/generator-change.json",
+      "original_sha256": "7b70e8dd7a347f452c5610951a1214b16bb4c604614ff0e4e67ccd8d18dd05cc",
+      "published_sha256": "cc0f27159adb05ccf68768a3f89691370bbf8fc7e9027f2777aeffb24b0e54ee",
+      "original_bytes": 753,
+      "published_bytes": 729,
+      "origin": "local-project-source/output/album-warm/letopis-pinterest-new-2026-11-29/generator-change.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-build_view.py",
+      "git_path": "archive/source-materials-20261129/updates/7ed7900802b3c1f0/album-warm/letopis-pinterest-new-2026-11-29/prebuild-build_view.py",
+      "original_sha256": "7ed7900802b3c1f059c5e1919d5cce173007f13eb154f91d2e7f2bd03a780d93",
+      "published_sha256": "f36e4c2232e1bc8f89920e85833f0d0807cf3e019068dd7c6289f820d0c01a57",
+      "original_bytes": 33156,
+      "published_bytes": 32866,
+      "origin": "local-project-source/output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-build_view.py",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index-summary.json",
+      "git_path": "archive/source-materials-20261129/updates/e5fb9049e0b1f279/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index-summary.json",
+      "original_sha256": "e5fb9049e0b1f2792fecfe88edba598d2288a88551795d96337f4152a0d2bee5",
+      "published_sha256": "6b6b62351a154cc8b535d85f837ce9b171dcbe4fc5d989aef44236b091664ccf",
+      "original_bytes": 181,
+      "published_bytes": 172,
+      "origin": "local-project-source/output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index-summary.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index.html",
+      "git_path": "archive/source-materials-20261129/updates/348db944829b30dc/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index.html",
+      "original_sha256": "348db944829b30dc8aaaad4b63be0e7faa6fa04d74111ef06fb1dd5c3ce51f1c",
+      "published_sha256": "2de9e0aa95f38b64696b403a9c2839867801c166bf8c92a98344f2ea2a03fcee",
+      "original_bytes": 552185,
+      "published_bytes": 552156,
+      "origin": "local-project-source/output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index.html",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/povod-calm-albums-2026-11-29/QA.json",
+      "git_path": "archive/source-materials-20261129/updates/58a2bd96e066b2a8/album-warm/povod-calm-albums-2026-11-29/QA.json",
+      "original_sha256": "58a2bd96e066b2a880290a806fa74527d1b6ae0f700bcf98bd66f0b1bebb53ae",
+      "published_sha256": "7631564599595dcfa0917d952fc4da6a78d91be49c0e6ab85b9422448ab2a835",
+      "original_bytes": 105738,
+      "published_bytes": 103343,
+      "origin": "local-project-source/output/album-warm/povod-calm-albums-2026-11-29/QA.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/povod-calm-albums-2026-11-29/RESULTS.md",
+      "git_path": "archive/source-materials-20261129/updates/92d54915d7c7e6ef/album-warm/povod-calm-albums-2026-11-29/RESULTS.md",
+      "original_sha256": "92d54915d7c7e6ef179292d35573c38646c13f36778e0feab2576a500073cc27",
+      "published_sha256": "6f5258bc1b9c62aca876164b9989bf262852148bf7d38615adcb03af0e4d1407",
+      "original_bytes": 6990,
+      "published_bytes": 6973,
+      "origin": "local-project-source/output/album-warm/povod-calm-albums-2026-11-29/RESULTS.md",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    },
+    {
+      "source": "output/album-warm/povod-calm-albums-2026-11-29/qa/browser-cua.json",
+      "git_path": "archive/source-materials-20261129/updates/d82dc2a1070ec9c8/album-warm/povod-calm-albums-2026-11-29/qa/browser-cua.json",
+      "original_sha256": "d82dc2a1070ec9c8f0b5e0c520b3c84fb87af0dd112ddea8d4f6d45a9ada7f39",
+      "published_sha256": "51880d20aefdd709a7d930676db62db6a34d1a40646fd6c89d7fee7617be060c",
+      "original_bytes": 2050,
+      "published_bytes": 1979,
+      "origin": "local-project-source/output/album-warm/povod-calm-albums-2026-11-29/qa/browser-cua.json",
+      "treatment": "sanitized-text-copy",
+      "sha256_scope": "prepared-file-bytes; verify Git blob after staging"
+    }
+  ],
+  "duplicate_aliases": [
+    {
+      "source": "output/album-warm/five-spread-books-20261129/sunny-windowsill-five-contact.jpg",
+      "git_path": "output/album-warm/five-spread-books-20261129/sunny-windowsill-five-contact.jpg",
+      "original_sha256": "2ac4970f1539cff1c16a4e60067328bdabed87423d83f59fc76140051d402799",
+      "published_sha256": "2ac4970f1539cff1c16a4e60067328bdabed87423d83f59fc76140051d402799",
+      "reason": "identical-content-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/calico-memory.zip",
+      "git_path": "assets/album-sprites/packs/calico-memory.zip",
+      "original_sha256": "0b3f086d342d20394146172b2ad1388325f4e152b1eb018260bef365d0183983",
+      "published_sha256": "0b3f086d342d20394146172b2ad1388325f4e152b1eb018260bef365d0183983",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/childhood.zip",
+      "git_path": "assets/album-sprites/packs/childhood.zip",
+      "original_sha256": "fd3869d26b9476376d37343f783668e6c89b10bd84e4be7f32e58beb0b5186c8",
+      "published_sha256": "fd3869d26b9476376d37343f783668e6c89b10bd84e4be7f32e58beb0b5186c8",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/common.zip",
+      "git_path": "assets/album-sprites/packs/common.zip",
+      "original_sha256": "57f3ff1f4592ce4de48ebaf778e3303d9db5278282ea1fcc8cae4730974934ac",
+      "published_sha256": "57f3ff1f4592ce4de48ebaf778e3303d9db5278282ea1fcc8cae4730974934ac",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/cutout-home.zip",
+      "git_path": "assets/album-sprites/packs/cutout-home.zip",
+      "original_sha256": "893ea724826d49e469a91e2bd54dba210a8b162efb9d375da6675941d209217d",
+      "published_sha256": "893ea724826d49e469a91e2bd54dba210a8b162efb9d375da6675941d209217d",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/family-celebration.zip",
+      "git_path": "assets/album-sprites/packs/family-celebration.zip",
+      "original_sha256": "fcc6053c1d55e3ea5a0981ff89cad55131d6ae1d619e4c53c90c9ecf6aa4461b",
+      "published_sha256": "fcc6053c1d55e3ea5a0981ff89cad55131d6ae1d619e4c53c90c9ecf6aa4461b",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/house-stories.zip",
+      "git_path": "assets/album-sprites/packs/house-stories.zip",
+      "original_sha256": "48015d3280ae42e1aea3cee6057167929f6f58f2ed9ba8bf8e25c3a691e72f3c",
+      "published_sha256": "48015d3280ae42e1aea3cee6057167929f6f58f2ed9ba8bf8e25c3a691e72f3c",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/letters-home.zip",
+      "git_path": "assets/album-sprites/packs/letters-home.zip",
+      "original_sha256": "41482779b1c4ee6f703c216e69fa36da0900aadf9254e8438101e4810434c92f",
+      "published_sha256": "41482779b1c4ee6f703c216e69fa36da0900aadf9254e8438101e4810434c92f",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/light-on-dark.zip",
+      "git_path": "assets/album-sprites/packs/light-on-dark.zip",
+      "original_sha256": "074830454a76780a877a0ef776a3597614a5722aa672152e489af4b4a365c4a4",
+      "published_sha256": "074830454a76780a877a0ef776a3597614a5722aa672152e489af4b4a365c4a4",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/little-treasures.zip",
+      "git_path": "assets/album-sprites/packs/little-treasures.zip",
+      "original_sha256": "3d22376eaebbf51b37f8040124dff6e93b339bb5c5522b759f4397aa584dae43",
+      "published_sha256": "3d22376eaebbf51b37f8040124dff6e93b339bb5c5522b759f4397aa584dae43",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/mothers-recipes.zip",
+      "git_path": "assets/album-sprites/packs/mothers-recipes.zip",
+      "original_sha256": "633d8a64fff2aea7827932c558f8b496162d4531fa5a6850a462c416e4ea4c31",
+      "published_sha256": "633d8a64fff2aea7827932c558f8b496162d4531fa5a6850a462c416e4ea4c31",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/photo-box.zip",
+      "git_path": "assets/album-sprites/packs/photo-box.zip",
+      "original_sha256": "6ebfce0370bef45e71cff5eac8c7c3584eff24a6396e310246ef9f5762120c6d",
+      "published_sha256": "6ebfce0370bef45e71cff5eac8c7c3584eff24a6396e310246ef9f5762120c6d",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/starry-childhood.zip",
+      "git_path": "assets/album-sprites/packs/starry-childhood.zip",
+      "original_sha256": "789633f60666fe3a300206b512a2569803060484535c384920d3c51a54b7c569",
+      "published_sha256": "789633f60666fe3a300206b512a2569803060484535c384920d3c51a54b7c569",
+      "reason": "identical-safe-archive-retained-and-staged"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/travel-notes.zip",
+      "git_path": "assets/album-sprites/packs/travel-notes.zip",
+      "original_sha256": "6e30ef97872a5e79cc16c288f28de98e889036cf3c0df959d41a1d2c03241445",
+      "published_sha256": "6e30ef97872a5e79cc16c288f28de98e889036cf3c0df959d41a1d2c03241445",
+      "reason": "identical-safe-archive-retained-and-staged"
+    }
+  ],
+  "source_index": {
+    "output/album-warm/five-spread-books-20261129/all-ten-pilots.jpg": {
+      "addd124258825e55aaedb213ebf73cc68130f0f72310dc758e8011ddb668caec": {
+        "git_path": "output/album-warm/five-spread-books-20261129/all-ten-pilots.jpg",
+        "published_sha256": "addd124258825e55aaedb213ebf73cc68130f0f72310dc758e8011ddb668caec"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/contacts/evening-kite.jpg": {
+      "64b9681aacda915d0268a8a32ef0c02b2acb2cc6e742898f957cc62f392fb8cf": {
+        "git_path": "output/album-warm/five-spread-books-20261129/contacts/evening-kite.jpg",
+        "published_sha256": "64b9681aacda915d0268a8a32ef0c02b2acb2cc6e742898f957cc62f392fb8cf"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/final-margin-edit-prompts.json": {
+      "5409725ecfa027d19fcea61176f31190ab607d0762bfdc3936261e219a1dbf3f": {
+        "git_path": "archive/source-materials-20261129/updates/5409725ecfa027d1/album-warm/five-spread-books-20261129/final-margin-edit-prompts.json",
+        "published_sha256": "5409725ecfa027d19fcea61176f31190ab607d0762bfdc3936261e219a1dbf3f"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/linen-suitcase-five-contact.jpg": {
+      "1a1f05fbd38e57fd7c33eb66c7d999b4be60d2f35d8cfdee6975bacf15474981": {
+        "git_path": "output/album-warm/five-spread-books-20261129/linen-suitcase-five-contact.jpg",
+        "published_sha256": "1a1f05fbd38e57fd7c33eb66c7d999b4be60d2f35d8cfdee6975bacf15474981"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/linen-suitcase-review.json": {
+      "516973d4b751ba4df6b5c229482d30f490d9789e629b9a9607de12f1bb2d5fbc": {
+        "git_path": "archive/source-materials-20261129/updates/516973d4b751ba4d/album-warm/five-spread-books-20261129/linen-suitcase-review.json",
+        "published_sha256": "c4dfc9929c27f316fa09202ae474102c713261df7c743737108f383ec1ac3c53"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/new-pilots-contact5.jpg": {
+      "ccd51282655b880a25ccf22ab9032aae243b6c15b51811f08d8116ad0e19b175": {
+        "git_path": "output/album-warm/five-spread-books-20261129/new-pilots-contact5.jpg",
+        "published_sha256": "ccd51282655b880a25ccf22ab9032aae243b6c15b51811f08d8116ad0e19b175"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/open-air-morning-five-contact.jpg": {
+      "e18de67155c91e05ba164acce6a77e1ed2a265b4b19ccb32ee5c72ca8e99652d": {
+        "git_path": "output/album-warm/five-spread-books-20261129/open-air-morning-five-contact.jpg",
+        "published_sha256": "e18de67155c91e05ba164acce6a77e1ed2a265b4b19ccb32ee5c72ca8e99652d"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/open-air-morning-review.json": {
+      "0a926cbecc3da2b277d4766d417c1ea47b84afaa05cb8fbfac8dd5f88c96fd17": {
+        "git_path": "archive/source-materials-20261129/updates/0a926cbecc3da2b2/album-warm/five-spread-books-20261129/open-air-morning-review.json",
+        "published_sha256": "603c992d41f8a9b4869d49ffad8fe2dced01e126ec673c2b1b2cc0a930f93253"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--05-v2.png": {
+      "d222e2dc2aa8413d8ec70834af780d9ab7c88192c8da97cb3d8637510e0a5915": {
+        "git_path": "output/album-warm/five-spread-books-20261129/revisions/sunny-windowsill--05-v2.png",
+        "published_sha256": "d222e2dc2aa8413d8ec70834af780d9ab7c88192c8da97cb3d8637510e0a5915"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/revisions/train-windows--05-v1.png": {
+      "b2504aff7a9e96d4baa1fa41ddd4db2e06c2c584c45c0c64c5eac868f093c30a": {
+        "git_path": "output/album-warm/five-spread-books-20261129/revisions/train-windows--05-v1.png",
+        "published_sha256": "b2504aff7a9e96d4baa1fa41ddd4db2e06c2c584c45c0c64c5eac868f093c30a"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/shore-between-pages-five-contact.jpg": {
+      "ff9637ad329d64caa32a8666c7b81dc1997ae3518547b152022c774d4ec8972e": {
+        "git_path": "output/album-warm/five-spread-books-20261129/shore-between-pages-five-contact.jpg",
+        "published_sha256": "ff9637ad329d64caa32a8666c7b81dc1997ae3518547b152022c774d4ec8972e"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/shore-between-pages-review.json": {
+      "02ecc9f665310c51c32208ee48491904a2c1837d74ded21c1d64af94f01d6a21": {
+        "git_path": "archive/source-materials-20261129/updates/02ecc9f665310c51/album-warm/five-spread-books-20261129/shore-between-pages-review.json",
+        "published_sha256": "3cda3e0de62435b51feec5037746ca0fe3f5d068427c6b2d598a366f49339c4e"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/sunny-windowsill-review.json": {
+      "d4f0f016f3b264a369aca0456008ae356335a04640d1c3e442784f7d60a5d464": {
+        "git_path": "archive/source-materials-20261129/updates/d4f0f016f3b264a3/album-warm/five-spread-books-20261129/sunny-windowsill-review.json",
+        "published_sha256": "e5c5f8d38e40796582a1d0a5ced727c74e982caebdeda86c601f9b6758b4dfcc"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/train-windows-five-contact.jpg": {
+      "bc3b5717ad0542ed9dc986558ef8f00f04f8c99af843359898236f8fbc98e59c": {
+        "git_path": "output/album-warm/five-spread-books-20261129/train-windows-five-contact.jpg",
+        "published_sha256": "bc3b5717ad0542ed9dc986558ef8f00f04f8c99af843359898236f8fbc98e59c"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/train-windows-review.json": {
+      "753d8932a6952c2596f6c154e2edbd2c422759f67dcac53ed042930494d3399e": {
+        "git_path": "archive/source-materials-20261129/updates/753d8932a6952c25/album-warm/five-spread-books-20261129/train-windows-review.json",
+        "published_sha256": "fe78ed465ade4122ec6e5b1ae5f5d6c4dff4fd8fb2e652e1ee90dd66d465f2b9"
+      }
+    },
+    "output/album-warm/letopis-pinterest-new-2026-11-29/generator-change.json": {
+      "7b70e8dd7a347f452c5610951a1214b16bb4c604614ff0e4e67ccd8d18dd05cc": {
+        "git_path": "archive/source-materials-20261129/updates/7b70e8dd7a347f45/album-warm/letopis-pinterest-new-2026-11-29/generator-change.json",
+        "published_sha256": "cc0f27159adb05ccf68768a3f89691370bbf8fc7e9027f2777aeffb24b0e54ee"
+      }
+    },
+    "output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-build_view.py": {
+      "7ed7900802b3c1f059c5e1919d5cce173007f13eb154f91d2e7f2bd03a780d93": {
+        "git_path": "archive/source-materials-20261129/updates/7ed7900802b3c1f0/album-warm/letopis-pinterest-new-2026-11-29/prebuild-build_view.py",
+        "published_sha256": "f36e4c2232e1bc8f89920e85833f0d0807cf3e019068dd7c6289f820d0c01a57"
+      }
+    },
+    "output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index-summary.json": {
+      "e5fb9049e0b1f2792fecfe88edba598d2288a88551795d96337f4152a0d2bee5": {
+        "git_path": "archive/source-materials-20261129/updates/e5fb9049e0b1f279/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index-summary.json",
+        "published_sha256": "6b6b62351a154cc8b535d85f837ce9b171dcbe4fc5d989aef44236b091664ccf"
+      }
+    },
+    "output/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index.html": {
+      "348db944829b30dc8aaaad4b63be0e7faa6fa04d74111ef06fb1dd5c3ce51f1c": {
+        "git_path": "archive/source-materials-20261129/updates/348db944829b30dc/album-warm/letopis-pinterest-new-2026-11-29/prebuild-index.html",
+        "published_sha256": "2de9e0aa95f38b64696b403a9c2839867801c166bf8c92a98344f2ea2a03fcee"
+      }
+    },
+    "output/album-warm/povod-calm-albums-2026-11-29/QA.json": {
+      "58a2bd96e066b2a880290a806fa74527d1b6ae0f700bcf98bd66f0b1bebb53ae": {
+        "git_path": "archive/source-materials-20261129/updates/58a2bd96e066b2a8/album-warm/povod-calm-albums-2026-11-29/QA.json",
+        "published_sha256": "7631564599595dcfa0917d952fc4da6a78d91be49c0e6ab85b9422448ab2a835"
+      }
+    },
+    "output/album-warm/povod-calm-albums-2026-11-29/RESULTS.md": {
+      "92d54915d7c7e6ef179292d35573c38646c13f36778e0feab2576a500073cc27": {
+        "git_path": "archive/source-materials-20261129/updates/92d54915d7c7e6ef/album-warm/povod-calm-albums-2026-11-29/RESULTS.md",
+        "published_sha256": "6f5258bc1b9c62aca876164b9989bf262852148bf7d38615adcb03af0e4d1407"
+      }
+    },
+    "output/album-warm/povod-calm-albums-2026-11-29/qa/browser-cua.json": {
+      "d82dc2a1070ec9c8f0b5e0c520b3c84fb87af0dd112ddea8d4f6d45a9ada7f39": {
+        "git_path": "archive/source-materials-20261129/updates/d82dc2a1070ec9c8/album-warm/povod-calm-albums-2026-11-29/qa/browser-cua.json",
+        "published_sha256": "51880d20aefdd709a7d930676db62db6a34d1a40646fd6c89d7fee7617be060c"
+      }
+    },
+    "output/album-warm/five-spread-books-20261129/sunny-windowsill-five-contact.jpg": {
+      "2ac4970f1539cff1c16a4e60067328bdabed87423d83f59fc76140051d402799": {
+        "git_path": "output/album-warm/five-spread-books-20261129/sunny-windowsill-five-contact.jpg",
+        "published_sha256": "2ac4970f1539cff1c16a4e60067328bdabed87423d83f59fc76140051d402799"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/calico-memory.zip": {
+      "0b3f086d342d20394146172b2ad1388325f4e152b1eb018260bef365d0183983": {
+        "git_path": "assets/album-sprites/packs/calico-memory.zip",
+        "published_sha256": "0b3f086d342d20394146172b2ad1388325f4e152b1eb018260bef365d0183983"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/childhood.zip": {
+      "fd3869d26b9476376d37343f783668e6c89b10bd84e4be7f32e58beb0b5186c8": {
+        "git_path": "assets/album-sprites/packs/childhood.zip",
+        "published_sha256": "fd3869d26b9476376d37343f783668e6c89b10bd84e4be7f32e58beb0b5186c8"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/common.zip": {
+      "57f3ff1f4592ce4de48ebaf778e3303d9db5278282ea1fcc8cae4730974934ac": {
+        "git_path": "assets/album-sprites/packs/common.zip",
+        "published_sha256": "57f3ff1f4592ce4de48ebaf778e3303d9db5278282ea1fcc8cae4730974934ac"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/cutout-home.zip": {
+      "893ea724826d49e469a91e2bd54dba210a8b162efb9d375da6675941d209217d": {
+        "git_path": "assets/album-sprites/packs/cutout-home.zip",
+        "published_sha256": "893ea724826d49e469a91e2bd54dba210a8b162efb9d375da6675941d209217d"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/family-celebration.zip": {
+      "fcc6053c1d55e3ea5a0981ff89cad55131d6ae1d619e4c53c90c9ecf6aa4461b": {
+        "git_path": "assets/album-sprites/packs/family-celebration.zip",
+        "published_sha256": "fcc6053c1d55e3ea5a0981ff89cad55131d6ae1d619e4c53c90c9ecf6aa4461b"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/house-stories.zip": {
+      "48015d3280ae42e1aea3cee6057167929f6f58f2ed9ba8bf8e25c3a691e72f3c": {
+        "git_path": "assets/album-sprites/packs/house-stories.zip",
+        "published_sha256": "48015d3280ae42e1aea3cee6057167929f6f58f2ed9ba8bf8e25c3a691e72f3c"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/letters-home.zip": {
+      "41482779b1c4ee6f703c216e69fa36da0900aadf9254e8438101e4810434c92f": {
+        "git_path": "assets/album-sprites/packs/letters-home.zip",
+        "published_sha256": "41482779b1c4ee6f703c216e69fa36da0900aadf9254e8438101e4810434c92f"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/light-on-dark.zip": {
+      "074830454a76780a877a0ef776a3597614a5722aa672152e489af4b4a365c4a4": {
+        "git_path": "assets/album-sprites/packs/light-on-dark.zip",
+        "published_sha256": "074830454a76780a877a0ef776a3597614a5722aa672152e489af4b4a365c4a4"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/little-treasures.zip": {
+      "3d22376eaebbf51b37f8040124dff6e93b339bb5c5522b759f4397aa584dae43": {
+        "git_path": "assets/album-sprites/packs/little-treasures.zip",
+        "published_sha256": "3d22376eaebbf51b37f8040124dff6e93b339bb5c5522b759f4397aa584dae43"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/mothers-recipes.zip": {
+      "633d8a64fff2aea7827932c558f8b496162d4531fa5a6850a462c416e4ea4c31": {
+        "git_path": "assets/album-sprites/packs/mothers-recipes.zip",
+        "published_sha256": "633d8a64fff2aea7827932c558f8b496162d4531fa5a6850a462c416e4ea4c31"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/photo-box.zip": {
+      "6ebfce0370bef45e71cff5eac8c7c3584eff24a6396e310246ef9f5762120c6d": {
+        "git_path": "assets/album-sprites/packs/photo-box.zip",
+        "published_sha256": "6ebfce0370bef45e71cff5eac8c7c3584eff24a6396e310246ef9f5762120c6d"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/starry-childhood.zip": {
+      "789633f60666fe3a300206b512a2569803060484535c384920d3c51a54b7c569": {
+        "git_path": "assets/album-sprites/packs/starry-childhood.zip",
+        "published_sha256": "789633f60666fe3a300206b512a2569803060484535c384920d3c51a54b7c569"
+      }
+    },
+    "output/publish-20261129/repository/assets/album-sprites/packs/travel-notes.zip": {
+      "6e30ef97872a5e79cc16c288f28de98e889036cf3c0df959d41a1d2c03241445": {
+        "git_path": "assets/album-sprites/packs/travel-notes.zip",
+        "published_sha256": "6e30ef97872a5e79cc16c288f28de98e889036cf3c0df959d41a1d2c03241445"
+      }
+    }
+  },
+  "archive_members": [],
+  "zip_checks": [
+    {
+      "source": "output/album-warm/letopis-panel-five-2026-11-29/letopis-panel-five-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 5
+    },
+    {
+      "source": "output/album-warm/letopis-paper-50-2026-11-29/letopis-paper-50.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 64
+    },
+    {
+      "source": "output/album-warm/letopis-scattered-five-2026-11-29/letopis-10-retro-sprites.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 10
+    },
+    {
+      "source": "output/album-warm/letopis-scattered-five-2026-11-29/letopis-scattered-five-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 5
+    },
+    {
+      "source": "output/album-warm/letopis-sprite-five-2026-11-29/letopis-sprite-five-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 5
+    },
+    {
+      "source": "output/album-warm/letopis-thirty-2026-11-29/letopis-30-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 30
+    },
+    {
+      "source": "output/album-warm/letopis-twenty-more-2026-11-29/letopis-20-more-concepts.zip",
+      "status": "all-meaningful-members-preserved",
+      "members": 20
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/calico-memory.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/calico-memory.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/childhood.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/childhood.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/common.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/common.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/cutout-home.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/cutout-home.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/family-celebration.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/family-celebration.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/house-stories.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/house-stories.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/letters-home.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/letters-home.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/light-on-dark.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/light-on-dark.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/little-treasures.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/little-treasures.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/mothers-recipes.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/mothers-recipes.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/photo-box.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/photo-box.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/starry-childhood.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/starry-childhood.zip"
+    },
+    {
+      "source": "output/publish-20261129/repository/assets/album-sprites/packs/travel-notes.zip",
+      "status": "identical-safe-archive-retained-and-staged",
+      "git_path": "assets/album-sprites/packs/travel-notes.zip"
+    }
+  ],
+  "notes": [
+    "SHA values describe prepared file bytes; text Git blobs must be verified after staging.",
+    "User reference originals, process state, caches and operational logs remain local.",
+    "This snapshot does not deploy a website or establish functional/browser checks."
+  ]
+}

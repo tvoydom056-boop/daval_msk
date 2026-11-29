@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-29",
+  "scope": "10 статичных персональных альбомных PNG61-70 и локальный каталог, не HTML-реализация макетов",
+  "startHead": "f9de8b6",
+  "branch": "site/album-five-spreads",
+  "url": "http://127.0.0.1:8794/?view=povod-calm-albums#grid",
+  "method": "Свежий CUA-прогон текущей сборки после навигации",
+  "desktop": {
+    "width": 1440,
+    "documentScrollWidth": 1425,
+    "columns": 2,
+    "cards": 10
+  },
+  "search": {
+    "query": "Панорама",
+    "results": 1,
+    "resultNumber": 62,
+    "resultFile": "62-panorama-spread-v2.png",
+    "clearRestores": 10
+  },
+  "viewer": {
+    "visited": 10,
+    "unique": 10,
+    "allLoaded": true,
+    "naturalDimensions": [
+      887,
+      1774
+    ],
+    "startNumber": 61,
+    "wrappedTo": 61,
+    "correctedFiles": [
+      "62-panorama-spread-v2.png",
+      "64-four-winter-moments-v2.png"
+    ],
+    "escapeClosed": true,
+    "closeButtonClosed": true
+  },
+  "mobile": {
+    "width": 375,
+    "documentScrollWidth": 360,
+    "columns": 1,
+    "cards": 10,
+    "imageRenderedDimensions": [
+      326,
+      652
+    ],
+    "fullPortraitVisible": true,
+    "viewerNumber": 64,
+    "viewerFile": "64-four-winter-moments-v2.png",
+    "viewerNaturalDimensions": [
+      887,
+      1774
+    ]
+  },
+  "console": {
+    "errors": [],
+    "warnings": []
+  },
+  "final": {
+    "cards": 10,
+    "modalDisplay": "none",
+    "search": "",
+    "viewportOverrideReset": true,
+    "width": 907,
+    "documentScrollWidth": 892,
+    "tabMarkedDeliverable": true
+  },
+  "limits": "Проверены PNG и каталог. Кнопки и перелистывание нарисованных альбомов не реализованы; адаптивная HTML-вёрстка самих концептов не проверялась.",
+  "headAtFinalFileCheck": "3fff2ba",
+  "catalogPreparedAtHead": "e55f502"
+}

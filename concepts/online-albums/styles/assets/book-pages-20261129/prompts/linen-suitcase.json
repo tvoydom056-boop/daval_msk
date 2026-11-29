@@ -7,8 +7,8 @@
       "albumId": "linen-suitcase",
       "page": 2,
       "title": "Разбираем чемодан",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Мама с ребёнком разбирают книги и тёплые вещи из чемодана.",
+      "alt": "Слева один прямоугольный снимок мамы с мальчиком у открытого чемодана, справа пустая крафтовая багажная бирка на льняной подложке.",
       "source": "originals/linen-suitcase--02.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/linen-suitcase.png"
@@ -16,15 +16,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain faded denim-blue cloth cover, warm tan kraft tags, coarse linen/burlap scraps, blue/beige woven luggage straps, brass buckle and twine. No printed people cutouts; all new photos rectangular.\nNEW PAGE TITLE: 'Разбираем чемодан'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nONE large landscape rectangular photograph wholly LEFT, mother and child kneeling beside an open old suitcase in a bright country room, quietly sorting a cardigan and books, natural neutral faces. RIGHT mostly warm cream paper with an oversized EMPTY kraft luggage tag and short linen tie, title upper right. No small inset photographs, no original train-platform or field family scene. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "linen-suitcase--03",
       "albumId": "linen-suitcase",
       "page": 3,
       "title": "Вещи из поездки",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Блокнот, карта, тёплая кофта и бабушкин фотоаппарат.",
+      "alt": "Четыре прямоугольные фотографии на крафте и мешковине: старый блокнот, дети над картой, вязаная кофта и бабушка с фотоаппаратом.",
       "source": "originals/linen-suitcase--03.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/linen-suitcase.png"
@@ -32,15 +32,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain faded denim-blue cloth cover, warm tan kraft tags, coarse linen/burlap scraps, blue/beige woven luggage straps, brass buckle and twine. No printed people cutouts; all new photos rectangular.\nNEW PAGE TITLE: 'Вещи из поездки'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nFOUR rectangular prints composed as a light suitcase inventory: RIGHT one large vertical portrait of grandmother holding an old camera by a window, LEFT three small horizontal detail photographs of a worn notebook, child hands folding a map, and knitted cardigan. Offset kraft mats connected by a short blue woven strap only along the outer left edge. Title lower right, no handwritten paragraphs or photo shaped like a luggage tag. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "linen-suitcase--04",
       "albumId": "linen-suitcase",
       "page": 4,
       "title": "Город на ладони",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Папа с сыном читают карту; мама и бабушка отдыхают на станции.",
+      "alt": "Два прямоугольных снимка на льняных уголках: папа с мальчиком над картой города и мама с бабушкой на станционной скамейке.",
       "source": "originals/linen-suitcase--04.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/linen-suitcase.png"
@@ -48,15 +48,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain faded denim-blue cloth cover, warm tan kraft tags, coarse linen/burlap scraps, blue/beige woven luggage straps, brass buckle and twine. No printed people cutouts; all new photos rectangular.\nNEW PAGE TITLE: 'Город на ладони'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTWO tall rectangular prints, unequal height and staggered: LEFT father and child quietly reading a town map beside a stone street, RIGHT mother and grandmother resting on a low wall near a station. Both photos on pale kraft mats with linen corner tabs, title upper left. Thin twine follows lower paper margin, no large leather suitcase photo and no full-width image. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "linen-suitcase--05",
       "albumId": "linen-suitcase",
       "page": 5,
       "title": "Перед дорогой",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Сбор тёплых вещей перед обратной дорогой.",
+      "alt": "Три прямоугольные фотографии в джинсово-крафтовом альбоме: бабушка с мальчиком складывают вещи, обувь у двери и мама с чемоданом.",
       "source": "originals/linen-suitcase--05.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/linen-suitcase.png"
@@ -64,7 +64,7 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain faded denim-blue cloth cover, warm tan kraft tags, coarse linen/burlap scraps, blue/beige woven luggage straps, brass buckle and twine. No printed people cutouts; all new photos rectangular.\nNEW PAGE TITLE: 'Перед дорогой'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTHREE rectangular photographs arranged low like a shelf: LEFT large landscape child and grandmother folding clothes beside a travel bag; RIGHT two smaller offset prints of shoes at a doorway and mother holding the closed suitcase handle. Upper paper mostly empty with title upper right and one loose blue woven strap crossing only blank cream space. Calm family, complete heads clear of gutter. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     }
   ]
 }

@@ -31,7 +31,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "lilac-september",
@@ -53,7 +54,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "honey-sundays",
@@ -75,7 +77,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "sage-small-care",
@@ -97,7 +100,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "rose-near-heart",
@@ -119,7 +123,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "blue-wind-wings",
@@ -141,7 +146,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "clay-warm-distances",
@@ -163,7 +169,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "grey-private-treasures",
@@ -185,7 +192,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "wine-between-words",
@@ -207,7 +215,8 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     },
     {
       "id": "graphite-quiet-studio",
@@ -229,7 +238,25 @@
       "all_photos_rectangular": true,
       "calm_closed_mouth_faces": true,
       "solid_muted_coloured_pages": true,
-      "no_audio": true
+      "no_audio": true,
+      "independent_visual_review": "PASS"
     }
-  ]
+  ],
+  "workspace_branch_at_finish": "site/album-five-spreads",
+  "workspace_head_at_finish": "e55f502b4380d5c905e453fa81bc7e57eafe087c",
+  "verification": {
+    "png_decode": "10/10 PASS",
+    "dimensions": "10/10 at1536x1024",
+    "unique_sha256": 10,
+    "root_visual_review": "10/10 PASS",
+    "independent_visual_review": "10/10 PASS",
+    "visible_faces": "Relaxed closed lips, no exposed teeth observed in primary or secondary photographs.",
+    "page_backgrounds": "Ten distinct muted single-colour palettes, no all-over pattern.",
+    "paper_craft": "A local paper motif and restrained supporting details; no faces obscured.",
+    "photo_shape": "All primary and secondary photographs rectangular.",
+    "titles_and_captions": "Match exact Russian text in prompts.",
+    "audio_voice_ui": "None observed.",
+    "method": "Whole-spread visual inspection by root and independent GPT; hashes prove integrity, not visual quality.",
+    "scope": "Static generated concepts; application code unchanged by this task."
+  }
 }

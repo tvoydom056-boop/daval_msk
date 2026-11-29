@@ -33146,5 +33146,7 @@
     "archive_duplicate_candidate": 20,
     "operational": 11,
     "supplied_reference_keep_local": 32
-  }
+  },
+  "content_commit": "3fff2ba8c2b680586dea2aa4e15c853c361bc4aa",
+  "content_note": "Entries describe Git blobs at content_commit. Later versions at the same generated source paths are preserved in later Git commits or update manifests."
 }

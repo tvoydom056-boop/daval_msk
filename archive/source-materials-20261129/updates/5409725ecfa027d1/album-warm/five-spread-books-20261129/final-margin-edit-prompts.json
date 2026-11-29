@@ -1,0 +1,12 @@
+[
+  {
+    "id": "sunny-windowsill--05",
+    "revision": "v2",
+    "prompt": "Precision edit of this whole open book1536x1024. Preserve book framing/binding/camera, paper, entire right page with the correct title 'После яблок', door and all decor. Make only the LEFT rectangular family-table photograph visibly SMALLER: its entire printed outer border must be x115..655 and y300..730. Scale/recompose the four people inside that one smaller print; every head and hairstyle must be completely inside x150..630. Grandmother's rightmost hair must be x630, leaving a broad140px empty PAPER margin before gutter x768. Treat the photograph as a physical flat print with FOUR straight rectangular edges, preserve natural calm family faces and apple-pie scene. Replace released space with matching plain cream handmade paper. No new photos or new text. Do not move the center spine or resize the whole book."
+  },
+  {
+    "id": "train-windows--05",
+    "revision": "v1",
+    "prompt": "Precision edit of this exact whole open book1536x1024. Preserve binding, framing, camera, striped canvas, correct Russian title 'Мы приехали', left suitcase print, net pocket and stitch details. ONLY make the right family arrival photo narrower and move it farther RIGHT. Its whole rectangular frame must be x875..1425 and y245..745. Recompose grandmother, mother and teenage boy calmly greeting each other WITH ALL THREE COMPLETE HEADS including the boy's whole curly hairstyle fully inside x910..1390. The boy cannot touch the photograph's left border and must have visible station background on his left. A broad olive textile margin must separate the photo from center spine x768. Natural neutral closed-lip expressions and normal hands. No other changes, no extra photos or text, no change to book geometry."
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "count": 5,
+  "numbers": "61-65",
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "allDecoded": true,
+  "uniqueHashes": 5,
+  "noDuplicateOfPrevious60": true,
+  "originalBytesPreserved": true,
+  "referencesExist": true,
+  "visualReview": {
+    "root": [
+      61,
+      62,
+      63,
+      65
+    ],
+    "independentGpt": [
+      64
+    ],
+    "scope": "Both complete sections; small separate accents in different vertical positions, no new continuous street/shelf/scenery; text/faces remain readable and unobscured. Concept65 selectedv2 with reduced object scale. Not automated OCR or implemented interaction."
+  },
+  "zipEntries": 5,
+  "zipCrcValid": true,
+  "zipBytes": 11660102
+}

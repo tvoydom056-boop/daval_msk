@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-29",
+  "count": 20,
+  "numbers": "31-50",
+  "allDecoded": true,
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "uniqueHashes": 20,
+  "noDuplicateOfPrevious30": true,
+  "originalBytesPreserved": true,
+  "zipEntries": 20,
+  "zipCrcValid": true,
+  "zipBytes": 50077145,
+  "visualReview": {
+    "root": [
+      31,
+      32,
+      34,
+      36,
+      38,
+      39,
+      42,
+      43,
+      45,
+      46,
+      47,
+      49
+    ],
+    "independentGpt": [
+      33,
+      35,
+      37,
+      40,
+      41,
+      44,
+      48,
+      50
+    ],
+    "correction": "45 original paper V-fold rejected; selectedv2 flat front-facing separate sheets",
+    "scope": "Both full sections, Russian titles/name/dates, natural faces, distinct direction, no open book or mourning cliches; not automated OCR or website behavior"
+  }
+}

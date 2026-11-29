@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "mode": "built-in image_gen",
+  "reason": "Точечная правка двух текстовых ошибок после визуальной проверки",
+  "edits": [
+    {
+      "id": "59-receipt-of-moments",
+      "file": "59-receipt-of-moments-v2.png",
+      "referenceFile": "qa/drafts/59-receipt-of-moments.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the first handwritten sentence in the ДЕМО text block near the bottom of this existing complete website screenshot. It incorrectly says 'Спасибо тебе за рядом.'. Replace that one sentence with exact natural Russian: 'Спасибо, что ты рядом.'. Preserve every other pixel as closely as possible: same entire page1:2 framing, dimensions, navy/forest-green background, long receipt silhouette, all photographs and calm closed-mouth people, all remaining text, typography, handwritten style, heart doodles and CTA. Do not redesign or add anything. No audio. Only correct the specified sentence; retain full page."
+    },
+    {
+      "id": "60-paid-with-attention",
+      "file": "60-paid-with-attention-v2.png",
+      "referenceFile": "qa/drafts/60-paid-with-attention.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the large conclusion line of this existing complete receipt-form gift website screenshot. The gift is addressed to a mother, so change exact 'Итого: ты важен' to exact feminine Russian 'Итого: ты важна'. Preserve every other pixel as closely as possible: entire page1:2 framing and dimensions, white receipt, deep navy surround, photographs of mother/daughter with calm closed-mouth faces, all remaining copy including 'Оплачено вниманием', copper typography, layout, CTA and paper edges. Do not redesign, add or remove elements, no audio. Only change the single word 'важен' into 'важна', using the same font, colour, size and position."
+    }
+  ]
+}

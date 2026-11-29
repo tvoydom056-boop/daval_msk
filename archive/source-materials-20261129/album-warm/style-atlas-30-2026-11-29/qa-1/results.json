@@ -1,0 +1,3428 @@
+{
+  "startedAt": "2026-11-28T22:55:40.702Z",
+  "url": "http://127.0.0.1:8773/concepts/online-albums/styles/",
+  "viewports": [
+    [
+      320,
+      740
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1440,
+      900
+    ]
+  ],
+  "checks": [
+    {
+      "name": "data registers thirty original concepts, six families and twelve layouts",
+      "status": "PASS",
+      "milliseconds": 0,
+      "evidence": {
+        "concepts": 30,
+        "families": [
+          {
+            "id": "fabric",
+            "count": 5
+          },
+          {
+            "id": "archive",
+            "count": 5
+          },
+          {
+            "id": "garden",
+            "count": 5
+          },
+          {
+            "id": "travel",
+            "count": 5
+          },
+          {
+            "id": "childhood",
+            "count": 5
+          },
+          {
+            "id": "celebrations",
+            "count": 5
+          }
+        ],
+        "layouts": [
+          "portrait",
+          "gallery",
+          "pocket",
+          "editorial",
+          "window",
+          "quilt",
+          "botanical",
+          "postcard",
+          "panorama",
+          "recipe",
+          "constellation",
+          "celebration"
+        ],
+        "materials": [
+          "linen",
+          "gingham",
+          "felt",
+          "archive",
+          "kraft",
+          "velvet",
+          "botanical",
+          "blue",
+          "notebook"
+        ]
+      }
+    },
+    {
+      "name": "selected asset and data bytes match the source manifest",
+      "status": "FAIL",
+      "milliseconds": 0,
+      "error": "Registered asset changed: concepts/online-albums/styles/concepts.js"
+    },
+    {
+      "name": "imported concept data is the exact source version captured for the run",
+      "status": "PASS",
+      "milliseconds": 0
+    },
+    {
+      "name": "old fifty protected sources match the captured baseline",
+      "status": "PASS",
+      "milliseconds": 38,
+      "evidence": {
+        "files": 50,
+        "indexHtmlChangeAllowed": true
+      }
+    },
+    {
+      "name": "cold page exposes thirty complete cards with real two-leaf books",
+      "status": "PASS",
+      "milliseconds": 3213,
+      "evidence": [
+        {
+          "id": "first-stitches",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "striped-summer",
+          "photos": 5,
+          "decor": 3
+        },
+        {
+          "id": "threads-of-generations",
+          "photos": 3,
+          "decor": 3
+        },
+        {
+          "id": "lucky-loop",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "lace-sunday",
+          "photos": 3,
+          "decor": 3
+        },
+        {
+          "id": "photo-reverse",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "letter-between-years",
+          "photos": 3,
+          "decor": 4
+        },
+        {
+          "id": "inventory-of-precious",
+          "photos": 4,
+          "decor": 4
+        },
+        {
+          "id": "dark-velvet",
+          "photos": 3,
+          "decor": 3
+        },
+        {
+          "id": "family-date-ribbon",
+          "photos": 5,
+          "decor": 3
+        },
+        {
+          "id": "good-round-day",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "sunny-windowsill",
+          "photos": 3,
+          "decor": 3
+        },
+        {
+          "id": "summer-pockets",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "dacha-calendar",
+          "photos": 5,
+          "decor": 3
+        },
+        {
+          "id": "summer-herbs",
+          "photos": 3,
+          "decor": 3
+        },
+        {
+          "id": "shore-between-pages",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "train-windows",
+          "photos": 3,
+          "decor": 3
+        },
+        {
+          "id": "open-air-morning",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "linen-suitcase",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "road-home",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "paper-weekend",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "notebook-moments",
+          "photos": 3,
+          "decor": 3
+        },
+        {
+          "id": "evening-kite",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "quiet-denim",
+          "photos": 3,
+          "decor": 3
+        },
+        {
+          "id": "yellow-thread",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "apple-pie-day",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "our-long-table",
+          "photos": 5,
+          "decor": 3
+        },
+        {
+          "id": "celebration-in-folds",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "warm-evening-guests",
+          "photos": 4,
+          "decor": 3
+        },
+        {
+          "id": "together-again",
+          "photos": 4,
+          "decor": 4
+        }
+      ]
+    },
+    {
+      "name": "filter all shows the exact registered concepts",
+      "status": "PASS",
+      "milliseconds": 33,
+      "evidence": {
+        "ids": [
+          "first-stitches",
+          "striped-summer",
+          "threads-of-generations",
+          "lucky-loop",
+          "lace-sunday",
+          "photo-reverse",
+          "letter-between-years",
+          "inventory-of-precious",
+          "dark-velvet",
+          "family-date-ribbon",
+          "good-round-day",
+          "sunny-windowsill",
+          "summer-pockets",
+          "dacha-calendar",
+          "summer-herbs",
+          "shore-between-pages",
+          "train-windows",
+          "open-air-morning",
+          "linen-suitcase",
+          "road-home",
+          "paper-weekend",
+          "notebook-moments",
+          "evening-kite",
+          "quiet-denim",
+          "yellow-thread",
+          "apple-pie-day",
+          "our-long-table",
+          "celebration-in-folds",
+          "warm-evening-guests",
+          "together-again"
+        ]
+      }
+    },
+    {
+      "name": "filter fabric shows the exact registered concepts",
+      "status": "PASS",
+      "milliseconds": 50,
+      "evidence": {
+        "ids": [
+          "first-stitches",
+          "striped-summer",
+          "threads-of-generations",
+          "lucky-loop",
+          "lace-sunday"
+        ]
+      }
+    },
+    {
+      "name": "filter archive shows the exact registered concepts",
+      "status": "PASS",
+      "milliseconds": 30,
+      "evidence": {
+        "ids": [
+          "photo-reverse",
+          "letter-between-years",
+          "inventory-of-precious",
+          "dark-velvet",
+          "family-date-ribbon"
+        ]
+      }
+    },
+    {
+      "name": "filter garden shows the exact registered concepts",
+      "status": "PASS",
+      "milliseconds": 33,
+      "evidence": {
+        "ids": [
+          "good-round-day",
+          "sunny-windowsill",
+          "summer-pockets",
+          "dacha-calendar",
+          "summer-herbs"
+        ]
+      }
+    },
+    {
+      "name": "filter travel shows the exact registered concepts",
+      "status": "PASS",
+      "milliseconds": 33,
+      "evidence": {
+        "ids": [
+          "shore-between-pages",
+          "train-windows",
+          "open-air-morning",
+          "linen-suitcase",
+          "road-home"
+        ]
+      }
+    },
+    {
+      "name": "filter childhood shows the exact registered concepts",
+      "status": "PASS",
+      "milliseconds": 33,
+      "evidence": {
+        "ids": [
+          "paper-weekend",
+          "notebook-moments",
+          "evening-kite",
+          "quiet-denim",
+          "yellow-thread"
+        ]
+      }
+    },
+    {
+      "name": "filter celebrations shows the exact registered concepts",
+      "status": "PASS",
+      "milliseconds": 34,
+      "evidence": {
+        "ids": [
+          "apple-pie-day",
+          "our-long-table",
+          "celebration-in-folds",
+          "warm-evening-guests",
+          "together-again"
+        ]
+      }
+    },
+    {
+      "name": "responsive layout 320x740",
+      "status": "FAIL",
+      "milliseconds": 18,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "responsive layout 375x812",
+      "status": "FAIL",
+      "milliseconds": 24,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "responsive layout 768x1024",
+      "status": "PASS",
+      "milliseconds": 13,
+      "evidence": {
+        "viewport": [
+          768,
+          1024
+        ],
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "h1": 1,
+        "controls": [
+          {
+            "name": "Повод, основной сайт",
+            "tag": "A",
+            "width": 72.1875,
+            "height": 48
+          },
+          {
+            "name": "Наши альбомы",
+            "tag": "A",
+            "width": 126.5,
+            "height": 44
+          },
+          {
+            "name": "30 стилистик",
+            "tag": "A",
+            "width": 124.0625,
+            "height": 44
+          },
+          {
+            "name": "Детали для альбомов",
+            "tag": "A",
+            "width": 175.109375,
+            "height": 44
+          },
+          {
+            "name": "Все 30",
+            "tag": "BUTTON",
+            "width": 87.6875,
+            "height": 48
+          },
+          {
+            "name": "Ткань и вышивка",
+            "tag": "BUTTON",
+            "width": 160.28125,
+            "height": 48
+          },
+          {
+            "name": "Семейный архив",
+            "tag": "BUTTON",
+            "width": 162.28125,
+            "height": 48
+          },
+          {
+            "name": "Сад и тихое лето",
+            "tag": "BUTTON",
+            "width": 169.984375,
+            "height": 48
+          },
+          {
+            "name": "Наши дороги",
+            "tag": "BUTTON",
+            "width": 133.59375,
+            "height": 48
+          },
+          {
+            "name": "Маленькие открытия",
+            "tag": "BUTTON",
+            "width": 199.359375,
+            "height": 48
+          },
+          {
+            "name": "Праздник для своих",
+            "tag": "BUTTON",
+            "width": 184.5625,
+            "height": 48
+          },
+          {
+            "name": "Открыть альбом Первые стежки",
+            "tag": "BUTTON",
+            "width": 345,
+            "height": 253.125
+          },
+          {
+            "name": "Открыть альбом Полосатое лето",
+            "tag": "BUTTON",
+            "width": 345,
+            "height": 253.125
+          },
+          {
+            "name": "Открыть альбом Нити поколений",
+            "tag": "BUTTON",
+            "width": 345,
+            "height": 253.125
+          },
+          {
+            "name": "Вернуться к нашим альбомам",
+            "tag": "A",
+            "width": 128.375,
+            "height": 79.171875
+          }
+        ],
+        "broken": [],
+        "missingAlt": []
+      }
+    },
+    {
+      "name": "responsive layout 1024x768",
+      "status": "PASS",
+      "milliseconds": 15,
+      "evidence": {
+        "viewport": [
+          1024,
+          768
+        ],
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "h1": 1,
+        "controls": [
+          {
+            "name": "Повод, основной сайт",
+            "tag": "A",
+            "width": 72.1875,
+            "height": 48
+          },
+          {
+            "name": "Наши альбомы",
+            "tag": "A",
+            "width": 126.5,
+            "height": 44
+          },
+          {
+            "name": "30 стилистик",
+            "tag": "A",
+            "width": 124.0625,
+            "height": 44
+          },
+          {
+            "name": "Детали для альбомов",
+            "tag": "A",
+            "width": 175.109375,
+            "height": 44
+          },
+          {
+            "name": "Все 30",
+            "tag": "BUTTON",
+            "width": 87.6875,
+            "height": 48
+          },
+          {
+            "name": "Ткань и вышивка",
+            "tag": "BUTTON",
+            "width": 160.28125,
+            "height": 48
+          },
+          {
+            "name": "Семейный архив",
+            "tag": "BUTTON",
+            "width": 162.28125,
+            "height": 48
+          },
+          {
+            "name": "Сад и тихое лето",
+            "tag": "BUTTON",
+            "width": 169.984375,
+            "height": 48
+          },
+          {
+            "name": "Наши дороги",
+            "tag": "BUTTON",
+            "width": 133.59375,
+            "height": 48
+          },
+          {
+            "name": "Маленькие открытия",
+            "tag": "BUTTON",
+            "width": 199.359375,
+            "height": 48
+          },
+          {
+            "name": "Праздник для своих",
+            "tag": "BUTTON",
+            "width": 184.5625,
+            "height": 48
+          },
+          {
+            "name": "Открыть альбом Первые стежки",
+            "tag": "BUTTON",
+            "width": 473,
+            "height": 339.609375
+          },
+          {
+            "name": "Открыть альбом Полосатое лето",
+            "tag": "BUTTON",
+            "width": 473,
+            "height": 339.609375
+          },
+          {
+            "name": "Открыть альбом Нити поколений",
+            "tag": "BUTTON",
+            "width": 473,
+            "height": 339.609375
+          },
+          {
+            "name": "Вернуться к нашим альбомам",
+            "tag": "A",
+            "width": 178.59375,
+            "height": 52.78125
+          }
+        ],
+        "broken": [],
+        "missingAlt": []
+      }
+    },
+    {
+      "name": "responsive layout 1440x900",
+      "status": "PASS",
+      "milliseconds": 15,
+      "evidence": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "h1": 1,
+        "controls": [
+          {
+            "name": "Повод, основной сайт",
+            "tag": "A",
+            "width": 72.1875,
+            "height": 48
+          },
+          {
+            "name": "Наши альбомы",
+            "tag": "A",
+            "width": 126.5,
+            "height": 44
+          },
+          {
+            "name": "30 стилистик",
+            "tag": "A",
+            "width": 124.0625,
+            "height": 44
+          },
+          {
+            "name": "Детали для альбомов",
+            "tag": "A",
+            "width": 175.109375,
+            "height": 44
+          },
+          {
+            "name": "Все 30",
+            "tag": "BUTTON",
+            "width": 87.6875,
+            "height": 48
+          },
+          {
+            "name": "Ткань и вышивка",
+            "tag": "BUTTON",
+            "width": 160.28125,
+            "height": 48
+          },
+          {
+            "name": "Семейный архив",
+            "tag": "BUTTON",
+            "width": 162.28125,
+            "height": 48
+          },
+          {
+            "name": "Сад и тихое лето",
+            "tag": "BUTTON",
+            "width": 169.984375,
+            "height": 48
+          },
+          {
+            "name": "Наши дороги",
+            "tag": "BUTTON",
+            "width": 133.59375,
+            "height": 48
+          },
+          {
+            "name": "Маленькие открытия",
+            "tag": "BUTTON",
+            "width": 199.359375,
+            "height": 48
+          },
+          {
+            "name": "Праздник для своих",
+            "tag": "BUTTON",
+            "width": 184.5625,
+            "height": 48
+          },
+          {
+            "name": "Открыть альбом Первые стежки",
+            "tag": "BUTTON",
+            "width": 665,
+            "height": 465.890625
+          },
+          {
+            "name": "Открыть альбом Полосатое лето",
+            "tag": "BUTTON",
+            "width": 665,
+            "height": 465.890625
+          },
+          {
+            "name": "Открыть альбом Нити поколений",
+            "tag": "BUTTON",
+            "width": 665,
+            "height": 465.890625
+          },
+          {
+            "name": "Открыть альбом Петелька на счастье",
+            "tag": "BUTTON",
+            "width": 665,
+            "height": 465.890625
+          },
+          {
+            "name": "Открыть альбом Кружевное воскресенье",
+            "tag": "BUTTON",
+            "width": 665,
+            "height": 465.890625
+          },
+          {
+            "name": "Открыть альбом Оборот снимка",
+            "tag": "BUTTON",
+            "width": 665,
+            "height": 465.890625
+          },
+          {
+            "name": "Вернуться к нашим альбомам",
+            "tag": "A",
+            "width": 245.546875,
+            "height": 44
+          }
+        ],
+        "broken": [],
+        "missingAlt": []
+      }
+    },
+    {
+      "name": "reader first-stitches at 1440",
+      "status": "PASS",
+      "milliseconds": 506,
+      "evidence": {
+        "id": "first-stitches",
+        "photos": 4,
+        "decor": 3,
+        "position": [
+          1,
+          30
+        ],
+        "filename": "reader-first-stitches-1440.png"
+      }
+    },
+    {
+      "name": "reader striped-summer at 1440",
+      "status": "FAIL",
+      "milliseconds": 424,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader threads-of-generations at 1440",
+      "status": "FAIL",
+      "milliseconds": 436,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader lucky-loop at 1440",
+      "status": "FAIL",
+      "milliseconds": 476,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader lace-sunday at 1440",
+      "status": "PASS",
+      "milliseconds": 499,
+      "evidence": {
+        "id": "lace-sunday",
+        "photos": 3,
+        "decor": 3,
+        "position": [
+          5,
+          30
+        ],
+        "filename": "reader-lace-sunday-1440.png"
+      }
+    },
+    {
+      "name": "reader photo-reverse at 1440",
+      "status": "FAIL",
+      "milliseconds": 392,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader letter-between-years at 1440",
+      "status": "FAIL",
+      "milliseconds": 385,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader inventory-of-precious at 1440",
+      "status": "FAIL",
+      "milliseconds": 375,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader dark-velvet at 1440",
+      "status": "FAIL",
+      "milliseconds": 440,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader family-date-ribbon at 1440",
+      "status": "FAIL",
+      "milliseconds": 367,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader good-round-day at 1440",
+      "status": "FAIL",
+      "milliseconds": 419,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader sunny-windowsill at 1440",
+      "status": "PASS",
+      "milliseconds": 509,
+      "evidence": {
+        "id": "sunny-windowsill",
+        "photos": 3,
+        "decor": 3,
+        "position": [
+          12,
+          30
+        ],
+        "filename": "reader-sunny-windowsill-1440.png"
+      }
+    },
+    {
+      "name": "reader summer-pockets at 1440",
+      "status": "PASS",
+      "milliseconds": 408,
+      "evidence": {
+        "id": "summer-pockets",
+        "photos": 4,
+        "decor": 3,
+        "position": [
+          13,
+          30
+        ],
+        "filename": "reader-summer-pockets-1440.png"
+      }
+    },
+    {
+      "name": "reader dacha-calendar at 1440",
+      "status": "FAIL",
+      "milliseconds": 399,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader summer-herbs at 1440",
+      "status": "FAIL",
+      "milliseconds": 421,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader shore-between-pages at 1440",
+      "status": "FAIL",
+      "milliseconds": 365,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader train-windows at 1440",
+      "status": "FAIL",
+      "milliseconds": 386,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader open-air-morning at 1440",
+      "status": "FAIL",
+      "milliseconds": 364,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader linen-suitcase at 1440",
+      "status": "PASS",
+      "milliseconds": 519,
+      "evidence": {
+        "id": "linen-suitcase",
+        "photos": 4,
+        "decor": 3,
+        "position": [
+          19,
+          30
+        ],
+        "filename": "reader-linen-suitcase-1440.png"
+      }
+    },
+    {
+      "name": "reader road-home at 1440",
+      "status": "FAIL",
+      "milliseconds": 474,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader paper-weekend at 1440",
+      "status": "FAIL",
+      "milliseconds": 465,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader notebook-moments at 1440",
+      "status": "FAIL",
+      "milliseconds": 469,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader evening-kite at 1440",
+      "status": "PASS",
+      "milliseconds": 490,
+      "evidence": {
+        "id": "evening-kite",
+        "photos": 4,
+        "decor": 3,
+        "position": [
+          23,
+          30
+        ],
+        "filename": "reader-evening-kite-1440.png"
+      }
+    },
+    {
+      "name": "reader quiet-denim at 1440",
+      "status": "FAIL",
+      "milliseconds": 472,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader yellow-thread at 1440",
+      "status": "FAIL",
+      "milliseconds": 425,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader apple-pie-day at 1440",
+      "status": "FAIL",
+      "milliseconds": 427,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader our-long-table at 1440",
+      "status": "FAIL",
+      "milliseconds": 459,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader celebration-in-folds at 1440",
+      "status": "FAIL",
+      "milliseconds": 350,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader warm-evening-guests at 1440",
+      "status": "FAIL",
+      "milliseconds": 456,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader together-again at 1440",
+      "status": "PASS",
+      "milliseconds": 460,
+      "evidence": {
+        "id": "together-again",
+        "photos": 4,
+        "decor": 4,
+        "position": [
+          30,
+          30
+        ],
+        "filename": "reader-together-again-1440.png"
+      }
+    },
+    {
+      "name": "reader first-stitches at 375",
+      "status": "FAIL",
+      "milliseconds": 105,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader striped-summer at 375",
+      "status": "FAIL",
+      "milliseconds": 96,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader threads-of-generations at 375",
+      "status": "FAIL",
+      "milliseconds": 71,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader lucky-loop at 375",
+      "status": "FAIL",
+      "milliseconds": 86,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader lace-sunday at 375",
+      "status": "FAIL",
+      "milliseconds": 65,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader photo-reverse at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader letter-between-years at 375",
+      "status": "FAIL",
+      "milliseconds": 76,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader inventory-of-precious at 375",
+      "status": "FAIL",
+      "milliseconds": 63,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader dark-velvet at 375",
+      "status": "FAIL",
+      "milliseconds": 61,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader family-date-ribbon at 375",
+      "status": "FAIL",
+      "milliseconds": 71,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader good-round-day at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader sunny-windowsill at 375",
+      "status": "FAIL",
+      "milliseconds": 64,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader summer-pockets at 375",
+      "status": "FAIL",
+      "milliseconds": 63,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader dacha-calendar at 375",
+      "status": "FAIL",
+      "milliseconds": 68,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader summer-herbs at 375",
+      "status": "FAIL",
+      "milliseconds": 87,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader shore-between-pages at 375",
+      "status": "FAIL",
+      "milliseconds": 64,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader train-windows at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader open-air-morning at 375",
+      "status": "FAIL",
+      "milliseconds": 67,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader linen-suitcase at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader road-home at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader paper-weekend at 375",
+      "status": "FAIL",
+      "milliseconds": 60,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader notebook-moments at 375",
+      "status": "FAIL",
+      "milliseconds": 87,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader evening-kite at 375",
+      "status": "FAIL",
+      "milliseconds": 76,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader quiet-denim at 375",
+      "status": "FAIL",
+      "milliseconds": 71,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader yellow-thread at 375",
+      "status": "FAIL",
+      "milliseconds": 69,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader apple-pie-day at 375",
+      "status": "FAIL",
+      "milliseconds": 67,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader our-long-table at 375",
+      "status": "FAIL",
+      "milliseconds": 57,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader celebration-in-folds at 375",
+      "status": "FAIL",
+      "milliseconds": 76,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader warm-evening-guests at 375",
+      "status": "FAIL",
+      "milliseconds": 58,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader together-again at 375",
+      "status": "FAIL",
+      "milliseconds": 63,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "thirty full DOM signatures and at least twelve real geometric compositions",
+      "status": "FAIL",
+      "milliseconds": 0,
+      "error": "Not every concept was successfully opened at 1440"
+    },
+    {
+      "name": "reader keyboard, end states and focus work without page navigation",
+      "status": "FAIL",
+      "milliseconds": 192,
+      "error": "Tab escapes the native modal"
+    },
+    {
+      "name": "direct album query survives reload and unknown IDs remain a usable gallery",
+      "status": "PASS",
+      "milliseconds": 1785
+    },
+    {
+      "name": "served UI and registered images match the exact current files",
+      "status": "FAIL",
+      "milliseconds": 192,
+      "error": "Served atlas code is stale: index.html"
+    },
+    {
+      "name": "reduced motion retains all content and keyboard reader controls",
+      "status": "FAIL",
+      "milliseconds": 725,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "no-JS offers a visible explanation and ordinary link to the original albums",
+      "status": "FAIL",
+      "milliseconds": 566,
+      "error": "Dead JS-only control remains usable without JavaScript"
+    },
+    {
+      "name": "no external requests, writes, broken resources or console warnings",
+      "status": "PASS",
+      "milliseconds": 1
+    },
+    {
+      "name": "tested new sources and all fifty old protected files stayed unchanged",
+      "status": "FAIL",
+      "milliseconds": 1,
+      "error": "Tested source changed during QA: concepts/online-albums/styles/atlas.js"
+    }
+  ],
+  "failures": [
+    {
+      "name": "selected asset and data bytes match the source manifest",
+      "status": "FAIL",
+      "milliseconds": 0,
+      "error": "Registered asset changed: concepts/online-albums/styles/concepts.js"
+    },
+    {
+      "name": "responsive layout 320x740",
+      "status": "FAIL",
+      "milliseconds": 18,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "responsive layout 375x812",
+      "status": "FAIL",
+      "milliseconds": 24,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader striped-summer at 1440",
+      "status": "FAIL",
+      "milliseconds": 424,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader threads-of-generations at 1440",
+      "status": "FAIL",
+      "milliseconds": 436,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader lucky-loop at 1440",
+      "status": "FAIL",
+      "milliseconds": 476,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader photo-reverse at 1440",
+      "status": "FAIL",
+      "milliseconds": 392,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader letter-between-years at 1440",
+      "status": "FAIL",
+      "milliseconds": 385,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader inventory-of-precious at 1440",
+      "status": "FAIL",
+      "milliseconds": 375,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader dark-velvet at 1440",
+      "status": "FAIL",
+      "milliseconds": 440,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader family-date-ribbon at 1440",
+      "status": "FAIL",
+      "milliseconds": 367,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader good-round-day at 1440",
+      "status": "FAIL",
+      "milliseconds": 419,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader dacha-calendar at 1440",
+      "status": "FAIL",
+      "milliseconds": 399,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader summer-herbs at 1440",
+      "status": "FAIL",
+      "milliseconds": 421,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader shore-between-pages at 1440",
+      "status": "FAIL",
+      "milliseconds": 365,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader train-windows at 1440",
+      "status": "FAIL",
+      "milliseconds": 386,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader open-air-morning at 1440",
+      "status": "FAIL",
+      "milliseconds": 364,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader road-home at 1440",
+      "status": "FAIL",
+      "milliseconds": 474,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader paper-weekend at 1440",
+      "status": "FAIL",
+      "milliseconds": 465,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader notebook-moments at 1440",
+      "status": "FAIL",
+      "milliseconds": 469,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader quiet-denim at 1440",
+      "status": "FAIL",
+      "milliseconds": 472,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader yellow-thread at 1440",
+      "status": "FAIL",
+      "milliseconds": 425,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader apple-pie-day at 1440",
+      "status": "FAIL",
+      "milliseconds": 427,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader our-long-table at 1440",
+      "status": "FAIL",
+      "milliseconds": 459,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader celebration-in-folds at 1440",
+      "status": "FAIL",
+      "milliseconds": 350,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader warm-evening-guests at 1440",
+      "status": "FAIL",
+      "milliseconds": 456,
+      "error": "Closing leaves a stale album query"
+    },
+    {
+      "name": "reader first-stitches at 375",
+      "status": "FAIL",
+      "milliseconds": 105,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader striped-summer at 375",
+      "status": "FAIL",
+      "milliseconds": 96,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader threads-of-generations at 375",
+      "status": "FAIL",
+      "milliseconds": 71,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader lucky-loop at 375",
+      "status": "FAIL",
+      "milliseconds": 86,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader lace-sunday at 375",
+      "status": "FAIL",
+      "milliseconds": 65,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader photo-reverse at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader letter-between-years at 375",
+      "status": "FAIL",
+      "milliseconds": 76,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader inventory-of-precious at 375",
+      "status": "FAIL",
+      "milliseconds": 63,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader dark-velvet at 375",
+      "status": "FAIL",
+      "milliseconds": 61,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader family-date-ribbon at 375",
+      "status": "FAIL",
+      "milliseconds": 71,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader good-round-day at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader sunny-windowsill at 375",
+      "status": "FAIL",
+      "milliseconds": 64,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader summer-pockets at 375",
+      "status": "FAIL",
+      "milliseconds": 63,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader dacha-calendar at 375",
+      "status": "FAIL",
+      "milliseconds": 68,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader summer-herbs at 375",
+      "status": "FAIL",
+      "milliseconds": 87,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader shore-between-pages at 375",
+      "status": "FAIL",
+      "milliseconds": 64,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader train-windows at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader open-air-morning at 375",
+      "status": "FAIL",
+      "milliseconds": 67,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader linen-suitcase at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader road-home at 375",
+      "status": "FAIL",
+      "milliseconds": 66,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader paper-weekend at 375",
+      "status": "FAIL",
+      "milliseconds": 60,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader notebook-moments at 375",
+      "status": "FAIL",
+      "milliseconds": 87,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader evening-kite at 375",
+      "status": "FAIL",
+      "milliseconds": 76,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader quiet-denim at 375",
+      "status": "FAIL",
+      "milliseconds": 71,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader yellow-thread at 375",
+      "status": "FAIL",
+      "milliseconds": 69,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader apple-pie-day at 375",
+      "status": "FAIL",
+      "milliseconds": 67,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader our-long-table at 375",
+      "status": "FAIL",
+      "milliseconds": 57,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader celebration-in-folds at 375",
+      "status": "FAIL",
+      "milliseconds": 76,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader warm-evening-guests at 375",
+      "status": "FAIL",
+      "milliseconds": 58,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "reader together-again at 375",
+      "status": "FAIL",
+      "milliseconds": 63,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "thirty full DOM signatures and at least twelve real geometric compositions",
+      "status": "FAIL",
+      "milliseconds": 0,
+      "error": "Not every concept was successfully opened at 1440"
+    },
+    {
+      "name": "reader keyboard, end states and focus work without page navigation",
+      "status": "FAIL",
+      "milliseconds": 192,
+      "error": "Tab escapes the native modal"
+    },
+    {
+      "name": "served UI and registered images match the exact current files",
+      "status": "FAIL",
+      "milliseconds": 192,
+      "error": "Served atlas code is stale: index.html"
+    },
+    {
+      "name": "reduced motion retains all content and keyboard reader controls",
+      "status": "FAIL",
+      "milliseconds": 725,
+      "error": "Unnamed or smaller than 44px control: {\"name\":\"Повод, основной сайт\",\"tag\":\"A\",\"width\":62.78125,\"height\":40}"
+    },
+    {
+      "name": "no-JS offers a visible explanation and ordinary link to the original albums",
+      "status": "FAIL",
+      "milliseconds": 566,
+      "error": "Dead JS-only control remains usable without JavaScript"
+    },
+    {
+      "name": "tested new sources and all fifty old protected files stayed unchanged",
+      "status": "FAIL",
+      "milliseconds": 1,
+      "error": "Tested source changed during QA: concepts/online-albums/styles/atlas.js"
+    }
+  ],
+  "consoleErrors": [],
+  "warnings": [],
+  "badResponses": [],
+  "failedRequests": [],
+  "abortedImages": [],
+  "verifiedImageAborts": [],
+  "externalRequests": [],
+  "networkWrites": [],
+  "webSockets": [],
+  "storageWrites": [],
+  "sourceHashes": {
+    "concepts/online-albums/styles/qa/check_atlas.mjs": "ee1eb872a91447eb3239fe936ef23aba5cc007d0ca7b16963f164579f028f623",
+    "concepts/online-albums/styles/assets-manifest.json": "f585c67bf8b3a9ea5d5728dcf78dc0009c3382101f7ce8d2f242e532a1f542a4",
+    "concepts/online-albums/styles/atlas.css": "3a93ebb2c0d0e16ad704861423392e18b18ee1196ff3ca4890c34d97785d1993",
+    "concepts/online-albums/styles/atlas.js": "4b957865412c88f2cceb19e3dab6bd3a6e6f3a6f8517d5189615fc324603698f",
+    "concepts/online-albums/styles/book.css": "a516801dd4b93dae125f2ea98492caad315e1f9c9c08f9571950f01e29df4d5f",
+    "concepts/online-albums/styles/concepts.js": "db8fffafb6530bf910000fb3fefe98eb5886f1720857cf6ece70f0ae232c4b3d",
+    "concepts/online-albums/styles/index.html": "25a39c0c689aa00ef1ebf17aa6bd17ca36a24aa0df7909431b441155bdf6961d",
+    "concepts/online-albums/styles/prepare_manifest.py": "b93a84afb4323cd535675bd1b71c5b672ad31f9b433441dad189ace196238d2c",
+    "concepts/online-albums/media-manifest.json": "5623b7a63793ca3e828938b64494cd028286a19c1b59c261d26ee94ef7491e56",
+    "assets/album-sprites/manifest.json": "15252add16f0365d5a0bea42ac66e3d0887dccd410667fc44ce2d3aa938917e9",
+    "concepts/online-albums/assets/images/courtyard.webp": "48c896d61b0c3f1b93b96b42cefd80b5e4ea443ff9f5ab958f84f6d8efbbf3a8",
+    "concepts/online-albums/assets/images/family-album.webp": "55311f2b6546b65007749b4d08a6300589f3b49edfdda6f02107e4be093bb44f",
+    "concepts/online-albums/assets/images/first-steps.webp": "a14c79287813e54ed4b5f7ff19d24b0917817bb775a9b7d3ceea3d7802a460b4",
+    "concepts/online-albums/assets/images/generations.webp": "9eb983c141153d1dc2a7647f130f9937e6fd74b400ab07b17e5c4883a099a160",
+    "concepts/online-albums/assets/images/grandfather.webp": "b1cd739b59eee1ef9e810de0b497e9a07de24392669a95f39509d9d0880527d9",
+    "concepts/online-albums/assets/images/recipe-cooking.webp": "1aa36b6cef26618a0d5824711f17d937819394c7903d90c5981b74d12261f428",
+    "concepts/online-albums/assets/images/recipe-grandmother.webp": "e86ac7c116e73ac92f834f5358360d85796fb4602b0f12b4def4a78d8defee64",
+    "concepts/online-albums/assets/images/recipe-hands.webp": "75a428856ead151fe56319815cb41d07a40375293eed64efc68b12649c81f2b0",
+    "concepts/online-albums/assets/images/recipe-tea.webp": "6b01b5ada30b60b868b66fc0c76b34a7f8387e3b890b1799c910cbac5b713a78",
+    "concepts/online-albums/assets/images/seaside.webp": "d3d44d08d97f5f6fbfc2038b54cd0bae1eaf0946307f0806d459fb68a4c8a79c",
+    "concepts/online-albums/assets/images/summer-table.webp": "fd63e132453a7c86166d8fae9c06bfb82861c10526eb509b3dbe2e120226d12e",
+    "concepts/online-albums/assets/images/train.webp": "4245a3230d7187abd638c9f725b15581bb5c00700e186bc8bdcf9dcc6b3de0ba",
+    "concepts/online-albums/assets/images/wedding.webp": "161f66f5a9a2f4ee137abb58fda5acacd3bc23857c46c0eef232f7891fa14101",
+    "concepts/online-albums/assets/images/courtyard-small.webp": "b7de6ecb04634b4e4eed5a23cc37049913fc921a4890d9a2b5717c9708bdd70d",
+    "concepts/online-albums/assets/images/family-album-small.webp": "7da250f3a796bd27708f34b99aacca94ba461b4587042b5801191e4eec932864",
+    "concepts/online-albums/assets/images/first-steps-small.webp": "cd6da69ef31918f4836e746ce68b26a33167417d86340ed6fac63d1e247599bf",
+    "concepts/online-albums/assets/images/generations-small.webp": "21f3dc070ee2b594d30303e13a1aaacedf4fb0bdeead0fd9a2958606994fb40b",
+    "concepts/online-albums/assets/images/grandfather-small.webp": "1b2e19d7e9ae3a5218a9cb3274b579a05a72d0db88ee9744392505862f99b8b2",
+    "concepts/online-albums/assets/images/recipe-cooking-small.webp": "4d7837eaa1994745adad24799bd42188ac54694c181af19716f4b44f7868caa7",
+    "concepts/online-albums/assets/images/recipe-grandmother-small.webp": "34b34ec53405628a8cb32727bf6cc18eea0bb39fcc832f72e824f980facfa433",
+    "concepts/online-albums/assets/images/recipe-hands-small.webp": "9e0e73d8bdb129786d8fe5ece32932f8725e522e878fdeb4063ffb313bb07597",
+    "concepts/online-albums/assets/images/recipe-tea-small.webp": "0f56fc515c6c9291d444987b2a3b66470aa984337ab0742a237b839bbaf07a73",
+    "concepts/online-albums/assets/images/seaside-small.webp": "c3637b258fce2b05e7ca8adb3adead658980a6ef796deab9eb4036745f6f59b3",
+    "concepts/online-albums/assets/images/summer-table-small.webp": "c27f0c02f57f081c33eb871c88c25e8d356c3d1c41a68956dfcef317459a9dc8",
+    "concepts/online-albums/assets/images/train-small.webp": "cb7e84ec8a5b9b54e5448bb4f3d2bc98f7b05082f51b9eee276f2c54868ad98f",
+    "concepts/online-albums/assets/images/wedding-small.webp": "c785986b8370fc235f10751f4df1a72a07f63a9bf81770407c79d7d07019130b",
+    "assets/album-sprites/png/calico-memory/calico-hollyhock.png": "fcc53d4ef31b9ddac5838a0950fce93ec31f545eb4124c049b273dee013a9c87",
+    "assets/album-sprites/png/calico-memory/cotton-bow.png": "bff171b2c749dc2393a8db9972d1cba94f8a5e3f1d583624dac24bf73c385bc2",
+    "assets/album-sprites/png/calico-memory/crochet-scallop-edge.png": "9dc49dbc435bd988b34d649d14eda9c6d2db8f01b17a28659301dd0ec32ae957",
+    "assets/album-sprites/png/calico-memory/fabric-heart.png": "a3f41c1c99c83b3132e92498c4643f4931f64f8a1f522c15cd02d436d4616eb5",
+    "assets/album-sprites/png/calico-memory/frayed-selvedge-strip.png": "f0c5eb05afecbd1a2b6e17fee6df74225803d13df9fac377a9504c61da4019e1",
+    "assets/album-sprites/png/calico-memory/stitch.png": "a566151ca27df2bd4b304e77d1145a422b5885a477c8a9d1831a2b80fd04f233",
+    "assets/album-sprites/png/calico-memory/wood-button.png": "469a8cabfff7618cfeeec41ade58394fb517fb3b0d482c9c626f2e72bb4f95e6",
+    "assets/album-sprites/png/childhood/cotton-sewn-loop.png": "eaab9479ec7f8142fd685b0b986a918e61d7bc56514bd9ad46a37c632c069c62",
+    "assets/album-sprites/png/childhood/grosgrain-fork-tab.png": "f7535707cb9d6cafd8ce0bfbf0536eb645211751f3dd881c0c1e83a5a18bf998",
+    "assets/album-sprites/png/childhood/snail.png": "f423bfb7c82da2018e221d7627233f5e4831b01457bfcd3d0ec98a7414c1f419",
+    "assets/album-sprites/png/childhood/wax-butterfly.png": "b443f0b99d53007b160b4f01b2e0b91d5d8f8c7c59ee79adf84cf2f24d7086f7",
+    "assets/album-sprites/png/childhood/wax-dandelion.png": "e8b7234c706ab220d9f1b8b6c86d6cc817202de6d05973f0809791b5f022d30e",
+    "assets/album-sprites/png/childhood/wax-tulips.png": "3fd37bf2a7c7e950ba8ba02f3d40ec9dada6d854e3383c83816b6aa5981ca771",
+    "assets/album-sprites/png/common/button.png": "a26fd99f04c0dde0df389e1fb06e96a5cbfd4c8c2f8a51ee94142ea029cf7fee",
+    "assets/album-sprites/png/cutout-home/gingham-cross-tie.png": "de08ff2f5b5a23be277c450491341fafe7143db7067c186b33d8b9128313af39",
+    "assets/album-sprites/png/cutout-home/half-round-doily.png": "dc7aa122b135cf1d053ccaa6478643e0c44d081bfbed66f32047702dbb404b24",
+    "assets/album-sprites/png/cutout-home/paper-cat.png": "85cc6798d055d9b70f7fae4496297458f2cd465481c1137a1d9296cab451c56f",
+    "assets/album-sprites/png/cutout-home/paper-marigold.png": "bf6a79f63d84e710a600de197f11bdb5e36a802e5bdd3d5ae5f277fefd8df5ac",
+    "assets/album-sprites/png/family-celebration/bunting.png": "c96109429eedb058b91115f064fa7ad089ce9375b9f48f942ce895dab57eb840",
+    "assets/album-sprites/png/family-celebration/candle.png": "71979f69d039e28363b0535496aa71124cbbf035ad4253d5258913dd249c63a6",
+    "assets/album-sprites/png/family-celebration/crepe-peony.png": "3b63f4fac3d1ff79fc6e23cca3cf24bc2db9dd372e51184ba0bae08d3584cc84",
+    "assets/album-sprites/png/family-celebration/folded-place-card.png": "4603a19759c6726f9797696ec3adbc7e9987c68ff56cc13fa05096c9a0d4d3b4",
+    "assets/album-sprites/png/family-celebration/lace-cake-band.png": "3555a2d601f4d02808d0155a8557a2d6375b4cc7713df93f91116bd9eebd4d8e",
+    "assets/album-sprites/png/family-celebration/pencil-paper-crown.png": "b027141c7408199cf48b15c1034b21a6db98ea0f50f96981bfeb1848ecdcc183",
+    "assets/album-sprites/png/family-celebration/rosette.png": "2726524f633c897a22e2d78968c7ae61837d6e351d6343bff6622ea1183752b9",
+    "assets/album-sprites/png/family-celebration/satin-dahlia.png": "ac12e0cebc011d7852503b044ea688ce342f39f2fca80c8832d016c255ea13c8",
+    "assets/album-sprites/png/family-celebration/woven-gift-ribbons.png": "7111f182316270c9f909711117f2321bdaf2f2dfd3df531e3473eeea3800d19c",
+    "assets/album-sprites/png/house-stories/curtain-ring-tie.png": "45c6ecd4334f227663fb7b6cb6a908e050745c8d011963b6d732100ed5ed8ac8",
+    "assets/album-sprites/png/house-stories/paper-geranium.png": "4e9a2e1169450d7735bdeb7770134479e28b4d34ca71f1622fbf98ba8cb60343",
+    "assets/album-sprites/png/house-stories/paper-nasturtium.png": "370f2da1e8d3f99e9e9892af73a0821c2037c140c1554c541a40954de7a42052",
+    "assets/album-sprites/png/letters-home/folded-letter.png": "82705f3dcc56fe90a0d0392a4f01a5bfd998f42ab25b7727b21302a3bd75f89e",
+    "assets/album-sprites/png/letters-home/linen-ribbon.png": "d20ccb3b324002bc2f0dfde8d2bf9872403a835e2f287eb8ad134a99c1bd3ec0",
+    "assets/album-sprites/png/letters-home/pressed-lavender.png": "18613f7fa805dd3d8d34b74b99d49c11e91633ca93ca2c1203ae554d9eb53ecc",
+    "assets/album-sprites/png/letters-home/sepia-quill.png": "a195c6848817484e5d8e1c263162e589233db29f773f6ca879c884e54dec7d2b",
+    "assets/album-sprites/png/letters-home/watercolour-forgetmenot.png": "efc83fcbe7f3490a92034d91de6b1f44c27599a6bf6012d22846711b3d0d2d1f",
+    "assets/album-sprites/png/letters-home/wax-seal.png": "f40a1a852d39615882aa14769de3d4aa2b20ccba9d5f70c03341808a70a4c38e",
+    "assets/album-sprites/png/light-on-dark/antique-gold-braid.png": "c4f88d10da1e82e070c1a80057da92ea16772eb1b117b7ab82a572320804eb5b",
+    "assets/album-sprites/png/light-on-dark/brass-clamp.png": "979f1df76e1e1683800e7fb201d169c3794d65793dfb8d1040e263890da78cf5",
+    "assets/album-sprites/png/light-on-dark/embossed-magnolia.png": "57588ab71d67bd715c923ab2092ac584c888327804ec64b4ce8d2db39c97fa1a",
+    "assets/album-sprites/png/little-treasures/cotton-ribbon-tassel.png": "574b9091ab4b6aad8a4bda04fcfbddc92cb696538e5eba9ec39a08de5b51aa2b",
+    "assets/album-sprites/png/little-treasures/dried-strawflower.png": "d1661fef741abca45d367b030410228bf3af34c297c4f59a2f68de930eac57c6",
+    "assets/album-sprites/png/little-treasures/glassine-pocket.png": "03db3f14ae7d4f6ee12bf75383e7e6a393623b35d566884be48309a9bba4246c",
+    "assets/album-sprites/png/little-treasures/key.png": "814a84c146ae057f558243951d010b2931210aa77cef8d6a02a3b1d579b16d4d",
+    "assets/album-sprites/png/little-treasures/notched-keepsake-bookmark.png": "8de638092a48650b6bfb4802bdbfb58e29bbfee7f7fa49f3a5e7445713472d9b",
+    "assets/album-sprites/png/little-treasures/paperclip.png": "17bd8dbbabc66a9f049228383e453ce4840d1818c95426173dba952b293200ea",
+    "assets/album-sprites/png/little-treasures/pearl-button.png": "0856dca3198434ce3af92aad560d89289eea1d191d48e5ab64c1327809055fa7",
+    "assets/album-sprites/png/little-treasures/pressed-cosmos.png": "ab77b869a9a9cd00fecb3e28d19b3701e9596787abb6df156e0ba6cf676512fc",
+    "assets/album-sprites/png/mothers-recipes/apple.png": "f73414d0e6c51ea98e83529e098534872823730c43324d432dd912b2c95a456e",
+    "assets/album-sprites/png/mothers-recipes/apron-flat-tie.png": "d37c39024de1f79fbdefb04ea4432ccedf062f90cf648bf01ebe5d77e241443c",
+    "assets/album-sprites/png/mothers-recipes/chive-blossom.png": "f20e0397aadccd389f325100671bd6a2824d8faf07c4d8ec3425efcbcf24e902",
+    "assets/album-sprites/png/mothers-recipes/flowering-thyme.png": "785a0d78c59b5141f77aed99fd288a5cb44444fe849fb41dcd10b53e0ae96315",
+    "assets/album-sprites/png/mothers-recipes/pencil-homemade-pie.png": "ce4cc73e976069c2012cd2ee9edb1e4df4cbe25d468a0d31fc2f1d66feb4205d",
+    "assets/album-sprites/png/mothers-recipes/rosemary.png": "47dc03953521282c68f82c16157719a492fa5edb7ef73db6cb71ad218b63733f",
+    "assets/album-sprites/png/mothers-recipes/tea-towel.png": "85e2bfa4c149d304b60755a2a3749b1bc0c6d955b823877b2fa6a67095bcb1b6",
+    "assets/album-sprites/png/photo-box/archive-tab.png": "d96d13181f775b92c1949c4d7c17c88a43a426569583cfa73cdbaa6507019600",
+    "assets/album-sprites/png/photo-box/concertina-paper-strip.png": "871abe729ce9ff276ad23c25d69a4ceec683db8bf521ff89055b552573715bf8",
+    "assets/album-sprites/png/photo-box/cotton-slide-strap.png": "f7268e510b9bb2618f49524d3db2b7d52f1b31319fb9c7d06ff21ee7d5899361",
+    "assets/album-sprites/png/photo-box/date-card.png": "b00ca4335e5d2902926463c814aed3647af4878d2455f3517230852e6c2618bc",
+    "assets/album-sprites/png/photo-box/pencil-bellows-camera.png": "2b7976a98f72bc43b4441695e0fd8701a230c8fab8d4279a8c5f172cf7b47ea3",
+    "assets/album-sprites/png/photo-box/pressed-clover.png": "f5b29a9690c6fe1614e98219edd44a738cce334060b5e22da18452b1f5825b2a",
+    "assets/album-sprites/png/photo-box/pressed-pansy.png": "1706f420e131ac966ecf1e938b5bf0f86eed35c2f144382939440c2d3b383e01",
+    "assets/album-sprites/png/starry-childhood/chalk-kite.png": "a3dfa1fa13405bff75f01277384e5f8aedaf86a3b8618cc0786d7a19da07f383",
+    "assets/album-sprites/png/starry-childhood/denim-cloud.png": "fd66c3d15deef3a251f281c05b69e261e420b60a5314f3c76447af55b22bfd36",
+    "assets/album-sprites/png/starry-childhood/denim-tail-ribbon.png": "afd300047c24e4efa736b5ad5730bd19fbd5a13b36b1093c55eb99d6b02cf47a",
+    "assets/album-sprites/png/starry-childhood/felt-star.png": "5f8c8424585799b8efd9f58b73826fc6b07dc3e25f7349cba64d577a6c08ce16",
+    "assets/album-sprites/png/starry-childhood/mustard-flat-knot.png": "91dcbc161a5cc489bc3915667fa18400a218031d7453bb85463d7cebc3e745e9",
+    "assets/album-sprites/png/starry-childhood/orbit.png": "d2cb19c204354b0018f75a969a8ef113380949250fec803699a1bc9528f346e6",
+    "assets/album-sprites/png/starry-childhood/stitched-daisy.png": "5b6866e2ead3a1d36ae28665f32fc59102768906675c52ee62d98260f42da9a5",
+    "assets/album-sprites/png/travel-notes/compass.png": "760498130f427ef1cb327575ccb2452505ee72636a779c73a033bbe847070242",
+    "assets/album-sprites/png/travel-notes/curled-receipt-paper.png": "396f1416686868797740f33bba4dba71da760a1f67d618445288bbe6897b902d",
+    "assets/album-sprites/png/travel-notes/folded-canvas-webbing.png": "cfec312215aa66ba883ca362046232228e808228fb905b50b14b97e723eb4375",
+    "assets/album-sprites/png/travel-notes/luggage-tag.png": "9b01606c63cf27f923f1ac18ed94e0705eb538e826a669d5db1fbbc46851d115",
+    "assets/album-sprites/png/travel-notes/map.png": "0937734808f5d97b44ad45475ec5be2c5bb5783a395f6421472d8f0cbd222eb7",
+    "assets/album-sprites/png/travel-notes/paper-hibiscus.png": "25b4e047e22640c73644b32c5b6f65d761c3fd90c6f11be9059d16335ef3e347",
+    "assets/album-sprites/png/travel-notes/pencil-camping-tent.png": "26f9453c1846f50941fd80db3ebf7283bdf9892fb4502affb6bffdd15542afcd",
+    "assets/album-sprites/png/travel-notes/pressed-statice.png": "bd511b3fafd244e3553ab074c5bcfacb98d595a66632097249abe7e001fc151d",
+    "assets/album-sprites/png/travel-notes/route.png": "aeaf7f069b28dd482206ced4608e795158cd08debc274b418d023ee7573b4273",
+    "assets/album-sprites/png/travel-notes/shoreline-cut-paper.png": "3fcd25397a2ea2b74566d476895b959c6fb45a5ce9cb80d2b9fdf7eb4a8d622e",
+    "assets/album-sprites/png/travel-notes/ticket.png": "2263e76d5eab6f318bf118647bc689284365617e8e234c47b8f42e842071892b",
+    "assets/album-sprites/png/travel-notes/train.png": "73a41887b08e7c4b97815617a7ed95706b32b0029514234e61b46956c3bcaad3"
+  },
+  "sourceHashesAfter": {
+    "concepts/online-albums/styles/qa/check_atlas.mjs": "ee1eb872a91447eb3239fe936ef23aba5cc007d0ca7b16963f164579f028f623",
+    "concepts/online-albums/styles/assets-manifest.json": "f585c67bf8b3a9ea5d5728dcf78dc0009c3382101f7ce8d2f242e532a1f542a4",
+    "concepts/online-albums/styles/atlas.css": "3a93ebb2c0d0e16ad704861423392e18b18ee1196ff3ca4890c34d97785d1993",
+    "concepts/online-albums/styles/atlas.js": "c2e8ee212f387804b159554258a571aee378f4c130cfce4a1d6de631018cbbbf"
+  },
+  "screenshots": [
+    {
+      "path": "previews/grid-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "fullPage": true
+    },
+    {
+      "path": "previews/reader-first-stitches-1440.png",
+      "concept": "first-stitches",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-striped-summer-1440.png",
+      "concept": "striped-summer",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-threads-of-generations-1440.png",
+      "concept": "threads-of-generations",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-lucky-loop-1440.png",
+      "concept": "lucky-loop",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-lace-sunday-1440.png",
+      "concept": "lace-sunday",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-photo-reverse-1440.png",
+      "concept": "photo-reverse",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-letter-between-years-1440.png",
+      "concept": "letter-between-years",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-inventory-of-precious-1440.png",
+      "concept": "inventory-of-precious",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-dark-velvet-1440.png",
+      "concept": "dark-velvet",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-family-date-ribbon-1440.png",
+      "concept": "family-date-ribbon",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-good-round-day-1440.png",
+      "concept": "good-round-day",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-sunny-windowsill-1440.png",
+      "concept": "sunny-windowsill",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-summer-pockets-1440.png",
+      "concept": "summer-pockets",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-dacha-calendar-1440.png",
+      "concept": "dacha-calendar",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-summer-herbs-1440.png",
+      "concept": "summer-herbs",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-shore-between-pages-1440.png",
+      "concept": "shore-between-pages",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-train-windows-1440.png",
+      "concept": "train-windows",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-open-air-morning-1440.png",
+      "concept": "open-air-morning",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-linen-suitcase-1440.png",
+      "concept": "linen-suitcase",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-road-home-1440.png",
+      "concept": "road-home",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-paper-weekend-1440.png",
+      "concept": "paper-weekend",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-notebook-moments-1440.png",
+      "concept": "notebook-moments",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-evening-kite-1440.png",
+      "concept": "evening-kite",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-quiet-denim-1440.png",
+      "concept": "quiet-denim",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-yellow-thread-1440.png",
+      "concept": "yellow-thread",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-apple-pie-day-1440.png",
+      "concept": "apple-pie-day",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-our-long-table-1440.png",
+      "concept": "our-long-table",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-celebration-in-folds-1440.png",
+      "concept": "celebration-in-folds",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-warm-evening-guests-1440.png",
+      "concept": "warm-evening-guests",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    },
+    {
+      "path": "previews/reader-together-again-1440.png",
+      "concept": "together-again",
+      "viewport": {
+        "width": 1440,
+        "height": 1027
+      },
+      "testedViewport": {
+        "width": 1440,
+        "height": 900
+      }
+    }
+  ],
+  "openings": {
+    "375": [],
+    "1440": [
+      {
+        "id": "first-stitches",
+        "filename": "reader-first-stitches-1440.png",
+        "layout": "portrait",
+        "material": "linen",
+        "signatures": {
+          "geometry": "{\"photos\":[[7,30,38,47],[34,69,12,18],[56,14,35,31],[58,58,32,23]],\"decor\":[[43,2,9,13],[87,82,11,16],[2,82,10,16]]}",
+          "full": "{\"geometry\":\"{\\\"photos\\\":[[7,30,38,47],[34,69,12,18],[56,14,35,31],[58,58,32,23]],\\\"decor\\\":[[43,2,9,13],[87,82,11,16],[2,82,10,16]]}\",\"material\":\"linen\",\"photos\":[[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/first-steps.webp\",\"50% 42%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/generations.webp\",\"50% 35%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/grandfather.webp\",\"50% 38%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp\",\"50% 38%\"]],\"decor\":[\"http://127.0.0.1:8773/assets/album-sprites/png/calico-memory/cotton-bow.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/childhood/wax-tulips.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/calico-memory/wood-button.png\"]}"
+        },
+        "photos": [
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/first-steps.webp",
+            "box": {
+              "left": 264.03125,
+              "right": 654.375,
+              "top": 348.203125,
+              "bottom": 677.234375,
+              "width": 390.34375,
+              "height": 329.03125
+            },
+            "alt": "Ребёнок рядом с родителями",
+            "caption": "Первые шаги с родителями",
+            "fit": "cover",
+            "position": "50% 42%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/generations.webp",
+            "box": {
+              "left": 543.37158203125,
+              "right": 669.99365234375,
+              "top": 622.6815795898438,
+              "bottom": 745.6532592773438,
+              "width": 126.6220703125,
+              "height": 122.9716796875
+            },
+            "alt": "Четыре поколения семьи у дома",
+            "caption": "Вместе у порога",
+            "fit": "cover",
+            "position": "50% 35%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/grandfather.webp",
+            "box": {
+              "left": 771.6466064453125,
+              "right": 1139.2470703125,
+              "top": 234.06005859375,
+              "bottom": 454.9222717285156,
+              "width": 367.6004638671875,
+              "height": 220.86221313476562
+            },
+            "alt": "Семейный снимок из домашнего архива",
+            "caption": "История на троих",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp",
+            "box": {
+              "left": 792.432861328125,
+              "right": 1120.406005859375,
+              "top": 543.0628662109375,
+              "bottom": 704.5770263671875,
+              "width": 327.97314453125,
+              "height": 161.51416015625
+            },
+            "alt": "Дедушка читает книгу с внуками",
+            "caption": "Листаем старые фотографии",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          }
+        ],
+        "decor": [
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/calico-memory/cotton-bow.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 424,
+              "bottom": 313,
+              "transparent": 61101,
+              "solid": 65604,
+              "pixels": 144760
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/childhood/wax-tulips.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 322,
+              "bottom": 394,
+              "transparent": 62940,
+              "solid": 57227,
+              "pixels": 138580
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/calico-memory/wood-button.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 293,
+              "bottom": 299,
+              "transparent": 29317,
+              "solid": 57586,
+              "pixels": 97335
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "left": 215.875,
+            "right": 712.5,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          },
+          {
+            "left": 712.5,
+            "right": 1209.125,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          }
+        ]
+      },
+      {
+        "id": "lace-sunday",
+        "filename": "reader-lace-sunday-1440.png",
+        "layout": "window",
+        "material": "linen",
+        "signatures": {
+          "geometry": "{\"photos\":[[9,29,34,48],[58,17,32,29],[57,62,15,19]],\"decor\":[[43,2,9,13],[87,82,11,16],[2,82,10,16]]}",
+          "full": "{\"geometry\":\"{\\\"photos\\\":[[9,29,34,48],[58,17,32,29],[57,62,15,19]],\\\"decor\\\":[[43,2,9,13],[87,82,11,16],[2,82,10,16]]}\",\"material\":\"linen\",\"photos\":[[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/recipe-tea.webp\",\"50% 38%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/recipe-grandmother.webp\",\"50% 34%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/summer-table.webp\",\"50% 50%\"]],\"decor\":[\"http://127.0.0.1:8773/assets/album-sprites/png/calico-memory/crochet-scallop-edge.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/letters-home/watercolour-forgetmenot.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/common/button.png\"]}"
+        },
+        "photos": [
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/recipe-tea.webp",
+            "box": {
+              "left": 287.390625,
+              "right": 640.96875,
+              "top": 345.328125,
+              "bottom": 680.09375,
+              "width": 353.578125,
+              "height": 334.765625
+            },
+            "alt": "Чашки и домашняя выпечка",
+            "caption": "Засиделись за чаем",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/recipe-grandmother.webp",
+            "box": {
+              "left": 793.9375,
+              "right": 1127.65625,
+              "top": 256.453125,
+              "bottom": 457.890625,
+              "width": 333.71875,
+              "height": 201.4375
+            },
+            "alt": "Портрет бабушки у окна",
+            "caption": "Минута у окна",
+            "fit": "cover",
+            "position": "50% 34%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/summer-table.webp",
+            "box": {
+              "left": 785.484375,
+              "right": 942.421875,
+              "top": 576.734375,
+              "bottom": 708.96875,
+              "width": 156.9375,
+              "height": 132.234375
+            },
+            "alt": "Накрытый стол в летнем саду",
+            "caption": "Старый стол в саду",
+            "fit": "cover",
+            "position": "50% 50%",
+            "transform": "none",
+            "rotate": "none"
+          }
+        ],
+        "decor": [
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/calico-memory/crochet-scallop-edge.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 435,
+              "bottom": 189,
+              "transparent": 39866,
+              "solid": 44406,
+              "pixels": 92455
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/letters-home/watercolour-forgetmenot.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 312,
+              "bottom": 443,
+              "transparent": 37438,
+              "solid": 40180,
+              "pixels": 150552
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/common/button.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 999,
+              "bottom": 1029,
+              "transparent": 315726,
+              "solid": 726307,
+              "pixels": 1060675
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "left": 215.875,
+            "right": 712.5,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          },
+          {
+            "left": 712.5,
+            "right": 1209.125,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          }
+        ]
+      },
+      {
+        "id": "sunny-windowsill",
+        "filename": "reader-sunny-windowsill-1440.png",
+        "layout": "window",
+        "material": "botanical",
+        "signatures": {
+          "geometry": "{\"photos\":[[9,29,34,48],[58,17,32,29],[57,62,15,19]],\"decor\":[[2,82,10,16],[89,2,9,17],[43,2,9,13]]}",
+          "full": "{\"geometry\":\"{\\\"photos\\\":[[9,29,34,48],[58,17,32,29],[57,62,15,19]],\\\"decor\\\":[[2,82,10,16],[89,2,9,17],[43,2,9,13]]}\",\"material\":\"botanical\",\"photos\":[[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/courtyard.webp\",\"50% 50%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/recipe-grandmother.webp\",\"50% 34%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp\",\"50% 38%\"]],\"decor\":[\"http://127.0.0.1:8773/assets/album-sprites/png/cutout-home/paper-cat.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/house-stories/paper-geranium.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/house-stories/curtain-ring-tie.png\"]}"
+        },
+        "photos": [
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/courtyard.webp",
+            "box": {
+              "left": 287.390625,
+              "right": 640.96875,
+              "top": 345.328125,
+              "bottom": 680.09375,
+              "width": 353.578125,
+              "height": 334.765625
+            },
+            "alt": "Тихий двор и садовая скамейка",
+            "caption": "Узнаём родной двор",
+            "fit": "cover",
+            "position": "50% 50%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/recipe-grandmother.webp",
+            "box": {
+              "left": 793.9375,
+              "right": 1127.65625,
+              "top": 256.453125,
+              "bottom": 457.890625,
+              "width": 333.71875,
+              "height": 201.4375
+            },
+            "alt": "Портрет бабушки у окна",
+            "caption": "Свет кухонного окна",
+            "fit": "cover",
+            "position": "50% 34%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp",
+            "box": {
+              "left": 785.484375,
+              "right": 942.421875,
+              "top": 576.734375,
+              "bottom": 708.96875,
+              "width": 156.9375,
+              "height": 132.234375
+            },
+            "alt": "Дедушка читает книгу с внуками",
+            "caption": "Вспоминаем, листая альбом",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          }
+        ],
+        "decor": [
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/cutout-home/paper-cat.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 304,
+              "bottom": 461,
+              "transparent": 11497,
+              "solid": 87631,
+              "pixels": 152640
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/house-stories/paper-geranium.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 381,
+              "bottom": 416,
+              "transparent": 60366,
+              "solid": 93858,
+              "pixels": 171504
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/house-stories/curtain-ring-tie.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 325,
+              "bottom": 440,
+              "transparent": 77350,
+              "solid": 68358,
+              "pixels": 155496
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "left": 215.875,
+            "right": 712.5,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          },
+          {
+            "left": 712.5,
+            "right": 1209.125,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          }
+        ]
+      },
+      {
+        "id": "summer-pockets",
+        "filename": "reader-summer-pockets-1440.png",
+        "layout": "pocket",
+        "material": "kraft",
+        "signatures": {
+          "geometry": "{\"photos\":[[7,30,37,42],[56,13,34,33],[65,48,26,31],[54,47,21,28]],\"decor\":[[87,82,11,16],[43,2,9,13],[89,2,9,17]]}",
+          "full": "{\"geometry\":\"{\\\"photos\\\":[[7,30,37,42],[56,13,34,33],[65,48,26,31],[54,47,21,28]],\\\"decor\\\":[[87,82,11,16],[43,2,9,13],[89,2,9,17]]}\",\"material\":\"kraft\",\"photos\":[[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/summer-table.webp\",\"50% 50%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/courtyard.webp\",\"50% 50%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/first-steps.webp\",\"50% 42%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/seaside.webp\",\"50% 38%\"]],\"decor\":[\"http://127.0.0.1:8773/assets/album-sprites/png/little-treasures/glassine-pocket.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/little-treasures/notched-keepsake-bookmark.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/photo-box/pressed-clover.png\"]}"
+        },
+        "photos": [
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/summer-table.webp",
+            "box": {
+              "left": 263.7591857910156,
+              "right": 648.915771484375,
+              "top": 348.08880615234375,
+              "bottom": 645.6123046875,
+              "width": 385.1565856933594,
+              "height": 297.52349853515625
+            },
+            "alt": "Накрытый стол в летнем саду",
+            "caption": "Сад вокруг стола",
+            "fit": "cover",
+            "position": "50% 50%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/courtyard.webp",
+            "box": {
+              "left": 772.899658203125,
+              "right": 1127.294921875,
+              "top": 228.67965698242188,
+              "bottom": 460.3434143066406,
+              "width": 354.395263671875,
+              "height": 231.66375732421875
+            },
+            "alt": "Тихий двор и садовая скамейка",
+            "caption": "К знакомой лавочке",
+            "fit": "cover",
+            "position": "50% 50%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/first-steps.webp",
+            "box": {
+              "left": 871.4547119140625,
+              "right": 1136.8916015625,
+              "top": 475.5823669433594,
+              "bottom": 695.9772338867188,
+              "width": 265.4368896484375,
+              "height": 220.39486694335938
+            },
+            "alt": "Ребёнок рядом с родителями",
+            "caption": "Самые первые шаги",
+            "fit": "cover",
+            "position": "50% 42%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/seaside.webp",
+            "box": {
+              "left": 758.12353515625,
+              "right": 971.6639404296875,
+              "top": 469.1128845214844,
+              "bottom": 664.4478759765625,
+              "width": 213.5404052734375,
+              "height": 195.33499145507812
+            },
+            "alt": "Семья у моря",
+            "caption": "Лето на двоих",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          }
+        ],
+        "decor": [
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/little-treasures/glassine-pocket.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 425,
+              "bottom": 333,
+              "transparent": 13414,
+              "solid": 125206,
+              "pixels": 153909
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/little-treasures/notched-keepsake-bookmark.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 165,
+              "bottom": 424,
+              "transparent": 15990,
+              "solid": 55163,
+              "pixels": 79640
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/photo-box/pressed-clover.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 318,
+              "bottom": 417,
+              "transparent": 64855,
+              "solid": 55985,
+              "pixels": 144622
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "left": 215.875,
+            "right": 712.5,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          },
+          {
+            "left": 712.5,
+            "right": 1209.125,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          }
+        ]
+      },
+      {
+        "id": "linen-suitcase",
+        "filename": "reader-linen-suitcase-1440.png",
+        "layout": "pocket",
+        "material": "linen",
+        "signatures": {
+          "geometry": "{\"photos\":[[7,30,37,42],[56,13,34,33],[65,48,26,31],[54,47,21,28]],\"decor\":[[89,2,9,17],[43,2,9,13],[87,82,11,16]]}",
+          "full": "{\"geometry\":\"{\\\"photos\\\":[[7,30,37,42],[56,13,34,33],[65,48,26,31],[54,47,21,28]],\\\"decor\\\":[[89,2,9,17],[43,2,9,13],[87,82,11,16]]}\",\"material\":\"linen\",\"photos\":[[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/train.webp\",\"50% 42%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/seaside.webp\",\"50% 38%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/wedding.webp\",\"50% 38%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp\",\"50% 38%\"]],\"decor\":[\"http://127.0.0.1:8773/assets/album-sprites/png/travel-notes/luggage-tag.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/photo-box/cotton-slide-strap.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/travel-notes/curled-receipt-paper.png\"]}"
+        },
+        "photos": [
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/train.webp",
+            "box": {
+              "left": 263.7591857910156,
+              "right": 648.915771484375,
+              "top": 348.08880615234375,
+              "bottom": 645.6123046875,
+              "width": 385.1565856933594,
+              "height": 297.52349853515625
+            },
+            "alt": "Семья у окна поезда",
+            "caption": "Смотрим в окно",
+            "fit": "cover",
+            "position": "50% 42%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/seaside.webp",
+            "box": {
+              "left": 772.899658203125,
+              "right": 1127.294921875,
+              "top": 228.67965698242188,
+              "bottom": 460.3434143066406,
+              "width": 354.395263671875,
+              "height": 231.66375732421875
+            },
+            "alt": "Семья у моря",
+            "caption": "Наш морской берег",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/wedding.webp",
+            "box": {
+              "left": 871.4547119140625,
+              "right": 1136.8916015625,
+              "top": 475.5823669433594,
+              "bottom": 695.9772338867188,
+              "width": 265.4368896484375,
+              "height": 220.39486694335938
+            },
+            "alt": "Архивная свадебная фотография",
+            "caption": "Свадебный снимок рядом",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp",
+            "box": {
+              "left": 758.12353515625,
+              "right": 971.6639404296875,
+              "top": 469.1128845214844,
+              "bottom": 664.4478759765625,
+              "width": 213.5404052734375,
+              "height": 195.33499145507812
+            },
+            "alt": "Дедушка читает книгу с внуками",
+            "caption": "Разберём снимки дома",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          }
+        ],
+        "decor": [
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/travel-notes/luggage-tag.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 415,
+              "bottom": 332,
+              "transparent": 52846,
+              "solid": 88690,
+              "pixels": 149988
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/photo-box/cotton-slide-strap.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 441,
+              "bottom": 211,
+              "transparent": 22479,
+              "solid": 67878,
+              "pixels": 103739
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/travel-notes/curled-receipt-paper.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 326,
+              "bottom": 450,
+              "transparent": 32969,
+              "solid": 118369,
+              "pixels": 159372
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "left": 215.875,
+            "right": 712.5,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          },
+          {
+            "left": 712.5,
+            "right": 1209.125,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          }
+        ]
+      },
+      {
+        "id": "evening-kite",
+        "filename": "reader-evening-kite-1440.png",
+        "layout": "constellation",
+        "material": "blue",
+        "signatures": {
+          "geometry": "{\"photos\":[[6,29,39,45],[33,70,12,16],[56,13,33,31],[57,59,31,22]],\"decor\":[[89,2,9,17],[2,82,10,16],[43,2,9,13]]}",
+          "full": "{\"geometry\":\"{\\\"photos\\\":[[6,29,39,45],[33,70,12,16],[56,13,33,31],[57,59,31,22]],\\\"decor\\\":[[89,2,9,17],[2,82,10,16],[43,2,9,13]]}\",\"material\":\"blue\",\"photos\":[[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/grandfather.webp\",\"50% 38%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/recipe-grandmother.webp\",\"50% 34%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/first-steps.webp\",\"50% 42%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp\",\"50% 38%\"]],\"decor\":[\"http://127.0.0.1:8773/assets/album-sprites/png/starry-childhood/chalk-kite.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/starry-childhood/felt-star.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/starry-childhood/orbit.png\"]}"
+        },
+        "photos": [
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/grandfather.webp",
+            "box": {
+              "left": 254.81248474121094,
+              "right": 662.5236663818359,
+              "top": 339.27911376953125,
+              "bottom": 658.3023681640625,
+              "width": 407.711181640625,
+              "height": 319.02325439453125
+            },
+            "alt": "Семейный снимок из домашнего архива",
+            "caption": "История перед сном",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/recipe-grandmother.webp",
+            "box": {
+              "left": 534.3723754882812,
+              "right": 663.6986083984375,
+              "top": 629.7711181640625,
+              "bottom": 744.861328125,
+              "width": 129.32623291015625,
+              "height": 115.0902099609375
+            },
+            "alt": "Портрет бабушки у окна",
+            "caption": "Улыбка на память",
+            "fit": "cover",
+            "position": "50% 34%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/first-steps.webp",
+            "box": {
+              "left": 771.9275512695312,
+              "right": 1112.972900390625,
+              "top": 232.8308563232422,
+              "bottom": 449.8633728027344,
+              "width": 341.04534912109375,
+              "height": 217.0325164794922
+            },
+            "alt": "Ребёнок рядом с родителями",
+            "caption": "Наш маленький человек",
+            "fit": "cover",
+            "position": "50% 42%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp",
+            "box": {
+              "left": 782.0286254882812,
+              "right": 1101.3861083984375,
+              "top": 553.3917846679688,
+              "bottom": 706.9906616210938,
+              "width": 319.35748291015625,
+              "height": 153.598876953125
+            },
+            "alt": "Дедушка читает книгу с внуками",
+            "caption": "Детство на фотографиях",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          }
+        ],
+        "decor": [
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/starry-childhood/chalk-kite.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 322,
+              "bottom": 421,
+              "transparent": 100199,
+              "solid": 35939,
+              "pixels": 147706
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/starry-childhood/felt-star.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 391,
+              "bottom": 379,
+              "transparent": 68544,
+              "solid": 74176,
+              "pixels": 160765
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/starry-childhood/orbit.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 413,
+              "bottom": 185,
+              "transparent": 60698,
+              "solid": 9231,
+              "pixels": 86229
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "left": 215.875,
+            "right": 712.5,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          },
+          {
+            "left": 712.5,
+            "right": 1209.125,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          }
+        ]
+      },
+      {
+        "id": "together-again",
+        "filename": "reader-together-again-1440.png",
+        "layout": "celebration",
+        "material": "gingham",
+        "signatures": {
+          "geometry": "{\"photos\":[[8,30,36,43],[61,14,26,34],[55,64,16,18],[76,64,16,18]],\"decor\":[[43,2,9,13],[89,2,9,17],[2,82,10,16],[87,82,11,16]]}",
+          "full": "{\"geometry\":\"{\\\"photos\\\":[[8,30,36,43],[61,14,26,34],[55,64,16,18],[76,64,16,18]],\\\"decor\\\":[[43,2,9,13],[89,2,9,17],[2,82,10,16],[87,82,11,16]]}\",\"material\":\"gingham\",\"photos\":[[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/generations.webp\",\"50% 35%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/first-steps.webp\",\"50% 42%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp\",\"50% 38%\"],[\"http://127.0.0.1:8773/concepts/online-albums/assets/images/summer-table.webp\",\"50% 50%\"]],\"decor\":[\"http://127.0.0.1:8773/assets/album-sprites/png/family-celebration/bunting.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/family-celebration/crepe-peony.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/calico-memory/cotton-bow.png\",\"http://127.0.0.1:8773/assets/album-sprites/png/family-celebration/pencil-paper-crown.png\"]}"
+        },
+        "photos": [
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/generations.webp",
+            "box": {
+              "left": 277.07763671875,
+              "right": 650.5035400390625,
+              "top": 351.783203125,
+              "bottom": 654.6053466796875,
+              "width": 373.4259033203125,
+              "height": 302.8221435546875
+            },
+            "alt": "Четыре поколения семьи у дома",
+            "caption": "Все собрались вместе",
+            "fit": "cover",
+            "position": "50% 35%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/first-steps.webp",
+            "box": {
+              "left": 825.71875,
+              "right": 1095.875,
+              "top": 234.421875,
+              "bottom": 470.484375,
+              "width": 270.15625,
+              "height": 236.0625
+            },
+            "alt": "Ребёнок рядом с родителями",
+            "caption": "Самый маленький гость",
+            "fit": "cover",
+            "position": "50% 42%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/family-album.webp",
+            "box": {
+              "left": 766.0654907226562,
+              "right": 935.472900390625,
+              "top": 590.2992553710938,
+              "bottom": 714.5050659179688,
+              "width": 169.40740966796875,
+              "height": 124.205810546875
+            },
+            "alt": "Дедушка читает книгу с внуками",
+            "caption": "Встречи на фотографиях",
+            "fit": "cover",
+            "position": "50% 38%",
+            "transform": "none",
+            "rotate": "none"
+          },
+          {
+            "src": "http://127.0.0.1:8773/concepts/online-albums/assets/images/summer-table.webp",
+            "box": {
+              "left": 986.136474609375,
+              "right": 1155.5439453125,
+              "top": 590.2992553710938,
+              "bottom": 714.5050659179688,
+              "width": 169.407470703125,
+              "height": 124.205810546875
+            },
+            "alt": "Накрытый стол в летнем саду",
+            "caption": "Пойдём пить чай",
+            "fit": "cover",
+            "position": "50% 50%",
+            "transform": "none",
+            "rotate": "none"
+          }
+        ],
+        "decor": [
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/family-celebration/bunting.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 446,
+              "bottom": 173,
+              "transparent": 49994,
+              "solid": 22640,
+              "pixels": 87318
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/family-celebration/crepe-peony.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 444,
+              "bottom": 413,
+              "transparent": 62925,
+              "solid": 126431,
+              "pixels": 197340
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/calico-memory/cotton-bow.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 424,
+              "bottom": 313,
+              "transparent": 61101,
+              "solid": 65604,
+              "pixels": 144760
+            }
+          },
+          {
+            "src": "http://127.0.0.1:8773/assets/album-sprites/png/family-celebration/pencil-paper-crown.png",
+            "alpha": {
+              "left": 16,
+              "top": 16,
+              "right": 411,
+              "bottom": 325,
+              "transparent": 71835,
+              "solid": 66299,
+              "pixels": 145607
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "left": 215.875,
+            "right": 712.5,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          },
+          {
+            "left": 712.5,
+            "right": 1209.125,
+            "top": 168.359375,
+            "bottom": 803.203125,
+            "width": 496.625,
+            "height": 634.84375
+          }
+        ]
+      }
+    ]
+  },
+  "head": "d7cd1ed50e10be322e6e440f2b5ee59cf3550334",
+  "branch": "site/unified-work",
+  "dataSummary": {
+    "concepts": 30,
+    "families": [
+      {
+        "id": "fabric",
+        "count": 5
+      },
+      {
+        "id": "archive",
+        "count": 5
+      },
+      {
+        "id": "garden",
+        "count": 5
+      },
+      {
+        "id": "travel",
+        "count": 5
+      },
+      {
+        "id": "childhood",
+        "count": 5
+      },
+      {
+        "id": "celebrations",
+        "count": 5
+      }
+    ],
+    "layouts": [
+      "portrait",
+      "gallery",
+      "pocket",
+      "editorial",
+      "window",
+      "quilt",
+      "botanical",
+      "postcard",
+      "panorama",
+      "recipe",
+      "constellation",
+      "celebration"
+    ],
+    "materials": [
+      "linen",
+      "gingham",
+      "felt",
+      "archive",
+      "kraft",
+      "velvet",
+      "botanical",
+      "blue",
+      "notebook"
+    ]
+  },
+  "baselineSnapshot": {
+    "path": "output/album-warm/style-atlas-30-2026-11-29/baseline.json",
+    "sha256": "5161533c9c9df5dacd3d6ce4978d0dd1ac9b7e0e0ba86e806e990fed3a1d0e45",
+    "capturedAt": "2026-11-28T22:42:58.988627+00:00",
+    "protectedFiles": [
+      {
+        "path": "concepts/online-albums/app.js",
+        "bytes": 13144,
+        "sha256": "f4ee5e5f4a0b0d6c263a3c357cc85edccd7a425cdb5e73f477132c32808e881a"
+      },
+      {
+        "path": "concepts/online-albums/albums.js",
+        "bytes": 9637,
+        "sha256": "63ac70c713f5dd5b880befbfeb0dc1e3cda4cd9d8e0bab8308219bd3c19d4fbf"
+      },
+      {
+        "path": "concepts/online-albums/hero-moments.js",
+        "bytes": 9951,
+        "sha256": "ce10e96cd9ebabbaba5696c69546666e268c18ad0ada234448f556f535a9aabd"
+      },
+      {
+        "path": "concepts/online-albums/album.css",
+        "bytes": 10721,
+        "sha256": "be40979cc1217b0a0b25609eb938d2854c1dc489e7fcc0c7c630c28a21bd11d9"
+      },
+      {
+        "path": "concepts/online-albums/stitched-ui.css",
+        "bytes": 15571,
+        "sha256": "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/01-small.webp",
+        "bytes": 51836,
+        "sha256": "60f5ead7ff377b9daddeef56d89d1787ef989f495f186cc562012a87472c8304"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/01.webp",
+        "bytes": 308338,
+        "sha256": "66208aa860e72d3bf83ddade8ced769c1af36bc06030097140054d548f4206ae"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/02-small.webp",
+        "bytes": 41534,
+        "sha256": "5f8cc4aaaa84fb53a66214a6ba83fcedf92c673c3776ca0a3bed44ed90bc7574"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/02.webp",
+        "bytes": 294422,
+        "sha256": "20e74970b7f67a6b8daf2954f7f274d988711ab69107482084285963e010b912"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/03-small.webp",
+        "bytes": 44992,
+        "sha256": "addc282b6a5db7b138847e2a488d5a2af6ab02c765c4a93c7cd7095dbad2cb82"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/03.webp",
+        "bytes": 371804,
+        "sha256": "a2936ceacf71e91a43ab664a5f7bda55f7dcf966d1c04610f51d03a92f85d12b"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/04-small.webp",
+        "bytes": 49540,
+        "sha256": "bff0d1d1fd99e744b90f3493eebba74b92fad4278bc5256aca6681377d0dd0ab"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/04.webp",
+        "bytes": 314746,
+        "sha256": "351368f21b2aed724037748c7500065e0885909e3f887b217f80d046d1747745"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/05-small.webp",
+        "bytes": 51520,
+        "sha256": "1c1246e95e2a563b45492731d9a5f1162270f48da2c0b892d8afe2724c93f595"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/home/05.webp",
+        "bytes": 341222,
+        "sha256": "c72783caf94cce68c7d3dadde22d98a0932803e4fb5b4de01ed17d9a5adb028c"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/01-small.webp",
+        "bytes": 38914,
+        "sha256": "36a94eed68a173c2228c25178eeab575877d32f52eecf4c373741b309ea90f1a"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/01.webp",
+        "bytes": 321948,
+        "sha256": "73759521f5a50d543e08bc8b72b4ca5b6917835073f58cd47de108b2be2f094d"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/02-small.webp",
+        "bytes": 49386,
+        "sha256": "9a49fa29d235677f2f0f2395a9dd8b90f6e34d2d19ff59d2b3814314a1930aba"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/02.webp",
+        "bytes": 391848,
+        "sha256": "52a0a304097032191d92ecc0b7bce4e271485f3dcc3cb49fa837052db7a4a09a"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/03-small.webp",
+        "bytes": 39300,
+        "sha256": "001bdddc62ab7fe68ab4c9c2e61aef23bef6f70b2e2ae320912aa938658b60ad"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/03.webp",
+        "bytes": 306428,
+        "sha256": "c3de13820c51c437f64f2d0f9e15002a10b581c3ad0f18f143bd0062f4b2fb1c"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/04-small.webp",
+        "bytes": 33698,
+        "sha256": "9b7c865595feac77590af720bcc04a857c59d294e9c3e0cab33a6f56758d74ee"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/04.webp",
+        "bytes": 267260,
+        "sha256": "0ff10b1e151e8d352dacc7a15b50d7a62fdded7a502f46871ab7982b637c55c4"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/05-small.webp",
+        "bytes": 34448,
+        "sha256": "171713782d1dac93a97d0d948f07cf087d7d9dff5311cbf960275b1b71e7ef26"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/night/05.webp",
+        "bytes": 256872,
+        "sha256": "1c94e6f6c3080eb22d4a41036fb4beb66c34cd3b3479157973591d597a64fc6e"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/generated/home-04.png",
+        "bytes": 3202057,
+        "sha256": "cf7f29179455d3944593f4daef99a58156acf38db95937205c5250067da98106"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/generated/home-05.png",
+        "bytes": 3343185,
+        "sha256": "78c47dcffe59536f330cb44dbd8ad77f2c3c033e68354a0df6323fd5c0a25ce0"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/generated/night-04.png",
+        "bytes": 3078144,
+        "sha256": "42d25ae701720c90f25c20f6aeec332f9ce23af95aa6ea5799b338ba81d92e1a"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/generated/night-05.png",
+        "bytes": 3026775,
+        "sha256": "0ea45990b3df1449220ff82fce0aaeb5d081b4ea4b481b5fc743c7621bb0db3e"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/generated/sunny-04.png",
+        "bytes": 2930753,
+        "sha256": "b2bb60b393090659df1c1750ceed9023f3b1b601d09ab3e05333b93fd7891143"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/generated/sunny-05.png",
+        "bytes": 2955456,
+        "sha256": "4698e724eba53d9822cd1c72c565d6d3738b3ff0fd1b09d96d5c46b4fb4bb48e"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/home-01.png",
+        "bytes": 3194516,
+        "sha256": "a0cb3a4fd3dd0eccce16b2328b325a7466da05c2e47f241e7195d4ac0e7485c0"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+        "bytes": 3231363,
+        "sha256": "775d7bf0ad125aacc7231dd54106489e74fc30f442a7d0530ddb57c81e9274a1"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/home-03.png",
+        "bytes": 3542600,
+        "sha256": "dd90e15708acc1be662b1d77dd93cb4caf8fa3547944cd71f4ab0c3a56eda640"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/night-01.png",
+        "bytes": 3330233,
+        "sha256": "6ba2f66c6ffe1964e00cfad4a22ef0cfa459ce2c8afdde43faedbed705f3c765"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/night-02.png",
+        "bytes": 3672739,
+        "sha256": "ab44931dfc49317cbcc52e0b12447d2c8311ddce8b54b6b8078bf84bad6afe29"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/night-03.png",
+        "bytes": 3220228,
+        "sha256": "654fd383857adfeef20ae96bd75aad61bcf5bba4d8a743aec86586359988c4e5"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/sunny-01.png",
+        "bytes": 3058431,
+        "sha256": "764773694acc20c8dbad93f6fb92439c8d157b330831c9c0ad3780a0694558e6"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/sunny-02.png",
+        "bytes": 3042644,
+        "sha256": "fecfe5b7e2e6f7c2cfba484885b67634c70da5781b1518133cd787dd3e90ffb3"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/originals/reference/sunny-03.png",
+        "bytes": 2967057,
+        "sha256": "3f2e8733d185beafb48e38c9bdd6880958a40a7dc1c3b167274806c97c4995ef"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/01-small.webp",
+        "bytes": 33228,
+        "sha256": "b6b10c18720cae1b6cfa0fa0f71b47fe183da95f41112e44fd7cb7eaad854ade"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/01.webp",
+        "bytes": 255310,
+        "sha256": "c72107a9fb06af7782eb3606f1c63ceea46c95dca703c93f9424c4f67c9b765e"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/02-small.webp",
+        "bytes": 33062,
+        "sha256": "bf155aa181f60f9aa8f029642a51d2c14f858f0cdfaa553fccee0830d4a4415a"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/02.webp",
+        "bytes": 251768,
+        "sha256": "4bf490fa24fa99a82dc487ffe3caea9dcd02de562ce50b8e9f5a860f4992c761"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/03-small.webp",
+        "bytes": 37624,
+        "sha256": "daab1ee555a00be3ab270a76286daf64ce4f55216c2baa1f3487f34326664e37"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/03.webp",
+        "bytes": 248326,
+        "sha256": "a78c8b3689f6ab1deff890041cb541046fa2982ea8a688856f804dc698b8747f"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/04-small.webp",
+        "bytes": 37168,
+        "sha256": "7ee360bc1ff7f468528e274facba005fd4ffc76b8ad5e210e40b98170d8b3a61"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/04.webp",
+        "bytes": 252182,
+        "sha256": "bd24422ec7ad4a682ca86ae8cbde986ebe7c4c4a8b948e7e5002cfa71377adf4"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/05-small.webp",
+        "bytes": 30720,
+        "sha256": "c4d25701c45b8df7311fb2c278e0338b573ce255e9641403d514e4e3d12e72fe"
+      },
+      {
+        "path": "concepts/online-albums/assets/albums/sunny/05.webp",
+        "bytes": 237652,
+        "sha256": "4a386ea351dc8a591d66612a9a6bf9da96037fa5d5211e8db7a83b2353697fff"
+      }
+    ],
+    "indexHtml": {
+      "path": "concepts/online-albums/index.html",
+      "bytes": 23035,
+      "sha256": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+      "currentSha256": "1a01aa64c45c6902e007f5e816269aaa9b86eae73e49356db48b33c8d1bd4e85",
+      "changeAllowed": "Navigation link only; reviewed separately against the source diff"
+    }
+  },
+  "browser": "158.0.4370.45",
+  "visualReviewCandidates": [
+    {
+      "id": "first-stitches",
+      "title": "Первые стежки",
+      "family": "fabric",
+      "layout": "portrait",
+      "material": "linen",
+      "path": "previews/reader-first-stitches-1440.png"
+    },
+    {
+      "id": "photo-reverse",
+      "title": "Оборот снимка",
+      "family": "archive",
+      "layout": "gallery",
+      "material": "archive",
+      "path": "previews/reader-photo-reverse-375.png"
+    },
+    {
+      "id": "good-round-day",
+      "title": "Круглый хороший день",
+      "family": "garden",
+      "layout": "botanical",
+      "material": "linen",
+      "path": "previews/reader-good-round-day-1440.png"
+    },
+    {
+      "id": "shore-between-pages",
+      "title": "Берег между страниц",
+      "family": "travel",
+      "layout": "panorama",
+      "material": "kraft",
+      "path": "previews/reader-shore-between-pages-375.png"
+    },
+    {
+      "id": "paper-weekend",
+      "title": "Вырезанные выходные",
+      "family": "childhood",
+      "layout": "quilt",
+      "material": "kraft",
+      "path": "previews/reader-paper-weekend-1440.png"
+    },
+    {
+      "id": "apple-pie-day",
+      "title": "День яблочного пирога",
+      "family": "celebrations",
+      "layout": "recipe",
+      "material": "gingham",
+      "path": "previews/reader-apple-pie-day-375.png"
+    },
+    {
+      "id": "lucky-loop",
+      "title": "Петелька на счастье",
+      "family": "fabric",
+      "layout": "pocket",
+      "material": "felt",
+      "path": "previews/reader-lucky-loop-1440.png"
+    },
+    {
+      "id": "sunny-windowsill",
+      "title": "Солнечный подоконник",
+      "family": "garden",
+      "layout": "window",
+      "material": "botanical",
+      "path": "previews/reader-sunny-windowsill-375.png"
+    },
+    {
+      "id": "road-home",
+      "title": "Дорога к дому",
+      "family": "travel",
+      "layout": "postcard",
+      "material": "notebook",
+      "path": "previews/reader-road-home-1440.png"
+    },
+    {
+      "id": "evening-kite",
+      "title": "Вечерний змей",
+      "family": "childhood",
+      "layout": "constellation",
+      "material": "blue",
+      "path": "previews/reader-evening-kite-375.png"
+    }
+  ],
+  "finishedAt": "2026-11-28T22:56:03.708Z",
+  "status": "FAIL"
+}

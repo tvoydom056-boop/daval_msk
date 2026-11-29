@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-29",
+  "images": [
+    {
+      "kind": "concept",
+      "file": "61-quiet-accents.png",
+      "status": 200,
+      "sha256": "e6710899cbd5430d75fbd3420609464bd8d3747730f172f9598524a40a4ced33"
+    },
+    {
+      "kind": "concept",
+      "file": "62-photo-edge-details.png",
+      "status": 200,
+      "sha256": "275b2e77b88c443a5cbe9c1e520eb9bf3fe534f80865f36eda3edd895d0a780c"
+    },
+    {
+      "kind": "concept",
+      "file": "63-vertical-margins.png",
+      "status": 200,
+      "sha256": "02686fe125e89b6b77425bbfe9bb05166afc02ffdab1aa7cc8a6f6b5ee5709b9"
+    },
+    {
+      "kind": "concept",
+      "file": "64-free-rhythm.png",
+      "status": 200,
+      "sha256": "b1235b66cb472b45e4c1ec9e5ac68fbc6e80b52e68d73b64721fe0bdfa140ebf"
+    },
+    {
+      "kind": "concept",
+      "file": "65-paired-keepsakes-v2.png",
+      "status": 200,
+      "sha256": "e92d7c6a9c434ec382b094b448e837d8ade0a6e9a41491fb278b9b160420da6e"
+    },
+    {
+      "kind": "sprite",
+      "file": "png/01-five-storey-house-v2.png",
+      "status": 200,
+      "sha256": "100535c70f92830eaefa97723518a0a6542704b409558b36d74b4d6e54ec0e84"
+    },
+    {
+      "kind": "sprite",
+      "file": "png/02-red-tram.png",
+      "status": 200,
+      "sha256": "d4a96796d212b42fe27cf6dd468b187907e04e26cb7cf6994114b4eabc8f9277"
+    },
+    {
+      "kind": "sprite",
+      "file": "png/03-press-kiosk.png",
+      "status": 200,
+      "sha256": "381c0306b22d6167b7015584aa03a38930aa11f4f7524a395abd1b51b92c3dd7"
+    },
+    {
+      "kind": "sprite",
+      "file": "png/04-grocery-shop.png",
+      "status": 200,
+      "sha256": "563bc5e47f4a5ad964f9713d328ab80a556a7936cd60f099ed13949daf65fce2"
+    },
+    {
+      "kind": "sprite",
+      "file": "png/05-soda-machine.png",
+      "status": 200,
+      "sha256": "5c6a744037ab397ba61ab640f2b4cec7ec1b8c82621985e94c07b7ee9ea7cbc4"
+    },
+    {
+      "kind": "sprite",
+      "file": "png/06-courtyard-bench.png",
+      "status": 200,
+      "sha256": "f7f0e4107b6f9d94f09a40a7d7838b2b04527e07cc46f090a2049ad68febcc40"
+    },
+    {
+      "kind": "sprite",
+      "file": "../everyday-history/png/01-rotary-telephone.png",
+      "status": 200,
+      "sha256": "411634c895d3da171e9ad6a45d3e416d26ed7438b38a1e2bfe04d783d00a551d"
+    },
+    {
+      "kind": "sprite",
+      "file": "../everyday-history/png/02-transistor-radio.png",
+      "status": 200,
+      "sha256": "87b493bf38b81bbe8195606312d627598524615cb2c53d1299fa4e87d48f7dc2"
+    },
+    {
+      "kind": "sprite",
+      "file": "../everyday-history/png/07-enamel-mug.png",
+      "status": 200,
+      "sha256": "45c15639ed1c144bdb938e1ff54c854907fe604b4108c051b7a9f7fd3cfb9d6f"
+    },
+    {
+      "kind": "sprite",
+      "file": "../everyday-history/png/08-reel-to-reel-recorder.png",
+      "status": 200,
+      "sha256": "151faf87478f936718fa7747a0be63133f7cb82a696f523f15fa3b5302d3a313"
+    }
+  ],
+  "conceptCount": 5,
+  "spriteCount": 10,
+  "bothZipsHttp200AndIdentical": true,
+  "catalogHttp200": true,
+  "newCategoryCount": 5,
+  "order": "61-65",
+  "inlineJsSyntax": "PASS"
+}

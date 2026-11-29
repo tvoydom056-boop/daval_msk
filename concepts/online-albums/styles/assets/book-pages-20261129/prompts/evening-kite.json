@@ -16,9 +16,26 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Plain muted blue woven canvas pages, cream cloth rolling hills and printed-photo cutout borders, mustard-yellow thread/ribbon wind lines and restrained cream stitching. Preserve the same blue book binding and the exact camera.\nONE wide ordinary rectangular panoramic photograph spans the lower two leaves. A child in the LEFT x240..520 and a parent in the RIGHT x1100..1320 quietly prepare to fly a kite in an open field, closed lips, no ecstatic faces. At the gutter only grass and sky. Upper half has ample blue cloth, two small cream fabric clouds and thin yellow stitched wind lines. No circular window, no diamond portrait, no full-body cutout this time.\nONLY exact Russian page title: “Первый ветер”. Put it in one or two short lines on the upper LEFT leaf, modest readable lettering that matches the reference ink/thread, entirely within x160..650. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.\nNEW PAGE TITLE: 'Первый ветер'. Replace all previous titles with exactly this title. Keep every complete head and all hair at least40px INSIDE every photo border as well as60px from the center gutter. No cropped crowns, no tight face crops.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false,
-      "status": "planned",
-      "plannedPhotoSceneCount": 1
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 1,
+      "sourceSha256": "66aacf0833ffb04e671c27f6186f960f3a80089601369910214d66f537f2ebe3",
+      "review": {
+        "actualPhotoSceneCount": 1,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/evening-kite--02-v1.png",
+          "reason": "Corrected composition or full head/title clearance",
+          "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET. Change only the photograph inside the wide lower panoramic frame: pull the photographic camera back slightly and lower the father and child within this photo so BOTH complete heads and all hair have at least40px of visible SKY above them before the upper photo border. Keep child wholly left of x650 and father wholly right of x950, keep their quiet closed lips, natural hands and the same kite. Preserve the surrounding blue woven book, exact embroidered title “Первый ветер”, yellow stitching, cream fabric clouds/hills, all photo borders, book binding, spine x768, tabletop, light and shadows unchanged. Same complete1536x1024 frame.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
     },
     {
       "id": "evening-kite--03",
@@ -34,9 +51,26 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Plain muted blue woven canvas pages, cream cloth rolling hills and printed-photo cutout borders, mustard-yellow thread/ribbon wind lines and restrained cream stitching. Preserve the same blue book binding and the exact camera.\nLEFT two separated ordinary rectangular detail prints: adult and child hands folding kraft kite paper, then hands assembling two thin wooden spars. RIGHT one full-body PRINTED-PHOTO child cutout calmly holding the finished modest paper kite, complete head wholly within x1100..1300. THREE photo scenes. Thin yellow thread connects the process prints to the physical kite. Keep cream cloth ground and blue woven page. No circular aperture or reused family-in-diamond portrait.\nONLY exact Russian page title: “Крылья из бумаги”. Put it in one or two short lines on the upper RIGHT leaf, modest readable lettering that matches the reference ink/thread, entirely within x900..1380. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.\nNEW PAGE TITLE: 'Крылья из бумаги'. Replace all previous titles with exactly this title. Keep every complete head and all hair at least40px INSIDE every photo border as well as60px from the center gutter. No cropped crowns, no tight face crops.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false,
-      "status": "planned",
-      "plannedPhotoSceneCount": 3
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "32a1af9e21bf16d07f3967feacbe540df15095f606ca073a04c3ae0614b315f2",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      },
+      "revisions": [
+        {
+          "source": "originals/revisions/evening-kite--03-v1.png",
+          "reason": "Corrected composition or full head/title clearance",
+          "prompt": "Use case: precise-object-edit. Image1 is the EDIT TARGET. Correct only the two LEFT photo contents and the heading safety margin. In the upper LEFT rectangular frame replace the family portrait with a genuine close-up photo of adult and child hands folding kraft paper, NO heads/faces/torsos. In the lower LEFT frame show only adult and child hands joining thin wooden kite spars with string, NO heads/faces/torsos. Keep both exact stitched rectangular photo frames and all their fabric tabs. Also reduce the upper RIGHT heading to a compact TWO-line layout, exactly “Крылья” on the first line and “из бумаги” on the second, same cream thread lettering; keep every letter within x950..1380 and y100..240, safely away from the center gutter. Preserve the right full-body child cutout with kite, all body anatomy, blue cloth, yellow connecting strings, cream ground, full book edges, camera, binding, lighting and all other artwork unchanged. No new photos, circles or extra text. Same1536x1024 whole-book image.",
+          "tool": "OpenAI built-in imagegen",
+          "accepted": true
+        }
+      ]
     },
     {
       "id": "evening-kite--04",
@@ -52,9 +86,17 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Plain muted blue woven canvas pages, cream cloth rolling hills and printed-photo cutout borders, mustard-yellow thread/ribbon wind lines and restrained cream stitching. Preserve the same blue book binding and the exact camera.\nRIGHT one large landscape rectangular photograph of a mother and child walking quietly beside puddles, all complete heads at x1040..1350. LEFT a narrow vertical rectangular detail photograph of child's boots and a reflected puddle, no heads. TWO scenes. Give the left leaf plenty of blue cloth and cream stitched puddle contours. Keep no large figure cutouts. Use mustard thread as a quiet path and no circular photo masks.\nONLY exact Russian page title: “Двор после дождя”. Put it in one or two short lines on the upper LEFT leaf, modest readable lettering that matches the reference ink/thread, entirely within x160..650. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.\nNEW PAGE TITLE: 'Двор после дождя'. Replace all previous titles with exactly this title. Keep every complete head and all hair at least40px INSIDE every photo border as well as60px from the center gutter. No cropped crowns, no tight face crops.\nCOMPACT TITLE LAYOUT: Двор / после дождя. Slash means line break only, never print the slash. Keep the whole title in its requested box, do not enlarge it toward the spine. In every photograph with people, use a wider camera view and leave the upper one-fifth of the photo as visible background above every complete head and hair; no hair touching a photo border.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false,
-      "status": "planned",
-      "plannedPhotoSceneCount": 2
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 2,
+      "sourceSha256": "4c77a4e9a9cd580e49743395e150319e2b2321e12370e97396817f41722d2d0a",
+      "review": {
+        "actualPhotoSceneCount": 2,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
     },
     {
       "id": "evening-kite--05",
@@ -70,9 +112,17 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION: Plain muted blue woven canvas pages, cream cloth rolling hills and printed-photo cutout borders, mustard-yellow thread/ribbon wind lines and restrained cream stitching. Preserve the same blue book binding and the exact camera.\nLEFT one medium landscape rectangular print of a parent and child walking home, seen from behind with complete heads safely x250..560. RIGHT two SMALL separated rectangular prints: a close detail of a hand coiling yellow kite string, and a quiet side-profile portrait of the child with lips closed. THREE scenes. A folded cream fabric kite lies as a physical object near the lower right, not as a photo window. Ample blue cloth above and through center, a loose mustard thread makes one winding route across the book.\nONLY exact Russian page title: “Нить домой”. Put it in one or two short lines on the upper LEFT leaf, modest readable lettering that matches the reference ink/thread, entirely within x160..650. No letter may enter x708..828; prefer100px or more clearance from the seam, no oversized heading. All heads/hair must be complete and outside x708..828. Ordinary photo prints RECTANGULAR; child-photo cutouts permitted only when described. No new circular photo masks. Every visible face has relaxed CLOSED lips, no teeth, no staged laughing. Preserve the exact whole book rectangle and camera; do not add page numbers, captions, UI or extra writing.\nNEW PAGE TITLE: 'Нить домой'. Replace all previous titles with exactly this title. Keep every complete head and all hair at least40px INSIDE every photo border as well as60px from the center gutter. No cropped crowns, no tight face crops.\nCOMPACT TITLE LAYOUT: Нить домой. Slash means line break only, never print the slash. Keep the whole title in its requested box, do not enlarge it toward the spine. In every photograph with people, use a wider camera view and leave the upper one-fifth of the photo as visible background above every complete head and hair; no hair touching a photo border.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false,
-      "status": "planned",
-      "plannedPhotoSceneCount": 3
+      "accepted": true,
+      "status": "accepted",
+      "plannedPhotoSceneCount": 3,
+      "sourceSha256": "51ea782020a396a6b2fd38abcdb3dc0651b72f7b68123b7a77c4ed5b2ff60123",
+      "review": {
+        "actualPhotoSceneCount": 3,
+        "wholeBookVisible": true,
+        "closedLips": true,
+        "gutterSafe": true,
+        "criticalFindings": []
+      }
     }
   ]
 }

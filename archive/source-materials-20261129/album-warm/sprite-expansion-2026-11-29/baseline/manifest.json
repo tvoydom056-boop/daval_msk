@@ -1,0 +1,1474 @@
+{
+  "schemaVersion": 1,
+  "generatedDate": "2026-11-28",
+  "styles": [
+    {
+      "id": "childhood",
+      "title": "Детство от руки",
+      "description": "Тёплые рисунки мелками и наивные домашние детали.",
+      "palette": [
+        "#E9B848",
+        "#B8674D",
+        "#8C9B71",
+        "#6C9AB3"
+      ],
+      "sourceConcept": 1,
+      "assets": [
+        {
+          "id": "sun",
+          "title": "Солнышко",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "png": "png/childhood/sun.png",
+          "projectPath": "assets/album-sprites/png/childhood/sun.png",
+          "width": 420,
+          "height": 414,
+          "bytes": 271379,
+          "sha256": "173ac48e50b31179ed0b1b628ba0da844806606bfdc0f9d80a70b7fc64978119"
+        },
+        {
+          "id": "flower",
+          "title": "Цветок мелками",
+          "kind": "flower",
+          "tags": [
+            "цветы",
+            "растения"
+          ],
+          "png": "png/childhood/flower.png",
+          "projectPath": "assets/album-sprites/png/childhood/flower.png",
+          "width": 302,
+          "height": 427,
+          "bytes": 227847,
+          "sha256": "779e61a7d9925cc7003f2fd261ce5cec8448e75e2bb1a616240819ee97a8c2bc"
+        },
+        {
+          "id": "house",
+          "title": "Нарисованный домик",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "png": "png/childhood/house.png",
+          "projectPath": "assets/album-sprites/png/childhood/house.png",
+          "width": 375,
+          "height": 374,
+          "bytes": 287491,
+          "sha256": "4aeb8e460f9254506d43db8b8147a17f69c5946faf05772067694c9762910066"
+        },
+        {
+          "id": "cloud",
+          "title": "Облачко",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "png": "png/childhood/cloud.png",
+          "projectPath": "assets/album-sprites/png/childhood/cloud.png",
+          "width": 435,
+          "height": 280,
+          "bytes": 231695,
+          "sha256": "8e2f6cc97c83f6cba5069bd7e2c93d3faee6e31c7960e36ba56dc2b40aca3742"
+        },
+        {
+          "id": "snail",
+          "title": "Улитка",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "png": "png/childhood/snail.png",
+          "projectPath": "assets/album-sprites/png/childhood/snail.png",
+          "width": 380,
+          "height": 298,
+          "bytes": 222215,
+          "sha256": "f423bfb7c82da2018e221d7627233f5e4831b01457bfcd3d0ec98a7414c1f419"
+        },
+        {
+          "id": "underline",
+          "title": "Волнистая линия",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/childhood/underline.png",
+          "projectPath": "assets/album-sprites/png/childhood/underline.png",
+          "width": 455,
+          "height": 103,
+          "bytes": 65583,
+          "sha256": "77b2431ec06707d15301359a9c435ee3e1995d60760f02f2a815d8ef462fa486"
+        }
+      ],
+      "zip": "packs/childhood.zip",
+      "zipBytes": 1308611
+    },
+    {
+      "id": "cutout-home",
+      "title": "Дом из вырезок",
+      "description": "Бумажные вырезки, тёплая клетка и домашние мелочи.",
+      "palette": [
+        "#B55839",
+        "#D7A050",
+        "#ECE1CA",
+        "#7C929D"
+      ],
+      "sourceConcept": 2,
+      "assets": [
+        {
+          "id": "terracotta-paper",
+          "title": "Терракотовый лоскут",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/cutout-home/terracotta-paper.png",
+          "projectPath": "assets/album-sprites/png/cutout-home/terracotta-paper.png",
+          "width": 442,
+          "height": 336,
+          "bytes": 306466,
+          "sha256": "411bdbbe8d016aa2f8583b747cbae76c07473730c5667df922875521c5e41ccf"
+        },
+        {
+          "id": "gingham-paper",
+          "title": "Бумага в клетку",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/cutout-home/gingham-paper.png",
+          "projectPath": "assets/album-sprites/png/cutout-home/gingham-paper.png",
+          "width": 446,
+          "height": 364,
+          "bytes": 383244,
+          "sha256": "9761eac85e8364d5ac5611fe773911d70a31ab6223947dfe32c96885704dce0e"
+        },
+        {
+          "id": "caption-label",
+          "title": "Плашка для подписи",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/cutout-home/caption-label.png",
+          "projectPath": "assets/album-sprites/png/cutout-home/caption-label.png",
+          "width": 482,
+          "height": 224,
+          "bytes": 198054,
+          "sha256": "8274e5cf834f3d469d6027e880eb2875ffd6b4d7f22e7f4cfe9b35f4743e0bad"
+        },
+        {
+          "id": "bench",
+          "title": "Бумажная скамейка",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/cutout-home/bench.png",
+          "projectPath": "assets/album-sprites/png/cutout-home/bench.png",
+          "width": 428,
+          "height": 330,
+          "bytes": 248088,
+          "sha256": "0d86dd96bc4f4ca66c13393b3f07bf4ee1f8efa78032237254c7105205909fe0"
+        },
+        {
+          "id": "turned-corner",
+          "title": "Бумажный уголок",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/cutout-home/turned-corner.png",
+          "projectPath": "assets/album-sprites/png/cutout-home/turned-corner.png",
+          "width": 362,
+          "height": 364,
+          "bytes": 206950,
+          "sha256": "65381ddf9f647027d7560cfa7bd3b849d90a55497ae949171d4832b22f7e106c"
+        },
+        {
+          "id": "rays",
+          "title": "Рисованные лучики",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/cutout-home/rays.png",
+          "projectPath": "assets/album-sprites/png/cutout-home/rays.png",
+          "width": 278,
+          "height": 337,
+          "bytes": 122057,
+          "sha256": "34b842223b5f8c5ea75543cb3b87a338c4cf0a9bac616601f83f22b6e110bbd5"
+        }
+      ],
+      "zip": "packs/cutout-home.zip",
+      "zipBytes": 1467450
+    },
+    {
+      "id": "starry-childhood",
+      "title": "Звёздное детство",
+      "description": "Меловые следы, тканевые звёзды и бумажная луна.",
+      "palette": [
+        "#356D99",
+        "#F0D66E",
+        "#B34836",
+        "#EDE6D1"
+      ],
+      "sourceConcept": 7,
+      "assets": [
+        {
+          "id": "moon",
+          "title": "Бумажный месяц",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/starry-childhood/moon.png",
+          "projectPath": "assets/album-sprites/png/starry-childhood/moon.png",
+          "width": 339,
+          "height": 409,
+          "bytes": 206957,
+          "sha256": "e2b0c5b3de29d7b5ac79b49ee23eb677d898d0cb5ef6ee1030f899ac96ea286d"
+        },
+        {
+          "id": "felt-star",
+          "title": "Фетровая звезда",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/starry-childhood/felt-star.png",
+          "projectPath": "assets/album-sprites/png/starry-childhood/felt-star.png",
+          "width": 407,
+          "height": 395,
+          "bytes": 265661,
+          "sha256": "5f8c8424585799b8efd9f58b73826fc6b07dc3e25f7349cba64d577a6c08ce16"
+        },
+        {
+          "id": "red-star",
+          "title": "Красная звёздочка",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/starry-childhood/red-star.png",
+          "projectPath": "assets/album-sprites/png/starry-childhood/red-star.png",
+          "width": 367,
+          "height": 355,
+          "bytes": 187917,
+          "sha256": "cbc0d40da06bb320ced9796dad5e6b2cee10b0ffc5b9d97db9c3dc555b06399f"
+        },
+        {
+          "id": "constellation",
+          "title": "Созвездие мелом",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/starry-childhood/constellation.png",
+          "projectPath": "assets/album-sprites/png/starry-childhood/constellation.png",
+          "width": 379,
+          "height": 303,
+          "bytes": 119498,
+          "sha256": "6e0bc146927dbe5849cd027aaef0b7cc31fc7b71021ab7fe686dd1e9181bfd3d"
+        },
+        {
+          "id": "denim-cloud",
+          "title": "Джинсовое облако",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/starry-childhood/denim-cloud.png",
+          "projectPath": "assets/album-sprites/png/starry-childhood/denim-cloud.png",
+          "width": 470,
+          "height": 312,
+          "bytes": 312105,
+          "sha256": "fd66c3d15deef3a251f281c05b69e261e420b60a5314f3c76447af55b22bfd36"
+        },
+        {
+          "id": "orbit",
+          "title": "Меловая орбита",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/starry-childhood/orbit.png",
+          "projectPath": "assets/album-sprites/png/starry-childhood/orbit.png",
+          "width": 429,
+          "height": 201,
+          "bytes": 94098,
+          "sha256": "d2cb19c204354b0018f75a969a8ef113380949250fec803699a1bc9528f346e6"
+        }
+      ],
+      "zip": "packs/starry-childhood.zip",
+      "zipBytes": 1188682
+    },
+    {
+      "id": "photo-box",
+      "title": "Коробка с фотографиями",
+      "description": "Старая фотобумага и спокойные архивные детали.",
+      "palette": [
+        "#D8B77D",
+        "#E9DEC7",
+        "#BB9877",
+        "#F1E4D2"
+      ],
+      "sourceConcept": 4,
+      "assets": [
+        {
+          "id": "photo-corner",
+          "title": "Медовый фотоуголок",
+          "kind": "mount",
+          "tags": [
+            "крепление"
+          ],
+          "png": "png/photo-box/photo-corner.png",
+          "projectPath": "assets/album-sprites/png/photo-box/photo-corner.png",
+          "width": 321,
+          "height": 330,
+          "bytes": 173270,
+          "sha256": "d54b65c7c36c3bab48c6f0d9b881a964b94abbd7853446bddb4b85d146a8b925"
+        },
+        {
+          "id": "print-frame",
+          "title": "Рамка отпечатка",
+          "kind": "frame",
+          "tags": [
+            "рамка"
+          ],
+          "png": "png/photo-box/print-frame.png",
+          "projectPath": "assets/album-sprites/png/photo-box/print-frame.png",
+          "width": 485,
+          "height": 363,
+          "bytes": 211539,
+          "sha256": "889f922fc9536b0461a94ff7361def9fef41a1161b56e3655c68239ea22b1152"
+        },
+        {
+          "id": "date-card",
+          "title": "Карточка даты",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/photo-box/date-card.png",
+          "projectPath": "assets/album-sprites/png/photo-box/date-card.png",
+          "width": 425,
+          "height": 296,
+          "bytes": 206963,
+          "sha256": "b00ca4335e5d2902926463c814aed3647af4878d2455f3517230852e6c2618bc"
+        },
+        {
+          "id": "photo-backs",
+          "title": "Обороты фотографий",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/photo-box/photo-backs.png",
+          "projectPath": "assets/album-sprites/png/photo-box/photo-backs.png",
+          "width": 458,
+          "height": 414,
+          "bytes": 287373,
+          "sha256": "92771583b6bf30d824b1d3943125b70f5dac18af691b974b8d08632e892c199e"
+        },
+        {
+          "id": "archive-tab",
+          "title": "Архивная вкладка",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/photo-box/archive-tab.png",
+          "projectPath": "assets/album-sprites/png/photo-box/archive-tab.png",
+          "width": 451,
+          "height": 256,
+          "bytes": 205046,
+          "sha256": "d96d13181f775b92c1949c4d7c17c88a43a426569583cfa73cdbaa6507019600"
+        },
+        {
+          "id": "cup-ring",
+          "title": "След от чашки",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/photo-box/cup-ring.png",
+          "projectPath": "assets/album-sprites/png/photo-box/cup-ring.png",
+          "width": 406,
+          "height": 395,
+          "bytes": 155689,
+          "sha256": "5bd0814d63d74a4137010b10a2c90f52dd2eadceb02802462539d4ba90c28193"
+        }
+      ],
+      "zip": "packs/photo-box.zip",
+      "zipBytes": 1242397
+    },
+    {
+      "id": "letters-home",
+      "title": "Письма из дома",
+      "description": "Конверты, складки бумаги и тонкие чернильные следы.",
+      "palette": [
+        "#EADBBE",
+        "#8B5149",
+        "#9D8770",
+        "#9EAEB3"
+      ],
+      "sourceConcept": 5,
+      "assets": [
+        {
+          "id": "envelope",
+          "title": "Раскрытый конверт",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/letters-home/envelope.png",
+          "projectPath": "assets/album-sprites/png/letters-home/envelope.png",
+          "width": 420,
+          "height": 478,
+          "bytes": 341439,
+          "sha256": "96dbb9aebfc8502f451fde48ef20d668410468c208329a8b7256bc12a675713a"
+        },
+        {
+          "id": "folded-letter",
+          "title": "Лист со сгибами",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/letters-home/folded-letter.png",
+          "projectPath": "assets/album-sprites/png/letters-home/folded-letter.png",
+          "width": 371,
+          "height": 484,
+          "bytes": 306618,
+          "sha256": "82705f3dcc56fe90a0d0392a4f01a5bfd998f42ab25b7727b21302a3bd75f89e"
+        },
+        {
+          "id": "wax-seal",
+          "title": "Цветочная печать",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/letters-home/wax-seal.png",
+          "projectPath": "assets/album-sprites/png/letters-home/wax-seal.png",
+          "width": 381,
+          "height": 381,
+          "bytes": 260093,
+          "sha256": "f40a1a852d39615882aa14769de3d4aa2b20ccba9d5f70c03341808a70a4c38e"
+        },
+        {
+          "id": "linen-ribbon",
+          "title": "Льняная лента",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/letters-home/linen-ribbon.png",
+          "projectPath": "assets/album-sprites/png/letters-home/linen-ribbon.png",
+          "width": 384,
+          "height": 390,
+          "bytes": 278710,
+          "sha256": "d20ccb3b324002bc2f0dfde8d2bf9872403a835e2f287eb8ad134a99c1bd3ec0"
+        },
+        {
+          "id": "postmark",
+          "title": "Почтовый штемпель",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/letters-home/postmark.png",
+          "projectPath": "assets/album-sprites/png/letters-home/postmark.png",
+          "width": 439,
+          "height": 285,
+          "bytes": 125342,
+          "sha256": "c4c15f91a1b78d7378a9fe3e65744827ac33c5154350c8a5f60c34f04d2f858d"
+        },
+        {
+          "id": "ink-flourish",
+          "title": "Росчерк пером",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/letters-home/ink-flourish.png",
+          "projectPath": "assets/album-sprites/png/letters-home/ink-flourish.png",
+          "width": 430,
+          "height": 157,
+          "bytes": 62491,
+          "sha256": "39e198b3fdc5fbf8c20e6445435545ea9dc1ce67aeef2f9596e8baadd898ea01"
+        }
+      ],
+      "zip": "packs/letters-home.zip",
+      "zipBytes": 1377074
+    },
+    {
+      "id": "travel-notes",
+      "title": "Путевые записки",
+      "description": "Крафт, билетики и следы дороги для тёплых путешествий.",
+      "palette": [
+        "#C8AB7B",
+        "#829078",
+        "#AF6547",
+        "#73999F"
+      ],
+      "sourceConcept": 10,
+      "assets": [
+        {
+          "id": "ticket",
+          "title": "Билет с перфорацией",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/travel-notes/ticket.png",
+          "projectPath": "assets/album-sprites/png/travel-notes/ticket.png",
+          "width": 443,
+          "height": 294,
+          "bytes": 273211,
+          "sha256": "2263e76d5eab6f318bf118647bc689284365617e8e234c47b8f42e842071892b"
+        },
+        {
+          "id": "map",
+          "title": "Кусочек карты",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/travel-notes/map.png",
+          "projectPath": "assets/album-sprites/png/travel-notes/map.png",
+          "width": 428,
+          "height": 377,
+          "bytes": 328451,
+          "sha256": "0937734808f5d97b44ad45475ec5be2c5bb5783a395f6421472d8f0cbd222eb7"
+        },
+        {
+          "id": "train",
+          "title": "Бумажный поезд",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/travel-notes/train.png",
+          "projectPath": "assets/album-sprites/png/travel-notes/train.png",
+          "width": 452,
+          "height": 255,
+          "bytes": 218859,
+          "sha256": "73a41887b08e7c4b97815617a7ed95706b32b0029514234e61b46956c3bcaad3"
+        },
+        {
+          "id": "luggage-tag",
+          "title": "Багажная бирка",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/travel-notes/luggage-tag.png",
+          "projectPath": "assets/album-sprites/png/travel-notes/luggage-tag.png",
+          "width": 431,
+          "height": 348,
+          "bytes": 280688,
+          "sha256": "9b01606c63cf27f923f1ac18ed94e0705eb538e826a669d5db1fbbc46851d115"
+        },
+        {
+          "id": "compass",
+          "title": "Роза ветров",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/travel-notes/compass.png",
+          "projectPath": "assets/album-sprites/png/travel-notes/compass.png",
+          "width": 376,
+          "height": 371,
+          "bytes": 238842,
+          "sha256": "760498130f427ef1cb327575ccb2452505ee72636a779c73a033bbe847070242"
+        },
+        {
+          "id": "route",
+          "title": "Пунктирный маршрут",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/travel-notes/route.png",
+          "projectPath": "assets/album-sprites/png/travel-notes/route.png",
+          "width": 442,
+          "height": 234,
+          "bytes": 87721,
+          "sha256": "aeaf7f069b28dd482206ced4608e795158cd08debc274b418d023ee7573b4273"
+        }
+      ],
+      "zip": "packs/travel-notes.zip",
+      "zipBytes": 1430292
+    },
+    {
+      "id": "calico-memory",
+      "title": "Ситцевая память",
+      "description": "Лоскуты хлопка, строчки и мягкие тканевые аппликации.",
+      "palette": [
+        "#B77C72",
+        "#D4B36D",
+        "#E9DDC2",
+        "#9BA48A"
+      ],
+      "sourceConcept": 11,
+      "assets": [
+        {
+          "id": "gingham",
+          "title": "Ситцевый лоскут",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/calico-memory/gingham.png",
+          "projectPath": "assets/album-sprites/png/calico-memory/gingham.png",
+          "width": 417,
+          "height": 375,
+          "bytes": 382848,
+          "sha256": "2bb7470ff6f5c0c52b81c97b830fed4307113b1ac0d08aad161a69e2ae522919"
+        },
+        {
+          "id": "quilt-frame",
+          "title": "Стёганая рамка",
+          "kind": "frame",
+          "tags": [
+            "рамка"
+          ],
+          "png": "png/calico-memory/quilt-frame.png",
+          "projectPath": "assets/album-sprites/png/calico-memory/quilt-frame.png",
+          "width": 495,
+          "height": 376,
+          "bytes": 337874,
+          "sha256": "ff23802863f072e193ef7d7017ad203224fbc29660788a64f491e7c70298ef86"
+        },
+        {
+          "id": "stitch",
+          "title": "Шов зигзагом",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/calico-memory/stitch.png",
+          "projectPath": "assets/album-sprites/png/calico-memory/stitch.png",
+          "width": 440,
+          "height": 99,
+          "bytes": 64348,
+          "sha256": "a566151ca27df2bd4b304e77d1145a422b5885a477c8a9d1831a2b80fd04f233"
+        },
+        {
+          "id": "wood-button",
+          "title": "Деревянная пуговица",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/calico-memory/wood-button.png",
+          "projectPath": "assets/album-sprites/png/calico-memory/wood-button.png",
+          "width": 309,
+          "height": 315,
+          "bytes": 179078,
+          "sha256": "469a8cabfff7618cfeeec41ade58394fb517fb3b0d482c9c626f2e72bb4f95e6"
+        },
+        {
+          "id": "fabric-heart",
+          "title": "Тканевое сердечко",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/calico-memory/fabric-heart.png",
+          "projectPath": "assets/album-sprites/png/calico-memory/fabric-heart.png",
+          "width": 419,
+          "height": 377,
+          "bytes": 315864,
+          "sha256": "a3f41c1c99c83b3132e92498c4643f4931f64f8a1f522c15cd02d436d4616eb5"
+        },
+        {
+          "id": "cotton-bow",
+          "title": "Хлопковый бантик",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/calico-memory/cotton-bow.png",
+          "projectPath": "assets/album-sprites/png/calico-memory/cotton-bow.png",
+          "width": 440,
+          "height": 329,
+          "bytes": 252861,
+          "sha256": "bff171b2c749dc2393a8db9972d1cba94f8a5e3f1d583624dac24bf73c385bc2"
+        }
+      ],
+      "zip": "packs/calico-memory.zip",
+      "zipBytes": 1535449
+    },
+    {
+      "id": "mothers-recipes",
+      "title": "Мамины рецепты",
+      "description": "Домашняя кухня в бумаге, ткани и тёплом дереве.",
+      "palette": [
+        "#EBDDC1",
+        "#A75B46",
+        "#7D8D65",
+        "#B69265"
+      ],
+      "sourceConcept": 12,
+      "assets": [
+        {
+          "id": "recipe-card",
+          "title": "Карточка рецепта",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/mothers-recipes/recipe-card.png",
+          "projectPath": "assets/album-sprites/png/mothers-recipes/recipe-card.png",
+          "width": 452,
+          "height": 319,
+          "bytes": 283855,
+          "sha256": "b4a3cbdf7bc352982e2049928f2f93be8325e7c7da0c6337bb366a4586871bd9"
+        },
+        {
+          "id": "rolling-pin",
+          "title": "Деревянная скалка",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/mothers-recipes/rolling-pin.png",
+          "projectPath": "assets/album-sprites/png/mothers-recipes/rolling-pin.png",
+          "width": 483,
+          "height": 134,
+          "bytes": 107532,
+          "sha256": "773feda9eb6dcc5a69537006ab765c99ee7e68300da5cc0bac99a55791bef701"
+        },
+        {
+          "id": "tea-towel",
+          "title": "Уголок полотенца",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/mothers-recipes/tea-towel.png",
+          "projectPath": "assets/album-sprites/png/mothers-recipes/tea-towel.png",
+          "width": 444,
+          "height": 395,
+          "bytes": 410704,
+          "sha256": "85e2bfa4c149d304b60755a2a3749b1bc0c6d955b823877b2fa6a67095bcb1b6"
+        },
+        {
+          "id": "apple",
+          "title": "Красное яблоко",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/mothers-recipes/apple.png",
+          "projectPath": "assets/album-sprites/png/mothers-recipes/apple.png",
+          "width": 364,
+          "height": 370,
+          "bytes": 234559,
+          "sha256": "f73414d0e6c51ea98e83529e098534872823730c43324d432dd912b2c95a456e"
+        },
+        {
+          "id": "rosemary",
+          "title": "Веточка розмарина",
+          "kind": "flower",
+          "tags": [
+            "цветы",
+            "растения"
+          ],
+          "png": "png/mothers-recipes/rosemary.png",
+          "projectPath": "assets/album-sprites/png/mothers-recipes/rosemary.png",
+          "width": 381,
+          "height": 389,
+          "bytes": 205535,
+          "sha256": "47dc03953521282c68f82c16157719a492fa5edb7ef73db6cb71ad218b63733f"
+        },
+        {
+          "id": "tea-ring",
+          "title": "Чайный круг",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/mothers-recipes/tea-ring.png",
+          "projectPath": "assets/album-sprites/png/mothers-recipes/tea-ring.png",
+          "width": 360,
+          "height": 353,
+          "bytes": 146732,
+          "sha256": "af86730c28971d065397abee2f378494fa40bca4d8183eaa774cfda03a0a2e2b"
+        }
+      ],
+      "zip": "packs/mothers-recipes.zip",
+      "zipBytes": 1391487
+    },
+    {
+      "id": "house-stories",
+      "title": "Дом с историями",
+      "description": "Бумажные окошки, ставни и маленькие детали дома.",
+      "palette": [
+        "#E7D5B5",
+        "#839076",
+        "#B56B4A",
+        "#BAA77D"
+      ],
+      "sourceConcept": 15,
+      "assets": [
+        {
+          "id": "window",
+          "title": "Бумажное окно",
+          "kind": "frame",
+          "tags": [
+            "рамка"
+          ],
+          "png": "png/house-stories/window.png",
+          "projectPath": "assets/album-sprites/png/house-stories/window.png",
+          "width": 408,
+          "height": 393,
+          "bytes": 254865,
+          "sha256": "8dd8b15bdf3577a763914c8b3302018cc1dcca3e694287ee82f3ba6ddc62fd6b"
+        },
+        {
+          "id": "shutter",
+          "title": "Зелёная ставня",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/house-stories/shutter.png",
+          "projectPath": "assets/album-sprites/png/house-stories/shutter.png",
+          "width": 252,
+          "height": 420,
+          "bytes": 194561,
+          "sha256": "05a531d8a9c725aa94c9b276d4658625c0262ce88f6f91a08be3082a3554ae19"
+        },
+        {
+          "id": "door",
+          "title": "Арочная дверца",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/house-stories/door.png",
+          "projectPath": "assets/album-sprites/png/house-stories/door.png",
+          "width": 309,
+          "height": 448,
+          "bytes": 266080,
+          "sha256": "6a9d60b73d76d7fa8eefb0c214ba0f7a1fad7731c7dd17c8f7caff49c54a6cf6"
+        },
+        {
+          "id": "roof",
+          "title": "Полоска черепицы",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/house-stories/roof.png",
+          "projectPath": "assets/album-sprites/png/house-stories/roof.png",
+          "width": 485,
+          "height": 198,
+          "bytes": 187593,
+          "sha256": "5d1e38c8e9f407ac558790058bc886cac6f2daa9872315e26aed1a9ad73d034c"
+        },
+        {
+          "id": "lamp",
+          "title": "Домашний фонарь",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/house-stories/lamp.png",
+          "projectPath": "assets/album-sprites/png/house-stories/lamp.png",
+          "width": 407,
+          "height": 314,
+          "bytes": 207793,
+          "sha256": "7ec1df54c3fbe670f40b9b821413fb9003b878b629d8bad89e922ad15ba949c7"
+        },
+        {
+          "id": "ivy",
+          "title": "Веточка плюща",
+          "kind": "flower",
+          "tags": [
+            "цветы",
+            "растения"
+          ],
+          "png": "png/house-stories/ivy.png",
+          "projectPath": "assets/album-sprites/png/house-stories/ivy.png",
+          "width": 438,
+          "height": 293,
+          "bytes": 179218,
+          "sha256": "2622351494b5219fe0a7847335053633b6d0d4c0b468e662b461c2a4ade4dc9d"
+        }
+      ],
+      "zip": "packs/house-stories.zip",
+      "zipBytes": 1292526
+    },
+    {
+      "id": "family-celebration",
+      "title": "Праздник для своих",
+      "description": "Спокойные бумажные украшения домашнего праздника.",
+      "palette": [
+        "#E9B698",
+        "#EADBC0",
+        "#BD8A84",
+        "#A9594B"
+      ],
+      "sourceConcept": 16,
+      "assets": [
+        {
+          "id": "rosette",
+          "title": "Бумажная розетка",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/family-celebration/rosette.png",
+          "projectPath": "assets/album-sprites/png/family-celebration/rosette.png",
+          "width": 416,
+          "height": 431,
+          "bytes": 303265,
+          "sha256": "2726524f633c897a22e2d78968c7ae61837d6e351d6343bff6622ea1183752b9"
+        },
+        {
+          "id": "bunting",
+          "title": "Гирлянда из флажков",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/family-celebration/bunting.png",
+          "projectPath": "assets/album-sprites/png/family-celebration/bunting.png",
+          "width": 462,
+          "height": 189,
+          "bytes": 125583,
+          "sha256": "c96109429eedb058b91115f064fa7ad089ce9375b9f48f942ce895dab57eb840"
+        },
+        {
+          "id": "round-label",
+          "title": "Круглая плашка",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/family-celebration/round-label.png",
+          "projectPath": "assets/album-sprites/png/family-celebration/round-label.png",
+          "width": 427,
+          "height": 427,
+          "bytes": 294169,
+          "sha256": "80c5c57c74487c24f6cfcfe8d81b1023a40724780afd2aa5a00daa7b7777673d"
+        },
+        {
+          "id": "confetti",
+          "title": "Бумажное конфетти",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/family-celebration/confetti.png",
+          "projectPath": "assets/album-sprites/png/family-celebration/confetti.png",
+          "width": 329,
+          "height": 355,
+          "bytes": 154779,
+          "sha256": "663b8bbb8dc059498dd9852032c032cfc4c790ed30bb85e379169ef6721cc7d5"
+        },
+        {
+          "id": "ribbon-curl",
+          "title": "Завиток ленты",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "png": "png/family-celebration/ribbon-curl.png",
+          "projectPath": "assets/album-sprites/png/family-celebration/ribbon-curl.png",
+          "width": 466,
+          "height": 185,
+          "bytes": 135368,
+          "sha256": "d84b6c3d387d239ec140302f974506f9f0f0e3cbbc3ce40c17c29ce79203ab87"
+        },
+        {
+          "id": "candle",
+          "title": "Полосатая свечка",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/family-celebration/candle.png",
+          "projectPath": "assets/album-sprites/png/family-celebration/candle.png",
+          "width": 81,
+          "height": 428,
+          "bytes": 52804,
+          "sha256": "71979f69d039e28363b0535496aa71124cbbf035ad4253d5258913dd249c63a6"
+        }
+      ],
+      "zip": "packs/family-celebration.zip",
+      "zipBytes": 1068404
+    },
+    {
+      "id": "little-treasures",
+      "title": "Маленькие сокровища",
+      "description": "Кармашки и найденные мелочи для дорогих сердцу вещей.",
+      "palette": [
+        "#E9DFC8",
+        "#C4A16A",
+        "#8C9271",
+        "#B9B6A4"
+      ],
+      "sourceConcept": 19,
+      "assets": [
+        {
+          "id": "glassine-pocket",
+          "title": "Бумажный кармашек",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "png": "png/little-treasures/glassine-pocket.png",
+          "projectPath": "assets/album-sprites/png/little-treasures/glassine-pocket.png",
+          "width": 441,
+          "height": 349,
+          "bytes": 256997,
+          "sha256": "03db3f14ae7d4f6ee12bf75383e7e6a393623b35d566884be48309a9bba4246c"
+        },
+        {
+          "id": "pull-tab",
+          "title": "Крафтовый язычок",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/little-treasures/pull-tab.png",
+          "projectPath": "assets/album-sprites/png/little-treasures/pull-tab.png",
+          "width": 393,
+          "height": 402,
+          "bytes": 301987,
+          "sha256": "1f0f4c707f7a0b73d522e8873aba8fe895a13aae0902ceea3c1080187f8d2c06"
+        },
+        {
+          "id": "pearl-button",
+          "title": "Перламутровая пуговица",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/little-treasures/pearl-button.png",
+          "projectPath": "assets/album-sprites/png/little-treasures/pearl-button.png",
+          "width": 299,
+          "height": 321,
+          "bytes": 155579,
+          "sha256": "0856dca3198434ce3af92aad560d89289eea1d191d48e5ab64c1327809055fa7"
+        },
+        {
+          "id": "drawing-card",
+          "title": "Карточка с домиком",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "png": "png/little-treasures/drawing-card.png",
+          "projectPath": "assets/album-sprites/png/little-treasures/drawing-card.png",
+          "width": 458,
+          "height": 363,
+          "bytes": 355175,
+          "sha256": "bad4a98c4f86e28cfc39dc0681a28a749fe84dc22dfac925648afaab59c18dda"
+        },
+        {
+          "id": "key",
+          "title": "Старый ключик",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/little-treasures/key.png",
+          "projectPath": "assets/album-sprites/png/little-treasures/key.png",
+          "width": 431,
+          "height": 387,
+          "bytes": 220576,
+          "sha256": "814a84c146ae057f558243951d010b2931210aa77cef8d6a02a3b1d579b16d4d"
+        },
+        {
+          "id": "paperclip",
+          "title": "Матовая скрепка",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "png": "png/little-treasures/paperclip.png",
+          "projectPath": "assets/album-sprites/png/little-treasures/paperclip.png",
+          "width": 404,
+          "height": 168,
+          "bytes": 92368,
+          "sha256": "17bd8dbbabc66a9f049228383e453ce4840d1818c95426173dba952b293200ea"
+        }
+      ],
+      "zip": "packs/little-treasures.zip",
+      "zipBytes": 1385266
+    },
+    {
+      "id": "light-on-dark",
+      "title": "Светлое на тёмном",
+      "description": "Светлая фотобумага и тихое золото для тёмных страниц.",
+      "palette": [
+        "#EDE2C9",
+        "#B8AD98",
+        "#B59B65",
+        "#5B4637"
+      ],
+      "sourceConcept": 20,
+      "assets": [
+        {
+          "id": "light-corner",
+          "title": "Светлый фотоуголок",
+          "kind": "mount",
+          "tags": [
+            "крепление"
+          ],
+          "png": "png/light-on-dark/light-corner.png",
+          "projectPath": "assets/album-sprites/png/light-on-dark/light-corner.png",
+          "width": 327,
+          "height": 322,
+          "bytes": 169771,
+          "sha256": "b9ae1c6cf37a09c9a70b80e1904437c4b1234adabea9b7108e832bac5cf1059c"
+        },
+        {
+          "id": "cream-frame",
+          "title": "Кремовая рамка",
+          "kind": "frame",
+          "tags": [
+            "рамка"
+          ],
+          "png": "png/light-on-dark/cream-frame.png",
+          "projectPath": "assets/album-sprites/png/light-on-dark/cream-frame.png",
+          "width": 462,
+          "height": 379,
+          "bytes": 237383,
+          "sha256": "cd40ddac682bb94bb74a6e06b085add49703afb2584c19356a16b97f743ae5da"
+        },
+        {
+          "id": "torn-label",
+          "title": "Рваная подпись",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "png": "png/light-on-dark/torn-label.png",
+          "projectPath": "assets/album-sprites/png/light-on-dark/torn-label.png",
+          "width": 477,
+          "height": 162,
+          "bytes": 139208,
+          "sha256": "0cc1a5cd8c5199770ecfa7c480b8f3a647caa1ffdc0aa6d079de4d187d591766"
+        },
+        {
+          "id": "pencil-line",
+          "title": "Молочная линия",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/light-on-dark/pencil-line.png",
+          "projectPath": "assets/album-sprites/png/light-on-dark/pencil-line.png",
+          "width": 443,
+          "height": 106,
+          "bytes": 50534,
+          "sha256": "b27e667c583c7e0bbdaf89be8d2c4d899feee7656a6dc2b7c9a65ba523a8ce0e"
+        },
+        {
+          "id": "brass-clamp",
+          "title": "Латунный уголок",
+          "kind": "mount",
+          "tags": [
+            "крепление"
+          ],
+          "png": "png/light-on-dark/brass-clamp.png",
+          "projectPath": "assets/album-sprites/png/light-on-dark/brass-clamp.png",
+          "width": 313,
+          "height": 295,
+          "bytes": 149789,
+          "sha256": "979f1df76e1e1683800e7fb201d169c3794d65793dfb8d1040e263890da78cf5"
+        },
+        {
+          "id": "gold-line",
+          "title": "Линия тиснения",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "png": "png/light-on-dark/gold-line.png",
+          "projectPath": "assets/album-sprites/png/light-on-dark/gold-line.png",
+          "width": 453,
+          "height": 79,
+          "bytes": 47220,
+          "sha256": "df6dae1b1d5aa2b08857e4eadc102334ce1665e6ec3a9df87f64e8be286d9279"
+        }
+      ],
+      "zip": "packs/light-on-dark.zip",
+      "zipBytes": 796239
+    }
+  ],
+  "common": {
+    "id": "common",
+    "title": "Общие детали",
+    "description": "Пятнадцать готовых предметов для смешивания с любым набором.",
+    "palette": [
+      "#EAE0C9",
+      "#B89861",
+      "#81906F"
+    ],
+    "sourceConcept": null,
+    "assets": [
+      {
+        "id": "tape",
+        "title": "Рваная малярная лента",
+        "kind": "paper",
+        "tags": [
+          "бумага"
+        ],
+        "png": "png/common/tape.png",
+        "projectPath": "assets/album-sprites/png/common/tape.png",
+        "width": 1107,
+        "height": 501,
+        "bytes": 535740,
+        "sha256": "5819bc61648dc3145be3558bd0ba88d7e6590bd3bc21ac3133246676961eebc3"
+      },
+      {
+        "id": "corner",
+        "title": "Коричневый фотоуголок",
+        "kind": "mount",
+        "tags": [
+          "крепление"
+        ],
+        "png": "png/common/corner.png",
+        "projectPath": "assets/album-sprites/png/common/corner.png",
+        "width": 987,
+        "height": 994,
+        "bytes": 1069887,
+        "sha256": "a92cd5723df8e8c2baca87b6b7accd099742d46a3a21eeb25e837f6db5c56358"
+      },
+      {
+        "id": "clip",
+        "title": "Золотистая скрепка",
+        "kind": "object",
+        "tags": [
+          "предмет"
+        ],
+        "png": "png/common/clip.png",
+        "projectPath": "assets/album-sprites/png/common/clip.png",
+        "width": 356,
+        "height": 1059,
+        "bytes": 356497,
+        "sha256": "31738bb5687caac3dec3a85492e8ba3453c7f3e56c1c25272263284c0b0810cb"
+      },
+      {
+        "id": "envelope",
+        "title": "Кремовый конверт",
+        "kind": "object",
+        "tags": [
+          "предмет"
+        ],
+        "png": "png/common/envelope.png",
+        "projectPath": "assets/album-sprites/png/common/envelope.png",
+        "width": 1018,
+        "height": 1099,
+        "bytes": 1265558,
+        "sha256": "638e4a42890878a8707582519ffab46a1916641dc3d7b48ee91a3024b63a2278"
+      },
+      {
+        "id": "letters",
+        "title": "Пачка писем",
+        "kind": "paper",
+        "tags": [
+          "бумага"
+        ],
+        "png": "png/common/letters.png",
+        "projectPath": "assets/album-sprites/png/common/letters.png",
+        "width": 1138,
+        "height": 863,
+        "bytes": 1188573,
+        "sha256": "ba2061da7264a3255ee418c24eae55f788390dc0f7ce86fc6a155690bed519d8"
+      },
+      {
+        "id": "postcard",
+        "title": "Старая открытка",
+        "kind": "label",
+        "tags": [
+          "подпись",
+          "карточка"
+        ],
+        "png": "png/common/postcard.png",
+        "projectPath": "assets/album-sprites/png/common/postcard.png",
+        "width": 1165,
+        "height": 813,
+        "bytes": 1408908,
+        "sha256": "97744a7e74980cfac408962793a427bd3a39c175fa252e5f4684d6b7ab168282"
+      },
+      {
+        "id": "ticket",
+        "title": "Железнодорожный билет",
+        "kind": "label",
+        "tags": [
+          "подпись",
+          "карточка"
+        ],
+        "png": "png/common/ticket.png",
+        "projectPath": "assets/album-sprites/png/common/ticket.png",
+        "width": 1100,
+        "height": 542,
+        "bytes": 1136604,
+        "sha256": "2fb13c814352806689191e713be785c04ba053083202a8ba47c9c1f8d67e4528"
+      },
+      {
+        "id": "pencil",
+        "title": "Карандаш с ластиком",
+        "kind": "object",
+        "tags": [
+          "предмет"
+        ],
+        "png": "png/common/pencil.png",
+        "projectPath": "assets/album-sprites/png/common/pencil.png",
+        "width": 1049,
+        "height": 1012,
+        "bytes": 319091,
+        "sha256": "28412da44d96d321fdfdb8a22a7fc8ded069029ddd5610f725bfab077d4051de"
+      },
+      {
+        "id": "apple-blossom",
+        "title": "Цветущая яблоня",
+        "kind": "flower",
+        "tags": [
+          "цветы",
+          "растения"
+        ],
+        "png": "png/common/apple-blossom.png",
+        "projectPath": "assets/album-sprites/png/common/apple-blossom.png",
+        "width": 1137,
+        "height": 1100,
+        "bytes": 1116414,
+        "sha256": "4590ed178644fbd0b76a026d62a4f716dbaa9234b519d791f778acb2326a74cc"
+      },
+      {
+        "id": "lily",
+        "title": "Ветка ландыша",
+        "kind": "flower",
+        "tags": [
+          "цветы",
+          "растения"
+        ],
+        "png": "png/common/lily.png",
+        "projectPath": "assets/album-sprites/png/common/lily.png",
+        "width": 427,
+        "height": 1188,
+        "bytes": 262582,
+        "sha256": "d1af09d796e59f15c69fc9a30376ea0e1fd2db9237e43fbf1ad777151ff9017f"
+      },
+      {
+        "id": "graph-paper",
+        "title": "Бумага в клетку",
+        "kind": "paper",
+        "tags": [
+          "бумага"
+        ],
+        "png": "png/common/graph-paper.png",
+        "projectPath": "assets/album-sprites/png/common/graph-paper.png",
+        "width": 986,
+        "height": 1116,
+        "bytes": 1625291,
+        "sha256": "dcda6f48ac0b8727800e744af186577a58f1e2d17b97f8491e295b6c1136d95f"
+      },
+      {
+        "id": "kraft-paper",
+        "title": "Рваный крафт",
+        "kind": "paper",
+        "tags": [
+          "бумага"
+        ],
+        "png": "png/common/kraft-paper.png",
+        "projectPath": "assets/album-sprites/png/common/kraft-paper.png",
+        "width": 1152,
+        "height": 950,
+        "bytes": 2067772,
+        "sha256": "4cad31f1b2536b9c80046c157ae384a77e94144b0de64c93af83f1b22e48ec3e"
+      },
+      {
+        "id": "bow",
+        "title": "Светлый атласный бант",
+        "kind": "textile",
+        "tags": [
+          "ткань",
+          "лента"
+        ],
+        "png": "png/common/bow.png",
+        "projectPath": "assets/album-sprites/png/common/bow.png",
+        "width": 1084,
+        "height": 973,
+        "bytes": 1330910,
+        "sha256": "8b8205193e8cf6bb098071f234e352845e436f0213c6b1af320663aadd311dd9"
+      },
+      {
+        "id": "button",
+        "title": "Перламутровая пуговица",
+        "kind": "object",
+        "tags": [
+          "предмет"
+        ],
+        "png": "png/common/button.png",
+        "projectPath": "assets/album-sprites/png/common/button.png",
+        "width": 1015,
+        "height": 1045,
+        "bytes": 1291583,
+        "sha256": "a26fd99f04c0dde0df389e1fb06e96a5cbfd4c8c2f8a51ee94142ea029cf7fee"
+      },
+      {
+        "id": "mat",
+        "title": "Кремовое паспарту",
+        "kind": "frame",
+        "tags": [
+          "рамка"
+        ],
+        "png": "png/common/mat.png",
+        "projectPath": "assets/album-sprites/png/common/mat.png",
+        "width": 867,
+        "height": 1071,
+        "bytes": 905535,
+        "sha256": "176ee1e1a2f2af066eab4b416ecc5b263e274f139791bdc9a1dac8558dbb7066"
+      }
+    ],
+    "zip": "packs/common.zip",
+    "zipBytes": 15865071
+  }
+}

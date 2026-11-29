@@ -1,0 +1,21 @@
+{
+  "before": {
+    "stitched-ui.css": "b861099a0f361cc099e31862f3e5ae8132b9b5e2007a789b9e9232e996bd757c",
+    "index.html": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+    "album.css": "f88ac87ad7365d802dc71385a48e93c2b0c990ef81f9fafb9b679832bc4e7744",
+    "qa/check.mjs": "42d7a057d639db501794e3566f7037a5eadf055996e450728a364e3b8e445750",
+    "assets/materials/linen-source.png": "3d1eda07061c8422a41317db38650ccf9b6f173b565925dff83c8697a31a9a95",
+    "assets/materials/linen.webp": "3d243b98605d482b39ef8d49b43ac14056e820e22b602303f1eac35e117a1dae",
+    "assets/materials/prompt.json": "55dc2953c15af5675a84cd0e0437a005af3859d99b15961a92edf618baf7aa23"
+  },
+  "after": {
+    "stitched-ui.css": "b861099a0f361cc099e31862f3e5ae8132b9b5e2007a789b9e9232e996bd757c",
+    "index.html": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+    "album.css": "f88ac87ad7365d802dc71385a48e93c2b0c990ef81f9fafb9b679832bc4e7744",
+    "qa/check.mjs": "42d7a057d639db501794e3566f7037a5eadf055996e450728a364e3b8e445750",
+    "assets/materials/linen-source.png": "3d1eda07061c8422a41317db38650ccf9b6f173b565925dff83c8697a31a9a95",
+    "assets/materials/linen.webp": "3d243b98605d482b39ef8d49b43ac14056e820e22b602303f1eac35e117a1dae",
+    "assets/materials/prompt.json": "55dc2953c15af5675a84cd0e0437a005af3859d99b15961a92edf618baf7aa23"
+  },
+  "unchanged": true
+}

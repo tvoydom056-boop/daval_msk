@@ -1,0 +1,632 @@
+{
+  "before": {
+    "branch": "site/unified-work",
+    "media_files": 1482,
+    "unique_media": 1270,
+    "kinds": {
+      "image": 1251,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "after": {
+    "branch": "site/unified-work",
+    "media_files": 1543,
+    "unique_media": 1298,
+    "kinds": {
+      "image": 1279,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "added": [
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/31-home-section.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/32-human-constellation.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/33-character-geometry.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/34-photo-booth.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/35-letter-margins.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/36-chalk-notes.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/37-postal-route.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/38-point-and-line.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/39-home-internet.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/40-light-table.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/41-silk-line.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/42-stone-mosaic.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/43-watercolor-air.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/44-colored-glass.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/45-paper-stage-v2.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/46-letters-and-faces.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/47-ink-and-brush.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/48-night-window.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/49-panoramic-story.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "output/album-warm/letopis-twenty-more-2026-11-29/50-time-index.png",
+      "categories": [
+        "Летопись: ещё 20 стилистик"
+      ]
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/new-five-20261129/01-cyanotype-summer.png",
+      "categories": [
+        "Онлайн-альбомы"
+      ]
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/new-five-20261129/02-kirigami-small-world.png",
+      "categories": [
+        "Онлайн-альбомы"
+      ]
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/new-five-20261129/03-linocut-warm-days.png",
+      "categories": [
+        "Онлайн-альбомы"
+      ]
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/new-five-20261129/04-quilling-paper-tenderness.png",
+      "categories": [
+        "Онлайн-альбомы"
+      ]
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/new-five-20261129/05-pearl-light-moments.png",
+      "categories": [
+        "Онлайн-альбомы"
+      ]
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png",
+      "categories": [
+        "Онлайн-альбомы"
+      ]
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/shore-between-pages.png",
+      "categories": [
+        "Онлайн-альбомы"
+      ]
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png",
+      "categories": [
+        "Онлайн-альбомы"
+      ]
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "path": "output/album-warm/letopis-paper-three-2026-11-29/01-warm-blue.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-paper-three-2026-11-29/02-documentary-red.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-paper-three-2026-11-29/03-quiet-collage.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/01-archive-wall.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/02-newspaper.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/03-white-gallery.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/04-silver-print.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/05-tracing-memory.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/06-spoken-memory.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/07-xerography.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/08-linen-archive.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/09-documentary-frame.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/10-drypoint.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/11-open-door.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/12-one-object.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/13-human-city.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/14-road-home.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/15-warm-walls.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/16-life-work.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/17-reflection.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/18-family-table.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/19-quiet-garden.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/20-family-broadcast.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/21-cyanotype.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/22-cherry-velvet.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/23-risograph.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/24-milk-porcelain.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/25-window-light.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/26-midcentury-home.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/27-horizon.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/28-archive-tabs.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/29-blind-emboss.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    },
+    {
+      "path": "output/album-warm/letopis-thirty-2026-11-29/30-woven-home.png",
+      "copies_before": 1,
+      "copies_after": 2,
+      "added_category": "Медиа сайтов"
+    }
+  ],
+  "category_counts_before": {
+    "Летопись: 30 стилистик": 30,
+    "Повод: 10 иных концепций": 10,
+    "Летопись: бумажные концепты": 3,
+    "Повод: мягкие акценты": 5,
+    "Яркие без аудио": 5,
+    "Новые стилистики": 8,
+    "Спокойные путешествия": 6,
+    "Сайты по поводам": 10,
+    "Референсы альбомов": 56,
+    "Онлайн-альбомы": 88,
+    "Новая серия альбомов": 36,
+    "Мамин рецепт": 12,
+    "PNG и спрайты": 316,
+    "Пробы и концепты": 53,
+    "Люди и события": 210,
+    "Медиа сайтов": 218,
+    "Видео": 16,
+    "Семейные истории": 119,
+    "Аудио": 3,
+    "Анимации": 1,
+    "Проверочные кадры": 151
+  },
+  "category_counts_after": {
+    "Летопись: ещё 20 стилистик": 20,
+    "Летопись: 30 стилистик": 30,
+    "Медиа сайтов": 251,
+    "Повод: 10 иных концепций": 10,
+    "Летопись: бумажные концепты": 3,
+    "Повод: мягкие акценты": 5,
+    "Яркие без аудио": 5,
+    "Новые стилистики": 8,
+    "Спокойные путешествия": 6,
+    "Сайты по поводам": 10,
+    "Референсы альбомов": 56,
+    "Онлайн-альбомы": 96,
+    "Новая серия альбомов": 36,
+    "Мамин рецепт": 12,
+    "PNG и спрайты": 316,
+    "Пробы и концепты": 53,
+    "Люди и события": 210,
+    "Видео": 16,
+    "Семейные истории": 119,
+    "Аудио": 3,
+    "Анимации": 1,
+    "Проверочные кадры": 151
+  },
+  "summary": {
+    "all_1270_prior_paths_preserved": true,
+    "unchanged_prior_entries": 1237,
+    "changed_prior_entries": 33,
+    "prior_changed_fields_only": [
+      "categories",
+      "copies"
+    ],
+    "all_changed_copies_1_to_2": true,
+    "new_series_unique": 20,
+    "additional_existing_album_media": 8,
+    "duplicate_research_copies": 33
+  },
+  "additional_album_paths": [
+    "concepts/online-albums/assets/concepts/new-five-20261129/01-cyanotype-summer.png",
+    "concepts/online-albums/assets/concepts/new-five-20261129/02-kirigami-small-world.png",
+    "concepts/online-albums/assets/concepts/new-five-20261129/03-linocut-warm-days.png",
+    "concepts/online-albums/assets/concepts/new-five-20261129/04-quilling-paper-tenderness.png",
+    "concepts/online-albums/assets/concepts/new-five-20261129/05-pearl-light-moments.png",
+    "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png",
+    "concepts/online-albums/styles/assets/art-20261129/originals/shore-between-pages.png",
+    "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png"
+  ],
+  "research_copy_mapping": [
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/01-archive-wall.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/01-archive-wall.png",
+      "sha256": "a75661f8377737732171990d4da41d2de49b3a44580f4021b2e37fa865bf5e55"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/02-newspaper.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/02-newspaper.png",
+      "sha256": "c9e2c1bb04fe309b994296171e05b7c5588fe7476d1913ea27d7be0ef4c2c04b"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/03-white-gallery.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/03-white-gallery.png",
+      "sha256": "18527539548b6badbacfdf384b4fb1f33f4d34aa59ae173e7aca067243bc59da"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/04-silver-print.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/04-silver-print.png",
+      "sha256": "c8e6c7ec249c72563368593bdaf55c83ba5c2998bdcb087f7c20d40daa5879f5"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/05-tracing-memory.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/05-tracing-memory.png",
+      "sha256": "c309fed763f707f09a857468f9fb5235ec1397ebfbdd906e783b5d551aa271dd"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/06-spoken-memory.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/06-spoken-memory.png",
+      "sha256": "1c386b658520be6a65dbad9709a4244ad04b2c0c6a6adc484fd21de6559ccd82"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/07-xerography.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/07-xerography.png",
+      "sha256": "d7425eb044211dc3c463adb732ad651700934e6b79aec0a038a9fad6d936c4d4"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/08-linen-archive.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/08-linen-archive.png",
+      "sha256": "caa09dac1e94c4247de6022b8768b873cd11cc33a651862b1d9f232fd638ea42"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/09-documentary-frame.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/09-documentary-frame.png",
+      "sha256": "c50656cf5abfcf6f6a9a004e562c3ed0394ad6a34e05b6d888ddc9115eca7988"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/10-drypoint.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/10-drypoint.png",
+      "sha256": "ece780a4b1d4b0fddde05f3e453ef1710377e628fd1e6eab99dd0c85516ad618"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/11-open-door.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/11-open-door.png",
+      "sha256": "9575fb99f1d0ce8b182583d9f9cd4867977557062019f5807c2736d4338b78b3"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/12-one-object.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/12-one-object.png",
+      "sha256": "f69fcba3489d57c77fc37ca050c2fe51dace39ee383953288aaa1d3549af09e5"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/13-human-city.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/13-human-city.png",
+      "sha256": "1c399a7fa3c0248458132bd8049bd2b45fe537c7bcb96571ca452399709edce6"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/14-road-home.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/14-road-home.png",
+      "sha256": "9a2328958a885640d652e3a8041045fd1942d32ccfcb3f99fe1b87542e94fa40"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/15-warm-walls.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/15-warm-walls.png",
+      "sha256": "c64600b339dd2b02d1f939df097ed78483cbced8d8afb6617afa4cf954624e0a"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/16-life-work.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/16-life-work.png",
+      "sha256": "a6296d5434c7a9f5b1c036d21049caee4a637ef1e47b05419af52ce70b42ffd1"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/17-reflection.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/17-reflection.png",
+      "sha256": "67417a5653d12d648984842e43a6243ff3bd55db8f407fe43e6d9281e00481b8"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/18-family-table.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/18-family-table.png",
+      "sha256": "09d353c6639576e915dee3622b6f8ac0e5ec31567fd7dc772f195e6082070dc9"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/19-quiet-garden.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/19-quiet-garden.png",
+      "sha256": "d6c906e4251f3fcd9a3bf3dffd029b3bf3700f27efad7f859ea3a21705fb5851"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/20-family-broadcast.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/20-family-broadcast.png",
+      "sha256": "1ba2fca7ec554d4683808a46e07f3fe37e27c3dc8afc3148993a95ffd7ee7cc9"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/21-cyanotype.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/21-cyanotype.png",
+      "sha256": "3d165b033c1953454d88c3f70d883a8be8b1b4c9bce6fe119260b49275ed367c"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/22-cherry-velvet.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/22-cherry-velvet.png",
+      "sha256": "09e806459bdffdd97bb46e94a7a0bfd038dc7bd929594af674c767399d272dc3"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/23-risograph.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/23-risograph.png",
+      "sha256": "63c5d8822961ba2cc88205a45fb3994ae184390699cb79c4c4e5f5d045479f96"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/24-milk-porcelain.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/24-milk-porcelain.png",
+      "sha256": "4f0432c1d2a23105f6e16f1086f7518051a6fa6308b2e719fdc0e754dbed6e30"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/25-window-light.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/25-window-light.png",
+      "sha256": "40d4ea6f98ba11dc9ca1844cf6ccc4898a56f19b0edd6c323ef23b2fb997b1a4"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/26-midcentury-home.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/26-midcentury-home.png",
+      "sha256": "015656aca89d148d71d96d19df7c9baf8e2caa083ed6315833f7ca2b0748721a"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/27-horizon.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/27-horizon.png",
+      "sha256": "808ad0fe2977c928721f0ffab35882f44aed1e50781ffcb99295fa3db0d0316f"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/28-archive-tabs.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/28-archive-tabs.png",
+      "sha256": "0efe479249e9c6c51c81a155059b093d5c61c950dad5dd806ac1349b1c13126c"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/29-blind-emboss.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/29-blind-emboss.png",
+      "sha256": "c5b00d12485dac0c0407e8261aafc613d0febc0181dc02d5714c1225be3d9280"
+    },
+    {
+      "copy": "research/letopis-thirty-styles-2026-11-29/30-woven-home.png",
+      "canonical": "output/album-warm/letopis-thirty-2026-11-29/30-woven-home.png",
+      "sha256": "6a24460cdb400659c0358b4dbc7d07b6e320faebe0010bd4e2d426e66303c302"
+    },
+    {
+      "copy": "research/letopis-paper-concepts-2026-11-29/01-warm-blue.png",
+      "canonical": "output/album-warm/letopis-paper-three-2026-11-29/01-warm-blue.png",
+      "sha256": "6e9e4c5e45ed919847c3bdb104956c5dddfc22b6c6f4afdd2a16e4f02170d581"
+    },
+    {
+      "copy": "research/letopis-paper-concepts-2026-11-29/02-documentary-red.png",
+      "canonical": "output/album-warm/letopis-paper-three-2026-11-29/02-documentary-red.png",
+      "sha256": "7ce1acd2f256e7694b833a3347e29caa51cd0a0c5980bdd30a499a86712407ff"
+    },
+    {
+      "copy": "research/letopis-paper-concepts-2026-11-29/03-quiet-collage.png",
+      "canonical": "output/album-warm/letopis-paper-three-2026-11-29/03-quiet-collage.png",
+      "sha256": "9ef88ab02cf5e20111adc0e56fca50b2088a6914624abc5bd2d8ec268208fae8"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "number": 45,
+  "source": "image_gen built-in",
+  "inputRole": "Generated concept45 hero background correction",
+  "reason": "Remove book-like central fold",
+  "prompt": "Use case: precise-object-edit of a website mockup. Correct ONLY the background paper stage in the UPPER HERO of the supplied full-page concept \"45 / Бумажная сцена\".\nCURRENT PROBLEM: two cream panels meet into a central V fold and suggest an open standing book. Eliminate that visual association completely.\nREPLACE IT WITH: a strictly FRONT-ON flat composition of THREE separate parallel rectangular sheets: one small pale sky-blue rectangle behind the photo at top right, one sand rectangle offset straight down and right behind it, and the existing broad warm off-white webpage background. Every sheet's edges are vertical/horizontal, parallel to screen. Gentle shallow cast shadow only. No central hinge, V, fold, perspective, spine, wedge, arch, curvature, page thickness, open book or card. The family photograph itself also FRONT-ON, perfectly rectangular and not angled.\nKEEP: full 1024x1536 portrait website with first2sections, all existing clear Russian text verbatim, small top45label, original family people/faces, Nikolay portrait, bridge photograph, all dates1931-2019, chocolate typography, navigation, hierarchy, buttons and lower memorial. Preserve the existing beautiful scale and legibility. Only adjust upper background panels and photo plane angle to remove book-like perspective. Do not add extra decor or text."
+}

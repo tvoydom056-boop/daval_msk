@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-29",
+  "before": {
+    "branch": "site/unified-work",
+    "media_files": 1686,
+    "unique_media": 1438,
+    "kinds": {
+      "image": 1419,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "after": {
+    "branch": "site/unified-work",
+    "media_files": 1696,
+    "unique_media": 1448,
+    "kinds": {
+      "image": 1429,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "preservedCanonicalPaths": 1438,
+  "missing": [],
+  "identicalCanonicalEntries": 1438,
+  "changedCanonicalEntries": [],
+  "addedUniqueCount": 10,
+  "requestedCategoryCount": 5,
+  "requestedNumbers": [
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "requestedPngShaVerified": true,
+  "addedRequestedPaths": [
+    "output/album-warm/letopis-panel-five-2026-11-29/51-facing-windows.png",
+    "output/album-warm/letopis-panel-five-2026-11-29/52-blue-quarter.png",
+    "output/album-warm/letopis-panel-five-2026-11-29/53-route-home.png",
+    "output/album-warm/letopis-panel-five-2026-11-29/54-build-a-home.png",
+    "output/album-warm/letopis-panel-five-2026-11-29/55-yard-letters.png"
+  ],
+  "addedParallelEntries": [
+    {
+      "path": "concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/11-sweet-days.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/11-sweet-days.png",
+      "title": "11 sweet days",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3233794,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/12-outdoor-memories.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/12-outdoor-memories.png",
+      "title": "12 outdoor memories",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3303518,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/13-family-zine.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/13-family-zine.png",
+      "title": "13 family zine",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3304921,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/14-acetate-windows.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/14-acetate-windows.png",
+      "title": "14 acetate windows",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3082204,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/15-mosaic-moments.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/assets/concepts/rectangular-fifteen-20261129/15-mosaic-moments.png",
+      "title": "15 mosaic moments",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3267519,
+      "kind": "image"
+    }
+  ],
+  "categoryChanges": {
+    "Летопись: пять историй двора": {
+      "before": 0,
+      "after": 5
+    },
+    "Онлайн-альбомы": {
+      "before": 196,
+      "after": 201
+    }
+  }
+}

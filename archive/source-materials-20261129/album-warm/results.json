@@ -1,0 +1,202 @@
+{
+  "startedAt": "2026-11-28T15:14:34.425Z",
+  "url": "http://127.0.0.1:8773/concepts/online-albums/",
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      320,
+      740
+    ]
+  ],
+  "sourceHashes": {
+    "index.html": "51094fedb416b9b2328a078965489b6ff9569d933707d9bc6c9f8ba629aaafff",
+    "styles.css": "6d36948fccd4543881548283287ada11a44fcdd8260c07fc299ae6bc1dee8029",
+    "app.js": "80154847ae4324051c16a1ee634aabfae35069707a5b1a1fd2acc06a803e7656",
+    "media-manifest.json": "dfec58f60a2bfe486d167e356586a5cd163d17cd1e2edc7bab7b83cae2e3d57a"
+  },
+  "checks": [
+    {
+      "name": "layout 1440x900",
+      "status": "PASS",
+      "durationMs": 1185,
+      "geometry": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "h1Count": 1,
+        "brokenImages": [],
+        "missingAlts": []
+      }
+    },
+    {
+      "name": "layout 1024x768",
+      "status": "PASS",
+      "durationMs": 759,
+      "geometry": {
+        "scrollWidth": 1024,
+        "clientWidth": 1024,
+        "h1Count": 1,
+        "brokenImages": [],
+        "missingAlts": []
+      }
+    },
+    {
+      "name": "layout 768x1024",
+      "status": "PASS",
+      "durationMs": 799,
+      "geometry": {
+        "scrollWidth": 768,
+        "clientWidth": 768,
+        "h1Count": 1,
+        "brokenImages": [],
+        "missingAlts": []
+      }
+    },
+    {
+      "name": "layout 375x812",
+      "status": "PASS",
+      "durationMs": 1306,
+      "geometry": {
+        "scrollWidth": 375,
+        "clientWidth": 375,
+        "h1Count": 1,
+        "brokenImages": [],
+        "missingAlts": []
+      }
+    },
+    {
+      "name": "layout 320x740",
+      "status": "PASS",
+      "durationMs": 894,
+      "geometry": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "h1Count": 1,
+        "brokenImages": [],
+        "missingAlts": []
+      }
+    },
+    {
+      "name": "mobile menu: open, Escape and anchor close",
+      "status": "PASS",
+      "durationMs": 166
+    },
+    {
+      "name": "album travel: three pages, edge buttons, Escape and focus",
+      "status": "PASS",
+      "durationMs": 1565,
+      "title": "Где-то у моря",
+      "pages": 3
+    },
+    {
+      "name": "album family: three pages, edge buttons, Escape and focus",
+      "status": "PASS",
+      "durationMs": 1330,
+      "title": "Когда мы рядом",
+      "pages": 3
+    },
+    {
+      "name": "album archive: three pages, edge buttons, Escape and focus",
+      "status": "PASS",
+      "durationMs": 1366,
+      "title": "Всё началось до нас",
+      "pages": 3
+    },
+    {
+      "name": "albums have distinct titles",
+      "status": "PASS",
+      "durationMs": 0
+    },
+    {
+      "name": "reader close button and desktop layout",
+      "status": "PASS",
+      "durationMs": 1030
+    },
+    {
+      "name": "native FAQ disclosures",
+      "status": "PASS",
+      "durationMs": 289
+    },
+    {
+      "name": "media slots show and hide their labels",
+      "status": "PASS",
+      "durationMs": 65,
+      "labelsShown": 8
+    },
+    {
+      "name": "brief rejects empty and whitespace notes with an accessible error",
+      "status": "PASS",
+      "durationMs": 320
+    },
+    {
+      "name": "brief renders HTML literally, stays local and downloads a text file",
+      "status": "PASS",
+      "durationMs": 188,
+      "downloadFilename": "idea-alboma.txt"
+    },
+    {
+      "name": "brief does not write browser storage",
+      "status": "PASS",
+      "durationMs": 4
+    },
+    {
+      "name": "reduced motion keeps content and album controls usable",
+      "status": "PASS",
+      "durationMs": 1212
+    },
+    {
+      "name": "without JavaScript, photographs, text and native FAQ remain available",
+      "status": "PASS",
+      "durationMs": 1576
+    },
+    {
+      "name": "no network writes, failed resources or console errors",
+      "status": "PASS",
+      "durationMs": 0
+    },
+    {
+      "name": "tested source files stayed unchanged during the run",
+      "status": "PASS",
+      "durationMs": 1
+    }
+  ],
+  "failures": [],
+  "consoleErrors": [],
+  "warnings": [],
+  "badResponses": [],
+  "networkWrites": [],
+  "websocketMessages": [],
+  "storageWrites": [],
+  "screenshots": [
+    "previews/hero-1440.png",
+    "previews/hero-375.png",
+    "previews/full-375.png",
+    "previews/reader-travel-375.png",
+    "previews/reader-travel-1440.png",
+    "previews/no-js-375.png"
+  ],
+  "head": "5af1c8e43ac7c8182efcc88456fc01e7bf37e3b4",
+  "browser": "158.0.4370.45",
+  "sourceHashesAfter": {
+    "index.html": "51094fedb416b9b2328a078965489b6ff9569d933707d9bc6c9f8ba629aaafff",
+    "styles.css": "6d36948fccd4543881548283287ada11a44fcdd8260c07fc299ae6bc1dee8029",
+    "app.js": "80154847ae4324051c16a1ee634aabfae35069707a5b1a1fd2acc06a803e7656",
+    "media-manifest.json": "dfec58f60a2bfe486d167e356586a5cd163d17cd1e2edc7bab7b83cae2e3d57a"
+  },
+  "finishedAt": "2026-11-28T15:14:51.376Z",
+  "status": "PASS"
+}

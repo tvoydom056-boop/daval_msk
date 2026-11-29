@@ -1,0 +1,5 @@
+{
+  "id": "26-surreal-door",
+  "source": "<local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-0f3520c7-1bc1-4e8a-bb76-abb81f7c56fe.png",
+  "output_hint": "Generated images are saved to <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3 as <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-0f3520c7-1bc1-4e8a-bb76-abb81f7c56fe.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+}

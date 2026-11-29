@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-28",
+  "method": "CUA, in-app browser, real local gallery",
+  "url": "http://127.0.0.1:8794/?view=occasion-sites#grid",
+  "scope": "Image catalog only; PNG site interfaces are static artwork",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "cards": 10,
+      "columns": 2,
+      "documentScrollWidth": 1425,
+      "overflow": false,
+      "allImageNaturalSizes": [
+        1024,
+        1536
+      ],
+      "objectFit": "contain"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "columns": 1,
+      "documentScrollWidth": 360,
+      "overflow": false
+    }
+  ],
+  "checks": {
+    "searchNewYearReturns2": true,
+    "clearSearchRestores10": true,
+    "all10ModalImagesVisited": true,
+    "modalWraps10To1": true,
+    "modalImageNaturalSizes": [
+      1024,
+      1536
+    ],
+    "escapeCloses": true,
+    "focusRestoredToFirstFigure": true,
+    "consoleErrorCount": 0,
+    "consoleWarnCount": 0,
+    "viewportOverrideReset": true,
+    "deliverableTabMarked": true
+  },
+  "visualReview": {
+    "all10FullImagesViewed": true,
+    "desktopGalleryViewed": true,
+    "mobileModalViewed": true
+  },
+  "limitations": [
+    "No standalone Playwright browser run; module unavailable",
+    "No application build or tests; product code unchanged",
+    "Does not verify live navigation or audio inside generated PNGs"
+  ]
+}

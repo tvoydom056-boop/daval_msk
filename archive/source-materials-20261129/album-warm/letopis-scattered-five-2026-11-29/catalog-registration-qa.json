@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29",
+  "catalog": "assets/collections/catalog.json",
+  "backup": "catalog.before-retro-sprites.json",
+  "beforeSha256": "6f9869ce065dd38ea0c23244411362b60f4443c668936b56d2397249f26f3d44",
+  "afterSha256": "18e4774b196d2b7208a57e52ac53597a8fdbffbc5f49666a8ce4ef79ee7e7a01",
+  "countBefore": 216,
+  "countAfter": 222,
+  "catalogCountMatchesItems": true,
+  "categoriesBefore": 16,
+  "categoriesAfter": 17,
+  "newCategory": "letopis-retro-sprites",
+  "newIds": [
+    "c231",
+    "c232",
+    "c233",
+    "c234",
+    "c235",
+    "c236"
+  ],
+  "oldItemsUnchanged": true,
+  "oldCategoriesUnchanged": true,
+  "allOtherTopFieldsUnchangedExceptCountUpdatedAt": true,
+  "planningFieldsUnchanged": {
+    "planned_total": true,
+    "approved_expansion_count": true,
+    "deferred_count": true,
+    "original_plan_total": true
+  },
+  "concurrentByteCheckBeforeWrite": "PASS",
+  "reusedIdsUnchanged": [
+    "c099",
+    "c100",
+    "c105",
+    "c106"
+  ],
+  "newPhysicalFiles": 6,
+  "profileReferenceCount": 10
+}

@@ -1,0 +1,4 @@
+Идея моего альбома
+О семье или событии
+
+<img src=x onerror="window.__albumQAInjected=1"> Наше лето <em>вместе</em>

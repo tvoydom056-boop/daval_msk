@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-29",
+  "status": "Пять ярких читаемых статичных концептов в стилистике ризографа, без голосовых, плееров и волн.",
+  "audio": false,
+  "entries": [
+    {
+      "number": 1,
+      "id": "01-birthday-cobalt",
+      "title": "Сегодня твой день",
+      "theme": "День рождения",
+      "variant": "А",
+      "file": "01-birthday-cobalt.png",
+      "direction": "Кобальт и оранжевый, крупный портрет и свободные поля"
+    },
+    {
+      "number": 2,
+      "id": "02-travel-turquoise",
+      "title": "Едем за историями",
+      "theme": "Путешествия",
+      "variant": "А",
+      "file": "02-travel-turquoise.png",
+      "direction": "Бирюза и лимонный, путевой журнал с крупными фотографиями"
+    },
+    {
+      "number": 3,
+      "id": "03-valentine-coral",
+      "title": "Хорошо, что мы есть",
+      "theme": "14 февраля",
+      "variant": "А",
+      "file": "03-valentine-coral.png",
+      "direction": "Коралловый и малиновый, романтический зин с простыми фотопарами"
+    },
+    {
+      "number": 4,
+      "id": "04-graduation-lime",
+      "title": "Большое начинается",
+      "theme": "Выпускной",
+      "variant": "А",
+      "file": "04-graduation-lime.png",
+      "direction": "Лайм и ультрамарин, чистый выпускной фотозин"
+    },
+    {
+      "number": 5,
+      "id": "05-new-year-orange",
+      "title": "Этот год был нашим",
+      "theme": "Новый год",
+      "variant": "А",
+      "file": "05-new-year-orange.png",
+      "direction": "Мандариновый и синий, праздничный фотоплакат без лишнего декора"
+    }
+  ]
+}

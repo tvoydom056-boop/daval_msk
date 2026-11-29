@@ -16,7 +16,21 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nThree rectangular prints: broad garden scene on lower LEFT, two tiny vertical details of child carrying berries and adult hands above RIGHT. Warm gingham fabric islands, dusty-rose/ochre scraps and lace, not blue quilt. Keep photo footprints quite different from original diagonal rounded islands. Title upperleft, sparse embroidered leaf.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true,
+      "edits": [
+        {
+          "tool": "OpenAI built-in imagegen",
+          "prompt": "Use Image1 as the precise edit target. Preserve the COMPLETE existing open book, every photograph, face, hand, pose, material, collage placement, lighting, binding, margins, dimensions and camera. Correct ONLY the title lettering currently repeating the album's cover title. Remove all existing title words and replace them with EXACTLY the short Russian page title «Собираем лето». Render it in the same raised cream embroidered lettering on the existing cloth title patch. Fit the complete title comfortably within its existing leaf, at least60px clear of the center gutter x768; use two lines if needed, no cut letters. All old title words must disappear. Do NOT change the photographic scenes, expressions, photo counts, book geometry, fabric, paper, decor or background. No extra text or new objects.",
+          "references": [
+            "concepts/online-albums/styles/assets/book-pages-20261129/revisions/striped-summer--02-v1.png"
+          ],
+          "source": "revisions/striped-summer--02-v2.png",
+          "replaces": "revisions/striped-summer--02-v1.png",
+          "accepted": true
+        }
+      ],
+      "actualSceneCount": 3,
+      "sourceSha256": "31c561886edaee08863bd2b8d15c139ec713beab8b7b6973b2b97656239f11b0"
     },
     {
       "id": "striped-summer--03",
@@ -32,7 +46,21 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nOne full-length printed-photo CUTOUT of a quietly standing child in rubber boots wholly on RIGHT, one small RECTANGULAR reflection/puddle detail lower LEFT. Left main area is gingham and rust/cream patches with a simple stitched umbrella outline and title. Two scenes, no circular photo frames or row of portraits.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true,
+      "edits": [
+        {
+          "tool": "OpenAI built-in imagegen",
+          "prompt": "Use Image1 as the precise edit target. Preserve the COMPLETE existing open book, every photograph, face, hand, pose, material, collage placement, lighting, binding, margins, dimensions and camera. Correct ONLY the title lettering currently repeating the album's cover title. Remove all existing title words and replace them with EXACTLY the short Russian page title «После дождя». Render it in the same raised cream embroidered lettering on the existing cloth title patch. Fit the complete title comfortably within its existing leaf, at least60px clear of the center gutter x768; use two lines if needed, no cut letters. All old title words must disappear. Do NOT change the photographic scenes, expressions, photo counts, book geometry, fabric, paper, decor or background. No extra text or new objects. One additional precise montage correction on the RIGHT leaf only: the girl standing in rubber boots must be a true isolated printed-photo FIGURE CUTOUT with a thin cream paper outline, placed on the same patchwork CLOTH field. Remove the photographic trees/house/grass/puddle background surrounding her body from that large wavy photo window; fill that area with matching warm gingham/linen patchwork cloth. Keep her complete body, original face, coat, skirt and boots as a single intact cutout, the small rectangular reflection photo lowerLEFT unchanged. This child-cutout silhouette is intentional.",
+          "references": [
+            "concepts/online-albums/styles/assets/book-pages-20261129/revisions/striped-summer--03-v1.png"
+          ],
+          "source": "revisions/striped-summer--03-v2.png",
+          "replaces": "revisions/striped-summer--03-v1.png",
+          "accepted": true
+        }
+      ],
+      "actualSceneCount": 2,
+      "sourceSha256": "da613cc9917f195570cd9d7d486701cc1a01365a5042043f312edff270679286"
     },
     {
       "id": "striped-summer--04",
@@ -48,7 +76,21 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nONE broad rectangular photograph wholly on LEFT of grandmother and child sitting quietly under apple tree, thoughtful closed lips, loose sunlight not golden glare. RIGHT mostly vacant patched cloth with one folded calico corner and short title. No extra photograph; strong quiet horizontal emphasis.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true,
+      "edits": [
+        {
+          "tool": "OpenAI built-in imagegen",
+          "prompt": "Use Image1 as the precise edit target. Preserve the COMPLETE existing open book, every photograph, face, hand, pose, material, collage placement, lighting, binding, margins, dimensions and camera. Correct ONLY the title lettering currently repeating the album's cover title. Remove all existing title words and replace them with EXACTLY the short Russian page title «В тени яблони». Render it in the same raised cream embroidered lettering on the existing cloth title patch. Fit the complete title comfortably within its existing leaf, at least60px clear of the center gutter x768; use two lines if needed, no cut letters. All old title words must disappear. Do NOT change the photographic scenes, expressions, photo counts, book geometry, fabric, paper, decor or background. No extra text or new objects.",
+          "references": [
+            "concepts/online-albums/styles/assets/book-pages-20261129/revisions/striped-summer--04-v1.png"
+          ],
+          "source": "revisions/striped-summer--04-v2.png",
+          "replaces": "revisions/striped-summer--04-v1.png",
+          "accepted": true
+        }
+      ],
+      "actualSceneCount": 1,
+      "sourceSha256": "098e806dbe5e2bdf57cac2462fd5f26237b4b51412169c8a3f3dd55cfdac3df3"
     },
     {
       "id": "striped-summer--05",
@@ -64,7 +106,35 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nTWO rectangular photographs: huge low view of muddy bare feet and wicker shoes on LEFT; small upper RIGHT portrait father carrying tired child home with neutral faces. Title lower RIGHT on a broad cream fabric swatch, roomy ochre/rose patchwork and one loose stitch. No many flowers, no repeating tree.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true,
+      "edits": [
+        {
+          "tool": "OpenAI built-in imagegen",
+          "prompt": "Use Image1 as the precise edit target. Preserve the COMPLETE existing open book, every photograph, face, hand, pose, material, collage placement, lighting, binding, margins, dimensions and camera. Correct ONLY the title lettering currently repeating the album's cover title. Remove all existing title words and replace them with EXACTLY the short Russian page title «Домой босиком». Render it in the same raised cream embroidered lettering on the existing cloth title patch. Fit the complete title comfortably within its existing leaf, at least60px clear of the center gutter x768; use two lines if needed, no cut letters. All old title words must disappear. Do NOT change the photographic scenes, expressions, photo counts, book geometry, fabric, paper, decor or background. No extra text or new objects.",
+          "references": [
+            "concepts/online-albums/styles/assets/book-pages-20261129/revisions/striped-summer--05-v1.png"
+          ],
+          "source": "revisions/striped-summer--05-v2.png",
+          "replaces": "revisions/striped-summer--05-v1.png",
+          "accepted": true
+        }
+      ],
+      "actualSceneCount": 2,
+      "sourceSha256": "1ea95e01a3b50a87e0745e46f432ea4e22156eb10d208f71cabeb950ae45c32e"
     }
-  ]
+  ],
+  "visualReview": {
+    "status": "PASS",
+    "reviewer": "root individual native-image review",
+    "reviewedNewPages": 4,
+    "userApproval": false,
+    "checks": [
+      "distinctcomposition",
+      "wholebook",
+      "quietfaces",
+      "legibletitle",
+      "safegutter"
+    ],
+    "contactPending": true
+  }
 }

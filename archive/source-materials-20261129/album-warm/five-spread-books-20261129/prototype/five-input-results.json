@@ -1,0 +1,517 @@
+{
+  "frames": [
+    {
+      "width": 1440,
+      "direction": "next",
+      "from": 1,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/art-20261129/full/first-stitches.webp"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--02",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "direction": "next",
+      "from": 2,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--02",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--03",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "direction": "next",
+      "from": 3,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--03",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--04",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "direction": "next",
+      "from": 4,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--04",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--05",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "direction": "prev",
+      "from": 5,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--05",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--04",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "direction": "prev",
+      "from": 4,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--04",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--03",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "direction": "prev",
+      "from": 3,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--03",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--02",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "direction": "prev",
+      "from": 2,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--02",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/art-20261129/full/first-stitches.webp"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "direction": "next",
+      "from": 1,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/art-20261129/full/first-stitches.webp"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--02",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "direction": "next",
+      "from": 2,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--02",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--03",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "direction": "next",
+      "from": 3,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--03",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--04",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "direction": "next",
+      "from": 4,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--04",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--05",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "direction": "prev",
+      "from": 5,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--05",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--04",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "direction": "prev",
+      "from": 4,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--04",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--03",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "direction": "prev",
+      "from": 3,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--03",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches--02",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "direction": "prev",
+      "from": 2,
+      "shell": "none",
+      "faces": [
+        {
+          "face": "front",
+          "spread": "first-stitches--02",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png"
+        },
+        {
+          "face": "back",
+          "spread": "first-stitches",
+          "src": "http://127.0.0.1:8773/concepts/online-albums/styles/assets/art-20261129/full/first-stitches.webp"
+        }
+      ],
+      "styles": [
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        },
+        {
+          "s": "preserve-3d",
+          "opacity": "1",
+          "filter": "none",
+          "overflow": "visible"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-28",
+  "status": "Статичные визуальные концепты. Сайты и аудиоплееры не реализованы.",
+  "entries": [
+    {
+      "number": 1,
+      "id": "01-birthday-a",
+      "title": "Твоё лето внутри",
+      "theme": "День рождения",
+      "variant": "А",
+      "file": "01-birthday-a.png",
+      "direction": "Терракотовые вырезки, домашний альбом, ромашки"
+    },
+    {
+      "number": 2,
+      "id": "02-birthday-b",
+      "title": "Все звёзды для тебя",
+      "theme": "День рождения",
+      "variant": "Б",
+      "file": "02-birthday-b.png",
+      "direction": "Синяя ткань, бумажное солнце, звёзды и походы"
+    },
+    {
+      "number": 3,
+      "id": "03-valentine-a",
+      "title": "Ты - моё любимое место",
+      "theme": "14 февраля",
+      "variant": "А",
+      "file": "03-valentine-a.png",
+      "direction": "Светлый льняной альбом, гербарий и письма"
+    },
+    {
+      "number": 4,
+      "id": "04-valentine-b",
+      "title": "Из всех совпадений - ты",
+      "theme": "14 февраля",
+      "variant": "Б",
+      "file": "04-valentine-b.png",
+      "direction": "Бордовая бумага, плёночные фото и конверты"
+    },
+    {
+      "number": 5,
+      "id": "05-wedding-a",
+      "title": "Этот день останется с нами",
+      "theme": "Свадьба",
+      "variant": "А",
+      "file": "05-wedding-a.png",
+      "direction": "Оливковый переплёт, полевые цветы и тёплый свет"
+    },
+    {
+      "number": 6,
+      "id": "06-wedding-b",
+      "title": "Наше маленькое кино",
+      "theme": "Свадьба",
+      "variant": "Б",
+      "file": "06-wedding-b.png",
+      "direction": "Фотоархив, контактные листы и тёмный картон"
+    },
+    {
+      "number": 7,
+      "id": "07-travel-a",
+      "title": "Все дороги ведут к нам",
+      "theme": "Путешествия",
+      "variant": "А",
+      "file": "07-travel-a.png",
+      "direction": "Красный путевой архив, папки, билеты и марки"
+    },
+    {
+      "number": 8,
+      "id": "08-travel-b",
+      "title": "Куда глаза, туда и мы",
+      "theme": "Путешествия",
+      "variant": "Б",
+      "file": "08-travel-b.png",
+      "direction": "Голубая тетрадь, карта и фото-гармошка"
+    },
+    {
+      "number": 9,
+      "id": "09-new-year-a",
+      "title": "Самое тёплое - рядом",
+      "theme": "Новый год",
+      "variant": "А",
+      "file": "09-new-year-a.png",
+      "direction": "Хвойная ткань, красная клетка и семейный альбом"
+    },
+    {
+      "number": 10,
+      "id": "10-new-year-b",
+      "title": "Загадай наше завтра",
+      "theme": "Новый год",
+      "variant": "Б",
+      "file": "10-new-year-b.png",
+      "direction": "Синий зимний альбом, снежинки и бумажные звёзды"
+    }
+  ]
+}

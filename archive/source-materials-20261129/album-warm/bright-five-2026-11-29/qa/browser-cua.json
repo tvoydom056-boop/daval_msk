@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "method": "CUA live in-app browser",
+  "url": "http://127.0.0.1:8794/?view=bright-five#grid",
+  "scope": "Catalog of five static image concepts",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "cards": 5,
+      "columns": 2,
+      "scrollWidth": 1425,
+      "overflow": false,
+      "allImageNaturalSizes": [
+        1024,
+        1536
+      ],
+      "objectFit": "contain"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "columns": 1,
+      "scrollWidth": 360,
+      "overflow": false
+    }
+  ],
+  "checks": {
+    "searchGraduationReturns1": true,
+    "clearSearchReturns5": true,
+    "all5ModalImagesVisited": true,
+    "wrap5To1": true,
+    "escapeCloses": true,
+    "focusRestoredTo01Figure": true,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "viewportReset": true,
+    "tabMarkedDeliverable": true
+  },
+  "imageVisualChecks": {
+    "all5FullPNGsViewed": true,
+    "noVoiceNavigation": true,
+    "noPlayerControls": true,
+    "noWaveforms": true,
+    "noEmptyAudioPlaceholder": true,
+    "shortNotesAndLargeHeadings": true,
+    "mobileBirthdayEnlargementViewed": true
+  },
+  "limitations": "Static PNGs only; no live product HTML type/reflow or site interaction verification."
+}

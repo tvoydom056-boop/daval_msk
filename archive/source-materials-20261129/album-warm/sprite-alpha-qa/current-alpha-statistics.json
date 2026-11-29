@@ -1,0 +1,306 @@
+[
+  {
+    "name": "calico-memory",
+    "sha256": "fa7e456e76e3106145d1979790f426fe9280d3ad8fdd8efa095aeafdfbd7a035",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 63.81,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.05,
+    "cellMarginsAtA16": [
+      62,
+      23,
+      49,
+      105,
+      59,
+      40
+    ],
+    "frameHole": {
+      "alpha": [
+        0,
+        1
+      ],
+      "mean": 0.04
+    },
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "childhood",
+    "sha256": "0b196d17772c95ef311cfd187f65930789b71b9045914c9948777605f2fcbda4",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 38.26,
+    "emptyTopBandAlpha": [
+      0,
+      2
+    ],
+    "emptyTopBandMean": 0.4,
+    "cellMarginsAtA16": [
+      38,
+      39,
+      59,
+      41,
+      68,
+      20
+    ],
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "cutout-home",
+    "sha256": "94751d357fda4ac614f28f852dad1df5d6cb8cf7871d62d3c32c820ca0861d63",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 42.36,
+    "emptyTopBandAlpha": [
+      0,
+      2
+    ],
+    "emptyTopBandMean": 0.64,
+    "cellMarginsAtA16": [
+      47,
+      44,
+      16,
+      31,
+      83,
+      92
+    ],
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "family-celebration",
+    "sha256": "cb1ad024eeb883fba1516f5c62c76d9ad4e91e9467de2ecc0e26a3e97667a1d5",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 56.96,
+    "emptyTopBandAlpha": [
+      0,
+      10
+    ],
+    "emptyTopBandMean": 2.57,
+    "cellMarginsAtA16": [
+      42,
+      41,
+      37,
+      86,
+      30,
+      53
+    ],
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "house-stories",
+    "sha256": "74a1f06c2c10dfb8e00ffed520b9d307b5db985cabe0a284783f62568e5de498",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 68.16,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.07,
+    "cellMarginsAtA16": [
+      48,
+      48,
+      29,
+      13,
+      67,
+      50
+    ],
+    "windowHole": {
+      "alpha": [
+        0,
+        1
+      ],
+      "mean": 0.02
+    },
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "letters-home",
+    "sha256": "5667752512f9ce16688f3c51df89bbcd3fb93710ccdaf5aac74192fa9b621200",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 64.04,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.01,
+    "cellMarginsAtA16": [
+      14,
+      1,
+      38,
+      60,
+      50,
+      43
+    ],
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "light-on-dark",
+    "sha256": "420773389719fbb4ea4ed8c2bc47268d463be4cd623b260e4170c7eed7bb43bb",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 65.74,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.09,
+    "cellMarginsAtA16": [
+      69,
+      39,
+      23,
+      25,
+      104,
+      23
+    ],
+    "frameHole": {
+      "alpha": [
+        0,
+        2
+      ],
+      "mean": 0.76
+    },
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "little-treasures",
+    "sha256": "4948dc26c52f45a3bc216bd74bd77569ba75d4ace6836c9d07f7b1a5a9e643cf",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 58.09,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.01,
+    "cellMarginsAtA16": [
+      33,
+      37,
+      78,
+      29,
+      47,
+      59
+    ],
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "mothers-recipes",
+    "sha256": "1ceb39b05e40a80c410d621e1ee2693bef7958727c0ff39716692636543906a5",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 67.2,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.0,
+    "cellMarginsAtA16": [
+      39,
+      30,
+      42,
+      62,
+      55,
+      80
+    ],
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "photo-box",
+    "sha256": "0891fcee92427c159c9df4fa106bc5740270e7884e6cbad5ec6b7dc3d9bca67f",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 65.87,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.0,
+    "cellMarginsAtA16": [
+      83,
+      25,
+      53,
+      34,
+      45,
+      58
+    ],
+    "frameHole": {
+      "alpha": [
+        0,
+        1
+      ],
+      "mean": 0.0
+    },
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "starry-childhood",
+    "sha256": "3368fea9657ab0d531690cc163bf2b755214ad4a8097600e6c80d652591df606",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 74.73,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.02,
+    "cellMarginsAtA16": [
+      42,
+      59,
+      72,
+      71,
+      36,
+      42
+    ],
+    "sourceUnchangedDuringQA": true
+  },
+  {
+    "name": "travel-notes",
+    "sha256": "314aa7ebc4e01cb3e0ae26a56c1eca0e85eeefe00cc2411347dc0560357940b8",
+    "alpha": [
+      0,
+      254
+    ],
+    "zeroPercent": 68.71,
+    "emptyTopBandAlpha": [
+      0,
+      1
+    ],
+    "emptyTopBandMean": 0.0,
+    "cellMarginsAtA16": [
+      36,
+      47,
+      25,
+      46,
+      61,
+      32
+    ],
+    "sourceUnchangedDuringQA": true
+  }
+]

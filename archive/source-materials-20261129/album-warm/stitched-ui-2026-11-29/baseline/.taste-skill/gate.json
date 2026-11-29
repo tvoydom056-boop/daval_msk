@@ -1,0 +1,108 @@
+{
+  "start": "2026-11-28T18:32:41.031Z",
+  "round": 0,
+  "idle": 0,
+  "errors": 0,
+  "status": "pass",
+  "history": [
+    {
+      "at": "2026-11-28T18:34:23.541Z",
+      "mode": "manual",
+      "status": "pass",
+      "fails": 0,
+      "round": 0,
+      "reused": false,
+      "stopHookActive": false
+    }
+  ],
+  "max": 3,
+  "marker": {
+    "page": "index.html",
+    "url": null,
+    "root": null,
+    "kind": "service",
+    "category": "онлайн-альбомы",
+    "primary": "Собрать альбом",
+    "rounds": 3,
+    "start": "2026-11-28T18:32:41.031Z",
+    "by": "gate.mjs --start"
+  },
+  "manual": true,
+  "fp": "a17ba67fd28237e0",
+  "page": "index.html",
+  "found": {
+    "fails": [],
+    "warns": [
+      {
+        "check": "scroll-reveal",
+        "where": "section#details > div.wrap > div.detail-layout > figure.detail-photograph.develop",
+        "msg": "starts an animation (1.6 s) the moment it is scrolled into view (an IntersectionObserver) on img (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+        "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "copy-headline",
+        "where": "h1#hero-title \"Онлайн-альбомы для близких.\"",
+        "msg": "\"Онлайн-альбомы для близких.\": no category known to check it against (pass --category, or write the <title> as \"Name: what it is for whom\")",
+        "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "links",
+        "where": "div.hero-text > div.hero-intro > div.button-row.btn-row > a.button.btn \"Собрать альбом\"",
+        "msg": "\"Собрать альбом\" goes to #start, in the footer",
+        "fix": "point every link at a real section, page or file",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "links",
+        "where": "div.wrap > div.detail-layout > div.detail-copy > a.text-link.link \"Рассказать свою историю\"",
+        "msg": "\"Рассказать свою историю\" goes to #start, in the footer",
+        "fix": "point every link at a real section, page or file",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "links",
+        "where": "section#process > div.wrap.g2 > div.process-overview > a.text-link.link \"Составить заметку\"",
+        "msg": "\"Составить заметку\" goes to #start, in the footer",
+        "fix": "point every link at a real section, page or file",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "skip-link",
+        "where": "header.site-header.nav > div.wrap.header-inner > a.skip-link \"К содержимому\"",
+        "msg": "the first Tab stop is \"К содержимому\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+        "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      }
+    ],
+    "crashed": [],
+    "seconds": {
+      "consistency": 87,
+      "layout": 15
+    }
+  },
+  "open": [],
+  "waived": [],
+  "warnCount": 6,
+  "at": "2026-11-28T18:34:23.542Z"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "50-two-perspectives",
+  "source": "<local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-9eb6d244-39ad-43c8-b752-364f9b7f0fb4.png",
+  "output_hint": "Generated images are saved to <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3 as <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-9eb6d244-39ad-43c8-b752-364f9b7f0fb4.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+}

@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-29",
+  "before": {
+    "branch": "site/unified-work",
+    "media_files": 1696,
+    "unique_media": 1448,
+    "kinds": {
+      "image": 1429,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "after": {
+    "branch": "site/unified-work",
+    "media_files": 1701,
+    "unique_media": 1453,
+    "kinds": {
+      "image": 1434,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "preservedCanonicalPaths": 1448,
+  "missing": [],
+  "identicalCanonicalEntries": 1448,
+  "changedCanonicalEntries": [],
+  "addedUniqueCount": 5,
+  "requestedCategoryCount": 5,
+  "requestedNumbers": [
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "requestedPngShaVerified": true,
+  "addedRequestedPaths": [
+    "output/album-warm/letopis-sprite-five-2026-11-29/56-courtyard-on-sill.png",
+    "output/album-warm/letopis-sprite-five-2026-11-29/57-tram-of-memory.png",
+    "output/album-warm/letopis-sprite-five-2026-11-29/58-memory-kiosk.png",
+    "output/album-warm/letopis-sprite-five-2026-11-29/59-display-of-time.png",
+    "output/album-warm/letopis-sprite-five-2026-11-29/60-our-little-quarter.png"
+  ],
+  "addedParallelEntries": [],
+  "categoryChanges": {
+    "Летопись: двор в миниатюре": {
+      "before": 0,
+      "after": 5
+    }
+  }
+}

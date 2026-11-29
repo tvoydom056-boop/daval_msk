@@ -1,0 +1,5051 @@
+{
+  "startedAt": "2026-11-28T22:17:05.045Z",
+  "url": "http://127.0.0.1:8773/concepts/online-albums/",
+  "viewports": [
+    [
+      1440,
+      1300
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "sourceHashesBefore": {
+    "index.html": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+    "styles.css": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582",
+    "album.css": "c8e1535b439884e4b54733556e8609637a4d3aae13835dd4df5be099e880ccef",
+    "stitched-ui.css": "786f9c5eedf854d986bceede213871f0e3e541641f8196b0d8d782d9af4193a9",
+    "app.js": "f4ee5e5f4a0b0d6c263a3c357cc85edccd7a425cdb5e73f477132c32808e881a"
+  },
+  "servedCss": [
+    {
+      "viewport": "1440x1300",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/styles.css",
+      "sha256": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582"
+    },
+    {
+      "viewport": "1440x1300",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/motion/motion.css",
+      "sha256": "948bfb7192c908934206ef5776ac28bdd8c3499483d7347cbb24e7b6fb5c6810"
+    },
+    {
+      "viewport": "1440x1300",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/album.css",
+      "sha256": "c8e1535b439884e4b54733556e8609637a4d3aae13835dd4df5be099e880ccef"
+    },
+    {
+      "viewport": "1440x1300",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/stitched-ui.css",
+      "sha256": "786f9c5eedf854d986bceede213871f0e3e541641f8196b0d8d782d9af4193a9"
+    },
+    {
+      "viewport": "1440x1300",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/moments/picture-develops/moment.css",
+      "sha256": "953f260d8501a9b3fb621cbd0dbf99512457ed41365bfe1c8d74814d5af6968e"
+    },
+    {
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/styles.css",
+      "sha256": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582"
+    },
+    {
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/motion/motion.css",
+      "sha256": "948bfb7192c908934206ef5776ac28bdd8c3499483d7347cbb24e7b6fb5c6810"
+    },
+    {
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/album.css",
+      "sha256": "c8e1535b439884e4b54733556e8609637a4d3aae13835dd4df5be099e880ccef"
+    },
+    {
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/stitched-ui.css",
+      "sha256": "786f9c5eedf854d986bceede213871f0e3e541641f8196b0d8d782d9af4193a9"
+    },
+    {
+      "viewport": "1440x900",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/moments/picture-develops/moment.css",
+      "sha256": "953f260d8501a9b3fb621cbd0dbf99512457ed41365bfe1c8d74814d5af6968e"
+    },
+    {
+      "viewport": "1024x768",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/styles.css",
+      "sha256": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582"
+    },
+    {
+      "viewport": "1024x768",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/motion/motion.css",
+      "sha256": "948bfb7192c908934206ef5776ac28bdd8c3499483d7347cbb24e7b6fb5c6810"
+    },
+    {
+      "viewport": "1024x768",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/album.css",
+      "sha256": "c8e1535b439884e4b54733556e8609637a4d3aae13835dd4df5be099e880ccef"
+    },
+    {
+      "viewport": "1024x768",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/stitched-ui.css",
+      "sha256": "786f9c5eedf854d986bceede213871f0e3e541641f8196b0d8d782d9af4193a9"
+    },
+    {
+      "viewport": "1024x768",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/moments/picture-develops/moment.css",
+      "sha256": "953f260d8501a9b3fb621cbd0dbf99512457ed41365bfe1c8d74814d5af6968e"
+    },
+    {
+      "viewport": "375x812",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/motion/motion.css",
+      "sha256": "948bfb7192c908934206ef5776ac28bdd8c3499483d7347cbb24e7b6fb5c6810"
+    },
+    {
+      "viewport": "375x812",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/styles.css",
+      "sha256": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582"
+    },
+    {
+      "viewport": "375x812",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/album.css",
+      "sha256": "c8e1535b439884e4b54733556e8609637a4d3aae13835dd4df5be099e880ccef"
+    },
+    {
+      "viewport": "375x812",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/stitched-ui.css",
+      "sha256": "786f9c5eedf854d986bceede213871f0e3e541641f8196b0d8d782d9af4193a9"
+    },
+    {
+      "viewport": "375x812",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/moments/picture-develops/moment.css",
+      "sha256": "953f260d8501a9b3fb621cbd0dbf99512457ed41365bfe1c8d74814d5af6968e"
+    },
+    {
+      "viewport": "320x568",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/styles.css",
+      "sha256": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582"
+    },
+    {
+      "viewport": "320x568",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/album.css",
+      "sha256": "c8e1535b439884e4b54733556e8609637a4d3aae13835dd4df5be099e880ccef"
+    },
+    {
+      "viewport": "320x568",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/motion/motion.css",
+      "sha256": "948bfb7192c908934206ef5776ac28bdd8c3499483d7347cbb24e7b6fb5c6810"
+    },
+    {
+      "viewport": "320x568",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/stitched-ui.css",
+      "sha256": "786f9c5eedf854d986bceede213871f0e3e541641f8196b0d8d782d9af4193a9"
+    },
+    {
+      "viewport": "320x568",
+      "url": "http://127.0.0.1:8773/concepts/online-albums/assets/moments/picture-develops/moment.css",
+      "sha256": "953f260d8501a9b3fb621cbd0dbf99512457ed41365bfe1c8d74814d5af6968e"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Core assets return HTTP 200",
+      "pass": true,
+      "details": [
+        {
+          "name": "index.html",
+          "status": 200
+        },
+        {
+          "name": "styles.css",
+          "status": 200
+        },
+        {
+          "name": "album.css",
+          "status": 200
+        },
+        {
+          "name": "stitched-ui.css",
+          "status": 200
+        },
+        {
+          "name": "app.js",
+          "status": 200
+        },
+        {
+          "name": "albums.js",
+          "status": 200
+        },
+        {
+          "name": "assets/materials/linen.webp",
+          "status": 200
+        },
+        {
+          "name": "assets/fonts/caveat-cyrillic-400-normal.woff2",
+          "status": 200
+        },
+        {
+          "name": "assets/fonts/onest-cyrillic-400-normal.woff2",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/sunny: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 177.625,
+        "bottom": 1122.359375,
+        "left": 20,
+        "right": 1420,
+        "width": 1400,
+        "height": 944.734375
+      }
+    },
+    {
+      "name": "1440x1300/sunny: controls stay inside",
+      "pass": true
+    },
+    {
+      "name": "1440x1300/sunny: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 695,
+        "scrollHeight": 695,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1440x1300/sunny: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 297.453125,
+        "bottom": 948.109375,
+        "left": 80,
+        "right": 1056,
+        "width": 976,
+        "height": 650.65625
+      }
+    },
+    {
+      "name": "1440x1300/sunny: no unused minimum-height shell",
+      "pass": true,
+      "details": 0.265625
+    },
+    {
+      "name": "1440x1300/sunny: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/sunny: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/sunny: no large blank below the book",
+      "pass": true,
+      "details": 0.34375
+    },
+    {
+      "name": "1440x1300/sunny: content-fitting reader stays compact",
+      "pass": true,
+      "details": {
+        "contentFits": true,
+        "height": 944.734375
+      }
+    },
+    {
+      "name": "1440x1300/sunny: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Солнечное детство",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Наши маленькие открытия",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/sunny: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "1440x1300/home: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 177.625,
+        "bottom": 1122.359375,
+        "left": 20,
+        "right": 1420,
+        "width": 1400,
+        "height": 944.734375
+      }
+    },
+    {
+      "name": "1440x1300/home: controls stay inside",
+      "pass": true
+    },
+    {
+      "name": "1440x1300/home: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 695,
+        "scrollHeight": 695,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1440x1300/home: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 297.453125,
+        "bottom": 948.109375,
+        "left": 80,
+        "right": 1056,
+        "width": 976,
+        "height": 650.65625
+      }
+    },
+    {
+      "name": "1440x1300/home: no unused minimum-height shell",
+      "pass": true,
+      "details": 0.265625
+    },
+    {
+      "name": "1440x1300/home: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/home: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/home: no large blank below the book",
+      "pass": true,
+      "details": 0.34375
+    },
+    {
+      "name": "1440x1300/home: content-fitting reader stays compact",
+      "pass": true,
+      "details": {
+        "contentFits": true,
+        "height": 944.734375
+      }
+    },
+    {
+      "name": "1440x1300/home: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Дом из вырезок",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Домашнее кино",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/home: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "1440x1300/night: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 177.625,
+        "bottom": 1122.359375,
+        "left": 20,
+        "right": 1420,
+        "width": 1400,
+        "height": 944.734375
+      }
+    },
+    {
+      "name": "1440x1300/night: controls stay inside",
+      "pass": true
+    },
+    {
+      "name": "1440x1300/night: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 695,
+        "scrollHeight": 695,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1440x1300/night: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 297.453125,
+        "bottom": 948.109375,
+        "left": 80,
+        "right": 1056,
+        "width": 976,
+        "height": 650.65625
+      }
+    },
+    {
+      "name": "1440x1300/night: no unused minimum-height shell",
+      "pass": true,
+      "details": 0.265625
+    },
+    {
+      "name": "1440x1300/night: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/night: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/night: no large blank below the book",
+      "pass": true,
+      "details": 0.34375
+    },
+    {
+      "name": "1440x1300/night: content-fitting reader stays compact",
+      "pass": true,
+      "details": {
+        "contentFits": true,
+        "height": 944.734375
+      }
+    },
+    {
+      "name": "1440x1300/night: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Под одним небом",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Лоскутное небо",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1440x1300/night: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "1440x900/sunny: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 16,
+        "bottom": 884,
+        "left": 20,
+        "right": 1420,
+        "width": 1400,
+        "height": 868
+      }
+    },
+    {
+      "name": "1440x900/sunny: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "1440x900/sunny: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 656,
+        "scrollHeight": 656,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1440x900/sunny: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 110.828125,
+        "bottom": 722.828125,
+        "left": 109,
+        "right": 1027,
+        "width": 918,
+        "height": 612
+      }
+    },
+    {
+      "name": "1440x900/sunny: no unused minimum-height shell",
+      "pass": true,
+      "details": -38.078125
+    },
+    {
+      "name": "1440x900/sunny: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/sunny: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/sunny: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Солнечное детство",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Наши маленькие открытия",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/sunny: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "1440x900/home: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 16,
+        "bottom": 884,
+        "left": 20,
+        "right": 1420,
+        "width": 1400,
+        "height": 868
+      }
+    },
+    {
+      "name": "1440x900/home: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "1440x900/home: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 656,
+        "scrollHeight": 656,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1440x900/home: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 110.828125,
+        "bottom": 722.828125,
+        "left": 109,
+        "right": 1027,
+        "width": 918,
+        "height": 612
+      }
+    },
+    {
+      "name": "1440x900/home: no unused minimum-height shell",
+      "pass": true,
+      "details": -38.078125
+    },
+    {
+      "name": "1440x900/home: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/home: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/home: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Дом из вырезок",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Домашнее кино",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/home: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "1440x900/night: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 16,
+        "bottom": 884,
+        "left": 20,
+        "right": 1420,
+        "width": 1400,
+        "height": 868
+      }
+    },
+    {
+      "name": "1440x900/night: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "1440x900/night: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 656,
+        "scrollHeight": 656,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1440x900/night: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 110.828125,
+        "bottom": 722.828125,
+        "left": 109,
+        "right": 1027,
+        "width": 918,
+        "height": 612
+      }
+    },
+    {
+      "name": "1440x900/night: no unused minimum-height shell",
+      "pass": true,
+      "details": -38.078125
+    },
+    {
+      "name": "1440x900/night: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/night: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/night: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Под одним небом",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Лоскутное небо",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1440x900/night: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "1024x768/sunny: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 41.015625,
+        "bottom": 726.984375,
+        "left": 20,
+        "right": 1004,
+        "width": 984,
+        "height": 685.96875
+      }
+    },
+    {
+      "name": "1024x768/sunny: controls stay inside",
+      "pass": true
+    },
+    {
+      "name": "1024x768/sunny: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 444,
+        "scrollHeight": 444,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1024x768/sunny: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 152.734375,
+        "bottom": 552.734375,
+        "left": 60,
+        "right": 660,
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "name": "1024x768/sunny: no unused minimum-height shell",
+      "pass": true,
+      "details": 0.03125
+    },
+    {
+      "name": "1024x768/sunny: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/sunny: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/sunny: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Солнечное детство",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Наши маленькие открытия",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/sunny: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "1024x768/home: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 41.015625,
+        "bottom": 726.984375,
+        "left": 20,
+        "right": 1004,
+        "width": 984,
+        "height": 685.96875
+      }
+    },
+    {
+      "name": "1024x768/home: controls stay inside",
+      "pass": true
+    },
+    {
+      "name": "1024x768/home: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 444,
+        "scrollHeight": 444,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1024x768/home: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 152.734375,
+        "bottom": 552.734375,
+        "left": 60,
+        "right": 660,
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "name": "1024x768/home: no unused minimum-height shell",
+      "pass": true,
+      "details": 0.03125
+    },
+    {
+      "name": "1024x768/home: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/home: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/home: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Дом из вырезок",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Домашнее кино",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/home: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "1024x768/night: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 41.015625,
+        "bottom": 726.984375,
+        "left": 20,
+        "right": 1004,
+        "width": 984,
+        "height": 685.96875
+      }
+    },
+    {
+      "name": "1024x768/night: controls stay inside",
+      "pass": true
+    },
+    {
+      "name": "1024x768/night: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 444,
+        "scrollHeight": 444,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "1024x768/night: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 152.734375,
+        "bottom": 552.734375,
+        "left": 60,
+        "right": 660,
+        "width": 600,
+        "height": 400
+      }
+    },
+    {
+      "name": "1024x768/night: no unused minimum-height shell",
+      "pass": true,
+      "details": 0.03125
+    },
+    {
+      "name": "1024x768/night: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/night: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/night: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Под одним небом",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Лоскутное небо",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "1024x768/night: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "375x812/sunny: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 8,
+        "bottom": 804,
+        "left": 8,
+        "right": 367,
+        "width": 359,
+        "height": 796
+      }
+    },
+    {
+      "name": "375x812/sunny: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "375x812/sunny: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 481,
+        "scrollHeight": 481,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "375x812/sunny: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 194.84375,
+        "bottom": 411.5,
+        "left": 25,
+        "right": 350,
+        "width": 325,
+        "height": 216.65625
+      }
+    },
+    {
+      "name": "375x812/sunny: no unused minimum-height shell",
+      "pass": true,
+      "details": -47.40625
+    },
+    {
+      "name": "375x812/sunny: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "375x812/sunny: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "375x812/sunny: enlarged leaves remain reachable by scrolling",
+      "pass": false,
+      "details": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1389,
+        "clientHeight": 1389
+      }
+    },
+    {
+      "name": "375x812/sunny: enlarged book keeps controls inside",
+      "pass": false
+    },
+    {
+      "name": "375x812/sunny: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Солнечное детство",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Наши маленькие открытия",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "375x812/sunny: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "375x812/home: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 8,
+        "bottom": 804,
+        "left": 8,
+        "right": 367,
+        "width": 359,
+        "height": 796
+      }
+    },
+    {
+      "name": "375x812/home: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "375x812/home: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 481,
+        "scrollHeight": 481,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "375x812/home: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 194.84375,
+        "bottom": 411.5,
+        "left": 25,
+        "right": 350,
+        "width": 325,
+        "height": 216.65625
+      }
+    },
+    {
+      "name": "375x812/home: no unused minimum-height shell",
+      "pass": true,
+      "details": -47.40625
+    },
+    {
+      "name": "375x812/home: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "375x812/home: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "375x812/home: enlarged leaves remain reachable by scrolling",
+      "pass": false,
+      "details": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1389,
+        "clientHeight": 1389
+      }
+    },
+    {
+      "name": "375x812/home: enlarged book keeps controls inside",
+      "pass": false
+    },
+    {
+      "name": "375x812/home: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Дом из вырезок",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Домашнее кино",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "375x812/home: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "375x812/night: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 8,
+        "bottom": 804,
+        "left": 8,
+        "right": 367,
+        "width": 359,
+        "height": 796
+      }
+    },
+    {
+      "name": "375x812/night: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "375x812/night: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 455,
+        "scrollHeight": 455,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "375x812/night: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": 208.84375,
+        "bottom": 425.5,
+        "left": 25,
+        "right": 350,
+        "width": 325,
+        "height": 216.65625
+      }
+    },
+    {
+      "name": "375x812/night: no unused minimum-height shell",
+      "pass": true,
+      "details": -21.8125
+    },
+    {
+      "name": "375x812/night: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "375x812/night: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "375x812/night: enlarged leaves remain reachable by scrolling",
+      "pass": false,
+      "details": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1364,
+        "clientHeight": 1364
+      }
+    },
+    {
+      "name": "375x812/night: enlarged book keeps controls inside",
+      "pass": false
+    },
+    {
+      "name": "375x812/night: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Под одним небом",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Лоскутное небо",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "375x812/night: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "320x568/sunny: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 8,
+        "bottom": 560,
+        "left": 8,
+        "right": 312,
+        "width": 304,
+        "height": 552
+      }
+    },
+    {
+      "name": "320x568/sunny: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "320x568/sunny: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 529,
+        "scrollHeight": 529,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "320x568/sunny: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": -133.25,
+        "bottom": 46.75,
+        "left": 25,
+        "right": 295,
+        "width": 270,
+        "height": 180
+      }
+    },
+    {
+      "name": "320x568/sunny: no unused minimum-height shell",
+      "pass": true,
+      "details": -394.4375
+    },
+    {
+      "name": "320x568/sunny: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "320x568/sunny: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "320x568/sunny: enlarged leaves remain reachable by scrolling",
+      "pass": false,
+      "details": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1291,
+        "clientHeight": 1291
+      }
+    },
+    {
+      "name": "320x568/sunny: enlarged book keeps controls inside",
+      "pass": false
+    },
+    {
+      "name": "320x568/sunny: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Солнечное детство",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Наши маленькие открытия",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "320x568/sunny: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "320x568/home: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 8,
+        "bottom": 560,
+        "left": 8,
+        "right": 312,
+        "width": 304,
+        "height": 552
+      }
+    },
+    {
+      "name": "320x568/home: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "320x568/home: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 470,
+        "scrollHeight": 470,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "320x568/home: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": -107.25,
+        "bottom": 72.75,
+        "left": 25,
+        "right": 295,
+        "width": 270,
+        "height": 180
+      }
+    },
+    {
+      "name": "320x568/home: no unused minimum-height shell",
+      "pass": true,
+      "details": -335.25
+    },
+    {
+      "name": "320x568/home: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "320x568/home: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "320x568/home: enlarged leaves remain reachable by scrolling",
+      "pass": false,
+      "details": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1232,
+        "clientHeight": 1232
+      }
+    },
+    {
+      "name": "320x568/home: enlarged book keeps controls inside",
+      "pass": false
+    },
+    {
+      "name": "320x568/home: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Дом из вырезок",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Домашнее кино",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "320x568/home: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "320x568/night: viewport bounds",
+      "pass": true,
+      "details": {
+        "top": 8,
+        "bottom": 560,
+        "left": 8,
+        "right": 312,
+        "width": 304,
+        "height": 552
+      }
+    },
+    {
+      "name": "320x568/night: controls stay inside",
+      "pass": false
+    },
+    {
+      "name": "320x568/night: stage remains a usable scrollport",
+      "pass": true,
+      "details": {
+        "clientHeight": 444,
+        "scrollHeight": 444,
+        "canScroll": false
+      }
+    },
+    {
+      "name": "320x568/night: whole book keeps its 3:2 aspect",
+      "pass": true,
+      "details": {
+        "top": -82.25,
+        "bottom": 97.75,
+        "left": 25,
+        "right": 295,
+        "width": 270,
+        "height": 180
+      }
+    },
+    {
+      "name": "320x568/night: no unused minimum-height shell",
+      "pass": true,
+      "details": -309.65625
+    },
+    {
+      "name": "320x568/night: Caveat titles and short controls",
+      "pass": true,
+      "details": [
+        {
+          "selector": ".wordmark",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".hero h1",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "#reader-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": ".page-accessible-title",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-prev]",
+          "family": "Caveat, cursive"
+        },
+        {
+          "selector": "[data-reader-next]",
+          "family": "Caveat, cursive"
+        }
+      ]
+    },
+    {
+      "name": "320x568/night: real linen backgrounds",
+      "pass": true,
+      "details": [
+        {
+          "selector": "body",
+          "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader",
+          "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#reader-stage",
+          "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        },
+        {
+          "selector": "#album-reader .reader-header",
+          "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+        }
+      ]
+    },
+    {
+      "name": "320x568/night: enlarged leaves remain reachable by scrolling",
+      "pass": false,
+      "details": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1206,
+        "clientHeight": 1206
+      }
+    },
+    {
+      "name": "320x568/night: enlarged book keeps controls inside",
+      "pass": false
+    },
+    {
+      "name": "320x568/night: forced-colors headings stay opaque",
+      "pass": true,
+      "details": [
+        {
+          "text": "Альбом нашихсамых тёплых историй.",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "самых тёплых",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Под одним небом",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        },
+        {
+          "text": "Лоскутное небо",
+          "color": "rgb(0, 0, 0)",
+          "fill": "rgb(0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "name": "320x568/night: Escape restores opener focus",
+      "pass": true
+    },
+    {
+      "name": "No browser or HTTP errors",
+      "pass": true,
+      "details": {
+        "console": [],
+        "responses": [],
+        "requests": []
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "label": "1440x1300/sunny",
+      "metrics": {
+        "reader": {
+          "top": 177.625,
+          "bottom": 1122.359375,
+          "left": 20,
+          "right": 1420,
+          "width": 1400,
+          "height": 944.734375
+        },
+        "stage": {
+          "top": 275.453125,
+          "bottom": 970.109375,
+          "left": 25,
+          "right": 1415,
+          "width": 1390,
+          "height": 694.65625
+        },
+        "article": {
+          "top": 297.453125,
+          "bottom": 948.109375,
+          "left": 80,
+          "right": 1360,
+          "width": 1280,
+          "height": 650.65625
+        },
+        "image": {
+          "top": 297.453125,
+          "bottom": 948.109375,
+          "left": 80,
+          "right": 1056,
+          "width": 976,
+          "height": 650.65625
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": 182.625,
+            "bottom": 275.453125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 92.828125
+          },
+          {
+            "top": 203.40625,
+            "bottom": 253.65625,
+            "left": 1206.640625,
+            "right": 1391,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 970.109375,
+            "bottom": 1041.359375,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 71.25
+          },
+          {
+            "top": 983.109375,
+            "bottom": 1033.359375,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 983.109375,
+            "bottom": 1033.359375,
+            "left": 1282.640625,
+            "right": 1395,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 1041.359375,
+            "bottom": 1117.359375,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 76
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 437.65625,
+            "right": 542.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1047.359375,
+            "bottom": 1102.359375,
+            "left": 552.59375,
+            "right": 657.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 667.53125,
+            "right": 772.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 782.46875,
+            "right": 887.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 897.40625,
+            "right": 1002.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 695,
+        "scrollHeight": 695,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0.34375,
+        "unassignedHeight": 0.265625,
+        "documentWidth": 1440,
+        "caveatLoaded": true
+      },
+      "screenshot": "1440x1300-sunny-page02.png"
+    },
+    {
+      "label": "1440x1300/home",
+      "metrics": {
+        "reader": {
+          "top": 177.625,
+          "bottom": 1122.359375,
+          "left": 20,
+          "right": 1420,
+          "width": 1400,
+          "height": 944.734375
+        },
+        "stage": {
+          "top": 275.453125,
+          "bottom": 970.109375,
+          "left": 25,
+          "right": 1415,
+          "width": 1390,
+          "height": 694.65625
+        },
+        "article": {
+          "top": 297.453125,
+          "bottom": 948.109375,
+          "left": 80,
+          "right": 1360,
+          "width": 1280,
+          "height": 650.65625
+        },
+        "image": {
+          "top": 297.453125,
+          "bottom": 948.109375,
+          "left": 80,
+          "right": 1056,
+          "width": 976,
+          "height": 650.65625
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": 182.625,
+            "bottom": 275.453125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 92.828125
+          },
+          {
+            "top": 203.40625,
+            "bottom": 253.65625,
+            "left": 1206.640625,
+            "right": 1391,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 970.109375,
+            "bottom": 1041.359375,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 71.25
+          },
+          {
+            "top": 983.109375,
+            "bottom": 1033.359375,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 983.109375,
+            "bottom": 1033.359375,
+            "left": 1282.640625,
+            "right": 1395,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 1041.359375,
+            "bottom": 1117.359375,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 76
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 437.65625,
+            "right": 542.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1047.359375,
+            "bottom": 1102.359375,
+            "left": 552.59375,
+            "right": 657.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 667.53125,
+            "right": 772.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 782.46875,
+            "right": 887.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 897.40625,
+            "right": 1002.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 695,
+        "scrollHeight": 695,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0.34375,
+        "unassignedHeight": 0.265625,
+        "documentWidth": 1440,
+        "caveatLoaded": true
+      },
+      "screenshot": "1440x1300-home-page02.png"
+    },
+    {
+      "label": "1440x1300/night",
+      "metrics": {
+        "reader": {
+          "top": 177.625,
+          "bottom": 1122.359375,
+          "left": 20,
+          "right": 1420,
+          "width": 1400,
+          "height": 944.734375
+        },
+        "stage": {
+          "top": 275.453125,
+          "bottom": 970.109375,
+          "left": 25,
+          "right": 1415,
+          "width": 1390,
+          "height": 694.65625
+        },
+        "article": {
+          "top": 297.453125,
+          "bottom": 948.109375,
+          "left": 80,
+          "right": 1360,
+          "width": 1280,
+          "height": 650.65625
+        },
+        "image": {
+          "top": 297.453125,
+          "bottom": 948.109375,
+          "left": 80,
+          "right": 1056,
+          "width": 976,
+          "height": 650.65625
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": 182.625,
+            "bottom": 275.453125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 92.828125
+          },
+          {
+            "top": 203.40625,
+            "bottom": 253.65625,
+            "left": 1206.640625,
+            "right": 1391,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 970.109375,
+            "bottom": 1041.359375,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 71.25
+          },
+          {
+            "top": 983.109375,
+            "bottom": 1033.359375,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 983.109375,
+            "bottom": 1033.359375,
+            "left": 1282.640625,
+            "right": 1395,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 1041.359375,
+            "bottom": 1117.359375,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 76
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 437.65625,
+            "right": 542.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1047.359375,
+            "bottom": 1102.359375,
+            "left": 552.59375,
+            "right": 657.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 667.53125,
+            "right": 772.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 782.46875,
+            "right": 887.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 1049.359375,
+            "bottom": 1104.359375,
+            "left": 897.40625,
+            "right": 1002.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 695,
+        "scrollHeight": 695,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0.34375,
+        "unassignedHeight": 0.265625,
+        "documentWidth": 1440,
+        "caveatLoaded": true
+      },
+      "screenshot": "1440x1300-night-page02.png"
+    },
+    {
+      "label": "1440x900/sunny",
+      "metrics": {
+        "reader": {
+          "top": 16,
+          "bottom": 884,
+          "left": 20,
+          "right": 1420,
+          "width": 1400,
+          "height": 868
+        },
+        "stage": {
+          "top": 88.828125,
+          "bottom": 744.828125,
+          "left": 25,
+          "right": 1415,
+          "width": 1390,
+          "height": 656
+        },
+        "article": {
+          "top": 110.828125,
+          "bottom": 722.828125,
+          "left": 80,
+          "right": 1360,
+          "width": 1280,
+          "height": 612
+        },
+        "image": {
+          "top": 110.828125,
+          "bottom": 722.828125,
+          "left": 109,
+          "right": 1027,
+          "width": 918,
+          "height": 612
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -4,
+            "bottom": 88.828125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 92.828125
+          },
+          {
+            "top": 16.78125,
+            "bottom": 67.03125,
+            "left": 1206.640625,
+            "right": 1391,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 744.828125,
+            "bottom": 816.078125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 71.25
+          },
+          {
+            "top": 757.828125,
+            "bottom": 808.078125,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 757.828125,
+            "bottom": 808.078125,
+            "left": 1282.640625,
+            "right": 1395,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 816.078125,
+            "bottom": 892.078125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 76
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 437.65625,
+            "right": 542.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 822.078125,
+            "bottom": 877.078125,
+            "left": 552.59375,
+            "right": 657.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 667.53125,
+            "right": 772.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 782.46875,
+            "right": 887.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 897.40625,
+            "right": 1002.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 656,
+        "scrollHeight": 656,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0,
+        "unassignedHeight": -38.078125,
+        "documentWidth": 1440,
+        "caveatLoaded": true
+      },
+      "screenshot": "1440x900-sunny-page02.png"
+    },
+    {
+      "label": "1440x900/home",
+      "metrics": {
+        "reader": {
+          "top": 16,
+          "bottom": 884,
+          "left": 20,
+          "right": 1420,
+          "width": 1400,
+          "height": 868
+        },
+        "stage": {
+          "top": 88.828125,
+          "bottom": 744.828125,
+          "left": 25,
+          "right": 1415,
+          "width": 1390,
+          "height": 656
+        },
+        "article": {
+          "top": 110.828125,
+          "bottom": 722.828125,
+          "left": 80,
+          "right": 1360,
+          "width": 1280,
+          "height": 612
+        },
+        "image": {
+          "top": 110.828125,
+          "bottom": 722.828125,
+          "left": 109,
+          "right": 1027,
+          "width": 918,
+          "height": 612
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -4,
+            "bottom": 88.828125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 92.828125
+          },
+          {
+            "top": 16.78125,
+            "bottom": 67.03125,
+            "left": 1206.640625,
+            "right": 1391,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 744.828125,
+            "bottom": 816.078125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 71.25
+          },
+          {
+            "top": 757.828125,
+            "bottom": 808.078125,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 757.828125,
+            "bottom": 808.078125,
+            "left": 1282.640625,
+            "right": 1395,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 816.078125,
+            "bottom": 892.078125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 76
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 437.65625,
+            "right": 542.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 822.078125,
+            "bottom": 877.078125,
+            "left": 552.59375,
+            "right": 657.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 667.53125,
+            "right": 772.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 782.46875,
+            "right": 887.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 897.40625,
+            "right": 1002.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 656,
+        "scrollHeight": 656,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0,
+        "unassignedHeight": -38.078125,
+        "documentWidth": 1440,
+        "caveatLoaded": true
+      },
+      "screenshot": "1440x900-home-page02.png"
+    },
+    {
+      "label": "1440x900/night",
+      "metrics": {
+        "reader": {
+          "top": 16,
+          "bottom": 884,
+          "left": 20,
+          "right": 1420,
+          "width": 1400,
+          "height": 868
+        },
+        "stage": {
+          "top": 88.828125,
+          "bottom": 744.828125,
+          "left": 25,
+          "right": 1415,
+          "width": 1390,
+          "height": 656
+        },
+        "article": {
+          "top": 110.828125,
+          "bottom": 722.828125,
+          "left": 80,
+          "right": 1360,
+          "width": 1280,
+          "height": 612
+        },
+        "image": {
+          "top": 110.828125,
+          "bottom": 722.828125,
+          "left": 109,
+          "right": 1027,
+          "width": 918,
+          "height": 612
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -4,
+            "bottom": 88.828125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 92.828125
+          },
+          {
+            "top": 16.78125,
+            "bottom": 67.03125,
+            "left": 1206.640625,
+            "right": 1391,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 744.828125,
+            "bottom": 816.078125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 71.25
+          },
+          {
+            "top": 757.828125,
+            "bottom": 808.078125,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 757.828125,
+            "bottom": 808.078125,
+            "left": 1282.640625,
+            "right": 1395,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 816.078125,
+            "bottom": 892.078125,
+            "left": 25,
+            "right": 1415,
+            "width": 1390,
+            "height": 76
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 437.65625,
+            "right": 542.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 822.078125,
+            "bottom": 877.078125,
+            "left": 552.59375,
+            "right": 657.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 667.53125,
+            "right": 772.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 782.46875,
+            "right": 887.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 824.078125,
+            "bottom": 879.078125,
+            "left": 897.40625,
+            "right": 1002.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 656,
+        "scrollHeight": 656,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0,
+        "unassignedHeight": -38.078125,
+        "documentWidth": 1440,
+        "caveatLoaded": true
+      },
+      "screenshot": "1440x900-night-page02.png"
+    },
+    {
+      "label": "1024x768/sunny",
+      "metrics": {
+        "reader": {
+          "top": 41.015625,
+          "bottom": 726.984375,
+          "left": 20,
+          "right": 1004,
+          "width": 984,
+          "height": 685.96875
+        },
+        "stage": {
+          "top": 130.734375,
+          "bottom": 574.734375,
+          "left": 25,
+          "right": 999,
+          "width": 974,
+          "height": 444
+        },
+        "article": {
+          "top": 152.734375,
+          "bottom": 552.734375,
+          "left": 60,
+          "right": 964,
+          "width": 904,
+          "height": 400
+        },
+        "image": {
+          "top": 152.734375,
+          "bottom": 552.734375,
+          "left": 60,
+          "right": 660,
+          "width": 600,
+          "height": 400
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": 46.015625,
+            "bottom": 130.734375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 84.71875
+          },
+          {
+            "top": 62.75,
+            "bottom": 113,
+            "left": 790.640625,
+            "right": 975,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 574.734375,
+            "bottom": 645.984375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 71.25
+          },
+          {
+            "top": 587.734375,
+            "bottom": 637.984375,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 587.734375,
+            "bottom": 637.984375,
+            "left": 866.640625,
+            "right": 979,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 645.984375,
+            "bottom": 721.984375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 76
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 229.65625,
+            "right": 334.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 651.984375,
+            "bottom": 706.984375,
+            "left": 344.59375,
+            "right": 449.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 459.53125,
+            "right": 564.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 574.46875,
+            "right": 679.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 689.40625,
+            "right": 794.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 444,
+        "scrollHeight": 444,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0,
+        "unassignedHeight": 0.03125,
+        "documentWidth": 1024,
+        "caveatLoaded": true
+      },
+      "screenshot": "1024x768-sunny-page02.png"
+    },
+    {
+      "label": "1024x768/home",
+      "metrics": {
+        "reader": {
+          "top": 41.015625,
+          "bottom": 726.984375,
+          "left": 20,
+          "right": 1004,
+          "width": 984,
+          "height": 685.96875
+        },
+        "stage": {
+          "top": 130.734375,
+          "bottom": 574.734375,
+          "left": 25,
+          "right": 999,
+          "width": 974,
+          "height": 444
+        },
+        "article": {
+          "top": 152.734375,
+          "bottom": 552.734375,
+          "left": 60,
+          "right": 964,
+          "width": 904,
+          "height": 400
+        },
+        "image": {
+          "top": 152.734375,
+          "bottom": 552.734375,
+          "left": 60,
+          "right": 660,
+          "width": 600,
+          "height": 400
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": 46.015625,
+            "bottom": 130.734375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 84.71875
+          },
+          {
+            "top": 62.75,
+            "bottom": 113,
+            "left": 790.640625,
+            "right": 975,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 574.734375,
+            "bottom": 645.984375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 71.25
+          },
+          {
+            "top": 587.734375,
+            "bottom": 637.984375,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 587.734375,
+            "bottom": 637.984375,
+            "left": 866.640625,
+            "right": 979,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 645.984375,
+            "bottom": 721.984375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 76
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 229.65625,
+            "right": 334.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 651.984375,
+            "bottom": 706.984375,
+            "left": 344.59375,
+            "right": 449.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 459.53125,
+            "right": 564.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 574.46875,
+            "right": 679.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 689.40625,
+            "right": 794.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 444,
+        "scrollHeight": 444,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0,
+        "unassignedHeight": 0.03125,
+        "documentWidth": 1024,
+        "caveatLoaded": true
+      },
+      "screenshot": "1024x768-home-page02.png"
+    },
+    {
+      "label": "1024x768/night",
+      "metrics": {
+        "reader": {
+          "top": 41.015625,
+          "bottom": 726.984375,
+          "left": 20,
+          "right": 1004,
+          "width": 984,
+          "height": 685.96875
+        },
+        "stage": {
+          "top": 130.734375,
+          "bottom": 574.734375,
+          "left": 25,
+          "right": 999,
+          "width": 974,
+          "height": 444
+        },
+        "article": {
+          "top": 152.734375,
+          "bottom": 552.734375,
+          "left": 60,
+          "right": 964,
+          "width": 904,
+          "height": 400
+        },
+        "image": {
+          "top": 152.734375,
+          "bottom": 552.734375,
+          "left": 60,
+          "right": 660,
+          "width": 600,
+          "height": 400
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": 46.015625,
+            "bottom": 130.734375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 84.71875
+          },
+          {
+            "top": 62.75,
+            "bottom": 113,
+            "left": 790.640625,
+            "right": 975,
+            "width": 184.359375,
+            "height": 50.25
+          },
+          {
+            "top": 574.734375,
+            "bottom": 645.984375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 71.25
+          },
+          {
+            "top": 587.734375,
+            "bottom": 637.984375,
+            "left": 45,
+            "right": 153,
+            "width": 108,
+            "height": 50.25
+          },
+          {
+            "top": 587.734375,
+            "bottom": 637.984375,
+            "left": 866.640625,
+            "right": 979,
+            "width": 112.359375,
+            "height": 50.25
+          },
+          {
+            "top": 645.984375,
+            "bottom": 721.984375,
+            "left": 25,
+            "right": 999,
+            "width": 974,
+            "height": 76
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 229.65625,
+            "right": 334.59375,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 651.984375,
+            "bottom": 706.984375,
+            "left": 344.59375,
+            "right": 449.53125,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 459.53125,
+            "right": 564.46875,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 574.46875,
+            "right": 679.40625,
+            "width": 104.9375,
+            "height": 55
+          },
+          {
+            "top": 653.984375,
+            "bottom": 708.984375,
+            "left": 689.40625,
+            "right": 794.34375,
+            "width": 104.9375,
+            "height": 55
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 444,
+        "scrollHeight": 444,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0,
+        "unassignedHeight": 0.03125,
+        "documentWidth": 1024,
+        "caveatLoaded": true
+      },
+      "screenshot": "1024x768-night-page02.png"
+    },
+    {
+      "label": "375x812/sunny",
+      "metrics": {
+        "reader": {
+          "top": 8,
+          "bottom": 804,
+          "left": 8,
+          "right": 367,
+          "width": 359,
+          "height": 796
+        },
+        "stage": {
+          "top": 179.84375,
+          "bottom": 660.46875,
+          "left": 13,
+          "right": 362,
+          "width": 349,
+          "height": 480.625
+        },
+        "article": {
+          "top": 194.84375,
+          "bottom": 645.46875,
+          "left": 25,
+          "right": 350,
+          "width": 325,
+          "height": 450.625
+        },
+        "image": {
+          "top": 194.84375,
+          "bottom": 411.5,
+          "left": 25,
+          "right": 350,
+          "width": 325,
+          "height": 216.65625
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -23,
+            "bottom": 179.84375,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 202.84375
+          },
+          {
+            "top": 56.84375,
+            "bottom": 106.84375,
+            "left": 29,
+            "right": 186.375,
+            "width": 157.375,
+            "height": 50
+          },
+          {
+            "top": 116.84375,
+            "bottom": 166.84375,
+            "left": 29,
+            "right": 190.28125,
+            "width": 161.28125,
+            "height": 50
+          },
+          {
+            "top": 660.46875,
+            "bottom": 727.46875,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 67
+          },
+          {
+            "top": 671.46875,
+            "bottom": 721.46875,
+            "left": 25,
+            "right": 109.0625,
+            "width": 84.0625,
+            "height": 50
+          },
+          {
+            "top": 671.46875,
+            "bottom": 721.46875,
+            "left": 249.265625,
+            "right": 350,
+            "width": 100.734375,
+            "height": 50
+          },
+          {
+            "top": 727.46875,
+            "bottom": 810.40625,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 82.9375
+          },
+          {
+            "top": 734.46875,
+            "bottom": 799.40625,
+            "left": 23,
+            "right": 84.796875,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 732.46875,
+            "bottom": 797.40625,
+            "left": 89.796875,
+            "right": 151.609375,
+            "width": 61.8125,
+            "height": 64.9375
+          },
+          {
+            "top": 734.46875,
+            "bottom": 799.40625,
+            "left": 156.609375,
+            "right": 218.40625,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 734.46875,
+            "bottom": 799.40625,
+            "left": 223.40625,
+            "right": 285.203125,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 734.46875,
+            "bottom": 799.40625,
+            "left": 290.203125,
+            "right": 352,
+            "width": 61.796875,
+            "height": 64.9375
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 481,
+        "scrollHeight": 481,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0.375,
+        "unassignedHeight": -47.40625,
+        "documentWidth": 375,
+        "caveatLoaded": true
+      },
+      "screenshot": "375x812-sunny-page02.png",
+      "zoom": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1389,
+        "clientHeight": 1389
+      }
+    },
+    {
+      "label": "375x812/home",
+      "metrics": {
+        "reader": {
+          "top": 8,
+          "bottom": 804,
+          "left": 8,
+          "right": 367,
+          "width": 359,
+          "height": 796
+        },
+        "stage": {
+          "top": 179.84375,
+          "bottom": 660.46875,
+          "left": 13,
+          "right": 362,
+          "width": 349,
+          "height": 480.625
+        },
+        "article": {
+          "top": 194.84375,
+          "bottom": 645.46875,
+          "left": 25,
+          "right": 350,
+          "width": 325,
+          "height": 450.625
+        },
+        "image": {
+          "top": 194.84375,
+          "bottom": 411.5,
+          "left": 25,
+          "right": 350,
+          "width": 325,
+          "height": 216.65625
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -23,
+            "bottom": 179.84375,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 202.84375
+          },
+          {
+            "top": 56.84375,
+            "bottom": 106.84375,
+            "left": 29,
+            "right": 186.375,
+            "width": 157.375,
+            "height": 50
+          },
+          {
+            "top": 116.84375,
+            "bottom": 166.84375,
+            "left": 29,
+            "right": 190.28125,
+            "width": 161.28125,
+            "height": 50
+          },
+          {
+            "top": 660.46875,
+            "bottom": 727.46875,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 67
+          },
+          {
+            "top": 671.46875,
+            "bottom": 721.46875,
+            "left": 25,
+            "right": 109.0625,
+            "width": 84.0625,
+            "height": 50
+          },
+          {
+            "top": 671.46875,
+            "bottom": 721.46875,
+            "left": 249.265625,
+            "right": 350,
+            "width": 100.734375,
+            "height": 50
+          },
+          {
+            "top": 727.46875,
+            "bottom": 810.40625,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 82.9375
+          },
+          {
+            "top": 734.46875,
+            "bottom": 799.40625,
+            "left": 23,
+            "right": 84.796875,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 732.46875,
+            "bottom": 797.40625,
+            "left": 89.796875,
+            "right": 151.609375,
+            "width": 61.8125,
+            "height": 64.9375
+          },
+          {
+            "top": 734.46875,
+            "bottom": 799.40625,
+            "left": 156.609375,
+            "right": 218.40625,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 734.46875,
+            "bottom": 799.40625,
+            "left": 223.40625,
+            "right": 285.203125,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 734.46875,
+            "bottom": 799.40625,
+            "left": 290.203125,
+            "right": 352,
+            "width": 61.796875,
+            "height": 64.9375
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 481,
+        "scrollHeight": 481,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0.375,
+        "unassignedHeight": -47.40625,
+        "documentWidth": 375,
+        "caveatLoaded": true
+      },
+      "screenshot": "375x812-home-page02.png",
+      "zoom": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1389,
+        "clientHeight": 1389
+      }
+    },
+    {
+      "label": "375x812/night",
+      "metrics": {
+        "reader": {
+          "top": 8,
+          "bottom": 804,
+          "left": 8,
+          "right": 367,
+          "width": 359,
+          "height": 796
+        },
+        "stage": {
+          "top": 193.84375,
+          "bottom": 648.875,
+          "left": 13,
+          "right": 362,
+          "width": 349,
+          "height": 455.03125
+        },
+        "article": {
+          "top": 208.84375,
+          "bottom": 633.875,
+          "left": 25,
+          "right": 350,
+          "width": 325,
+          "height": 425.03125
+        },
+        "image": {
+          "top": 208.84375,
+          "bottom": 425.5,
+          "left": 25,
+          "right": 350,
+          "width": 325,
+          "height": 216.65625
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -9,
+            "bottom": 193.84375,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 202.84375
+          },
+          {
+            "top": 70.84375,
+            "bottom": 120.84375,
+            "left": 29,
+            "right": 186.375,
+            "width": 157.375,
+            "height": 50
+          },
+          {
+            "top": 130.84375,
+            "bottom": 180.84375,
+            "left": 29,
+            "right": 190.28125,
+            "width": 161.28125,
+            "height": 50
+          },
+          {
+            "top": 648.875,
+            "bottom": 715.875,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 67
+          },
+          {
+            "top": 659.875,
+            "bottom": 709.875,
+            "left": 25,
+            "right": 109.0625,
+            "width": 84.0625,
+            "height": 50
+          },
+          {
+            "top": 659.875,
+            "bottom": 709.875,
+            "left": 249.265625,
+            "right": 350,
+            "width": 100.734375,
+            "height": 50
+          },
+          {
+            "top": 715.875,
+            "bottom": 798.8125,
+            "left": 13,
+            "right": 362,
+            "width": 349,
+            "height": 82.9375
+          },
+          {
+            "top": 722.875,
+            "bottom": 787.8125,
+            "left": 23,
+            "right": 84.796875,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 720.875,
+            "bottom": 785.8125,
+            "left": 89.796875,
+            "right": 151.609375,
+            "width": 61.8125,
+            "height": 64.9375
+          },
+          {
+            "top": 722.875,
+            "bottom": 787.8125,
+            "left": 156.609375,
+            "right": 218.40625,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 722.875,
+            "bottom": 787.8125,
+            "left": 223.40625,
+            "right": 285.203125,
+            "width": 61.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 722.875,
+            "bottom": 787.8125,
+            "left": 290.203125,
+            "right": 352,
+            "width": 61.796875,
+            "height": 64.9375
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 455,
+        "scrollHeight": 455,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": -0.03125,
+        "unassignedHeight": -21.8125,
+        "documentWidth": 375,
+        "caveatLoaded": true
+      },
+      "screenshot": "375x812-night-page02.png",
+      "zoom": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1364,
+        "clientHeight": 1364
+      }
+    },
+    {
+      "label": "320x568/sunny",
+      "metrics": {
+        "reader": {
+          "top": 8,
+          "bottom": 560,
+          "left": 8,
+          "right": 312,
+          "width": 304,
+          "height": 552
+        },
+        "stage": {
+          "top": -148.25,
+          "bottom": 380.5,
+          "left": 13,
+          "right": 307,
+          "width": 294,
+          "height": 528.75
+        },
+        "article": {
+          "top": -133.25,
+          "bottom": 365.5,
+          "left": 25,
+          "right": 295,
+          "width": 270,
+          "height": 498.75
+        },
+        "image": {
+          "top": -133.25,
+          "bottom": 46.75,
+          "left": 25,
+          "right": 295,
+          "width": 270,
+          "height": 180
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -348,
+            "bottom": -148.25,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 199.75
+          },
+          {
+            "top": -271.25,
+            "bottom": -221.25,
+            "left": 29,
+            "right": 186.375,
+            "width": 157.375,
+            "height": 50
+          },
+          {
+            "top": -211.25,
+            "bottom": -161.25,
+            "left": 29,
+            "right": 190.28125,
+            "width": 161.28125,
+            "height": 50
+          },
+          {
+            "top": 380.5,
+            "bottom": 505.5,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 125
+          },
+          {
+            "top": 391.5,
+            "bottom": 441.5,
+            "left": 25,
+            "right": 96.875,
+            "width": 71.875,
+            "height": 50
+          },
+          {
+            "top": 449.5,
+            "bottom": 499.5,
+            "left": 25,
+            "right": 112.109375,
+            "width": 87.109375,
+            "height": 50
+          },
+          {
+            "top": 505.5,
+            "bottom": 588.4375,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 82.9375
+          },
+          {
+            "top": 512.5,
+            "bottom": 577.4375,
+            "left": 23,
+            "right": 73.796875,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 512.5,
+            "bottom": 577.4375,
+            "left": 78.796875,
+            "right": 129.609375,
+            "width": 50.8125,
+            "height": 64.9375
+          },
+          {
+            "top": 512.5,
+            "bottom": 577.4375,
+            "left": 134.609375,
+            "right": 185.40625,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 512.5,
+            "bottom": 577.4375,
+            "left": 190.40625,
+            "right": 241.203125,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 512.5,
+            "bottom": 577.4375,
+            "left": 246.203125,
+            "right": 297,
+            "width": 50.796875,
+            "height": 64.9375
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.956863 0.901961 0.788235 / 0.78), color(srgb 0.956863 0.901961 0.788235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.956863 0.913725 0.827451 / 0.85), color(srgb 0.956863 0.913725 0.827451 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.87451 0.792157 0.619608 / 0.72), color(srgb 0.87451 0.792157 0.619608 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 529,
+        "scrollHeight": 529,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0.25,
+        "unassignedHeight": -394.4375,
+        "documentWidth": 320,
+        "caveatLoaded": true
+      },
+      "screenshot": "320x568-sunny-page02.png",
+      "zoom": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1291,
+        "clientHeight": 1291
+      }
+    },
+    {
+      "label": "320x568/home",
+      "metrics": {
+        "reader": {
+          "top": 8,
+          "bottom": 560,
+          "left": 8,
+          "right": 312,
+          "width": 304,
+          "height": 552
+        },
+        "stage": {
+          "top": -122.25,
+          "bottom": 347.3125,
+          "left": 13,
+          "right": 307,
+          "width": 294,
+          "height": 469.5625
+        },
+        "article": {
+          "top": -107.25,
+          "bottom": 332.3125,
+          "left": 25,
+          "right": 295,
+          "width": 270,
+          "height": 439.5625
+        },
+        "image": {
+          "top": -107.25,
+          "bottom": 72.75,
+          "left": 25,
+          "right": 295,
+          "width": 270,
+          "height": 180
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -322,
+            "bottom": -122.25,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 199.75
+          },
+          {
+            "top": -245.25,
+            "bottom": -195.25,
+            "left": 29,
+            "right": 186.375,
+            "width": 157.375,
+            "height": 50
+          },
+          {
+            "top": -185.25,
+            "bottom": -135.25,
+            "left": 29,
+            "right": 190.28125,
+            "width": 161.28125,
+            "height": 50
+          },
+          {
+            "top": 347.3125,
+            "bottom": 472.3125,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 125
+          },
+          {
+            "top": 358.3125,
+            "bottom": 408.3125,
+            "left": 25,
+            "right": 96.875,
+            "width": 71.875,
+            "height": 50
+          },
+          {
+            "top": 416.3125,
+            "bottom": 466.3125,
+            "left": 25,
+            "right": 112.109375,
+            "width": 87.109375,
+            "height": 50
+          },
+          {
+            "top": 472.3125,
+            "bottom": 555.25,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 82.9375
+          },
+          {
+            "top": 479.3125,
+            "bottom": 544.25,
+            "left": 23,
+            "right": 73.796875,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 477.3125,
+            "bottom": 542.25,
+            "left": 78.796875,
+            "right": 129.609375,
+            "width": 50.8125,
+            "height": 64.9375
+          },
+          {
+            "top": 479.3125,
+            "bottom": 544.25,
+            "left": 134.609375,
+            "right": 185.40625,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 479.3125,
+            "bottom": 544.25,
+            "left": 190.40625,
+            "right": 241.203125,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 479.3125,
+            "bottom": 544.25,
+            "left": 246.203125,
+            "right": 297,
+            "width": 50.796875,
+            "height": 64.9375
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.917647 0.831373 0.737255 / 0.78), color(srgb 0.917647 0.831373 0.737255 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.929412 0.866667 0.772549 / 0.85), color(srgb 0.929412 0.866667 0.772549 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.733333 0.54902 0.45098 / 0.72), color(srgb 0.733333 0.54902 0.45098 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 470,
+        "scrollHeight": 470,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0.4375,
+        "unassignedHeight": -335.25,
+        "documentWidth": 320,
+        "caveatLoaded": true
+      },
+      "screenshot": "320x568-home-page02.png",
+      "zoom": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1232,
+        "clientHeight": 1232
+      }
+    },
+    {
+      "label": "320x568/night",
+      "metrics": {
+        "reader": {
+          "top": 8,
+          "bottom": 560,
+          "left": 8,
+          "right": 312,
+          "width": 304,
+          "height": 552
+        },
+        "stage": {
+          "top": -97.25,
+          "bottom": 346.71875,
+          "left": 13,
+          "right": 307,
+          "width": 294,
+          "height": 443.96875
+        },
+        "article": {
+          "top": -82.25,
+          "bottom": 331.71875,
+          "left": 25,
+          "right": 295,
+          "width": 270,
+          "height": 413.96875
+        },
+        "image": {
+          "top": -82.25,
+          "bottom": 97.75,
+          "left": 25,
+          "right": 295,
+          "width": 270,
+          "height": 180
+        },
+        "naturalAspect": 1.5,
+        "controls": [
+          {
+            "top": -297,
+            "bottom": -97.25,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 199.75
+          },
+          {
+            "top": -220.25,
+            "bottom": -170.25,
+            "left": 29,
+            "right": 186.375,
+            "width": 157.375,
+            "height": 50
+          },
+          {
+            "top": -160.25,
+            "bottom": -110.25,
+            "left": 29,
+            "right": 190.28125,
+            "width": 161.28125,
+            "height": 50
+          },
+          {
+            "top": 346.71875,
+            "bottom": 471.71875,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 125
+          },
+          {
+            "top": 357.71875,
+            "bottom": 407.71875,
+            "left": 25,
+            "right": 96.875,
+            "width": 71.875,
+            "height": 50
+          },
+          {
+            "top": 415.71875,
+            "bottom": 465.71875,
+            "left": 25,
+            "right": 112.109375,
+            "width": 87.109375,
+            "height": 50
+          },
+          {
+            "top": 471.71875,
+            "bottom": 554.65625,
+            "left": 13,
+            "right": 307,
+            "width": 294,
+            "height": 82.9375
+          },
+          {
+            "top": 478.71875,
+            "bottom": 543.65625,
+            "left": 23,
+            "right": 73.796875,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 476.71875,
+            "bottom": 541.65625,
+            "left": 78.796875,
+            "right": 129.609375,
+            "width": 50.8125,
+            "height": 64.9375
+          },
+          {
+            "top": 478.71875,
+            "bottom": 543.65625,
+            "left": 134.609375,
+            "right": 185.40625,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 478.71875,
+            "bottom": 543.65625,
+            "left": 190.40625,
+            "right": 241.203125,
+            "width": 50.796875,
+            "height": 64.9375
+          },
+          {
+            "top": 478.71875,
+            "bottom": 543.65625,
+            "left": 246.203125,
+            "right": 297,
+            "width": 50.796875,
+            "height": 64.9375
+          }
+        ],
+        "shortText": [
+          {
+            "selector": ".wordmark",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".hero h1",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "#reader-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": ".page-accessible-title",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-prev]",
+            "family": "Caveat, cursive"
+          },
+          {
+            "selector": "[data-reader-next]",
+            "family": "Caveat, cursive"
+          }
+        ],
+        "texture": [
+          {
+            "selector": "body",
+            "background": "linear-gradient(color(srgb 0.113725 0.258824 0.388235 / 0.78), color(srgb 0.113725 0.258824 0.388235 / 0.78)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader",
+            "background": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#reader-stage",
+            "background": "linear-gradient(color(srgb 0.905882 0.866667 0.788235 / 0.85), color(srgb 0.905882 0.866667 0.788235 / 0.85)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          },
+          {
+            "selector": "#album-reader .reader-header",
+            "background": "linear-gradient(color(srgb 0.254902 0.4 0.517647 / 0.72), color(srgb 0.254902 0.4 0.517647 / 0.72)), url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")"
+          }
+        ],
+        "clientHeight": 444,
+        "scrollHeight": 444,
+        "overflow": "auto",
+        "contentFits": true,
+        "canScroll": false,
+        "emptyStage": 0.03125,
+        "unassignedHeight": -309.65625,
+        "documentWidth": 320,
+        "caveatLoaded": true
+      },
+      "screenshot": "320x568-night-page02.png",
+      "zoom": {
+        "expanded": "true",
+        "visible": true,
+        "leaves": 2,
+        "scrollTop": 0,
+        "scrollHeight": 1206,
+        "clientHeight": 1206
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "badResponses": [],
+  "requestErrors": [],
+  "browser": "158.0.4370.45",
+  "sourceHashesAfter": {
+    "index.html": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+    "styles.css": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582",
+    "album.css": "c8e1535b439884e4b54733556e8609637a4d3aae13835dd4df5be099e880ccef",
+    "stitched-ui.css": "786f9c5eedf854d986bceede213871f0e3e541641f8196b0d8d782d9af4193a9",
+    "app.js": "f4ee5e5f4a0b0d6c263a3c357cc85edccd7a425cdb5e73f477132c32808e881a"
+  },
+  "changedSources": [],
+  "failed": 21,
+  "status": "FAIL",
+  "finishedAt": "2026-11-28T22:17:19.670Z"
+}

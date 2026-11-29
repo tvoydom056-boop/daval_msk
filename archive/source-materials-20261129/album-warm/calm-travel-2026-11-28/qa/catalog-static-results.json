@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-28T19:33:41.787386+00:00",
+  "status": "STATIC_AND_HTTP_PASS",
+  "browser_execution": "Root performs separate live CUA checks.",
+  "files": [
+    {
+      "file": "01-classic-olive.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "a75784195e3bd75cd9f1c46ea388c96cabcc1c0ee4ad9d7aa3c8f957f3258061"
+    },
+    {
+      "file": "02-light-photobook.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "c8a25121ac8a2d61a1b8ea2d576429a37a5005aeabce51ac996ab32f6f6209ad"
+    },
+    {
+      "file": "03-cinema-terracotta.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "6d38247ea699c6e3223f858274db4313e4d6d7f17cc4cd18456bdd1936c98989"
+    }
+  ],
+  "prior_categories": [
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    }
+  ],
+  "new_category_count": 3,
+  "unique_sha256": 3,
+  "generator_sha256": "f24e3f6d414cea3b927fb906c68f7019e6c1fc31b23a2f83f9369a0d6be3539e",
+  "python_syntax": "PASS"
+}

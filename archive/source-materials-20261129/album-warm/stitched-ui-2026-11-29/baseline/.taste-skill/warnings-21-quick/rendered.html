@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ru" class="js m-enter mo-js m-enter-done mo-safe" data-type="service" data-radius="soft" data-buttons="solid" data-motion="" data-moments-ready="1"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="page-type" content="service">
+  <meta name="site-kind" content="other">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="Собираем фотографии, записки и воспоминания в личные онлайн-альбомы. Для семейного события, путешествия или старого фотоархива.">
+  <meta property="og:title" content="Повод: онлайн-альбомы для близких">
+  <meta property="og:description" content="Ваши фотографии и маленькие истории в альбоме, который можно открыть по ссылке.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Повод: онлайн-альбомы для близких</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/onest-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assets/motion/motion.css">
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <script>
+    for (const href of ['assets/moments/moments.js', 'assets/moments/lib.js', 'assets/moments/picture-develops/moment.js']) {
+      const preload = document.createElement('link');
+      preload.rel = 'modulepreload';
+      preload.href = href;
+      document.head.append(preload);
+    }
+  </script><link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js"><link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="app.js" defer=""></script>
+<link rel="stylesheet" href="http://127.0.0.1:5200/assets/moments/picture-develops/moment.css"></head>
+<body>
+  <!-- Service / other. Paper, sage and coral; Onest and Caveat. Local project photographs; picture-develops: film. -->
+  <header class="site-header nav">
+    <div class="wrap header-inner">
+      <a class="skip-link" href="#main">К содержимому</a>
+      <div class="brand"><a class="wordmark" href="#home" aria-label="Повод, в начало">повод<span>.</span></a><span class="brand-note">личные альбомы</span></div>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="site-navigation" data-needs-js="">Меню</button>
+      <nav id="site-navigation" aria-label="Основная навигация">
+        <a href="#albums">Альбомы</a>
+        <a href="#details">Детали</a>
+        <a href="#process">Процесс</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="home" class="hero is-still is-entered" aria-labelledby="hero-title" data-enter="">
+      <div class="wrap hero-content">
+      <div class="hero-text">
+      <div class="hero-intro">
+        <h1 id="hero-title">Онлайн-альбомы<br> для близких<span class="title-dot">.</span></h1>
+        <p class="hero-lead">Соберём ваши фотографии, записки и воспоминания в историю, которую можно открыть по ссылке.</p>
+        <p class="hero-fact">3 демоальбома. На телефоне и компьютере.</p>
+        <div class="button-row btn-row"><a class="button btn btn--primary" href="#start">Собрать альбом</a><a class="text-link link" href="#albums">Примеры альбомов</a></div>
+      </div>
+      <div class="memory-strip" aria-label="Моменты для будущего альбома" data-enter-media="">
+        <figure class="memory-frame memory-frame--one" data-slot="Семья: первые шаги, вертикальный кадр">
+          <div class="memory-photo"><img src="assets/images/first-steps.webp" srcset="assets/images/first-steps-small.webp 420w, assets/images/first-steps.webp 1000w" sizes="(max-width: 700px) 50vw, (max-width: 1023px) 28vw, 26vw" width="1000" height="1000" alt="Родители помогают малышу сделать первые шаги" fetchpriority="high"></div>
+          <img class="tape tape--top" src="assets/sprites/tape-ui.webp" alt="" aria-hidden="true" srcset="assets/sprites/tape-ui.webp 160w, assets/sprites/tape.webp 640w" sizes="(max-width: 700px) 48px, 70px" width="160" height="70">
+        </figure>
+        <figure class="memory-frame memory-frame--two" data-slot="Путешествие: любимая фотография у моря">
+          <div class="memory-photo"><img src="assets/images/seaside.webp" srcset="assets/images/seaside-small.webp 420w, assets/images/seaside.webp 1000w" sizes="(max-width: 700px) 60vw, (max-width: 1023px) 40vw, 30vw" width="1000" height="667" alt="Пара обнимается на берегу моря"></div>
+        </figure>
+        <figure class="memory-frame memory-frame--three" data-slot="Архив: мама и дочь за семейным альбомом">
+          <div class="memory-photo"><img src="assets/images/family-album.webp" srcset="assets/images/family-album-small.webp 420w, assets/images/family-album.webp 1000w" sizes="(max-width: 700px) 60vw, (max-width: 1023px) 36vw, 28vw" width="1000" height="750" alt="Мама и взрослая дочь рассматривают старые фотографии"></div>
+          <img class="tape tape--top" src="assets/sprites/tape-ui.webp" alt="" aria-hidden="true" srcset="assets/sprites/tape-ui.webp 160w, assets/sprites/tape.webp 640w" sizes="(max-width: 700px) 48px, 70px" width="160" height="70">
+        </figure>
+        <figure class="memory-frame memory-frame--four" data-slot="Дом: летний стол и сад у дачи">
+          <div class="memory-photo"><img src="assets/images/summer-table.webp" srcset="assets/images/summer-table-small.webp 420w, assets/images/summer-table.webp 1000w" sizes="(max-width: 700px) 70vw, (max-width: 1023px) 44vw, 32vw" width="1000" height="563" alt="Накрытый стол в летнем саду у деревянного дома"></div>
+          <img class="hero-blossom" src="assets/sprites/apple-blossom-ui.webp" alt="" aria-hidden="true" srcset="assets/sprites/apple-blossom-ui.webp 256w, assets/sprites/apple-blossom.webp 640w" sizes="(max-width: 360px) 42px, (max-width: 700px) 54px, 80px" width="256" height="248">
+        </figure>
+      </div>
+      </div>
+      </div>
+    </section>
+
+    <section id="albums" class="section albums-section" aria-labelledby="albums-title">
+      <div class="wrap">
+        <h2 id="albums-title">У хорошего бывают разные поводы</h2>
+        <p class="section-intro">Большое путешествие или обычное воскресенье. Для каждого воспоминания найдётся свой альбом.</p>
+        <div class="album-grid">
+          <article class="album-card album-card--travel">
+            <div class="album-cover cover-travel" data-slot="Обложка путешествия: поезд и любимый кадр у моря">
+              <div class="cover-kicker">записки из поездки</div><h3>Где-то<br>у моря</h3>
+              <img class="cover-photo" src="assets/images/train.webp" srcset="assets/images/train-small.webp 420w, assets/images/train.webp 1000w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 1023px) 44vw, 26vw" width="1000" height="667" alt="Мама с ребёнком смотрят в окно поезда" loading="lazy">
+              <img class="cover-ticket" src="assets/sprites/ticket-ui.webp" alt="" aria-hidden="true" loading="lazy" srcset="assets/sprites/ticket-ui.webp 256w, assets/sprites/ticket.webp 640w" sizes="(max-width: 700px) 72px, (max-width: 1023px) 64px, 96px" width="256" height="122">
+            </div>
+            <div class="album-description"><p>Путешествие</p><button class="text-link" data-open-album="travel" data-needs-js="">Открыть альбом</button></div>
+          </article>
+          <article class="album-card album-card--family">
+            <div class="album-cover cover-family" data-slot="Обложка истории «Мамин рецепт»: портрет бабушки на той же кухне">
+              <div class="cover-kicker">один день на кухне</div><h3>Мамин<br>рецепт</h3>
+              <img class="cover-photo" src="assets/images/recipe-grandmother.webp" srcset="assets/images/recipe-grandmother-small.webp 420w, assets/images/recipe-grandmother.webp 1000w" sizes="(max-width: 1023px) 90vw, 32vw" width="1000" height="1250" alt="Бабушка улыбается за столом у окна" loading="lazy">
+              <svg class="doodle doodle-heart" viewBox="0 0 100 90" fill="none" aria-hidden="true"><path d="M49 79C30 62 4 43 10 24C15 6 37 5 49 26C61 4 84 9 89 26C94 45 66 67 49 79Z" stroke="currentColor" stroke-width="5" stroke-linecap="round"></path><path d="M42 70C24 52 13 36 16 25" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+            </div>
+            <div class="album-description"><p>Семья и события</p><button class="text-link" data-open-album="family" data-needs-js="">Открыть альбом</button></div>
+          </article>
+          <article class="album-card album-card--archive">
+            <div class="album-cover cover-archive" data-slot="Обложка архива: старый свадебный снимок">
+              <div class="cover-kicker">из семейной коробки</div><h3>Всё началось<br>до нас</h3>
+              <img class="cover-photo" src="assets/images/wedding.webp" srcset="assets/images/wedding-small.webp 420w, assets/images/wedding.webp 1000w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 1023px) 44vw, 26vw" width="1000" height="750" alt="Чёрно-белый свадебный снимок из вымышленного семейного архива" loading="lazy">
+              <img class="archive-lily" src="assets/sprites/lily-ui.webp" alt="" aria-hidden="true" loading="lazy" srcset="assets/sprites/lily-ui.webp 88w, assets/sprites/lily.webp 219w" sizes="(max-width: 700px) 40px, 48px" width="88" height="256">
+            </div>
+            <div class="album-description"><p>Старые фотографии</p><button class="text-link" data-open-album="archive" data-needs-js="">Открыть альбом</button></div>
+          </article>
+        </div>
+        <p class="demo-note">Три демонстрационных альбома. Люди и истории вымышлены.</p>
+        <noscript><p class="noscript-note">Обложки и описание доступны без JavaScript. Чтобы полистать примеры, включите JavaScript в браузере.</p></noscript>
+      </div>
+    </section>
+
+    <section id="details" class="section details-section" aria-labelledby="details-title">
+      <div class="wrap">
+        <h2 id="details-title">Билетик, почерк,<br>мамино «помнишь?»</h2>
+        <div class="detail-layout">
+          <div class="detail-copy">
+            <p class="section-lead">Сохраним рядом с фотографиями ваши слова и памятные мелочи.</p>
+            <p>Записку с холодильника, детский рисунок или открытку из поездки.</p>
+            <a class="text-link link" href="#start">Рассказать свою историю</a>
+            <div class="letter-paper"><img class="note-tape" src="assets/sprites/tape-ui.webp" alt="" aria-hidden="true" loading="lazy" srcset="assets/sprites/tape-ui.webp 160w, assets/sprites/tape.webp 640w" sizes="(max-width: 700px) 60px, 64px" width="160" height="70"><p class="handwriting">Дед читал эту книжку каждый вечер. И каждый раз с самого начала.</p><span>Из демонстрационной истории</span><img class="detail-letters" src="assets/sprites/letters-ui.webp" alt="" aria-hidden="true" loading="lazy" srcset="assets/sprites/letters-ui.webp 192w, assets/sprites/letters.webp 640w" sizes="(max-width: 700px) 44px, (max-width: 1023px) 72px, 80px" width="192" height="144"></div>
+          </div>
+          <figure class="detail-photograph develop mo-pd mo-pd--film is-live" data-slot="Деталь истории: дедушка читает внукам" data-moment="picture-develops" data-moment-opts="{&quot;look&quot;:&quot;film&quot;,&quot;duration&quot;:1600}" data-moment-mounted="1"><img src="assets/images/grandfather.webp" srcset="assets/images/grandfather-small.webp 420w, assets/images/grandfather.webp 1000w" sizes="(max-width: 1023px) 90vw, 44vw" width="1000" height="750" alt="Дедушка читает книгу двум внукам при свете настольной лампы" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section process-section" aria-labelledby="process-title">
+      <div class="wrap g2 process-groups">
+        <div class="process-overview">
+        <h2 id="process-title">Вы приносите воспоминания.<br>Мы собираем альбом.</h2>
+        <p class="section-intro">Можно начать с папки в телефоне. Или с коробки, до которой давно не доходили руки.</p>
+        <div class="process-grid grid">
+          <article><figure class="process-media" data-slot="Процесс: исходный кадр семейной истории"><img class="process-photo" src="assets/images/recipe-cooking.webp" srcset="assets/images/recipe-cooking-small.webp 420w, assets/images/recipe-cooking.webp 1000w" sizes="(max-width: 700px) 25vw, (max-width: 1023px) 44vw, 30vw" width="1000" height="667" alt="Кадр для демонстрационного альбома: бабушка и внучка за готовкой" loading="lazy"></figure><span class="step-number">01</span><h3>Делитесь материалами</h3><p>Передайте фотографии и истории через Telegram или облачную папку.</p></article>
+          <article><figure class="process-media" data-slot="Процесс: выбранная деталь истории"><img class="process-photo" src="assets/images/recipe-hands.webp" srcset="assets/images/recipe-hands-small.webp 420w, assets/images/recipe-hands.webp 1000w" sizes="(max-width: 700px) 25vw, (max-width: 1023px) 44vw, 30vw" width="1000" height="1000" alt="Деталь той же истории: руки бабушки и внучки" loading="lazy"></figure><span class="step-number">02</span><h3>Смотрите первый вариант</h3><p>Посмотрите черновик и скажите, что хотите поправить. Мы уточним оформление и порядок глав.</p></article>
+          <article><figure class="process-media" data-slot="Процесс: совместный просмотр альбома"><img class="process-photo" src="assets/images/recipe-tea.webp" srcset="assets/images/recipe-tea-small.webp 420w, assets/images/recipe-tea.webp 1000w" sizes="(max-width: 700px) 25vw, (max-width: 1023px) 44vw, 30vw" width="1000" height="667" alt="Те же бабушка и внучка смотрят альбом на планшете" loading="lazy"></figure><span class="step-number">03</span><h3>Открываете готовую историю</h3><p>Откройте альбом вместе с близкими или подарите ссылку. Фотографии и истории будут рядом.</p></article>
+        </div>
+        <a class="text-link link process-action" href="#start">Составить заметку</a>
+        </div>
+        <div class="faq-layout"><div class="faq-intro"><h3>Перед началом</h3><img src="assets/images/courtyard.webp" srcset="assets/images/courtyard-small.webp 420w, assets/images/courtyard.webp 1000w" sizes="(max-width: 700px) calc(100vw - 48px), (max-width: 1023px) calc(100vw - 96px), 44vw" width="1000" height="563" alt="Дети играют во дворе из вымышленной семейной истории" loading="lazy"></div><div class="faq">
+          <details name="album-faq"><summary>Если фотографии совсем разные?</summary><p>Телефонные кадры, старые сканы и случайные снимки можно собрать в одну историю. Сначала посмотрим материалы и обсудим оформление.</p></details>
+          <details name="album-faq"><summary>Нужно ли заранее писать большой текст?</summary><p>Достаточно нескольких воспоминаний: кто на фотографии, где вы были и почему хочется сохранить этот момент. Остальное уточним вместе.</p></details>
+          <details name="album-faq"><summary>Это печатная книга или сайт?</summary><p>Здесь мы показываем концепцию онлайн-альбома: он открывается по ссылке на телефоне и компьютере. Бумажные детали являются частью оформления.</p></details>
+          <details name="album-faq"><summary>Можно уже отправить фотографии?</summary><p>Это дизайнерский прототип. Загрузки файлов, отправки заявок и оплаты здесь пока нет. Ниже можно составить заметку о будущем альбоме.</p></details>
+        </div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="start" class="closing site-footer start-section" aria-labelledby="start-title">
+    <div class="wrap">
+      <div class="closing-content start-layout">
+        <div class="start-copy"><p class="eyebrow">У каждой истории своё начало</p><h2 id="start-title">Что хорошего<br>сохраним?</h2><p class="section-lead">Подумайте о человеке, месте или дне, к которому хочется вернуться.</p><figure class="closing-preview" data-slot="Идея альбома: несколько поколений семьи"><img src="assets/images/generations.webp" srcset="assets/images/generations-small.webp 420w, assets/images/generations.webp 1000w" sizes="(max-width: 700px) calc(100vw - 48px), 280px" width="1000" height="750" alt="Несколько поколений вымышленной семьи у дома" loading="lazy"></figure></div>
+        <form id="album-brief" class="brief-form" data-needs-js="" novalidate="">
+          <p class="form-caption">Маленькая заметка о будущем альбоме</p>
+          <label for="album-kind">О чём будет ваша история?</label>
+          <select id="album-kind" name="kind"><option value="travel">О путешествии</option><option value="family">О семье или событии</option><option value="archive">О старых фотографиях</option></select>
+          <label for="album-note">Что хочется сохранить?</label>
+          <textarea id="album-note" name="note" rows="4" maxlength="600" required="" placeholder="Например: то лето, когда мы всей семьёй впервые поехали к морю..." aria-describedby="brief-hint brief-error"></textarea>
+          <p id="brief-hint" class="field-hint">До 600 символов. Эта заметка останется только в текущей вкладке.</p>
+          <p id="brief-error" class="field-error" role="alert"></p>
+          <button class="button btn btn--primary" type="submit">Составить заметку</button>
+          <p class="form-demo">Демо: без отправки и сохранения на сервере.</p>
+          <div id="brief-result" class="brief-result" role="status" aria-live="polite" aria-atomic="true" hidden=""><h3>Начало вашего альбома</h3><p id="brief-result-text"></p><button class="text-link" type="button" data-download-brief="">Скачать заметку</button><p class="field-hint">Файл сохранится на вашем устройстве.</p></div>
+        </form>
+        <noscript><p class="noscript-note">Запишите идею в удобном для вас месте. Локальная заметка на этой странице работает с JavaScript.</p></noscript>
+      </div>
+      <div class="closing-links"><div class="footer-row"><div class="brand"><a class="wordmark" href="#home" aria-label="Повод, в начало">повод<span>.</span></a><span class="brand-note">личные альбомы</span></div><a class="text-link link" href="#albums">Посмотреть примеры</a><button id="slots-toggle" class="text-link link" type="button" aria-pressed="false" data-needs-js="">Слоты медиа</button></div><p>Дизайнерская концепция. Все люди и истории вымышлены, фотографии и предметные иллюстрации созданы ИИ для проекта. © 2026 Повод</p></div>
+    </div>
+  </footer>
+
+  <dialog id="album-reader" aria-labelledby="reader-title">
+    <div class="reader-header"><div><p class="reader-eyebrow">Демонстрационный альбом</p><h2 id="reader-title"></h2></div><button class="reader-close" data-reader-close="" type="button">Закрыть альбом</button></div>
+    <div id="reader-stage"></div>
+    <div class="reader-controls"><button class="button button--secondary" type="button" data-reader-prev="">Назад</button><p id="reader-counter" role="status" aria-live="polite" aria-atomic="true"></p><button class="button button--secondary" type="button" data-reader-next="">Дальше</button></div>
+  </dialog>
+  <script type="module" src="assets/motion/motion.js"></script>
+  <script type="module" src="assets/moments/moments.js"></script>
+
+
+</body></html>

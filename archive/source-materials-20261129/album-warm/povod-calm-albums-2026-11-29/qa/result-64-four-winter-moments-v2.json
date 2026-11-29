@@ -1,0 +1,8 @@
+{
+  "id": "64-four-winter-moments",
+  "file": "64-four-winter-moments-v2.png",
+  "referenceFile": "64-four-winter-moments.png",
+  "prompt": "Use case: precise-object-edit. Edit ONLY the two-line green italic written dedication BELOW the white open photo album on this complete personal website screenshot. Current first line is ungrammatical 'Благодарю вас за рядом,'. Replace that entire two-line dedication with the exact natural Russian text on two lines: 'Спасибо за вашу заботу,' then 'поддержку и тепло.'. Preserve all other pixels as closely as possible: whole portrait1:2 screenshot and size, solid whitish backdrop and white album pages, header, title, all FOUR winter family photographs with calm closed-mouth faces, one tiny pine sprig, book margins and green typography, footer. Keep same dedication style/size/position. No redesign, no added ornament, no audio. Only correct this short written dedication.",
+  "source": "<local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-1e56a56f-beb5-4f0a-818d-38df6a353951.png",
+  "output_hint": "Generated images are saved to <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3 as <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-1e56a56f-beb5-4f0a-818d-38df6a353951.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "number": 1,
+    "name": "Пятиэтажка",
+    "file": "png/01-five-storey-house-v2.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-884058b5-08c3-4f26-9b98-c5b243af4ce3.png"
+  },
+  {
+    "number": 2,
+    "name": "Красный трамвай",
+    "file": "png/02-red-tram.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-9cb416a6-896d-4ab9-8337-140b59d4a9a4.png"
+  },
+  {
+    "number": 3,
+    "name": "Газетный киоск",
+    "file": "png/03-press-kiosk.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-df11d1fc-0372-4726-bdda-ae92df7944ff.png"
+  },
+  {
+    "number": 4,
+    "name": "Магазин «Продукты»",
+    "file": "png/04-grocery-shop.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-7ec54596-9f1b-4630-ac51-a99f38b1d032.png"
+  },
+  {
+    "number": 5,
+    "name": "Автомат газводы",
+    "file": "png/05-soda-machine.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-b8dfc56b-cf93-4e57-9a3a-f504b96c1d2b.png"
+  },
+  {
+    "number": 6,
+    "name": "Дворовая скамейка",
+    "file": "png/06-courtyard-bench.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-cc7ada8b-7a0c-437b-8bc1-a87c4834db69.png"
+  }
+]

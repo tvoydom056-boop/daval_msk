@@ -1,0 +1,428 @@
+{
+  "snapshot": "2026-11-29T13:53:59.913642",
+  "sourceCount": 30,
+  "scope": "Global composition contact sheet; last seven and earlier thirteen reviewed individually by atmosphere_concepts, middle ten photo counts confirmed by pinterest_archive_editorial after native PNG review. No originals edited.",
+  "directionsSha256": "b1f7a4284c57e026eecf3e14d7804a2866e08ba91d1daedea047c642870a89e9",
+  "sources": [
+    {
+      "id": "first-stitches",
+      "title": "Мамины объятия",
+      "family": "fabric",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/first-stitches.png",
+      "sha256": "aba669361d48412ece12674047173d1dd8aef65797a3753be80d54ef0f228ca3",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "striped-summer",
+      "title": "Лоскутное лето",
+      "family": "fabric",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/striped-summer.png",
+      "sha256": "fa5e591b314422b8b52a04227c76fb1a8d1fd27b36571766d5e3b5eaadb3117e",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 4,
+      "directionPhotoCount": 4,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "threads-of-generations",
+      "title": "Тёплые рукава",
+      "family": "fabric",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/threads-of-generations.png",
+      "sha256": "4cd651bfe382e0645eb06118705c4139473644e8ef496581d6bf8f6e806fd548",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "lucky-loop",
+      "title": "Фартук из лета",
+      "family": "fabric",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/lucky-loop.png",
+      "sha256": "54707120a54b6b89aa37968bbb63a8c4b5fd3d62757bdb26f649e16558c1e3e6",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 4,
+      "directionPhotoCount": 4,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "lace-sunday",
+      "title": "За занавеской",
+      "family": "fabric",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/lace-sunday.png",
+      "sha256": "2f67044ebbbdc11d1a6c7a21fd2998ce41822b5a3ab6751468a25caf024c1d7c",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "photo-reverse",
+      "title": "Секрет оборота",
+      "family": "archive",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/photo-reverse.png",
+      "sha256": "9f6f4118dc6807f1232ea20f93908ee27bb8b0a193b97b5b690ea9cee27184ac",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "letter-between-years",
+      "title": "Письмо живёт",
+      "family": "archive",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/letter-between-years.png",
+      "sha256": "972f563177da24052f745e45bbcbc0a011231d723fa9957ca80452a42093cc62",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 1,
+      "directionPhotoCount": 1,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "inventory-of-precious",
+      "title": "Дедушкин ящик",
+      "family": "archive",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/inventory-of-precious.png",
+      "sha256": "14450c0a8ce509b3304ac269363c5f54a6b7d5dd2c1971ba57731df4e731a46a",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "dark-velvet",
+      "title": "Кино на бархате",
+      "family": "archive",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/dark-velvet.png",
+      "sha256": "f7a80851f25d85bc62f9475fae50ceeb2dd93b2998eca23d3675be5dd91dd746",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 4,
+      "directionPhotoCount": 4,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "family-date-ribbon",
+      "title": "Лента возвращений",
+      "family": "archive",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/family-date-ribbon.png",
+      "sha256": "6c115f2208b160ea9825d9001072e37b1625d6061c8f169ca9da55c0bb5a0586",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 4,
+      "directionPhotoCount": 4,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "good-round-day",
+      "title": "Сад из бумаги",
+      "family": "garden",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/good-round-day.png",
+      "sha256": "260b0ac52c3beb2a8deb272c3bc349cf9c89443f027a560cc043f0533245f920",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "sunny-windowsill",
+      "title": "Дом под яблоней",
+      "family": "garden",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/sunny-windowsill.png",
+      "sha256": "4f8ac8104db2018677fc8e583abb16bc8510b34506be6b5155c68dd63d409ce2",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "summer-pockets",
+      "title": "Сад сквозь кальку",
+      "family": "garden",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/summer-pockets.png",
+      "sha256": "28e7b17e9f810fd1c6b8bdd9748ee6bef2c4f2d554d9a85dfb71c2f18b27e4f3",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 1,
+      "directionPhotoCount": 1,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "dacha-calendar",
+      "title": "Шесть соток",
+      "family": "garden",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/dacha-calendar.png",
+      "sha256": "dd087a16f18b5f3d458cdab129a14232125ea05978ca4d6cd48caf68bd7c4b51",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "summer-herbs",
+      "title": "Ладони с ромашками",
+      "family": "garden",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/summer-herbs.png",
+      "sha256": "75df63bf604040bae0f14c4e38dc3e5eca3f47e846679491f87576e61a98e924",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "shore-between-pages",
+      "title": "Наше море",
+      "family": "travel",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/shore-between-pages.png",
+      "sha256": "b39d04547cbcc3fcd0823f979127dc5cbcfc5bef18266947e7930209f9900660",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "train-windows",
+      "title": "Плацкартное лето",
+      "family": "travel",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/train-windows.png",
+      "sha256": "cf0ef0a290c0c5ad63388858dcabcd47442700c52b6b15bfdd2b77f29a881ab6",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "open-air-morning",
+      "title": "Палатка из крафта",
+      "family": "travel",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/open-air-morning.png",
+      "sha256": "f66889e5a3fdab94e6f6488047a1122a4645feb788491a05459ae722b241ba40",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "linen-suitcase",
+      "title": "Чемодан с чердака",
+      "family": "travel",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/linen-suitcase.png",
+      "sha256": "765ce96b072d9e78a5c5d1439eb0629cac3018e793afe17ab4f7b58c4f22c34f",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "road-home",
+      "title": "Поворот к дому",
+      "family": "travel",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/road-home.png",
+      "sha256": "f1e90e2f7e726a10afa370e18fc63ff0d2972629b4213f7ebba1a775e752e901",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "paper-weekend",
+      "title": "Бумажный театр",
+      "family": "childhood",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/paper-weekend.png",
+      "sha256": "fdb0624182b5e3a2abba3d5819d2a29b047a5c53fb389cd4964c0edc971f82c3",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "notebook-moments",
+      "title": "Первый карандаш",
+      "family": "childhood",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/notebook-moments.png",
+      "sha256": "18cc0ffc6e14005a47e45d55cef4416320c77b48d89572aebc5381d6049a0a14",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "evening-kite",
+      "title": "Змей над двором",
+      "family": "childhood",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/evening-kite.png",
+      "sha256": "0eee2601dd9806a021fe00518d39a67d153612af1eb3e843a2a8277f8dca0df4",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "quiet-denim",
+      "title": "Вырос на ладонь",
+      "family": "childhood",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/quiet-denim.png",
+      "sha256": "fa3f58507c271c121a2fc44f3136083d81597ef7b5a6f5079afc241b73b03206",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "yellow-thread",
+      "title": "Первые следы",
+      "family": "childhood",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/yellow-thread.png",
+      "sha256": "6f242999f45adf0d2b8f5d11e6eed6afd6b94a16e9501a5a2fa9f1b420ce6eb2",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 1,
+      "directionPhotoCount": 1,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "apple-pie-day",
+      "title": "Пирог для всех",
+      "family": "celebrations",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/apple-pie-day.png",
+      "sha256": "aa7bacc304f5fe330d7ee6061882063cc5cdf6f24c925a4bd12a3646dc49a68b",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "our-long-table",
+      "title": "Наш длинный стол",
+      "family": "celebrations",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/our-long-table.png",
+      "sha256": "3f30c52f896b0c9a36fb2e49bc3c0f4f8becd669bbf24c9baee65628ee8670dc",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 1,
+      "directionPhotoCount": 1,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "celebration-in-folds",
+      "title": "Бумажный праздник",
+      "family": "celebrations",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/celebration-in-folds.png",
+      "sha256": "631d37a9690d4ccacc588b25dbe83f91b849a55cbb06e8a2654a3a9b8ec4f9ad",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "warm-evening-guests",
+      "title": "Золотая годовщина",
+      "family": "celebrations",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/warm-evening-guests.png",
+      "sha256": "72b28dde6d6970764e4923b4e20bb9c0f151bba86d43b51b88dfb4f36845046c",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 3,
+      "directionPhotoCount": 3,
+      "unchangedDuringContact": true
+    },
+    {
+      "id": "together-again",
+      "title": "На одном пледе",
+      "family": "celebrations",
+      "path": "concepts/online-albums/styles/assets/art-20261129/originals/together-again.png",
+      "sha256": "cf49dad7519960fb17d301cb84ec01df8f48ce0d37c401e6a9a2452e9a94bb43",
+      "size": [
+        1536,
+        1024
+      ],
+      "actualPhotoCount": 2,
+      "directionPhotoCount": 2,
+      "unchangedDuringContact": true
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-29",
+  "fileCount": 10,
+  "allDecoded": true,
+  "allUnique": true,
+  "previousConceptFilesCompared": 34,
+  "noExactDuplicateOfPrevious": true,
+  "visualReferencesPassed": false,
+  "visualReviewMethod": "All ten original images individually viewed in current turn, including local full-image loads for05-10 after tool result image truncation",
+  "visualChecks": {
+    "differentCompositionalPrinciples": true,
+    "noMandatoryRepeatedFourOccasionGrid": true,
+    "allBrandAndGiftServiceExplanationPresent": true,
+    "allClearActionsPresent": true,
+    "noAudioPlayersOrWaveforms": true,
+    "completePageVisible": true
+  },
+  "entries": [
+    {
+      "number": 1,
+      "file": "01-swiss-photojournal.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 1895615,
+      "sha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6"
+    },
+    {
+      "number": 2,
+      "file": "02-midnight-cinema.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2040104,
+      "sha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12"
+    },
+    {
+      "number": 3,
+      "file": "03-fashion-editorial.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2015316,
+      "sha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008"
+    },
+    {
+      "number": 4,
+      "file": "04-geometric-modernism.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 1872854,
+      "sha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f"
+    },
+    {
+      "number": 5,
+      "file": "05-living-garden.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2062753,
+      "sha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760"
+    },
+    {
+      "number": 6,
+      "file": "06-comic-story.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2513316,
+      "sha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1"
+    },
+    {
+      "number": 7,
+      "file": "07-memory-map.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2394229,
+      "sha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6"
+    },
+    {
+      "number": 8,
+      "file": "08-soft-3d.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2056438,
+      "sha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2"
+    },
+    {
+      "number": 9,
+      "file": "09-ceramic-mosaic.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2563967,
+      "sha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110"
+    },
+    {
+      "number": 10,
+      "file": "10-message-story.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2013969,
+      "sha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc"
+    }
+  ]
+}

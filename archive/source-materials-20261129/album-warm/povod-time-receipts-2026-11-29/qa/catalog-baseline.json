@@ -1,0 +1,1639 @@
+{
+  "date": "2026-11-29T14:31:33.934858+04:00",
+  "head": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "branch": "site/album-art-redesign",
+  "generator_sha256": "7df556c4cb20d6107ce70810818428418545be96f04f05e810cdec459ffb9ea5",
+  "original_manifest_entries": [
+    {
+      "number": 1,
+      "id": "01-swiss-photojournal",
+      "title": "Швейцарский фотожурнал",
+      "theme": "Лендинг Повода",
+      "variant": "01",
+      "file": "01-swiss-photojournal.png",
+      "direction": "Чёрно-белая фотожурналистика, строгая сетка и маленький жёлтый акцент",
+      "conceptLogic": "Редакционный текстовый индекс и асимметричное фотоэссе",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 2,
+      "id": "02-midnight-cinema",
+      "title": "Ночное кино",
+      "theme": "Лендинг Повода",
+      "variant": "02",
+      "file": "02-midnight-cinema.png",
+      "direction": "Тёмная киноафиша, широкие фотокадры и светлая титровая типографика",
+      "conceptLogic": "Последовательность больших кадров и коротких титров",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 3,
+      "id": "03-fashion-editorial",
+      "title": "Модный журнал",
+      "theme": "Лендинг Повода",
+      "variant": "03",
+      "file": "03-fashion-editorial.png",
+      "direction": "Крупная журнальная антиква, вертикальные портреты и пыльно-розовый акцент",
+      "conceptLogic": "Обложка, журнальные развороты и оглавление",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 4,
+      "id": "04-geometric-modernism",
+      "title": "Геометрический модернизм",
+      "theme": "Лендинг Повода",
+      "variant": "04",
+      "file": "04-geometric-modernism.png",
+      "direction": "Плакатная геометрия, ровные блоки и сдержанные красно-сине-жёлтые акценты",
+      "conceptLogic": "Геометрическая типографическая сетка и крупные последовательные полосы",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 5,
+      "id": "05-living-garden",
+      "title": "Живой сад",
+      "theme": "Лендинг Повода",
+      "variant": "05",
+      "file": "05-living-garden.png",
+      "direction": "Белая ботаническая галерея, натуральный зелёный и редкие большие фотографии",
+      "conceptLogic": "Свободная вертикальная фотогалерея, объединённая растительной линией",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 6,
+      "id": "06-comic-story",
+      "title": "Добрый комикс",
+      "theme": "Лендинг Повода",
+      "variant": "06",
+      "file": "06-comic-story.png",
+      "direction": "Оригинальная графическая новелла с крупными панелями и короткими репликами",
+      "conceptLogic": "Три иллюстрированные сцены подарка вместо обычных блоков лендинга",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 7,
+      "id": "07-memory-map",
+      "title": "Карта близости",
+      "theme": "Лендинг Повода",
+      "variant": "07",
+      "file": "07-memory-map.png",
+      "direction": "Фотографии на авторской карте значимых мест вместо обычных секций",
+      "conceptLogic": "Маршрут по значимым местам с фотографиями и письмом",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 8,
+      "id": "08-soft-3d",
+      "title": "Мягкая 3D-графика",
+      "theme": "Лендинг Повода",
+      "variant": "08",
+      "file": "08-soft-3d.png",
+      "direction": "Скульптурный конверт, гладкие формы и чистая современная страница",
+      "conceptLogic": "Крупный 3D-объект и наглядное превращение материалов в подарок",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 9,
+      "id": "09-ceramic-mosaic",
+      "title": "Керамическая мозаика",
+      "theme": "Лендинг Повода",
+      "variant": "09",
+      "file": "09-ceramic-mosaic.png",
+      "direction": "Керамические плитки, индиго и белая затирка как система страницы",
+      "conceptLogic": "Вся страница собрана из крупных смысловых плиток",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 10,
+      "id": "10-message-story",
+      "title": "Страница-переписка",
+      "theme": "Лендинг Повода",
+      "variant": "10",
+      "file": "10-message-story.png",
+      "direction": "Личный текстовый диалог, фотографии и рождение подарка по ходу чтения",
+      "conceptLogic": "Чтение диалога постепенно превращается в пример сайта-подарка",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 11,
+      "id": "11-blueprint-house",
+      "title": "Архитектура близости",
+      "direction": "Архитектурный чертёж, бело-синяя графика и комнаты-воспоминания",
+      "conceptLogic": "Страница читается как план воображаемого дома со значимыми моментами",
+      "theme": "Лендинг Повода",
+      "variant": "11",
+      "file": "11-blueprint-house.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 12,
+      "id": "12-magnetic-board",
+      "title": "Магнитная доска",
+      "direction": "Светлая эмаль, прямоугольные магниты и живые домашние снимки",
+      "conceptLogic": "Крупная магнитная поверхность объединяет фото, слова и пример подарка",
+      "theme": "Лендинг Повода",
+      "variant": "12",
+      "file": "12-magnetic-board.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 13,
+      "id": "13-stained-glass",
+      "title": "Витраж света",
+      "direction": "Светлый витраж, тонкие линии и приглушённые драгоценные оттенки",
+      "conceptLogic": "Фотографии встроены в несколько больших светопроницаемых панелей",
+      "theme": "Лендинг Повода",
+      "variant": "13",
+      "file": "13-stained-glass.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 14,
+      "id": "14-postal-stamp",
+      "title": "Особый адресат",
+      "direction": "Крупная почтовая марка, перфорация и строгая красно-синяя типографика",
+      "conceptLogic": "Посвящение адресату и большая марка-фотография задают всю композицию",
+      "theme": "Лендинг Повода",
+      "variant": "14",
+      "file": "14-postal-stamp.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 15,
+      "id": "15-amber-terminal",
+      "title": "Тёплый терминал",
+      "direction": "Янтарная моноширинная графика, тёмный фон и личный текст как файл",
+      "conceptLogic": "История раскрывается через аккуратный файловый индекс и текстовые строки",
+      "theme": "Лендинг Повода",
+      "variant": "15",
+      "file": "15-amber-terminal.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 16,
+      "id": "16-linocut",
+      "title": "Линогравюра",
+      "direction": "Авторская чёрно-белая гравюра и маленький кирпичный акцент",
+      "conceptLogic": "Иллюстрированные человеческие сцены заменяют привычные фотоколлажи",
+      "theme": "Лендинг Повода",
+      "variant": "16",
+      "file": "16-linocut.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 17,
+      "id": "17-varsity-team",
+      "title": "Ваша команда",
+      "direction": "Колледжная спортивная типографика, бордовый и кремовый",
+      "conceptLogic": "Близкие представлены как команда, а истории - как общие эпизоды",
+      "theme": "Лендинг Повода",
+      "variant": "17",
+      "file": "17-varsity-team.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 18,
+      "id": "18-isometric-studio",
+      "title": "Изометрическая мастерская",
+      "direction": "Цельная изометрическая иллюстрация с тремя спокойными сценами",
+      "conceptLogic": "Материалы проходят через маленькую воображаемую мастерскую подарка",
+      "theme": "Лендинг Повода",
+      "variant": "18",
+      "file": "18-isometric-studio.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 19,
+      "id": "19-velvet-foil",
+      "title": "Бархат и тиснение",
+      "direction": "Глубокий тёмный фон, бронзовое тиснение и редкие выразительные портреты",
+      "conceptLogic": "Подарок подан как лаконичный персональный объект с посвящением",
+      "theme": "Лендинг Повода",
+      "variant": "19",
+      "file": "19-velvet-foil.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 20,
+      "id": "20-pixel-adventure",
+      "title": "Пиксельное приключение",
+      "direction": "Оригинальный пиксельный мир, большие подписи и тёплая игровая логика",
+      "conceptLogic": "Страница становится небольшим путешествием через значимые моменты",
+      "theme": "Лендинг Повода",
+      "variant": "20",
+      "file": "20-pixel-adventure.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 21,
+      "id": "21-photo-lab",
+      "title": "Световая фотолаборатория",
+      "direction": "Световой стол, контактные отпечатки и янтарные акценты",
+      "conceptLogic": "Контактный лист раскрывается в один крупный момент и личное письмо",
+      "theme": "Лендинг Повода",
+      "variant": "21",
+      "file": "21-photo-lab.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 22,
+      "id": "22-glass-prism",
+      "title": "Стеклянная история",
+      "direction": "Оптическое стекло, белое пространство и мягкие цветные отражения",
+      "conceptLogic": "Одна большая призма становится витриной фотографии и посвящения",
+      "theme": "Лендинг Повода",
+      "variant": "22",
+      "file": "22-glass-prism.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 23,
+      "id": "23-meaning-builder",
+      "title": "Конструктор смысла",
+      "direction": "Типографический диалог, ясные прямоугольники и один красный акцент",
+      "conceptLogic": "Большой вопрос и несколько ответов подводят к личному посвящению",
+      "theme": "Лендинг Повода",
+      "variant": "23",
+      "file": "23-meaning-builder.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 24,
+      "id": "24-memory-calendar",
+      "title": "Календарь хороших дней",
+      "direction": "Крупная календарная сетка и четыре фотографии вместо заметок",
+      "conceptLogic": "Значимые даты складываются в один персональный подарок",
+      "theme": "Лендинг Повода",
+      "variant": "24",
+      "file": "24-memory-calendar.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 25,
+      "id": "25-coastal-lighthouse",
+      "title": "Личный маяк",
+      "direction": "Прибрежная редакционная графика, полосы и спокойный морской свет",
+      "conceptLogic": "Панорамная фотография и полосы света связывают короткие посвящения",
+      "theme": "Лендинг Повода",
+      "variant": "25",
+      "file": "25-coastal-lighthouse.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 26,
+      "id": "26-surreal-door",
+      "title": "Дверь в воспоминание",
+      "direction": "Один сюрреалистический образ и спокойная журнальная вёрстка",
+      "conceptLogic": "Дверь в пейзаже открывает личную семейную сцену",
+      "theme": "Лендинг Повода",
+      "variant": "26",
+      "file": "26-surreal-door.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 27,
+      "id": "27-photo-booth",
+      "title": "Фотобудка",
+      "direction": "Одна большая фотополоса, бордовый и тёплый белый",
+      "conceptLogic": "Четыре последовательных портрета ведут через всю страницу",
+      "theme": "Лендинг Повода",
+      "variant": "27",
+      "file": "27-photo-booth.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 28,
+      "id": "28-concrete-brutalism",
+      "title": "Тёплый брутализм",
+      "direction": "Сырой бетон, огромная типографика и одна тёплая фотография",
+      "conceptLogic": "Строгая монументальная рамка удерживает эмоциональные слова",
+      "theme": "Лендинг Повода",
+      "variant": "28",
+      "file": "28-concrete-brutalism.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 29,
+      "id": "29-optical-fold",
+      "title": "Оптический сгиб",
+      "direction": "Один графический оптический жест и чистые белые секции",
+      "conceptLogic": "Фотографии открываются на плоскостях воображаемого сгиба",
+      "theme": "Лендинг Повода",
+      "variant": "29",
+      "file": "29-optical-fold.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 30,
+      "id": "30-star-map",
+      "title": "Люди, которые светят",
+      "direction": "Современный планетарий, тёмно-синий и редкие тёплые звёзды",
+      "conceptLogic": "Три фотографии соединяются в воображаемое созвездие близких людей",
+      "theme": "Лендинг Повода",
+      "variant": "30",
+      "file": "30-star-map.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 31,
+      "id": "31-word-portrait",
+      "title": "Слово-портрет",
+      "direction": "Крупная буквенная композиция и фотографии в просветах",
+      "conceptLogic": "Одно слово становится каркасом всей страницы",
+      "theme": "Лендинг Повода",
+      "variant": "31",
+      "file": "31-word-portrait.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 32,
+      "id": "32-recipe-of-closeness",
+      "title": "Рецепт близости",
+      "direction": "Изящная ресторанная типографика без еды и кухонного декора",
+      "conceptLogic": "Короткий список составляющих переходит в большое личное посвящение",
+      "theme": "Лендинг Повода",
+      "variant": "32",
+      "file": "32-recipe-of-closeness.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 33,
+      "id": "33-personal-dictionary",
+      "title": "Личный словарь",
+      "direction": "Воздушные словарные статьи, тонкие линейки и один приглушённый акцент",
+      "conceptLogic": "Три определения близости образуют структуру сайта",
+      "theme": "Лендинг Повода",
+      "variant": "33",
+      "file": "33-personal-dictionary.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 34,
+      "id": "34-inner-weather",
+      "title": "Погода внутри",
+      "direction": "Светлая метеографика и мягкие поля цвета",
+      "conceptLogic": "Образ спокойного прогноза связывает два фотонаблюдения и тёплый текст",
+      "theme": "Лендинг Повода",
+      "variant": "34",
+      "file": "34-inner-weather.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 35,
+      "id": "35-geology-of-time",
+      "title": "Геология памяти",
+      "direction": "Минеральные горизонтальные пласты и спокойные земляные оттенки",
+      "conceptLogic": "Три непрерывных слоя времени ведут к посвящению",
+      "theme": "Лендинг Повода",
+      "variant": "35",
+      "file": "35-geology-of-time.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 36,
+      "id": "36-gallery-of-shadows",
+      "title": "Галерея теней",
+      "direction": "Чистая белая плоскость и крупные тени от невидимых предметов",
+      "conceptLogic": "Фотографии и письмо расположены в больших промежутках света",
+      "theme": "Лендинг Повода",
+      "variant": "36",
+      "file": "36-gallery-of-shadows.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 37,
+      "id": "37-space-age",
+      "title": "Орбитальный модерн",
+      "direction": "Ретрофутуризм Space Age, сатиновый металл и одно тёплое цветовое поле",
+      "conceptLogic": "Одна широкая панорамная плоскость удерживает фото и короткое посвящение",
+      "theme": "Лендинг Повода",
+      "variant": "37",
+      "file": "37-space-age.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 38,
+      "id": "38-light-writing",
+      "title": "Световая надпись",
+      "direction": "Одна тонкая светящаяся фраза и спокойные тёмные поля",
+      "conceptLogic": "Световая фраза начинает страницу, два крупных момента продолжают её",
+      "theme": "Лендинг Повода",
+      "variant": "38",
+      "file": "38-light-writing.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 39,
+      "id": "39-wood-inlay",
+      "title": "Деревянная интарсия",
+      "direction": "Единая светлая древесная поверхность с редкими крупными вставками",
+      "conceptLogic": "Две фотографии встроены в цельную панель рядом с вырезанными словами",
+      "theme": "Лендинг Повода",
+      "variant": "39",
+      "file": "39-wood-inlay.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 40,
+      "id": "40-graphite-portrait",
+      "title": "Графитовый портрет",
+      "direction": "Мягкий карандашный рисунок и одна исходная фотография",
+      "conceptLogic": "Портрет постепенно переходит из рисунка в фотографию, письмо стоит отдельной вертикалью",
+      "theme": "Лендинг Повода",
+      "variant": "40",
+      "file": "40-graphite-portrait.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 41,
+      "id": "41-warm-trace",
+      "title": "Тепловой след",
+      "direction": "Одно мягкое цветовое пятно и обычные естественные фотографии",
+      "conceptLogic": "Абстрактный след тепла соединяет две крупные спокойные зоны",
+      "theme": "Лендинг Повода",
+      "variant": "41",
+      "file": "41-warm-trace.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 42,
+      "id": "42-receipt-of-small-things",
+      "title": "Чек важных вещей",
+      "direction": "Высокая светлая термолента, крупный текст и два фотоперерыва",
+      "conceptLogic": "Список человеческих мелочей превращается в личное посвящение",
+      "theme": "Лендинг Повода",
+      "variant": "42",
+      "file": "42-receipt-of-small-things.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 43,
+      "id": "43-personal-web",
+      "title": "Личный веб",
+      "direction": "Светлый ранний интернет, крупные ссылки и простая рамка",
+      "conceptLogic": "Одна личная домашняя страница раскрывает фото и большое текстовое обращение",
+      "theme": "Лендинг Повода",
+      "variant": "43",
+      "file": "43-personal-web.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 44,
+      "id": "44-shared-space",
+      "title": "Общее пространство",
+      "direction": "Два больших прозрачных цветовых поля и фотография в пересечении",
+      "conceptLogic": "Поля «Ты» и «Мы» сходятся в одном общем моменте",
+      "theme": "Лендинг Повода",
+      "variant": "44",
+      "file": "44-shared-space.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 45,
+      "id": "45-time-workshop",
+      "title": "Мастерская времени",
+      "direction": "Точная часовая графика и тонкие деления в большом масштабе",
+      "conceptLogic": "Три отметки общего времени окружают один спокойный портрет",
+      "theme": "Лендинг Повода",
+      "variant": "45",
+      "file": "45-time-workshop.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 46,
+      "id": "46-move-towards",
+      "title": "Ход навстречу",
+      "direction": "Тихая шахматная композиция и один крупный скульптурный акцент",
+      "conceptLogic": "Три человеческих момента сопровождают образ простого хода навстречу",
+      "theme": "Лендинг Повода",
+      "variant": "46",
+      "file": "46-move-towards.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 47,
+      "id": "47-sand-relief",
+      "title": "Песчаный рельеф",
+      "direction": "Светлый песок и один непрерывный плавный след",
+      "conceptLogic": "След связывает две фотографии и несколько коротких письменных слов",
+      "theme": "Лендинг Повода",
+      "variant": "47",
+      "file": "47-sand-relief.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 48,
+      "id": "48-frosted-light",
+      "title": "Сквозь иней",
+      "direction": "Матовое морозное поле и одна большая ясная фотография",
+      "conceptLogic": "Одна прозрачная область открывает человеческий момент, ниже остаётся чистый свет",
+      "theme": "Лендинг Повода",
+      "variant": "48",
+      "file": "48-frosted-light.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 49,
+      "id": "49-wax-pastel",
+      "title": "Восковая пастель",
+      "direction": "Один крупный пастельный штрих и простая спокойная типографика",
+      "conceptLogic": "Мягкий цветовой жест обрамляет фотографию, далее остаются слова",
+      "theme": "Лендинг Повода",
+      "variant": "49",
+      "file": "49-wax-pastel.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    },
+    {
+      "number": 50,
+      "id": "50-two-perspectives",
+      "title": "Два взгляда",
+      "direction": "Две спокойные параллельные вертикали и один общий финал",
+      "conceptLogic": "Два взгляда на одну историю сходятся в совместном письме",
+      "theme": "Лендинг Повода",
+      "variant": "50",
+      "file": "50-two-perspectives.png",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов",
+      "peopleMood": "Спокойные лица, лёгкая улыбка с закрытым ртом, без зубов и восторженного смеха",
+      "audio": false
+    }
+  ],
+  "original_catalog_rows": [
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/01-swiss-photojournal.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/01-swiss-photojournal.png",
+      "title": "01. Швейцарский фотожурнал (Лендинг Повода, вариант 01)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1895615,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/02-midnight-cinema.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/02-midnight-cinema.png",
+      "title": "02. Ночное кино (Лендинг Повода, вариант 02)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2040104,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/03-fashion-editorial.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/03-fashion-editorial.png",
+      "title": "03. Модный журнал (Лендинг Повода, вариант 03)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2015316,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/04-geometric-modernism.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/04-geometric-modernism.png",
+      "title": "04. Геометрический модернизм (Лендинг Повода, вариант 04)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1872854,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/05-living-garden.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/05-living-garden.png",
+      "title": "05. Живой сад (Лендинг Повода, вариант 05)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2062753,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/06-comic-story.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/06-comic-story.png",
+      "title": "06. Добрый комикс (Лендинг Повода, вариант 06)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2513316,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/07-memory-map.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/07-memory-map.png",
+      "title": "07. Карта близости (Лендинг Повода, вариант 07)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2394229,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/08-soft-3d.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/08-soft-3d.png",
+      "title": "08. Мягкая 3D-графика (Лендинг Повода, вариант 08)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2056438,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/09-ceramic-mosaic.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/09-ceramic-mosaic.png",
+      "title": "09. Керамическая мозаика (Лендинг Повода, вариант 09)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2563967,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/10-message-story.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/10-message-story.png",
+      "title": "10. Страница-переписка (Лендинг Повода, вариант 10)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2013969,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/11-blueprint-house.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/11-blueprint-house.png",
+      "title": "11. Архитектура близости (Лендинг Повода, вариант 11)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2045766,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/12-magnetic-board.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/12-magnetic-board.png",
+      "title": "12. Магнитная доска (Лендинг Повода, вариант 12)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2186006,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/13-stained-glass.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/13-stained-glass.png",
+      "title": "13. Витраж света (Лендинг Повода, вариант 13)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2238783,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/14-postal-stamp.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/14-postal-stamp.png",
+      "title": "14. Особый адресат (Лендинг Повода, вариант 14)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2023579,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/15-amber-terminal.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/15-amber-terminal.png",
+      "title": "15. Тёплый терминал (Лендинг Повода, вариант 15)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2213552,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/16-linocut.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/16-linocut.png",
+      "title": "16. Линогравюра (Лендинг Повода, вариант 16)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2778992,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/17-varsity-team.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/17-varsity-team.png",
+      "title": "17. Ваша команда (Лендинг Повода, вариант 17)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2146718,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/18-isometric-studio.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/18-isometric-studio.png",
+      "title": "18. Изометрическая мастерская (Лендинг Повода, вариант 18)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1828920,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/19-velvet-foil.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/19-velvet-foil.png",
+      "title": "19. Бархат и тиснение (Лендинг Повода, вариант 19)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2126997,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/20-pixel-adventure.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/20-pixel-adventure.png",
+      "title": "20. Пиксельное приключение (Лендинг Повода, вариант 20)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2287979,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/21-photo-lab.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/21-photo-lab.png",
+      "title": "21. Световая фотолаборатория (Лендинг Повода, вариант 21)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2020145,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/22-glass-prism.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/22-glass-prism.png",
+      "title": "22. Стеклянная история (Лендинг Повода, вариант 22)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1918113,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/23-meaning-builder.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/23-meaning-builder.png",
+      "title": "23. Конструктор смысла (Лендинг Повода, вариант 23)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1866168,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/24-memory-calendar.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/24-memory-calendar.png",
+      "title": "24. Календарь хороших дней (Лендинг Повода, вариант 24)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1615697,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/25-coastal-lighthouse.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/25-coastal-lighthouse.png",
+      "title": "25. Личный маяк (Лендинг Повода, вариант 25)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1939164,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/26-surreal-door.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/26-surreal-door.png",
+      "title": "26. Дверь в воспоминание (Лендинг Повода, вариант 26)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2122246,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/27-photo-booth.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/27-photo-booth.png",
+      "title": "27. Фотобудка (Лендинг Повода, вариант 27)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2093464,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/28-concrete-brutalism.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/28-concrete-brutalism.png",
+      "title": "28. Тёплый брутализм (Лендинг Повода, вариант 28)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2479841,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/29-optical-fold.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/29-optical-fold.png",
+      "title": "29. Оптический сгиб (Лендинг Повода, вариант 29)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1890864,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/30-star-map.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/30-star-map.png",
+      "title": "30. Люди, которые светят (Лендинг Повода, вариант 30)",
+      "categories": [
+        "Повод: 50 разных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1899038,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/31-word-portrait.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/31-word-portrait.png",
+      "title": "31. Слово-портрет (Лендинг Повода, вариант 31)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1586282,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/32-recipe-of-closeness.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/32-recipe-of-closeness.png",
+      "title": "32. Рецепт близости (Лендинг Повода, вариант 32)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2027577,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/33-personal-dictionary.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/33-personal-dictionary.png",
+      "title": "33. Личный словарь (Лендинг Повода, вариант 33)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1869328,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/34-inner-weather.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/34-inner-weather.png",
+      "title": "34. Погода внутри (Лендинг Повода, вариант 34)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1849597,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/35-geology-of-time.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/35-geology-of-time.png",
+      "title": "35. Геология памяти (Лендинг Повода, вариант 35)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1800283,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/36-gallery-of-shadows.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/36-gallery-of-shadows.png",
+      "title": "36. Галерея теней (Лендинг Повода, вариант 36)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1992462,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/37-space-age.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/37-space-age.png",
+      "title": "37. Орбитальный модерн (Лендинг Повода, вариант 37)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2068139,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/38-light-writing.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/38-light-writing.png",
+      "title": "38. Световая надпись (Лендинг Повода, вариант 38)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2034334,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/39-wood-inlay.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/39-wood-inlay.png",
+      "title": "39. Деревянная интарсия (Лендинг Повода, вариант 39)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2379915,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/40-graphite-portrait.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/40-graphite-portrait.png",
+      "title": "40. Графитовый портрет (Лендинг Повода, вариант 40)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2352833,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/41-warm-trace.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/41-warm-trace.png",
+      "title": "41. Тепловой след (Лендинг Повода, вариант 41)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1998008,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "title": "42. Чек важных вещей (Лендинг Повода, вариант 42)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2101216,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/43-personal-web.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/43-personal-web.png",
+      "title": "43. Личный веб (Лендинг Повода, вариант 43)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1638189,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/44-shared-space.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/44-shared-space.png",
+      "title": "44. Общее пространство (Лендинг Повода, вариант 44)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1765300,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "title": "45. Мастерская времени (Лендинг Повода, вариант 45)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1911361,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/46-move-towards.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/46-move-towards.png",
+      "title": "46. Ход навстречу (Лендинг Повода, вариант 46)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1971924,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/47-sand-relief.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/47-sand-relief.png",
+      "title": "47. Песчаный рельеф (Лендинг Повода, вариант 47)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2168270,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/48-frosted-light.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/48-frosted-light.png",
+      "title": "48. Сквозь иней (Лендинг Повода, вариант 48)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2265692,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/49-wax-pastel.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/49-wax-pastel.png",
+      "title": "49. Восковая пастель (Лендинг Повода, вариант 49)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 2223762,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/50-two-perspectives.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/50-two-perspectives.png",
+      "title": "50. Два взгляда (Лендинг Повода, вариант 50)",
+      "categories": [
+        "Повод: 50 разных концепций",
+        "Повод: новые спокойные 31-50"
+      ],
+      "copies": 1,
+      "bytes": 1998377,
+      "kind": "image"
+    }
+  ],
+  "original_files": [
+    {
+      "file": "01-swiss-photojournal.png",
+      "bytes": 1895615,
+      "width": 887,
+      "height": 1774,
+      "sha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6"
+    },
+    {
+      "file": "02-midnight-cinema.png",
+      "bytes": 2040104,
+      "width": 887,
+      "height": 1774,
+      "sha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12"
+    },
+    {
+      "file": "03-fashion-editorial.png",
+      "bytes": 2015316,
+      "width": 887,
+      "height": 1774,
+      "sha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008"
+    },
+    {
+      "file": "04-geometric-modernism.png",
+      "bytes": 1872854,
+      "width": 887,
+      "height": 1774,
+      "sha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f"
+    },
+    {
+      "file": "05-living-garden.png",
+      "bytes": 2062753,
+      "width": 887,
+      "height": 1774,
+      "sha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760"
+    },
+    {
+      "file": "06-comic-story.png",
+      "bytes": 2513316,
+      "width": 887,
+      "height": 1774,
+      "sha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1"
+    },
+    {
+      "file": "07-memory-map.png",
+      "bytes": 2394229,
+      "width": 887,
+      "height": 1774,
+      "sha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6"
+    },
+    {
+      "file": "08-soft-3d.png",
+      "bytes": 2056438,
+      "width": 887,
+      "height": 1774,
+      "sha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2"
+    },
+    {
+      "file": "09-ceramic-mosaic.png",
+      "bytes": 2563967,
+      "width": 887,
+      "height": 1774,
+      "sha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110"
+    },
+    {
+      "file": "10-message-story.png",
+      "bytes": 2013969,
+      "width": 887,
+      "height": 1774,
+      "sha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc"
+    },
+    {
+      "file": "11-blueprint-house.png",
+      "bytes": 2045766,
+      "width": 887,
+      "height": 1774,
+      "sha256": "3650e0f56197eb1254819e8ad6d4f2e98067409abe36107652e0026adf225759"
+    },
+    {
+      "file": "12-magnetic-board.png",
+      "bytes": 2186006,
+      "width": 887,
+      "height": 1774,
+      "sha256": "c5ec4effe55968936d990d3d48634dbd92c6e8d72fad9ceda5c535e99ee55157"
+    },
+    {
+      "file": "13-stained-glass.png",
+      "bytes": 2238783,
+      "width": 887,
+      "height": 1774,
+      "sha256": "8c4358307e6ece05124dbf67cbe0940b9ce40ca1c8fa4817911d1f9fc57f448c"
+    },
+    {
+      "file": "14-postal-stamp.png",
+      "bytes": 2023579,
+      "width": 887,
+      "height": 1774,
+      "sha256": "c5e080d5a694e0401e46848fc6bd10d6eceb612e04edbf6b89d5fd2a5196c4da"
+    },
+    {
+      "file": "15-amber-terminal.png",
+      "bytes": 2213552,
+      "width": 887,
+      "height": 1774,
+      "sha256": "b856c7dc882c46d8139ead4722ea9a202c25342f9695e299b5a708423928731b"
+    },
+    {
+      "file": "16-linocut.png",
+      "bytes": 2778992,
+      "width": 887,
+      "height": 1774,
+      "sha256": "6432f8aa906b8675b452122a3a423b9f89cde3effed549b27a9f9c26baac5175"
+    },
+    {
+      "file": "17-varsity-team.png",
+      "bytes": 2146718,
+      "width": 887,
+      "height": 1774,
+      "sha256": "d4557f965c6f2b9e9e34be665a4336b3ed7ab2e4860ff29a29e424b32725ae93"
+    },
+    {
+      "file": "18-isometric-studio.png",
+      "bytes": 1828920,
+      "width": 887,
+      "height": 1774,
+      "sha256": "10460c88107e5ccf80b8bf26ea5b51c37b52372fa9e716de28efe0a21e50d903"
+    },
+    {
+      "file": "19-velvet-foil.png",
+      "bytes": 2126997,
+      "width": 887,
+      "height": 1774,
+      "sha256": "0023e4042c0b40ee97d191b427a76a7288f6ae7cc09236821852b1b801dc07aa"
+    },
+    {
+      "file": "20-pixel-adventure.png",
+      "bytes": 2287979,
+      "width": 887,
+      "height": 1774,
+      "sha256": "8a054a3f82a0eb34d0a41d0ca4cfd6b3b2d7691c6fe5e922ba8b6d72aa63913e"
+    },
+    {
+      "file": "21-photo-lab.png",
+      "bytes": 2020145,
+      "width": 887,
+      "height": 1774,
+      "sha256": "6429b842301703405521dbed619f0377c2847cdcefe779be824f88a839ca1281"
+    },
+    {
+      "file": "22-glass-prism.png",
+      "bytes": 1918113,
+      "width": 887,
+      "height": 1774,
+      "sha256": "33d73d2b964465b7bd7574736e96171e70900fcbb70037955c181d5797a6aed4"
+    },
+    {
+      "file": "23-meaning-builder.png",
+      "bytes": 1866168,
+      "width": 887,
+      "height": 1774,
+      "sha256": "70ee0f290c96ecbb48c880dc8516aadddcb1087e262cb56b2970f327fd27d158"
+    },
+    {
+      "file": "24-memory-calendar.png",
+      "bytes": 1615697,
+      "width": 887,
+      "height": 1774,
+      "sha256": "c0cfefc54488c92b146146c023b599e13c309999f713af07c541ba510774204f"
+    },
+    {
+      "file": "25-coastal-lighthouse.png",
+      "bytes": 1939164,
+      "width": 887,
+      "height": 1774,
+      "sha256": "2f12a1ef45de78ebd22cd4033dc08733e9eda71c378d079d9ccc04900e2cc811"
+    },
+    {
+      "file": "26-surreal-door.png",
+      "bytes": 2122246,
+      "width": 887,
+      "height": 1774,
+      "sha256": "37b68232d6ae658c2a56bf1cf93d163033eb9198ddbc5241d1c8f8ffc811ec03"
+    },
+    {
+      "file": "27-photo-booth.png",
+      "bytes": 2093464,
+      "width": 887,
+      "height": 1774,
+      "sha256": "3093cd0d697888882434b09145c3dca69a69d4bd1255e095fe03b745ee7f48d6"
+    },
+    {
+      "file": "28-concrete-brutalism.png",
+      "bytes": 2479841,
+      "width": 887,
+      "height": 1774,
+      "sha256": "95bca03f5406fc04a5ac15295c12c4f35176a126fbda895e60974c0763fb0995"
+    },
+    {
+      "file": "29-optical-fold.png",
+      "bytes": 1890864,
+      "width": 887,
+      "height": 1774,
+      "sha256": "2887be193fe26402f9531ccfad755347fe2c8fe996997d36b2cfd1ee748d1705"
+    },
+    {
+      "file": "30-star-map.png",
+      "bytes": 1899038,
+      "width": 887,
+      "height": 1774,
+      "sha256": "a3d44fa8754dd8da3924bcc7ba92fa5b1d027a10900b049249cd1c74ec4fd177"
+    },
+    {
+      "file": "31-word-portrait.png",
+      "bytes": 1586282,
+      "width": 887,
+      "height": 1774,
+      "sha256": "c92c69dde977eecbbc8d60baacef58ec966c68fffd969cf4ee349e62e5b2d370"
+    },
+    {
+      "file": "32-recipe-of-closeness.png",
+      "bytes": 2027577,
+      "width": 887,
+      "height": 1774,
+      "sha256": "e820e67e5ad9aae7ef8c9846c77f25b2a56ccc217b5c4b2f6b9dadf5bacfcda4"
+    },
+    {
+      "file": "33-personal-dictionary.png",
+      "bytes": 1869328,
+      "width": 887,
+      "height": 1774,
+      "sha256": "c26b807c14f32acda5ef10254ad53a7ee2b77ba61777a3a7a216fa07b46d57d5"
+    },
+    {
+      "file": "34-inner-weather.png",
+      "bytes": 1849597,
+      "width": 887,
+      "height": 1774,
+      "sha256": "f00bb667fd9c454c27271cf2ff7805ad0b20cf3919e30adba1926b0d85ecac56"
+    },
+    {
+      "file": "35-geology-of-time.png",
+      "bytes": 1800283,
+      "width": 887,
+      "height": 1774,
+      "sha256": "fa9a9ae5ee371f1229f9755efead3315988d5d3caaef4538d8666f992984f183"
+    },
+    {
+      "file": "36-gallery-of-shadows.png",
+      "bytes": 1992462,
+      "width": 887,
+      "height": 1774,
+      "sha256": "40bdcd6d4c40fe3145ca6d8a84e9024789eaded96a36751c10e3ea7b99818be2"
+    },
+    {
+      "file": "37-space-age.png",
+      "bytes": 2068139,
+      "width": 887,
+      "height": 1774,
+      "sha256": "599f222a7f6c47c31f13f236dcf37ae8076748d8b58b2fb5b333ced4a02efcaa"
+    },
+    {
+      "file": "38-light-writing.png",
+      "bytes": 2034334,
+      "width": 887,
+      "height": 1774,
+      "sha256": "8d269c9b593cd583c13b38eca0abfa51a6e4ef602756e3a5e6018d712cfefa8f"
+    },
+    {
+      "file": "39-wood-inlay.png",
+      "bytes": 2379915,
+      "width": 887,
+      "height": 1774,
+      "sha256": "b5c9c08d19281849c8f69f8dbe762cfb2d2b80baffad0f4bff9b34a7ae84d810"
+    },
+    {
+      "file": "40-graphite-portrait.png",
+      "bytes": 2352833,
+      "width": 887,
+      "height": 1774,
+      "sha256": "edcd17c67eca907f729910e6b38f3042ab8298ef20decda0e17fa4d6af8d51cc"
+    },
+    {
+      "file": "41-warm-trace.png",
+      "bytes": 1998008,
+      "width": 887,
+      "height": 1774,
+      "sha256": "70b9040aa7e28cbf1ab36a82bac22cda9b9ec79624cb8c60222574de1e2c987b"
+    },
+    {
+      "file": "42-receipt-of-small-things.png",
+      "bytes": 2101216,
+      "width": 887,
+      "height": 1774,
+      "sha256": "69152d348a46fa2f29b6151abab531b19a6efefcfa46fa9182c417a07fe3e9ff"
+    },
+    {
+      "file": "43-personal-web.png",
+      "bytes": 1638189,
+      "width": 887,
+      "height": 1774,
+      "sha256": "b724707b3b17aecc60f040aa730c62136975ec290a383becdb84acd7bf2732bd"
+    },
+    {
+      "file": "44-shared-space.png",
+      "bytes": 1765300,
+      "width": 887,
+      "height": 1774,
+      "sha256": "04a0ba080a8f6c2764f351df534a7ec5c408777ea209e7e36a8532f9cdf46681"
+    },
+    {
+      "file": "45-time-workshop.png",
+      "bytes": 1911361,
+      "width": 887,
+      "height": 1774,
+      "sha256": "ddab34f7f986d39e5d716db31a9bd6f55992600b6165598c2a017beaccc718aa"
+    },
+    {
+      "file": "46-move-towards.png",
+      "bytes": 1971924,
+      "width": 887,
+      "height": 1774,
+      "sha256": "236d74cd34eacceb982fdf78075b70333eda413caca01ce1328e3843552fbdb7"
+    },
+    {
+      "file": "47-sand-relief.png",
+      "bytes": 2168270,
+      "width": 887,
+      "height": 1774,
+      "sha256": "fbc22a92386b6a4e11593675e83eadd00819c11d600eb117576ef159a5dacfff"
+    },
+    {
+      "file": "48-frosted-light.png",
+      "bytes": 2265692,
+      "width": 887,
+      "height": 1774,
+      "sha256": "11fafde3c1c6a7556a812ea464e0c4886f550c4d8db2f57fc39c126e80083de5"
+    },
+    {
+      "file": "49-wax-pastel.png",
+      "bytes": 2223762,
+      "width": 887,
+      "height": 1774,
+      "sha256": "8c715c2501b670992c3c9b48f3bafa642d652d6f4fdca25931b2a5c74a668411"
+    },
+    {
+      "file": "50-two-perspectives.png",
+      "bytes": 1998377,
+      "width": 887,
+      "height": 1774,
+      "sha256": "7695b6275b9df2da21b3235eec6390998d8dd74c7f2036dbf1026f11e836c69e"
+    }
+  ],
+  "other_categories": [
+    {
+      "category": "PNG и спрайты",
+      "count": 316,
+      "sha256": "b1b00f439bfad5dc0627a37dd853ffb834812e5fceb22eee4f38121be05cf7e0"
+    },
+    {
+      "category": "Анимации",
+      "count": 1,
+      "sha256": "b134a1312019354037bf6fffc0491b1b5a7eb3aed051a57c74f4361ab8c50c71"
+    },
+    {
+      "category": "Аудио",
+      "count": 3,
+      "sha256": "7c2b3d14f770aa2415f223d1b13acf2bbafc197c0eaa76bd416d9b0daacfea74"
+    },
+    {
+      "category": "Видео",
+      "count": 16,
+      "sha256": "02c49bbf2745028bf7940b90330643df14d94b2263e49ef58135d6823ef965a1"
+    },
+    {
+      "category": "Летопись: 30 стилистик",
+      "count": 30,
+      "sha256": "4f171e43ff5e46c5f74df2176b3f407990357f9121596a9d8be94cab9feaaf42"
+    },
+    {
+      "category": "Летопись: бумажные концепты",
+      "count": 3,
+      "sha256": "c29c00b78d0f5fb540a64afea5714c30c08a96e78d5f6d09836fac6d1cfb2a10"
+    },
+    {
+      "category": "Летопись: ещё 20 стилистик",
+      "count": 20,
+      "sha256": "83d61586f327275240cf741a22748c5fe911fbd001c4d3dbc287a2a67c8b4b1a"
+    },
+    {
+      "category": "Летопись: пять историй двора",
+      "count": 5,
+      "sha256": "c551428e2b562923a591c6218aad99ee150fb185ce3b23cab0344dd46af30f17"
+    },
+    {
+      "category": "Люди и события",
+      "count": 210,
+      "sha256": "a3b9c352f6fc8a140553b1a72de76a5218e4a22cf2e22e929376c7d38ca2f7ab"
+    },
+    {
+      "category": "Мамин рецепт",
+      "count": 12,
+      "sha256": "86a53eb701086003ee412d5efa1ff2ef919f393667fb33357c65049fb1d9d7f0"
+    },
+    {
+      "category": "Медиа сайтов",
+      "count": 251,
+      "sha256": "eaf20cb9fa8e09c4c02df2a7f0dc35f0776b85fec09dad62f2d412ecfb8a8b91"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    },
+    {
+      "category": "Новые стилистики",
+      "count": 8,
+      "sha256": "d8e8a7afab37cb866a5fb39d9a6858e31801b191dda85ff5c1dc892459fd0ca0"
+    },
+    {
+      "category": "Онлайн-альбомы",
+      "count": 201,
+      "sha256": "83b70df6b7551539e60ed80e4c91375abd836517c4c01ec92173b182540f84e2"
+    },
+    {
+      "category": "Повод: мягкие акценты",
+      "count": 5,
+      "sha256": "df55d20a3831281e6c8c2b4a2865552b3689612fc642bbb2cd07b5bf8474ae21"
+    },
+    {
+      "category": "Повод: новые спокойные 31-50",
+      "count": 20,
+      "sha256": "2dd2da5d51102023ed113f8c9e89bec558817451417b400b3d46649f2554fffc"
+    },
+    {
+      "category": "Пробы и концепты",
+      "count": 53,
+      "sha256": "38ca323e41419804cb22f7595bc3ece14a8680b505b05ca805f7d0d2c84998ff"
+    },
+    {
+      "category": "Проверочные кадры",
+      "count": 151,
+      "sha256": "60fbd598abe435a0a7b263d2687c2966bcb49c17a2bff7f4d6b508d77af93568"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Семейные истории",
+      "count": 119,
+      "sha256": "6032258d027d6d75c58aae9eb7f1431d9f191553ffddfd79b9805b1e40dc3805"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Яркие без аудио",
+      "count": 5,
+      "sha256": "3351518cc3969216f0732f12a2f946ecd0dc31255dc1497faaaa846570907905"
+    }
+  ]
+}

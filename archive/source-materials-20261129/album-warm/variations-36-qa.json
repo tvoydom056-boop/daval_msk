@@ -1,0 +1,256 @@
+{
+  "newCount": 36,
+  "allReferencesCount": 56,
+  "old20Preserved": true,
+  "httpChecks": [
+    {
+      "title": "21. Солнечное детство (Детство от руки, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "22. Наши маленькие открытия (Детство от руки, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "23. Акварельные дни (Детство от руки, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "24. Лето во дворе (Дом из вырезок, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "25. Домашнее кино (Дом из вырезок, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "26. Бумажные родственники (Дом из вырезок, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "27. Под одним небом (Звёздное детство, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "28. Лоскутное небо (Звёздное детство, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "29. Солнце на синем (Звёздное детство, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "30. Светлая фотолаборатория (Коробка с фотографиями, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "31. Фотокоробка у камина (Коробка с фотографиями, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "32. Солнечный комод (Коробка с фотографиями, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "33. Письма на полях (Письма из дома, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "34. Почта тёплого дома (Письма из дома, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "35. Вечерние письма (Письма из дома, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "36. Побережье в развороте (Путевые записки, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "37. Наш семейный атлас (Путевые записки, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "38. Журнал одной поездки (Путевые записки, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "39. Льняная тишина (Ситцевая память, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "40. Ситцевый двор (Ситцевая память, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "41. Мягкие силуэты (Ситцевая память, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "42. Синяя кухонная тетрадь (Мамины рецепты, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "43. Том семейных рецептов (Мамины рецепты, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "44. Воскресный кулинарный журнал (Мамины рецепты, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "45. Дом из цветной бумаги (Дом с историями, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "46. Окна с секретом (Дом с историями, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "47. Наш нарисованный дом (Дом с историями, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "48. Приглашение за стол (Праздник для своих, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "49. Праздник бумажных гирлянд (Праздник для своих, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "50. Наш праздник на плёнке (Праздник для своих, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "51. Семейная картотека (Маленькие сокровища, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "52. Память под калькой (Маленькие сокровища, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "53. Лоскутная коллекция (Маленькие сокровища, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "54. Мел на угольной бумаге (Светлое на тёмном, А)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "55. Шоколадная семейная хроника (Светлое на тёмном, Б)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    },
+    {
+      "title": "56. Синий бархат, домашний вечер (Светлое на тёмном, В)",
+      "status": 200,
+      "type": "image/png",
+      "matches": true
+    }
+  ],
+  "catalogHtmlSha256": "9465bd4ae1928c3ed5b58a54b7b88489cbd66702f397f3baf6a9665339abf22a",
+  "browser": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "cards": 36,
+      "columns": 3,
+      "horizontalOverflow": false
+    },
+    "tablet": {
+      "width": 820,
+      "height": 1000,
+      "columns": 2,
+      "horizontalOverflow": false
+    },
+    "mobile": {
+      "width": 375,
+      "height": 812,
+      "columns": 1,
+      "horizontalOverflow": false,
+      "dialogLoaded1536": true
+    },
+    "visitedInOrder": 36,
+    "forwardWrap": true,
+    "backWrap": true,
+    "escape": true,
+    "focusRestore": true,
+    "familySearchCount": 3,
+    "allAlbumsCount": 56,
+    "newSeriesRestored": 36,
+    "consoleErrorsAndWarnings": 0
+  },
+  "generatorSha256": "1a09d55e2092ee84ba1e3841e8b9d4e9dcf0363d05fe0e3cb4d5a0c863b5b385"
+}

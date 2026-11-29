@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "tool": "CUA fresh local gallery build",
+  "url": "http://127.0.0.1:8794/?view=letopis-sprite-five#grid",
+  "cards": 5,
+  "order": [
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "columns": 2,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "columns": 1,
+      "overflow": false
+    }
+  ],
+  "portraitRatio": 1.5,
+  "search": {
+    "query": "Витрина времени",
+    "matches": 1,
+    "clearedRestores": 5
+  },
+  "modal": {
+    "all5OriginalWidths": 1024,
+    "forwardWrap": "60->56",
+    "backwardWrap": "56->60",
+    "escapeCloses": true,
+    "focusRestored": true,
+    "mobileWidth": 360,
+    "mobileViewport": 375
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "viewportReset": true,
+  "deliveryTabMarked": true,
+  "limitations": "Static full-page raster mockups. Sprite hover/motion/chapter selection proposed only. No transparent standalone sprite export or product website implementation in this task."
+}

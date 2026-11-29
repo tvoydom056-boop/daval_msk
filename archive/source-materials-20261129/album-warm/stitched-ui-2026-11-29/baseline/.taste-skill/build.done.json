@@ -1,0 +1,11 @@
+{
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "service",
+  "category": "онлайн-альбомы",
+  "primary": "Собрать альбом",
+  "rounds": 3,
+  "start": "2026-11-28T18:32:41.031Z",
+  "by": "gate.mjs --start"
+}

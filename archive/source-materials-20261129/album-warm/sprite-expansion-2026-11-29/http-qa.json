@@ -1,0 +1,106 @@
+{
+  "date": "2026-11-29",
+  "sets": [
+    {
+      "id": "childhood",
+      "png": 12,
+      "zipBytes": 2843958,
+      "status": "PASS"
+    },
+    {
+      "id": "cutout-home",
+      "png": 12,
+      "zipBytes": 3185501,
+      "status": "PASS"
+    },
+    {
+      "id": "starry-childhood",
+      "png": 12,
+      "zipBytes": 2584656,
+      "status": "PASS"
+    },
+    {
+      "id": "photo-box",
+      "png": 12,
+      "zipBytes": 2793479,
+      "status": "PASS"
+    },
+    {
+      "id": "letters-home",
+      "png": 12,
+      "zipBytes": 2812664,
+      "status": "PASS"
+    },
+    {
+      "id": "travel-notes",
+      "png": 12,
+      "zipBytes": 3187500,
+      "status": "PASS"
+    },
+    {
+      "id": "calico-memory",
+      "png": 12,
+      "zipBytes": 2802072,
+      "status": "PASS"
+    },
+    {
+      "id": "mothers-recipes",
+      "png": 12,
+      "zipBytes": 2829699,
+      "status": "PASS"
+    },
+    {
+      "id": "house-stories",
+      "png": 12,
+      "zipBytes": 2959285,
+      "status": "PASS"
+    },
+    {
+      "id": "family-celebration",
+      "png": 12,
+      "zipBytes": 2834771,
+      "status": "PASS"
+    },
+    {
+      "id": "little-treasures",
+      "png": 12,
+      "zipBytes": 2703001,
+      "status": "PASS"
+    },
+    {
+      "id": "light-on-dark",
+      "png": 12,
+      "zipBytes": 2182791,
+      "status": "PASS"
+    },
+    {
+      "id": "common",
+      "png": 15,
+      "zipBytes": 15865071,
+      "status": "PASS"
+    }
+  ],
+  "httpPNG": 159,
+  "httpZIP": 13,
+  "oldSHAUnchanged": 87,
+  "nativeDownloadBytes": "PASS",
+  "ui": {
+    "widths": [
+      1440,
+      375
+    ],
+    "all13SetCounts": true,
+    "searchNew": 72,
+    "searchRibbons": 18,
+    "EscFocusRestore": true,
+    "copyPath": true,
+    "backgrounds": [
+      "light",
+      "dark",
+      "checker"
+    ],
+    "overflow": false,
+    "consoleErrors": 0
+  },
+  "manifestSHA256": "15252add16f0365d5a0bea42ac66e3d0887dccd410667fc44ce2d3aa938917e9"
+}

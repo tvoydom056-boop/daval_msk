@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-29",
+  "status": "5 static full-page raster concepts with object sprite compositions; not implemented interactive websites or individual transparent sprite assets",
+  "entries": [
+    {
+      "number": 56,
+      "title": "Двор на подоконнике",
+      "file": "56-courtyard-on-sill.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2592054,
+      "sha256": "cd86b92f6132f1ca0d00a47e070baf9130c792c375d3e1cdeb454b2cb63e2f42",
+      "origin": "Built-in image_gen, 2026-11-29; selected user concept48, fictional project photographs and reused sprite references",
+      "references": [
+        "references/01-night-window-chosen.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg",
+        "references/02-panel-modules.png"
+      ],
+      "interactionIdea": "При наведении на окна мини-пятиэтажки мягко включается свет; выбор окна открывает семейную главу. На макете показано одно подсвеченное окно, без обещания работающей функции.",
+      "interactionStatus": "Visual proposal only; not implemented"
+    },
+    {
+      "number": 57,
+      "title": "Трамвай памяти",
+      "file": "57-tram-of-memory.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2473149,
+      "sha256": "b731241f0ed992e9d81186e4087e4b2d1a396fc0e051db32364ec7dea56540db",
+      "origin": "Built-in image_gen, 2026-11-29; selected user concept48, fictional project photographs and reused sprite references",
+      "references": [
+        "references/01-night-window-chosen.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg",
+        "references/04-tram-cutouts.png"
+      ],
+      "interactionIdea": "Трамвай плавно перемещается между главами при прокрутке. Дом и киоск могут стать остановками истории; в картинке показано одно положение трамвая.",
+      "interactionStatus": "Visual proposal only; not implemented"
+    },
+    {
+      "number": 58,
+      "title": "Киоск воспоминаний",
+      "file": "58-memory-kiosk.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2576635,
+      "sha256": "6ad3f52294ae9830ce09604661cd6739c3100573da8ed4724306be5be90060e3",
+      "origin": "Built-in image_gen, 2026-11-29; selected user concept48, fictional project photographs and reused sprite references",
+      "references": [
+        "references/01-night-window-chosen.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg",
+        "references/03-warm-kiosk.png"
+      ],
+      "interactionIdea": "Наведение подсвечивает отдельный предмет в киоске; выбор предмета раскрывает текстовое семейное воспоминание. Один предмет показан слегка подсвеченным.",
+      "interactionStatus": "Visual proposal only; not implemented"
+    },
+    {
+      "number": 59,
+      "title": "Витрина времени",
+      "file": "59-display-of-time.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2454936,
+      "sha256": "ab5f744f473deb4a10e04a5acbb9c6ecac3617eada080b195e32e6f0b2b39bc2",
+      "origin": "Built-in image_gen, 2026-11-29; selected user concept48, fictional project photographs and reused sprite references",
+      "references": [
+        "references/01-night-window-chosen.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../assets/collections/everyday-history/png/01-rotary-telephone.png",
+        "../../../assets/collections/everyday-history/png/02-transistor-radio.png"
+      ],
+      "interactionIdea": "Предметы на общей полке служат визуальным выбором главы; при наведении предмет слегка поднимается и получает тёплый свет. На макете выбрано радио, без воспроизведения или синтеза голоса.",
+      "interactionStatus": "Visual proposal only; not implemented"
+    },
+    {
+      "number": 60,
+      "title": "Наш маленький район",
+      "file": "60-our-little-quarter.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2564070,
+      "sha256": "570162a517b8d0b48811411a3eba37de2559c046c39eb84b1523129a4ea180d8",
+      "origin": "Built-in image_gen, 2026-11-29; selected user concept48, fictional project photographs and reused sprite references",
+      "references": [
+        "references/01-night-window-chosen.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg",
+        "references/02-panel-modules.png"
+      ],
+      "interactionIdea": "При движении указателя три слоя двора немного смещаются с параллаксом; трамвай и киоск можно выбрать, чтобы открыть связанную историю. Движение предлагается для реализации после выбора.",
+      "interactionStatus": "Visual proposal only; not implemented"
+    }
+  ]
+}

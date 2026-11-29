@@ -1,0 +1,308 @@
+{
+  "date": "2026-11-29T15:46:51.500681+04:00",
+  "status": "STATIC_AND_HTTP_PASS",
+  "browser_execution": "Root performs separate live CUA checks.",
+  "head": "e55f502b4380d5c905e453fa81bc7e57eafe087c",
+  "branch": "site/album-five-spreads",
+  "family_count": 10,
+  "drafts_excluded": true,
+  "corrected_62_64_v2_used": true,
+  "files": [
+    {
+      "file": "61-one-plus-two.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1475988,
+      "sha256": "abc4a5e4d4a02de99d2ee296b8dc935b971a43bd2f66c326a462bc26b3be6b84"
+    },
+    {
+      "file": "62-panorama-spread-v2.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1932619,
+      "sha256": "918a1c15a6748a6f0b04b0e0b510094cd708cd0c39edc1f7c525d7864b319f9c"
+    },
+    {
+      "file": "63-paired-portraits.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1496207,
+      "sha256": "b48f050a4a1aff016b1fa2964336fa605fd7e8c79065b2724af8e724f3faecf6"
+    },
+    {
+      "file": "64-four-winter-moments-v2.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1787914,
+      "sha256": "8fe1efcfe224e6f5bec88aff1db30f9242d4b3a38441a973949aadef38984749"
+    },
+    {
+      "file": "65-letter-and-photo.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1597382,
+      "sha256": "2374c26dafde4863d7854ded1583a7cac320dcbff3944f788d27d302d896c60f"
+    },
+    {
+      "file": "66-diagonal-pair.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1460261,
+      "sha256": "e7f3d8ecae60a1f89157e2b513668c8335d32a6f8007160c216adf6e3815a47f"
+    },
+    {
+      "file": "67-three-frames.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1337472,
+      "sha256": "d8e0cf9b9bc5bcd5b7f95391ca87f64c959634324aea02d8bb2b6806a36572e4"
+    },
+    {
+      "file": "68-vertical-journey.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1522576,
+      "sha256": "512173f516ba2ad097d7325fd022ca018711f59946ca25a972c40db1ef90e2f4"
+    },
+    {
+      "file": "69-quiet-frontispiece.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1370293,
+      "sha256": "9c6cdb8e7d344f53e889cafc8095d23510f0fb2b478d7c3522e39d63dfbc153e"
+    },
+    {
+      "file": "70-light-accordion.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1310894,
+      "sha256": "8967e7b9f9b808e72c3bf089b03f43b3f1ebce0c8d0cfad09635dd1e3f7b4e4a"
+    }
+  ],
+  "prior_categories": [
+    {
+      "category": "PNG и спрайты",
+      "count": 322,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "ad586339e326593fd2884cc83349b673ec14df20529c63e14f616be63f6c8686"
+    },
+    {
+      "category": "Анимации",
+      "count": 1,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "b134a1312019354037bf6fffc0491b1b5a7eb3aed051a57c74f4361ab8c50c71"
+    },
+    {
+      "category": "Аудио",
+      "count": 3,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "7c2b3d14f770aa2415f223d1b13acf2bbafc197c0eaa76bd416d9b0daacfea74"
+    },
+    {
+      "category": "Видео",
+      "count": 16,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "02c49bbf2745028bf7940b90330643df14d94b2263e49ef58135d6823ef965a1"
+    },
+    {
+      "category": "Время: 5 вариаций",
+      "count": 5,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "816e0a62f235d98414c74efa5e46934129dd87d1d05000d314f6a72c02768875"
+    },
+    {
+      "category": "Летопись: 30 стилистик",
+      "count": 30,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "4f171e43ff5e46c5f74df2176b3f407990357f9121596a9d8be94cab9feaaf42"
+    },
+    {
+      "category": "Летопись: бумажные концепты",
+      "count": 3,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "c29c00b78d0f5fb540a64afea5714c30c08a96e78d5f6d09836fac6d1cfb2a10"
+    },
+    {
+      "category": "Летопись: двор в миниатюре",
+      "count": 5,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "942ead317b05b442e4cafe24678a478353e4690e609db0a16fa537342306f925"
+    },
+    {
+      "category": "Летопись: детали между строк",
+      "count": 5,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "96f349235f204347d087409776b0949a4a918407aff34d8058dd8e2fb6b4611a"
+    },
+    {
+      "category": "Летопись: ещё 20 стилистик",
+      "count": 20,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "83d61586f327275240cf741a22748c5fe911fbd001c4d3dbc287a2a67c8b4b1a"
+    },
+    {
+      "category": "Летопись: пять историй двора",
+      "count": 5,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "c551428e2b562923a591c6218aad99ee150fb185ce3b23cab0344dd46af30f17"
+    },
+    {
+      "category": "Люди и события",
+      "count": 210,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "a3b9c352f6fc8a140553b1a72de76a5218e4a22cf2e22e929376c7d38ca2f7ab"
+    },
+    {
+      "category": "Мамин рецепт",
+      "count": 12,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "86a53eb701086003ee412d5efa1ff2ef919f393667fb33357c65049fb1d9d7f0"
+    },
+    {
+      "category": "Медиа сайтов",
+      "count": 251,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "eaf20cb9fa8e09c4c02df2a7f0dc35f0776b85fec09dad62f2d412ecfb8a8b91"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    },
+    {
+      "category": "Новые стилистики",
+      "count": 8,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "d8e8a7afab37cb866a5fb39d9a6858e31801b191dda85ff5c1dc892459fd0ca0"
+    },
+    {
+      "category": "Онлайн-альбомы",
+      "count": 419,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "da52246e837fa0efff144febdae3fed712c185eeaab4c09bbc46e341a08f42a3"
+    },
+    {
+      "category": "Повод: 50 разных концепций",
+      "count": 50,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "bf54d80a623abacc56a99f17f2b48169e90507a9225c8dce3c2d89813e65def0"
+    },
+    {
+      "category": "Повод: время и чеки",
+      "count": 10,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "2c9ca2fcda14fb6aaf8cdd34eb03203afd654085d78efb9acdd1285ec26baef1"
+    },
+    {
+      "category": "Повод: мягкие акценты",
+      "count": 5,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "df55d20a3831281e6c8c2b4a2865552b3689612fc642bbb2cd07b5bf8474ae21"
+    },
+    {
+      "category": "Повод: новые спокойные 31-50",
+      "count": 20,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "2dd2da5d51102023ed113f8c9e89bec558817451417b400b3d46649f2554fffc"
+    },
+    {
+      "category": "Пробы и концепты",
+      "count": 53,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "38ca323e41419804cb22f7595bc3ece14a8680b505b05ca805f7d0d2c84998ff"
+    },
+    {
+      "category": "Проверочные кадры",
+      "count": 151,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "60fbd598abe435a0a7b263d2687c2966bcb49c17a2bff7f4d6b508d77af93568"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Семейные истории",
+      "count": 119,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "6032258d027d6d75c58aae9eb7f1431d9f191553ffddfd79b9805b1e40dc3805"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Чеки: 5 вариаций",
+      "count": 5,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "a3e827e19958f6710c36622769440d72e9311213fb5edaccbfe7485c0df0ae9e"
+    },
+    {
+      "category": "Яркие без аудио",
+      "count": 5,
+      "records_equal_to_fresh_backup_on_current_sources": true,
+      "sha256": "3351518cc3969216f0732f12a2f946ecd0dc31255dc1497faaaa846570907905"
+    }
+  ],
+  "routes": [
+    {
+      "view": "povod-calm-albums",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-time-receipts",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-directions",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-ten-directions",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-calm-new",
+      "http": 200,
+      "served_exact_current_html": true
+    }
+  ],
+  "unique_new_sha256": 10,
+  "previous_family_pngs_unchanged": 213,
+  "previous_manifests_unchanged": 15,
+  "previous50_plus10_manifest_entries_and_catalog_unchanged": true,
+  "new10_excluded_from_previous50_and_time_receipts": true,
+  "python_syntax": "PASS",
+  "generator_sha256": "7ed7900802b3c1f059c5e1919d5cce173007f13eb154f91d2e7f2bd03a780d93",
+  "javascript_syntax": "PASS",
+  "new_route": "PASS",
+  "previous_routes_preserved": {
+    "count": 19,
+    "status": "PASS"
+  }
+}

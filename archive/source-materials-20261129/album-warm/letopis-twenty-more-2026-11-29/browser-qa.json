@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "tool": "CUA, fresh local catalog build",
+  "url": "http://127.0.0.1:8794/?view=letopis-twenty-more#grid",
+  "cards": 20,
+  "order": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "columns": 3,
+      "overflow": false
+    },
+    {
+      "width": 820,
+      "columns": 2,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "columns": 1,
+      "overflow": false
+    }
+  ],
+  "portraitImageRatio": 1.5,
+  "search": {
+    "query": "Цветное стекло",
+    "matches": 1,
+    "clearRestores": 20
+  },
+  "modal": {
+    "all20OriginalWidths": 1024,
+    "forwardWrap": "50->31",
+    "backwardWrap": "31->50",
+    "escapeCloses": true,
+    "focusReturnedTo": "31. Дом в разрезе",
+    "mobileWidth": 360,
+    "mobileViewport": 375
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "finalModalClosed": true,
+  "viewportOverrideReset": true,
+  "deliveryTabMarked": true,
+  "limitations": "Static generated webpage concepts. Product websites, backend, pricing and PDF not changed or retested."
+}

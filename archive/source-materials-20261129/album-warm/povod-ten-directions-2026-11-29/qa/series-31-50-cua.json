@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "scope": "Новое добавление31-50: 20 PNG, их каталог; общий набор50. Не сценарии внутри нарисованных сайтов.",
+  "head": "f9de8b6",
+  "branch": "site/album-art-redesign",
+  "method": "Свежий CUA-прогон IAB текущей сборки после навигации",
+  "newSeriesUrl": "http://127.0.0.1:8794/?view=povod-calm-new#grid",
+  "desktop": {
+    "width": 1440,
+    "documentScrollWidth": 1425,
+    "cards": 20,
+    "columns": 2,
+    "firstNumber": 31,
+    "lastNumber": 50
+  },
+  "mobile": {
+    "width": 375,
+    "documentScrollWidth": 360,
+    "cards": 20,
+    "columns": 1,
+    "imageRenderedDimensions": [
+      326,
+      652
+    ],
+    "fullPortraitVisible": true
+  },
+  "search": {
+    "query": "Графитовый",
+    "results": 1,
+    "resultNumber": 40,
+    "clearRestores": 20
+  },
+  "viewer": {
+    "visited": 20,
+    "unique": 20,
+    "allLoaded": true,
+    "allNaturalDimensions": [
+      887,
+      1774
+    ],
+    "firstNumber": 31,
+    "wrappedTo": 31,
+    "escapeClosed": true,
+    "closeButtonClosed": true,
+    "mobileDisplay": "block",
+    "mobileScrollWidth": 360
+  },
+  "combinedCategory": {
+    "cards": 50,
+    "returnedToNewSeries": true
+  },
+  "console": {
+    "error": [],
+    "warn": []
+  },
+  "final": {
+    "cards": 20,
+    "modalDisplay": "none",
+    "search": "",
+    "viewportOverrideReset": true,
+    "viewport": 1492,
+    "documentScrollWidth": 1477,
+    "tabMarkedDeliverable": true
+  },
+  "limits": "Проверены PNG и каталог. HTML-адаптивность и работа кнопок внутри концептов не реализованы и не проверялись."
+}

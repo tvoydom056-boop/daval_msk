@@ -1,0 +1,268 @@
+{
+  "createdAt": "2026-11-28T22:00:20.791728+00:00",
+  "scope": "concepts/online-albums",
+  "branch": "site/unified-work",
+  "head": "5af1c8e43ac7c8182efcc88456fc01e7bf37e3b4",
+  "files": [
+    {
+      "path": "album-manifest.json",
+      "bytes": 14497,
+      "sha256": "2a7baf2f750331484e948fcaf6e91543377a350aaf5af86a390e04c4156fd340"
+    },
+    {
+      "path": "album.css",
+      "bytes": 10743,
+      "sha256": "33a5cd6964677ed4b7c8685e6b20090ae3cdfe329d7a9e4f4d5ebc1d0fcb0aaf"
+    },
+    {
+      "path": "albums.js",
+      "bytes": 9637,
+      "sha256": "63ac70c713f5dd5b880befbfeb0dc1e3cda4cd9d8e0bab8308219bd3c19d4fbf"
+    },
+    {
+      "path": "app.js",
+      "bytes": 13144,
+      "sha256": "f4ee5e5f4a0b0d6c263a3c357cc85edccd7a425cdb5e73f477132c32808e881a"
+    },
+    {
+      "path": "assets/albums/prompts.json",
+      "bytes": 15796,
+      "sha256": "e499c010c7b1dab64cab1f6a3e2cdef503f54c2b134f4ddbcfe33620552c2c92"
+    },
+    {
+      "path": "assets/fonts/caveat-cyrillic-400-normal.woff2",
+      "bytes": 45116,
+      "sha256": "33a1c801a15c858423970f7039957bde1a1eaf481e6e2872eb327d3b1e68401b"
+    },
+    {
+      "path": "assets/fonts/caveat-latin-400-normal.woff2",
+      "bytes": 48836,
+      "sha256": "d0b7b931b8980049327e8f8f9ac264617c8200b8422d62e886473d3d9527bad3"
+    },
+    {
+      "path": "assets/fonts/caveat-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "b586491304b9bde2b1f6cc96f8110ad9d4e559595121ff58e31c976c4143f3bc"
+    },
+    {
+      "path": "assets/fonts/onest-cyrillic-400-normal.woff2",
+      "bytes": 6680,
+      "sha256": "51adb4c8c5dc00b8a1974b32754665e5cc7522de621fdd3cb233e6834d98b480"
+    },
+    {
+      "path": "assets/fonts/onest-cyrillic-600-normal.woff2",
+      "bytes": 6840,
+      "sha256": "73984d20ad8db2d013e42e345c3d9cf92192677f3a3b12e57b15d767ccf9f957"
+    },
+    {
+      "path": "assets/fonts/onest-latin-400-normal.woff2",
+      "bytes": 14748,
+      "sha256": "93dfb945d217bb541c46e5cdef85bb86095009522fcede783215827e7ca14439"
+    },
+    {
+      "path": "assets/fonts/onest-latin-600-normal.woff2",
+      "bytes": 15412,
+      "sha256": "a56e6d2dcc2d24fe160cbc8c08adbca5a9da776237460704f6f24e1b5f7cba36"
+    },
+    {
+      "path": "assets/fonts/onest-LICENSE.txt",
+      "bytes": 4471,
+      "sha256": "a7eb4d14eee286d1620b30e215072786ddd2b5831cdc5a693ed410a94eb9f99e"
+    },
+    {
+      "path": "assets/hero/prompt.json",
+      "bytes": 1783,
+      "sha256": "5e753e7c8b809d113a86f2487232abc46a9b20335057770f4e236fdd3aa6daa9"
+    },
+    {
+      "path": "assets/moments/lib.js",
+      "bytes": 10768,
+      "sha256": "22c172166ded3c0ea70925e9a04c37baac291ca6fa9b5a0e4c487a52acf69220"
+    },
+    {
+      "path": "assets/moments/moments.js",
+      "bytes": 6101,
+      "sha256": "5c38a832b7e7b4e561c4336c75628e36915dab6f1b64ffa7af50b6b1f49766da"
+    },
+    {
+      "path": "assets/moments/picture-develops/meta.json",
+      "bytes": 1412,
+      "sha256": "445636c01360436d32edc284bedbb894200c6b6fd409b42e23afd937f03cdcad"
+    },
+    {
+      "path": "assets/moments/picture-develops/moment.css",
+      "bytes": 1946,
+      "sha256": "953f260d8501a9b3fb621cbd0dbf99512457ed41365bfe1c8d74814d5af6968e"
+    },
+    {
+      "path": "assets/moments/picture-develops/moment.js",
+      "bytes": 9433,
+      "sha256": "dbb1d080df3b2ed139850f863ae3b5ac25d5191f1c1fb7092591bb6a404910c4"
+    },
+    {
+      "path": "assets/motion/motion.css",
+      "bytes": 25717,
+      "sha256": "948bfb7192c908934206ef5776ac28bdd8c3499483d7347cbb24e7b6fb5c6810"
+    },
+    {
+      "path": "assets/motion/motion.js",
+      "bytes": 23325,
+      "sha256": "e4453f1ac91d81002c5a75dccc1263285267999a8bb2453278ab63232e7062cc"
+    },
+    {
+      "path": "CONCEPT.md",
+      "bytes": 6525,
+      "sha256": "c5306fcee32b0f448259fe4df418b077c4aa67417d841faf766034b9306ebf00"
+    },
+    {
+      "path": "decor-manifest.json",
+      "bytes": 2826,
+      "sha256": "08c7037d589d4565157f75c9beafec87890a1f71b300440c47f9ff2d7471f94f"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 260,
+      "sha256": "9d0c5881a850d1355192ac48e4f486402892c996fb9264af95e92af7a550547a"
+    },
+    {
+      "path": "hero-manifest.json",
+      "bytes": 1201,
+      "sha256": "f3d1dc41a2a59405b85f0eee6fdf5941f23758db1a4bd8f2545460448c56a109"
+    },
+    {
+      "path": "hero-moments.js",
+      "bytes": 9951,
+      "sha256": "ce10e96cd9ebabbaba5696c69546666e268c18ad0ada234448f556f535a9aabd"
+    },
+    {
+      "path": "index.html",
+      "bytes": 22985,
+      "sha256": "74f971ea7b50828cc5c4119c4edbd943524a899d59e181bdb01066989e6f577d"
+    },
+    {
+      "path": "media-manifest.json",
+      "bytes": 33309,
+      "sha256": "5623b7a63793ca3e828938b64494cd028286a19c1b59c261d26ee94ef7491e56"
+    },
+    {
+      "path": "prepare_albums.py",
+      "bytes": 3536,
+      "sha256": "f55a0c23c2d6506559e386e4d1008f6685a3c2c6385495b213ad7e6d972fc929"
+    },
+    {
+      "path": "prepare_decor.py",
+      "bytes": 3504,
+      "sha256": "9ad02096bf0fd4f7e9ba84e387e436cb731c7af5f41510eb946d6a6e2706bf2d"
+    },
+    {
+      "path": "prepare_hero.py",
+      "bytes": 1957,
+      "sha256": "7d9059a364409daddff910f64f76b67271e7ea5af02da36ba8c30b5813d0d4ef"
+    },
+    {
+      "path": "prepare_media.py",
+      "bytes": 7773,
+      "sha256": "7f0c880c5c4d7d06ad249be62c99bf1b8a25909a47d573ab3982f68fcc17515e"
+    },
+    {
+      "path": "qa/check.mjs",
+      "bytes": 115357,
+      "sha256": "c92ee654d027c4a43b0834a653a36d65b862bb1202be0fe3c56cdadd36b1341b"
+    },
+    {
+      "path": "qa/RESULTS-STRICT-HISTORY-20261128.md",
+      "bytes": 15151,
+      "sha256": "cbda734bfe19d3e99a2ac5d8123e4a179d0ef146ad61df6d92d683396ca4699c"
+    },
+    {
+      "path": "qa/RESULTS.md",
+      "bytes": 7904,
+      "sha256": "c571aa19a291290ad7488d049f947c7de5bdc1367f0da1496aedcee74d89f40b"
+    },
+    {
+      "path": "qa/TASTE-STRICT-HISTORY-20261128.md",
+      "bytes": 54521,
+      "sha256": "ee6a296c123617c416f8d2489b4d556d2187818cb131497259e58db7d4e9bee5"
+    },
+    {
+      "path": "qa/TASTE.md",
+      "bytes": 3938,
+      "sha256": "c883da88d04f4e5a2dc4b22bb46569327089c696a3cab7bc8006785b3dc223c6"
+    },
+    {
+      "path": "qa/verification.json",
+      "bytes": 46697,
+      "sha256": "bd466c0a6aff06cc01ba2464647618f5ae47dec71e7c6227b9f1d2a3a21c07f7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11158,
+      "sha256": "5d9f84f1138f1bcb8912549994aaaa66e2084d82b1c2da648cd4927e8753e9e2"
+    },
+    {
+      "path": "REFERENCE-PREFERENCES.md",
+      "bytes": 5591,
+      "sha256": "655739230010b7211cb911ac1acc6ff1ef9cc3285bc2f3f15f664ac346d95625"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 31046,
+      "sha256": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582"
+    }
+  ],
+  "sourceUnchangedDuringCapture": true,
+  "mediaPolicy": "Raster originals and derivatives are not copied. Their existing manifests are preserved in the snapshot.",
+  "unintendedCopiedMetadata": [
+    ".taste-skill/build.done.json",
+    ".taste-skill/chrome-21-layout/component_crx_cache/metadata.json",
+    ".taste-skill/chrome-21-layout/extensions_crx_cache/metadata.json",
+    ".taste-skill/chrome-21-layout/OptimizationGuideModelsManifest/1.20261108.2/_metadata/verified_contents.json",
+    ".taste-skill/chrome-21-layout/OptimizationGuideModelsManifest/1.20261108.2/manifest.json",
+    ".taste-skill/chrome-21-layout/PlatformRuntime/2026.11.23.0/_metadata/verified_contents.json",
+    ".taste-skill/chrome-21-layout/PlatformRuntime/2026.11.23.0/manifest.json",
+    ".taste-skill/chrome-21-layout2/component_crx_cache/metadata.json",
+    ".taste-skill/chrome-21-layout2/extensions_crx_cache/metadata.json",
+    ".taste-skill/chrome-21-layout2/OptimizationGuideModelsManifest/1.20261108.2/_metadata/verified_contents.json",
+    ".taste-skill/chrome-21-layout2/OptimizationGuideModelsManifest/1.20261108.2/manifest.json",
+    ".taste-skill/chrome-21-layout3/component_crx_cache/metadata.json",
+    ".taste-skill/chrome-21-layout3/extensions_crx_cache/metadata.json",
+    ".taste-skill/chrome-21-layout3/OptimizationGuideModelsManifest/1.20261108.2/_metadata/verified_contents.json",
+    ".taste-skill/chrome-21-layout3/OptimizationGuideModelsManifest/1.20261108.2/manifest.json",
+    ".taste-skill/chrome-layout/component_crx_cache/metadata.json",
+    ".taste-skill/chrome-layout/extensions_crx_cache/metadata.json",
+    ".taste-skill/chrome-layout/OptimizationGuideModelsManifest/1.20261108.2/_metadata/verified_contents.json",
+    ".taste-skill/chrome-layout/OptimizationGuideModelsManifest/1.20261108.2/manifest.json",
+    ".taste-skill/chrome-layout/PlatformRuntime/2026.11.23.0/_metadata/verified_contents.json",
+    ".taste-skill/chrome-layout/PlatformRuntime/2026.11.23.0/manifest.json",
+    ".taste-skill/consistency-final/rendered.html",
+    ".taste-skill/consistency-final/report.json",
+    ".taste-skill/gate/consistency/rendered.html",
+    ".taste-skill/gate/consistency/report.json",
+    ".taste-skill/gate.json",
+    ".taste-skill/history.json",
+    ".taste-skill/perf-complete.json",
+    ".taste-skill/perf-final.json",
+    ".taste-skill/quick-1/rendered.html",
+    ".taste-skill/quick-1/report.json",
+    ".taste-skill/quick-2/rendered.html",
+    ".taste-skill/quick-2/report.json",
+    ".taste-skill/quick-tablets/rendered.html",
+    ".taste-skill/quick-tablets/report.json",
+    ".taste-skill/quick-tablets-verified/rendered.html",
+    ".taste-skill/quick-tablets-verified/report.json",
+    ".taste-skill/tablets-complete/rendered.html",
+    ".taste-skill/tablets-complete/report.json",
+    ".taste-skill/warnings-21-full/rendered.html",
+    ".taste-skill/warnings-21-full/report.json",
+    ".taste-skill/warnings-21-full2/rendered.html",
+    ".taste-skill/warnings-21-full2/report.json",
+    ".taste-skill/warnings-21-full3/rendered.html",
+    ".taste-skill/warnings-21-full3/report.json",
+    ".taste-skill/warnings-21-perf.json",
+    ".taste-skill/warnings-21-quick/rendered.html",
+    ".taste-skill/warnings-21-quick/report.json",
+    ".taste-skill/warnings-21-quick2/rendered.html",
+    ".taste-skill/warnings-21-quick2/report.json"
+  ],
+  "unintendedMetadataNote": "Hidden .taste-skill JSON/HTML artifacts were copied accidentally. They are excluded from baseline comparison; removal via checked literal PowerShell path was rejected by automatic policy."
+}

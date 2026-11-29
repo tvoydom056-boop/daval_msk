@@ -1,0 +1,379 @@
+{
+  "references": [
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/01-detstvo-ot-ruki.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/01-detstvo-ot-ruki.png",
+      "title": "01. Детство от руки",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3067336,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/02-dom-iz-vyrezok.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/02-dom-iz-vyrezok.png",
+      "title": "02. Дом из вырезок",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3106963,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/03-leto-v-kletochku.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/03-leto-v-kletochku.png",
+      "title": "03. Лето в клеточку",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3144032,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/04-korobka-s-fotografiyami.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/04-korobka-s-fotografiyami.png",
+      "title": "04. Коробка с фотографиями",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3078748,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/05-pisma-iz-doma.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/05-pisma-iz-doma.png",
+      "title": "05. Письма из дома",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3206306,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/06-krasnaya-nit.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/06-krasnaya-nit.png",
+      "title": "06. Красная нить",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3213116,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/07-zvezdnoe-detstvo.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/07-zvezdnoe-detstvo.png",
+      "title": "07. Звёздное детство",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3486342,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/08-dachnyi-gerbarii.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/08-dachnyi-gerbarii.png",
+      "title": "08. Дачный гербарий",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3253295,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/09-kino-pro-nas.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/09-kino-pro-nas.png",
+      "title": "09. Кино про нас",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3091592,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/10-putevye-zapiski.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/10-putevye-zapiski.png",
+      "title": "10. Путевые записки",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3132175,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/11-sittsevaya-pamyat.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/11-sittsevaya-pamyat.png",
+      "title": "11. Ситцевая память",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3689284,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/12-maminy-retsepty.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/12-maminy-retsepty.png",
+      "title": "12. Мамины рецепты",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3216047,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/13-dlinnoe-voskresene.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/13-dlinnoe-voskresene.png",
+      "title": "13. Длинное воскресенье",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3098930,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/14-litsa-nashei-semyi.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/14-litsa-nashei-semyi.png",
+      "title": "14. Лица нашей семьи",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3232236,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/15-dom-s-istoriyami.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/15-dom-s-istoriyami.png",
+      "title": "15. Дом с историями",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3358011,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/16-prazdnik-dlya-svoikh.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/16-prazdnik-dlya-svoikh.png",
+      "title": "16. Праздник для своих",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3048188,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/17-chetyre-vremeni-doma.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/17-chetyre-vremeni-doma.png",
+      "title": "17. Четыре времени дома",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3405227,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/18-kak-my-rosli.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/18-kak-my-rosli.png",
+      "title": "18. Как мы росли",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3115343,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/19-malenkie-sokrovishcha.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/19-malenkie-sokrovishcha.png",
+      "title": "19. Маленькие сокровища",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3284578,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/design-studies-2026-11-28/20-svetloe-na-temnom.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/design-studies-2026-11-28/20-svetloe-na-temnom.png",
+      "title": "20. Светлое на тёмном",
+      "categories": [
+        "Референсы альбомов"
+      ],
+      "copies": 1,
+      "bytes": 3206763,
+      "kind": "image"
+    }
+  ],
+  "baselineSummary": {
+    "branch": "site/unified-work",
+    "media_files": 1286,
+    "unique_media": 1083,
+    "kinds": {
+      "image": 1064,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "oldItemsPreserved": true,
+  "otherAdded": [
+    "concepts/online-albums/assets/sprites/letters-wide.webp"
+  ],
+  "httpChecks": [
+    {
+      "title": "01. Детство от руки",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "02. Дом из вырезок",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "03. Лето в клеточку",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "04. Коробка с фотографиями",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "05. Письма из дома",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "06. Красная нить",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "07. Звёздное детство",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "08. Дачный гербарий",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "09. Кино про нас",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "10. Путевые записки",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "11. Ситцевая память",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "12. Мамины рецепты",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "13. Длинное воскресенье",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "14. Лица нашей семьи",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "15. Дом с историями",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "16. Праздник для своих",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "17. Четыре времени дома",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "18. Как мы росли",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "19. Маленькие сокровища",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    },
+    {
+      "title": "20. Светлое на тёмном",
+      "status": 200,
+      "type": "image/png",
+      "matchesFile": true
+    }
+  ],
+  "rebuildStable": true,
+  "htmlSha256": "2147548bf728b7ae70998f189b37e1ace07770963de7b68448f83845e6cf8917",
+  "generatorSha256": "4b05c0638f29337e2696557c7864513188b1dcfcd159455682a2ea9d89dbcd77",
+  "summary": {
+    "branch": "site/unified-work",
+    "media_files": 1307,
+    "unique_media": 1104,
+    "kinds": {
+      "image": 1085,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "rebuildChangedRecords": [],
+  "baselineChangesAfterRebuild": [
+    "concepts/online-albums/share.jpg"
+  ]
+}

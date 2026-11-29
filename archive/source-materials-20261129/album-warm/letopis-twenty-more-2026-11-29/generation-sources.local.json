@@ -1,0 +1,142 @@
+[
+  {
+    "number": 31,
+    "title": "Дом в разрезе",
+    "family": "Пространство и структура",
+    "file": "31-home-section.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-274d2f25-802f-424c-b0ca-108b35f555dd.png"
+  },
+  {
+    "number": 32,
+    "title": "Созвездие встреч",
+    "family": "Пространство и структура",
+    "file": "32-human-constellation.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-746f1255-9ab4-4d9d-b910-2b0f9d9a9acb.png"
+  },
+  {
+    "number": 33,
+    "title": "Геометрия характера",
+    "family": "Пространство и структура",
+    "file": "33-character-geometry.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-85883624-de5c-42cf-af29-44b6cff55087.png"
+  },
+  {
+    "number": 34,
+    "title": "Фотоавтомат",
+    "family": "Пространство и структура",
+    "file": "34-photo-booth.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-63eb5b73-95b3-4c4b-84b2-08282394d98d.png"
+  },
+  {
+    "number": 35,
+    "title": "Письмо на полях",
+    "family": "Пространство и структура",
+    "file": "35-letter-margins.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-8547e9de-ea95-478d-ac6c-59da2edef787.png"
+  },
+  {
+    "number": 36,
+    "title": "Меловые заметки",
+    "family": "Графика и материалы",
+    "file": "36-chalk-notes.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-e631f7ba-8e99-4f60-84fb-4179297f0173.png"
+  },
+  {
+    "number": 37,
+    "title": "Почтовый маршрут",
+    "family": "Графика и материалы",
+    "file": "37-postal-route.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-397804c1-4abc-47c1-8099-a7eb1c345e10.png"
+  },
+  {
+    "number": 38,
+    "title": "Точка и линия",
+    "family": "Графика и материалы",
+    "file": "38-point-and-line.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-925fa5ce-4347-4b15-b901-2ae68a92ace2.png"
+  },
+  {
+    "number": 39,
+    "title": "Домашний интернет",
+    "family": "Графика и материалы",
+    "file": "39-home-internet.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-efbfee48-953a-441f-b265-34202b88a458.png"
+  },
+  {
+    "number": 40,
+    "title": "Световой стол",
+    "family": "Графика и материалы",
+    "file": "40-light-table.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-a0037118-9064-41c3-a2a5-0af34e7b6bd7.png"
+  },
+  {
+    "number": 41,
+    "title": "Шёлковая линия",
+    "family": "Цвет и свет",
+    "file": "41-silk-line.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-197472e2-b54b-4443-86cf-f4069d0c968f.png"
+  },
+  {
+    "number": 42,
+    "title": "Каменная мозаика",
+    "family": "Цвет и свет",
+    "file": "42-stone-mosaic.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-9fcd3ff1-3cf5-4970-a08a-eb559ac26cc5.png"
+  },
+  {
+    "number": 43,
+    "title": "Акварельный воздух",
+    "family": "Цвет и свет",
+    "file": "43-watercolor-air.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-5308cc82-da42-4dc2-8ce3-6bc2a44529b3.png"
+  },
+  {
+    "number": 44,
+    "title": "Цветное стекло",
+    "family": "Цвет и свет",
+    "file": "44-colored-glass.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-c026c0c3-4dfa-4534-bc47-05ad849fb47a.png"
+  },
+  {
+    "number": 45,
+    "title": "Бумажная сцена",
+    "family": "Цвет и свет",
+    "file": "45-paper-stage-v2.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-57cdbf66-604f-44f0-a117-c2506a1d45e4.png"
+  },
+  {
+    "number": 46,
+    "title": "Буквы и лица",
+    "family": "Типографика и ритм",
+    "file": "46-letters-and-faces.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-99ba90e2-d7fa-4a9a-aa7c-7eb4e29bcae5.png"
+  },
+  {
+    "number": 47,
+    "title": "Кисть и тушь",
+    "family": "Типографика и ритм",
+    "file": "47-ink-and-brush.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-6c2696f0-ea48-4e5a-bc1e-0c09c8b239bb.png"
+  },
+  {
+    "number": 48,
+    "title": "Ночное окно",
+    "family": "Типографика и ритм",
+    "file": "48-night-window.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-0b1612d1-6001-4c0b-b0b5-7cd3d8b4c90a.png"
+  },
+  {
+    "number": 49,
+    "title": "Панорамный рассказ",
+    "family": "Типографика и ритм",
+    "file": "49-panoramic-story.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-6baff4c4-b7f3-48f8-ac7c-79d01d7f161f.png"
+  },
+  {
+    "number": 50,
+    "title": "Индекс времени",
+    "family": "Типографика и ритм",
+    "file": "50-time-index.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-8575fbf0-35cd-48ec-abde-a9b065badaec.png"
+  }
+]

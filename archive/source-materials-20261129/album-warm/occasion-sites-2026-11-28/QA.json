@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-28",
+  "mode": "built-in image_gen",
+  "fileCount": 10,
+  "allDecoded": true,
+  "all1024x1536": true,
+  "allUnique": true,
+  "scope": "PNG integrity only; visual review and gallery browser QA recorded separately",
+  "entries": [
+    {
+      "number": 1,
+      "file": "01-birthday-a.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3140778,
+      "sha256": "5a06094a6535851394a22def326fb68d0d9946f64b3c81319dfefa39aa9259cb",
+      "decoded": true
+    },
+    {
+      "number": 2,
+      "file": "02-birthday-b.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3447026,
+      "sha256": "07fb3932855b191dd693e11281c72990ac1d403180ad5cdea421ed37f2b49dbd",
+      "decoded": true
+    },
+    {
+      "number": 3,
+      "file": "03-valentine-a.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3211942,
+      "sha256": "acfeb850f51213ff6e764c8aa67b0c2da27d7ad14d5f16af25484242f501906c",
+      "decoded": true
+    },
+    {
+      "number": 4,
+      "file": "04-valentine-b.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3216547,
+      "sha256": "01418a7d5d53778d5a01e8e695cfd92cfeba38a6c624c9dfe9663e4e2c290a39",
+      "decoded": true
+    },
+    {
+      "number": 5,
+      "file": "05-wedding-a.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3041214,
+      "sha256": "ab4fa92e19bc7cd74ff6f9d20dd9d44099caab308f75d7c585fb7f72a607e5b9",
+      "decoded": true
+    },
+    {
+      "number": 6,
+      "file": "06-wedding-b.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3147423,
+      "sha256": "0bc9066da55d1cb9709c3f3fb6e53659cdbe56906b635693305e2f7d49da19a2",
+      "decoded": true
+    },
+    {
+      "number": 7,
+      "file": "07-travel-a.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3287617,
+      "sha256": "1e2ca84393e9e4b3eb002f7e0ba84aab93b541f8b792ba0fb4b4356c14f8cd98",
+      "decoded": true
+    },
+    {
+      "number": 8,
+      "file": "08-travel-b.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3450351,
+      "sha256": "704e820a60838b513dfe25622c19190e2d6aa0105909623a9885fefab15fc4ac",
+      "decoded": true
+    },
+    {
+      "number": 9,
+      "file": "09-new-year-a.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3344623,
+      "sha256": "6c0d3ef8eceba5cddca127310e44312a457df4d12ae3c1d547545b64d7a890bf",
+      "decoded": true
+    },
+    {
+      "number": 10,
+      "file": "10-new-year-b.png",
+      "size": [
+        1024,
+        1536
+      ],
+      "bytes": 3416857,
+      "sha256": "8c7a54de6945b06eab3aece0b78157396324012808844cf98b668f664b4172c5",
+      "decoded": true
+    }
+  ]
+}

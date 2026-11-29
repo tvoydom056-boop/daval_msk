@@ -1,0 +1,437 @@
+[
+  {
+    "style": "childhood",
+    "file": "childhood-extra-v2.png",
+    "sha256": "0ff92bb7da409de85442ac3fdaa2636741af1cda32d47462d6f6a9071a508fd9",
+    "size": [
+      1536,
+      1024
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "zeroPct": 24.17,
+    "top35Range": [
+      1,
+      9
+    ],
+    "cells": [
+      {
+        "cell": 0,
+        "bboxA16": [
+          147,
+          100,
+          448,
+          475
+        ],
+        "minMarginA16": 37,
+        "edgeMaxAlpha": 8
+      },
+      {
+        "cell": 1,
+        "bboxA16": [
+          57,
+          79,
+          423,
+          481
+        ],
+        "minMarginA16": 31,
+        "edgeMaxAlpha": 7
+      },
+      {
+        "cell": 2,
+        "bboxA16": [
+          27,
+          125,
+          413,
+          440
+        ],
+        "minMarginA16": 27,
+        "edgeMaxAlpha": 7
+      },
+      {
+        "cell": 3,
+        "bboxA16": [
+          106,
+          63,
+          465,
+          410
+        ],
+        "minMarginA16": 47,
+        "edgeMaxAlpha": 4
+      },
+      {
+        "cell": 4,
+        "bboxA16": [
+          156,
+          39,
+          348,
+          418
+        ],
+        "minMarginA16": 39,
+        "edgeMaxAlpha": 2
+      },
+      {
+        "cell": 5,
+        "bboxA16": [
+          30,
+          113,
+          393,
+          343
+        ],
+        "minMarginA16": 30,
+        "edgeMaxAlpha": 2
+      }
+    ],
+    "sourceUnchanged": true
+  },
+  {
+    "style": "travel-notes",
+    "file": "travel-notes-extra-v2.png",
+    "sha256": "0a80eeb67c600704028e50da064f26496e64a6d69b29e831b0cb86039c5f7609",
+    "size": [
+      1536,
+      1024
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "zeroPct": 60.66,
+    "top35Range": [
+      0,
+      1
+    ],
+    "cells": [
+      {
+        "cell": 0,
+        "bboxA16": [
+          49,
+          65,
+          468,
+          465
+        ],
+        "minMarginA16": 44,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 1,
+        "bboxA16": [
+          82,
+          56,
+          432,
+          473
+        ],
+        "minMarginA16": 39,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 2,
+        "bboxA16": [
+          67,
+          137,
+          432,
+          379
+        ],
+        "minMarginA16": 67,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 3,
+        "bboxA16": [
+          98,
+          37,
+          408,
+          471
+        ],
+        "minMarginA16": 37,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 4,
+        "bboxA16": [
+          18,
+          107,
+          483,
+          410
+        ],
+        "minMarginA16": 18,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 5,
+        "bboxA16": [
+          66,
+          82,
+          444,
+          418
+        ],
+        "minMarginA16": 66,
+        "edgeMaxAlpha": 1
+      }
+    ],
+    "sourceUnchanged": true
+  },
+  {
+    "style": "mothers-recipes",
+    "file": "mothers-recipes-extra-v2.png",
+    "sha256": "1275573879b309b9d3578612cd28a84e3138a8638359246548c0bc07e1257c8a",
+    "size": [
+      1536,
+      1024
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "zeroPct": 69.78,
+    "top35Range": [
+      0,
+      1
+    ],
+    "cells": [
+      {
+        "cell": 0,
+        "bboxA16": [
+          111,
+          90,
+          443,
+          447
+        ],
+        "minMarginA16": 65,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 1,
+        "bboxA16": [
+          135,
+          77,
+          382,
+          451
+        ],
+        "minMarginA16": 61,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 2,
+        "bboxA16": [
+          54,
+          92,
+          431,
+          440
+        ],
+        "minMarginA16": 54,
+        "edgeMaxAlpha": 0
+      },
+      {
+        "cell": 3,
+        "bboxA16": [
+          84,
+          62,
+          450,
+          432
+        ],
+        "minMarginA16": 62,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 4,
+        "bboxA16": [
+          45,
+          105,
+          467,
+          382
+        ],
+        "minMarginA16": 45,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 5,
+        "bboxA16": [
+          56,
+          103,
+          429,
+          430
+        ],
+        "minMarginA16": 56,
+        "edgeMaxAlpha": 0
+      }
+    ],
+    "sourceUnchanged": true
+  },
+  {
+    "style": "house-stories",
+    "file": "house-stories-extra-v2.png",
+    "sha256": "c9bf63310731001a0f0dd0c9d19d6e56e3909f7744c4f731e84f393b081f66f2",
+    "size": [
+      1536,
+      1024
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "zeroPct": 64.59,
+    "top35Range": [
+      0,
+      1
+    ],
+    "cells": [
+      {
+        "cell": 0,
+        "bboxA16": [
+          96,
+          76,
+          461,
+          476
+        ],
+        "minMarginA16": 36,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 1,
+        "bboxA16": [
+          47,
+          81,
+          447,
+          467
+        ],
+        "minMarginA16": 45,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 2,
+        "bboxA16": [
+          35,
+          69,
+          409,
+          485
+        ],
+        "minMarginA16": 27,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 3,
+        "bboxA16": [
+          161,
+          33,
+          378,
+          473
+        ],
+        "minMarginA16": 33,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 4,
+        "bboxA16": [
+          77,
+          39,
+          386,
+          463
+        ],
+        "minMarginA16": 39,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 5,
+        "bboxA16": [
+          48,
+          134,
+          375,
+          364
+        ],
+        "minMarginA16": 48,
+        "edgeMaxAlpha": 1
+      }
+    ],
+    "sourceUnchanged": true
+  },
+  {
+    "style": "light-on-dark",
+    "file": "light-on-dark-extra-v2.png",
+    "sha256": "7f41df60421e4451d9e56215c986f3436082b0eddd8de25a12385eb9a809c8da",
+    "size": [
+      1536,
+      1024
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "zeroPct": 69.49,
+    "top35Range": [
+      0,
+      1
+    ],
+    "cells": [
+      {
+        "cell": 0,
+        "bboxA16": [
+          70,
+          98,
+          453,
+          473
+        ],
+        "minMarginA16": 39,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 1,
+        "bboxA16": [
+          102,
+          75,
+          409,
+          493
+        ],
+        "minMarginA16": 19,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 2,
+        "bboxA16": [
+          119,
+          62,
+          372,
+          502
+        ],
+        "minMarginA16": 10,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 3,
+        "bboxA16": [
+          47,
+          114,
+          476,
+          367
+        ],
+        "minMarginA16": 36,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 4,
+        "bboxA16": [
+          33,
+          138,
+          480,
+          338
+        ],
+        "minMarginA16": 32,
+        "edgeMaxAlpha": 1
+      },
+      {
+        "cell": 5,
+        "bboxA16": [
+          34,
+          203,
+          467,
+          279
+        ],
+        "minMarginA16": 34,
+        "edgeMaxAlpha": 1
+      }
+    ],
+    "sourceUnchanged": true
+  }
+]

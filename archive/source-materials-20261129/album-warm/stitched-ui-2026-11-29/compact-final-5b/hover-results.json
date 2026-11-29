@@ -1,0 +1,78 @@
+{
+  "sourceSHA": "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1",
+  "checks": [
+    {
+      "type": "next-linen-hover",
+      "theme": "sunny",
+      "normal": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "hover": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "pass": true
+    },
+    {
+      "type": "next-linen-hover",
+      "theme": "home",
+      "normal": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "hover": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "pass": true
+    },
+    {
+      "type": "next-linen-hover",
+      "theme": "night",
+      "normal": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "hover": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "pass": true
+    },
+    {
+      "type": "disabled-replay-hover",
+      "theme": "sunny",
+      "normal": {
+        "disabled": true,
+        "transform": "none",
+        "reduced": true,
+        "theme": "sunny"
+      },
+      "hover": {
+        "disabled": true,
+        "transform": "none"
+      },
+      "pass": true
+    },
+    {
+      "type": "disabled-replay-hover",
+      "theme": "home",
+      "normal": {
+        "disabled": true,
+        "transform": "none",
+        "reduced": true,
+        "theme": "home"
+      },
+      "hover": {
+        "disabled": true,
+        "transform": "none"
+      },
+      "pass": true
+    },
+    {
+      "type": "disabled-replay-hover",
+      "theme": "night",
+      "normal": {
+        "disabled": true,
+        "transform": "none",
+        "reduced": true,
+        "theme": "night"
+      },
+      "hover": {
+        "disabled": true,
+        "transform": "none"
+      },
+      "pass": true
+    }
+  ],
+  "servedCssSHA": [
+    "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1",
+    "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1"
+  ],
+  "browser": "158.0.4370.45",
+  "sourceSHAAfter": "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1",
+  "status": "PASS"
+}

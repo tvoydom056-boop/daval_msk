@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-29",
+  "status": "Five corrected static webpage concepts; no street/shelf scene; not implemented websites",
+  "spriteManifest": "../../../assets/collections/letopis-retro-sprites/manifest.json",
+  "entries": [
+    {
+      "number": 61,
+      "title": "Редкие акценты",
+      "file": "61-quiet-accents.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2389415,
+      "sha256": "e6710899cbd5430d75fbd3420609464bd8d3747730f172f9598524a40a4ced33",
+      "origin": "Built-in image_gen, 2026-11-29, corrected user brief: small separate sprite accents across both existing sections",
+      "references": [
+        "references/03-chosen-night-window.png",
+        "references/02-small-decor-example.png",
+        "references/architecture-sprite-reference.png",
+        "references/everyday-sprite-reference.png"
+      ]
+    },
+    {
+      "number": 62,
+      "title": "У краёв фотографий",
+      "file": "62-photo-edge-details.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2395202,
+      "sha256": "275b2e77b88c443a5cbe9c1e520eb9bf3fe534f80865f36eda3edd895d0a780c",
+      "origin": "Built-in image_gen, 2026-11-29, corrected user brief: small separate sprite accents across both existing sections",
+      "references": [
+        "references/03-chosen-night-window.png",
+        "references/02-small-decor-example.png",
+        "references/architecture-sprite-reference.png",
+        "references/everyday-sprite-reference.png"
+      ]
+    },
+    {
+      "number": 63,
+      "title": "Вертикальные поля",
+      "file": "63-vertical-margins.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2303505,
+      "sha256": "02686fe125e89b6b77425bbfe9bb05166afc02ffdab1aa7cc8a6f6b5ee5709b9",
+      "origin": "Built-in image_gen, 2026-11-29, corrected user brief: small separate sprite accents across both existing sections",
+      "references": [
+        "references/03-chosen-night-window.png",
+        "references/02-small-decor-example.png",
+        "references/architecture-sprite-reference.png",
+        "references/everyday-sprite-reference.png"
+      ]
+    },
+    {
+      "number": 64,
+      "title": "Свободный ритм",
+      "file": "64-free-rhythm.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2428365,
+      "sha256": "b1235b66cb472b45e4c1ec9e5ac68fbc6e80b52e68d73b64721fe0bdfa140ebf",
+      "origin": "Built-in image_gen, 2026-11-29, corrected user brief: small separate sprite accents across both existing sections",
+      "references": [
+        "references/03-chosen-night-window.png",
+        "references/02-small-decor-example.png",
+        "references/architecture-sprite-reference.png",
+        "references/everyday-sprite-reference.png"
+      ]
+    },
+    {
+      "number": 65,
+      "title": "Памятные пары",
+      "file": "65-paired-keepsakes-v2.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2142989,
+      "sha256": "e92d7c6a9c434ec382b094b448e837d8ade0a6e9a41491fb278b9b160420da6e",
+      "origin": "Built-in image_gen, 2026-11-29, corrected user brief: small separate sprite accents across both existing sections",
+      "references": [
+        "references/03-chosen-night-window.png",
+        "references/02-small-decor-example.png",
+        "references/architecture-sprite-reference.png",
+        "references/everyday-sprite-reference.png"
+      ]
+    }
+  ]
+}

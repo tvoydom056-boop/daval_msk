@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-28T20:54:54.615303+00:00",
+  "basis": "Preserved generator evaluated against current sources; sprite build hook not executed",
+  "categories": [
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    }
+  ]
+}

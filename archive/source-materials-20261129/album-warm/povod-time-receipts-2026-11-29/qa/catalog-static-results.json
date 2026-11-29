@@ -1,0 +1,300 @@
+{
+  "date": "2026-11-29T14:47:50.100772+04:00",
+  "status": "STATIC_AND_HTTP_PASS",
+  "browser_execution": "Root performs separate live CUA checks.",
+  "head": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "branch": "site/album-five-spreads",
+  "family_count": 10,
+  "time_count": 5,
+  "receipt_count": 5,
+  "drafts_excluded": true,
+  "corrected_59_60_v2_used": true,
+  "files": [
+    {
+      "file": "51-life-arc.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2087545,
+      "sha256": "27b67898cbfff06e9fc57da644024b3331d53bd44b4703a35be16c41e060587f"
+    },
+    {
+      "file": "52-one-life-line.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1916721,
+      "sha256": "0b6418537e88d2a44bd83395c0fb4a510904abf2f243c2743d783a188ed7acab"
+    },
+    {
+      "file": "53-four-ages.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1941918,
+      "sha256": "eb7e530632866066b894191b402fc0d5d13d10424c54d9d9776260d2d97b1178"
+    },
+    {
+      "file": "54-rings-of-time.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1983843,
+      "sha256": "78bd72d8df72ac74158c0eeb2273db6194d791429c8aaaae23b1d8a5620fa4d8"
+    },
+    {
+      "file": "55-now-and-a-life.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2105617,
+      "sha256": "bba77d4622eda7a3411a9b7b8de65e69ccbb18c15bac48f4c8a7f2dea66c94da"
+    },
+    {
+      "file": "56-receipt-of-words.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1857605,
+      "sha256": "3185f194dddaa2f39cffd84b7312c0b20e389d5360be2bee28eed8bf3f1d1742"
+    },
+    {
+      "file": "57-blue-copy.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2271111,
+      "sha256": "d849e0eb0d0d9aa079cc993252ed3aa813141e147097c0178af531c5ee3dc5bc"
+    },
+    {
+      "file": "58-everyday-receipt.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2083586,
+      "sha256": "0d977f47e100bdb0344768ca701b2e2d3eed5b0061dc0be4549c9d2081307f3f"
+    },
+    {
+      "file": "59-receipt-of-moments-v2.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2042690,
+      "sha256": "cc206dfdc633dcf455bed9a43e1c96dd84f89178a05a32842dbd5c39460669c0"
+    },
+    {
+      "file": "60-paid-with-attention-v2.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1906398,
+      "sha256": "9072c512e00e9610c44b08563b593d6b9d9fde875ccb4e3b66dce15c7571d81c"
+    }
+  ],
+  "other_categories": [
+    {
+      "category": "PNG и спрайты",
+      "count": 316,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "b1b00f439bfad5dc0627a37dd853ffb834812e5fceb22eee4f38121be05cf7e0"
+    },
+    {
+      "category": "Анимации",
+      "count": 1,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "b134a1312019354037bf6fffc0491b1b5a7eb3aed051a57c74f4361ab8c50c71"
+    },
+    {
+      "category": "Аудио",
+      "count": 3,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "7c2b3d14f770aa2415f223d1b13acf2bbafc197c0eaa76bd416d9b0daacfea74"
+    },
+    {
+      "category": "Видео",
+      "count": 16,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "02c49bbf2745028bf7940b90330643df14d94b2263e49ef58135d6823ef965a1"
+    },
+    {
+      "category": "Летопись: 30 стилистик",
+      "count": 30,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "4f171e43ff5e46c5f74df2176b3f407990357f9121596a9d8be94cab9feaaf42"
+    },
+    {
+      "category": "Летопись: бумажные концепты",
+      "count": 3,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "c29c00b78d0f5fb540a64afea5714c30c08a96e78d5f6d09836fac6d1cfb2a10"
+    },
+    {
+      "category": "Летопись: ещё 20 стилистик",
+      "count": 20,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "83d61586f327275240cf741a22748c5fe911fbd001c4d3dbc287a2a67c8b4b1a"
+    },
+    {
+      "category": "Летопись: пять историй двора",
+      "count": 5,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "c551428e2b562923a591c6218aad99ee150fb185ce3b23cab0344dd46af30f17"
+    },
+    {
+      "category": "Люди и события",
+      "count": 210,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "a3b9c352f6fc8a140553b1a72de76a5218e4a22cf2e22e929376c7d38ca2f7ab"
+    },
+    {
+      "category": "Мамин рецепт",
+      "count": 12,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "86a53eb701086003ee412d5efa1ff2ef919f393667fb33357c65049fb1d9d7f0"
+    },
+    {
+      "category": "Медиа сайтов",
+      "count": 251,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "eaf20cb9fa8e09c4c02df2a7f0dc35f0776b85fec09dad62f2d412ecfb8a8b91"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    },
+    {
+      "category": "Новые стилистики",
+      "count": 8,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "d8e8a7afab37cb866a5fb39d9a6858e31801b191dda85ff5c1dc892459fd0ca0"
+    },
+    {
+      "category": "Онлайн-альбомы",
+      "count": 211,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": false,
+      "sha256": "9b3158b80f61f0111a853b97188c3f2d8b0998ae312294bbdf5a85df24848385"
+    },
+    {
+      "category": "Повод: мягкие акценты",
+      "count": 5,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "df55d20a3831281e6c8c2b4a2865552b3689612fc642bbb2cd07b5bf8474ae21"
+    },
+    {
+      "category": "Повод: новые спокойные 31-50",
+      "count": 20,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "2dd2da5d51102023ed113f8c9e89bec558817451417b400b3d46649f2554fffc"
+    },
+    {
+      "category": "Пробы и концепты",
+      "count": 53,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "38ca323e41419804cb22f7595bc3ece14a8680b505b05ca805f7d0d2c84998ff"
+    },
+    {
+      "category": "Проверочные кадры",
+      "count": 151,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "60fbd598abe435a0a7b263d2687c2966bcb49c17a2bff7f4d6b508d77af93568"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Семейные истории",
+      "count": 119,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "6032258d027d6d75c58aae9eb7f1431d9f191553ffddfd79b9805b1e40dc3805"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Яркие без аудио",
+      "count": 5,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "3351518cc3969216f0732f12a2f946ecd0dc31255dc1497faaaa846570907905"
+    }
+  ],
+  "routes": [
+    {
+      "view": "povod-time-receipts",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-time",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-receipts",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-directions",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-ten-directions",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-calm-new",
+      "http": 200,
+      "served_exact_current_html": true
+    }
+  ],
+  "unique_new_sha256": 10,
+  "previous50_manifest_catalog_and_png_unchanged": true,
+  "new10_excluded_from_previous50": true,
+  "python_syntax": "PASS",
+  "generator_sha256": "4968deee2df687c7d53aa2cd3ccb1ea5cdf1ae1986d2d0b0a8f2e837af39a5e0",
+  "javascript_syntax": "PASS",
+  "new_routes": "PASS",
+  "previous_routes_preserved": {
+    "count": 15,
+    "status": "PASS"
+  }
+}

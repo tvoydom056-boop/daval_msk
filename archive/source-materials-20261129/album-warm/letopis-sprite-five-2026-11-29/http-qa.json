@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-29",
+  "images": [
+    {
+      "number": 56,
+      "status": 200,
+      "sha256": "cd86b92f6132f1ca0d00a47e070baf9130c792c375d3e1cdeb454b2cb63e2f42"
+    },
+    {
+      "number": 57,
+      "status": 200,
+      "sha256": "b731241f0ed992e9d81186e4087e4b2d1a396fc0e051db32364ec7dea56540db"
+    },
+    {
+      "number": 58,
+      "status": 200,
+      "sha256": "6ad3f52294ae9830ce09604661cd6739c3100573da8ed4724306be5be90060e3"
+    },
+    {
+      "number": 59,
+      "status": 200,
+      "sha256": "ab5f744f473deb4a10e04a5acbb9c6ecac3617eada080b195e32e6f0b2b39bc2"
+    },
+    {
+      "number": 60,
+      "status": 200,
+      "sha256": "570162a517b8d0b48811411a3eba37de2559c046c39eb84b1523129a4ea180d8"
+    }
+  ],
+  "zipHttp200AndIdentical": true,
+  "catalogHttp200": true,
+  "newCategoryCount": 5,
+  "order": "56-60",
+  "inlineJsSyntax": "PASS"
+}

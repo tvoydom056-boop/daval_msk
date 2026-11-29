@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "tool": "CUA fresh local catalog build",
+  "url": "http://127.0.0.1:8794/?view=letopis-scattered-five#grid",
+  "cards": 5,
+  "order": [
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "columns": 2,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "columns": 1,
+      "overflow": false
+    }
+  ],
+  "portraitRatio": 1.5,
+  "search": {
+    "query": "Вертикальные поля",
+    "matches": 1,
+    "clearRestores": 5
+  },
+  "modal": {
+    "all5OriginalWidths": 1024,
+    "forwardWrap": "65->61",
+    "backwardWrap": "61->65",
+    "escapeCloses": true,
+    "focusRestored": true,
+    "mobileWidth": 360,
+    "mobileViewport": 375
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "viewportReset": true,
+  "deliveryTabMarked": true,
+  "limitations": "Static generated compositions only. Individual reusable sprite PNGs are separate in library; no actual new website or interaction implementation."
+}

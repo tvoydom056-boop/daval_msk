@@ -344,7 +344,8 @@
           "title": "Бумажный самолётик",
           "note": "Детская вырезка за столом и увеличенный бумажный самолётик на тетрадном поле.",
           "alt": "Ребёнок за столом рядом с плоской вырезкой бумажного самолётика.",
-          "source": "originals/notebook-days--01.png"
+          "source": "originals/notebook-days--01.png",
+          "actualSceneCount": 1
         },
         {
           "id": "notebook-days--02",
@@ -378,7 +379,14 @@
           "alt": "Дети за школьной партой на бумаге в мелкую клетку.",
           "source": "originals/notebook-days--05.png"
         }
-      ]
+      ],
+      "pageBounds": {
+        "left": 0.038,
+        "top": 0.085,
+        "right": 0.962,
+        "bottom": 0.921,
+        "gutter": 0.5
+      }
     },
     {
       "id": "family-xerox",
@@ -397,7 +405,8 @@
           "title": "Простой выходной",
           "note": "Растровый семейный снимок и большая вырезка домашнего стула с одним охристым акцентом.",
           "alt": "Чёрно-белый семейный отпечаток и вырезка стула на газетной бумаге.",
-          "source": "originals/family-xerox--01.png"
+          "source": "originals/family-xerox--01.png",
+          "actualSceneCount": 2
         },
         {
           "id": "family-xerox--02",
@@ -431,7 +440,14 @@
           "alt": "Чёрно-белые домашние фотографии и вырезка чайника.",
           "source": "originals/family-xerox--05.png"
         }
-      ]
+      ],
+      "pageBounds": {
+        "left": 0.034,
+        "top": 0.088,
+        "right": 0.966,
+        "bottom": 0.92,
+        "gutter": 0.5
+      }
     },
     {
       "id": "film-weekend",
@@ -450,7 +466,8 @@
           "title": "Один рулон",
           "note": "Одна плоская контактная полоса с тремя семейными сценами и пустым кадром у сгиба.",
           "alt": "Три семейные сцены в одной горизонтальной полосе фотоплёнки.",
-          "source": "originals/film-weekend--01.png"
+          "source": "originals/film-weekend--01.png",
+          "actualSceneCount": 3
         },
         {
           "id": "film-weekend--02",
@@ -484,7 +501,14 @@
           "alt": "Большой семейный снимок и плоский конверт для фотоплёнки.",
           "source": "originals/film-weekend--05.png"
         }
-      ]
+      ],
+      "pageBounds": {
+        "left": 0.032,
+        "top": 0.083,
+        "right": 0.967,
+        "bottom": 0.92,
+        "gutter": 0.5
+      }
     },
     {
       "id": "wrapper-memories",
@@ -503,7 +527,8 @@
           "title": "Ягоды из пиалы",
           "note": "Небольшая детская вырезка с пиалой ягод и семейный отпечаток рядом с двумя тонкими фантиками.",
           "alt": "Ребёнок с ягодами и маленький семейный снимок с бумажными фантиками.",
-          "source": "originals/wrapper-memories--01.png"
+          "source": "originals/wrapper-memories--01.png",
+          "actualSceneCount": 2
         },
         {
           "id": "wrapper-memories--02",
@@ -537,7 +562,14 @@
           "alt": "Небольшой детский профиль, раскрытый бумажный фантик и снимок чашки.",
           "source": "originals/wrapper-memories--05.png"
         }
-      ]
+      ],
+      "pageBounds": {
+        "left": 0.04,
+        "top": 0.078,
+        "right": 0.959,
+        "bottom": 0.924,
+        "gutter": 0.5
+      }
     },
     {
       "id": "two-inks",
@@ -556,7 +588,8 @@
           "title": "Из цветной бумаги",
           "note": "Двухкрасочная деталь рук и маленькая вырезка ребёнка с игрушкой на плоских цветных обрывках.",
           "alt": "Растровые руки и небольшая детская фигура в двухкрасочном бумажном коллаже.",
-          "source": "originals/two-inks--01.png"
+          "source": "originals/two-inks--01.png",
+          "actualSceneCount": 2
         },
         {
           "id": "two-inks--02",
@@ -590,7 +623,14 @@
           "alt": "Семейный групповой снимок в спокойном двухкрасочном печатном коллаже.",
           "source": "originals/two-inks--05.png"
         }
-      ]
+      ],
+      "pageBounds": {
+        "left": 0.04,
+        "top": 0.079,
+        "right": 0.957,
+        "bottom": 0.921,
+        "gutter": 0.5
+      }
     }
   ]
 }

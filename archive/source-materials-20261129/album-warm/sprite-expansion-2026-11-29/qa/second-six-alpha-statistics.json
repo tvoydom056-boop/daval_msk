@@ -1,0 +1,491 @@
+{
+  "date": "2026-11-28T21:43:06.959452+00:00",
+  "sheets": [
+    {
+      "file": "calico-memory-extra.png",
+      "sha256": "c867f6a6ac31a8227e0298578d837af82bb04cadc77e80b29e1f940d010ee506",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 73.2,
+      "emptyTopBandAlpha": [
+        0,
+        168
+      ],
+      "emptyTopBandMean": 0.02,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            111,
+            109,
+            383,
+            445
+          ],
+          "margin": 67
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            132,
+            33,
+            357,
+            494
+          ],
+          "margin": 18
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            41,
+            118,
+            453,
+            425
+          ],
+          "margin": 41
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            44,
+            106,
+            462,
+            397
+          ],
+          "margin": 44
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            39,
+            158,
+            458,
+            331
+          ],
+          "margin": 39
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            26,
+            146,
+            463,
+            357
+          ],
+          "margin": 26
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "mothers-recipes-extra.png",
+      "sha256": "069694342f05d7dfc5078b3652db227ba43f91d571d672573f53fd13ef9b2e0b",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        10,
+        252
+      ],
+      "zeroPercent": 0.0,
+      "emptyTopBandAlpha": [
+        17,
+        95
+      ],
+      "emptyTopBandMean": 50.3,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "margin": 0
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "house-stories-extra.png",
+      "sha256": "eb59d34b48d0a59290cebf3842e6d72c73d0b26f7837dc099be69d4c0d1e6eb1",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 61.52,
+      "emptyTopBandAlpha": [
+        0,
+        2
+      ],
+      "emptyTopBandMean": 0.03,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            97,
+            77,
+            461,
+            476
+          ],
+          "margin": 36
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            47,
+            82,
+            446,
+            466
+          ],
+          "margin": 46
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            36,
+            69,
+            408,
+            485
+          ],
+          "margin": 27
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            161,
+            33,
+            377,
+            473
+          ],
+          "margin": 33
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            78,
+            38,
+            512,
+            461
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            0,
+            107,
+            453,
+            415
+          ],
+          "margin": 0
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "family-celebration-extra.png",
+      "sha256": "dd11df85c564906c83df676d266ac18574a795907f5c0eb6c6e157dd59088f3d",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 61.56,
+      "emptyTopBandAlpha": [
+        0,
+        1
+      ],
+      "emptyTopBandMean": 0.01,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            55,
+            80,
+            483,
+            477
+          ],
+          "margin": 29
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            41,
+            71,
+            460,
+            477
+          ],
+          "margin": 35
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            37,
+            120,
+            432,
+            429
+          ],
+          "margin": 37
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            56,
+            107,
+            497,
+            391
+          ],
+          "margin": 15
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            54,
+            112,
+            462,
+            364
+          ],
+          "margin": 50
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            25,
+            65,
+            440,
+            432
+          ],
+          "margin": 25
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "little-treasures-extra.png",
+      "sha256": "bdbe5b90aef836bc4094f85166a6397a22ace4579ec3b32825c263b668a7badf",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 66.86,
+      "emptyTopBandAlpha": [
+        0,
+        1
+      ],
+      "emptyTopBandMean": 0.04,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            104,
+            72,
+            443,
+            480
+          ],
+          "margin": 32
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            125,
+            96,
+            376,
+            465
+          ],
+          "margin": 47
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            47,
+            123,
+            433,
+            438
+          ],
+          "margin": 47
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            196,
+            42,
+            345,
+            450
+          ],
+          "margin": 42
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            37,
+            135,
+            474,
+            320
+          ],
+          "margin": 37
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            102,
+            42,
+            379,
+            446
+          ],
+          "margin": 42
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "light-on-dark-extra.png",
+      "sha256": "b37b7c42af556b570f9cb63e6c70b5aec46f1db6fb497637cb2a9844757aa6d3",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 0.44,
+      "emptyTopBandAlpha": [
+        5,
+        32
+      ],
+      "emptyTopBandMean": 17.71,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            0,
+            0,
+            512,
+            475
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            0,
+            0,
+            512,
+            496
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            0,
+            0,
+            512,
+            502
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            46,
+            114,
+            477,
+            367
+          ],
+          "margin": 35
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            33,
+            128,
+            480,
+            337
+          ],
+          "margin": 32
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            34,
+            17,
+            512,
+            279
+          ],
+          "margin": 0
+        }
+      ],
+      "sourceUnchanged": true
+    }
+  ]
+}

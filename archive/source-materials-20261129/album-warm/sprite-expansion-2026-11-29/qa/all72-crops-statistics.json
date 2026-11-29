@@ -1,0 +1,1082 @@
+[
+  {
+    "style": "childhood",
+    "id": "wax-tulips",
+    "size": [
+      333,
+      407
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 6,
+    "sha256": "7d6995c009f3b42d5adfacefbb76ce4adb72da80459f616766ff7e6b8c9cb861",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "childhood",
+    "id": "wax-dandelion",
+    "size": [
+      398,
+      434
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 7,
+    "sha256": "7637e329dcb121348807070716260ffe7a4768654665b0753c97c74a6f033599",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "childhood",
+    "id": "wax-butterfly",
+    "size": [
+      418,
+      347
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 3,
+    "sha256": "a62747e42b80478230e9a4ecbca9269597ce07a7470793fa89c24572512a002e",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "childhood",
+    "id": "ruled-notebook-leaf",
+    "size": [
+      391,
+      379
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 2,
+    "sha256": "00ec04ddf9faab6fb607dded5423c079c39dcf30b508bee2cb754fa5d86a961e",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "childhood",
+    "id": "grosgrain-fork-tab",
+    "size": [
+      224,
+      411
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "27ecda4b65f7af206a8cf49bc588e9430aa244a883f6fb2d4a22bd583116dd7c",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "childhood",
+    "id": "cotton-sewn-loop",
+    "size": [
+      395,
+      262
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 2,
+    "sha256": "071247dd4ecf1bce8e37a1be4255361bb35f2444829f091b6d267408c14ea677",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "cutout-home",
+    "id": "paper-marigold",
+    "size": [
+      360,
+      439
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "bf6a79f63d84e710a600de197f11bdb5e36a802e5bdd3d5ae5f277fefd8df5ac",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "cutout-home",
+    "id": "paper-cornflower",
+    "size": [
+      368,
+      452
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 2,
+    "sha256": "76d380b479b561bffec4f0346e1c3f40b2d27b6a30ce130bfacd6ad3df8b8027",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "cutout-home",
+    "id": "paper-cat",
+    "size": [
+      320,
+      477
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 2,
+    "sha256": "85cc6798d055d9b70f7fae4496297458f2cd465481c1137a1d9296cab451c56f",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "cutout-home",
+    "id": "column-rule-scrap",
+    "size": [
+      428,
+      353
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 2,
+    "sha256": "5d0942007d36df3b058e488fc6ebcc0fd69c36a4c35cdb9ffc649e6c64976008",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "cutout-home",
+    "id": "half-round-doily",
+    "size": [
+      479,
+      303
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "dc7aa122b135cf1d053ccaa6478643e0c44d081bfbed66f32047702dbb404b24",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "cutout-home",
+    "id": "gingham-cross-tie",
+    "size": [
+      462,
+      439
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "de08ff2f5b5a23be277c450491341fafe7143db7067c186b33d8b9128313af39",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "starry-childhood",
+    "id": "stitched-daisy",
+    "size": [
+      305,
+      434
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "5b6866e2ead3a1d36ae28665f32fc59102768906675c52ee62d98260f42da9a5",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "starry-childhood",
+    "id": "felt-snowdrop",
+    "size": [
+      379,
+      431
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "61bc78c531181025725127a16f6b311156c383285e375101902512c7cfb7f780",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "starry-childhood",
+    "id": "chalk-kite",
+    "size": [
+      338,
+      437
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "a3dfa1fa13405bff75f01277384e5f8aedaf86a3b8618cc0786d7a19da07f383",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "starry-childhood",
+    "id": "navy-arch-paper",
+    "size": [
+      441,
+      337
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "16dbadefcc1b977499e0b087ee0d49d12cf531836e8c1ca3e0609eb2df59874f",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "starry-childhood",
+    "id": "denim-tail-ribbon",
+    "size": [
+      467,
+      258
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "afd300047c24e4efa736b5ad5730bd19fbd5a13b36b1093c55eb99d6b02cf47a",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "starry-childhood",
+    "id": "mustard-flat-knot",
+    "size": [
+      472,
+      259
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "91dcbc161a5cc489bc3915667fa18400a218031d7453bb85463d7cebc3e745e9",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "photo-box",
+    "id": "pressed-pansy",
+    "size": [
+      379,
+      382
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "1706f420e131ac966ecf1e938b5bf0f86eed35c2f144382939440c2d3b383e01",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "photo-box",
+    "id": "pressed-clover",
+    "size": [
+      334,
+      433
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "f5b29a9690c6fe1614e98219edd44a738cce334060b5e22da18452b1f5825b2a",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "photo-box",
+    "id": "pencil-bellows-camera",
+    "size": [
+      394,
+      395
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "2b7976a98f72bc43b4441695e0fd8701a230c8fab8d4279a8c5f172cf7b47ea3",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "photo-box",
+    "id": "concertina-paper-strip",
+    "size": [
+      452,
+      265
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "871abe729ce9ff276ad23c25d69a4ceec683db8bf521ff89055b552573715bf8",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "photo-box",
+    "id": "inventory-ledger-card",
+    "size": [
+      428,
+      313
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "2968b5934614041616277a7910500fba40223e21e51a62d32f664879decf249e",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "photo-box",
+    "id": "cotton-slide-strap",
+    "size": [
+      457,
+      227
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 2,
+    "sha256": "f7268e510b9bb2618f49524d3db2b7d52f1b31319fb9c7d06ff21ee7d5899361",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "letters-home",
+    "id": "watercolour-forgetmenot",
+    "size": [
+      328,
+      459
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 2,
+    "sha256": "efc83fcbe7f3490a92034d91de6b1f44c27599a6bf6012d22846711b3d0d2d1f",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "letters-home",
+    "id": "pressed-lavender",
+    "size": [
+      243,
+      468
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "18613f7fa805dd3d8d34b74b99d49c11e91633ca93ca2c1203ae554d9eb53ecc",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "letters-home",
+    "id": "sepia-quill",
+    "size": [
+      345,
+      446
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "a195c6848817484e5d8e1c263162e589233db29f773f6ca879c884e54dec7d2b",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "letters-home",
+    "id": "oval-embossed-note",
+    "size": [
+      413,
+      465
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 4,
+    "sha256": "65fc6d82a3e487b10597591785c3d4ccd2ffee69f91054bd8e8cd5f5b195ac45",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "letters-home",
+    "id": "lace-corner-tie",
+    "size": [
+      406,
+      390
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "093fca404ffdef15f1acc827c38cb9346b6e51a789dffe248382797da02542b4",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "letters-home",
+    "id": "silk-parcel-band",
+    "size": [
+      428,
+      291
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "ae3f205925a2988045d5e2a6e83af74691bc8ddbc4b607f22eadd16fe68510dd",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "travel-notes",
+    "id": "paper-hibiscus",
+    "size": [
+      451,
+      432
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "25b4e047e22640c73644b32c5b6f65d761c3fd90c6f11be9059d16335ef3e347",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "travel-notes",
+    "id": "pressed-statice",
+    "size": [
+      382,
+      449
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "bd511b3fafd244e3553ab074c5bcfacb98d595a66632097249abe7e001fc151d",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "travel-notes",
+    "id": "pencil-camping-tent",
+    "size": [
+      397,
+      274
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "26f9453c1846f50941fd80db3ebf7283bdf9892fb4502affb6bffdd15542afcd",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "travel-notes",
+    "id": "curled-receipt-paper",
+    "size": [
+      342,
+      466
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "396f1416686868797740f33bba4dba71da760a1f67d618445288bbe6897b902d",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "travel-notes",
+    "id": "shoreline-cut-paper",
+    "size": [
+      497,
+      335
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "3fcd25397a2ea2b74566d476895b959c6fb45a5ce9cb80d2b9fdf7eb4a8d622e",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "travel-notes",
+    "id": "folded-canvas-webbing",
+    "size": [
+      410,
+      368
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "cfec312215aa66ba883ca362046232228e808228fb905b50b14b97e723eb4375",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "calico-memory",
+    "id": "embroidered-rose",
+    "size": [
+      304,
+      368
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "9e9598e912c8f5b603bd85dfa1b858fd74b7640c5830042a72b66acc6ef5d845",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "calico-memory",
+    "id": "calico-hollyhock",
+    "size": [
+      257,
+      493
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "fcc53d4ef31b9ddac5838a0950fce93ec31f545eb4124c049b273dee013a9c87",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "calico-memory",
+    "id": "redwork-teapot",
+    "size": [
+      444,
+      339
+    ],
+    "alphaRange": [
+      0,
+      252
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "a0d6d7d699a1eef3e75d5d09e0b55d531967f024a5d8d5fc5857c4772a158f9d",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "calico-memory",
+    "id": "linen-paper-trapezoid",
+    "size": [
+      450,
+      323
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "cbdd4bbf16dd6ac5bc5804a9765675d3cbc13206934e504641b3bb30731bde57",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "calico-memory",
+    "id": "crochet-scallop-edge",
+    "size": [
+      451,
+      205
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "9dc49dbc435bd988b34d649d14eda9c6d2db8f01b17a28659301dd0ec32ae957",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "calico-memory",
+    "id": "frayed-selvedge-strip",
+    "size": [
+      469,
+      243
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "f0c5eb05afecbd1a2b6e17fee6df74225803d13df9fac377a9504c61da4019e1",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "mothers-recipes",
+    "id": "flowering-thyme",
+    "size": [
+      364,
+      389
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "785a0d78c59b5141f77aed99fd288a5cb44444fe849fb41dcd10b53e0ae96315",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "mothers-recipes",
+    "id": "chive-blossom",
+    "size": [
+      279,
+      406
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "f20e0397aadccd389f325100671bd6a2824d8faf07c4d8ec3425efcbcf24e902",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "mothers-recipes",
+    "id": "pencil-homemade-pie",
+    "size": [
+      409,
+      380
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "ce4cc73e976069c2012cd2ee9edb1e4df4cbe25d468a0d31fc2f1d66feb4205d",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "mothers-recipes",
+    "id": "fluted-baking-round",
+    "size": [
+      398,
+      402
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "8326e9f591c594c2b8ad1392061c6881cf897218e9853ac9418a76101e835e6f",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "mothers-recipes",
+    "id": "pantry-bracket-label",
+    "size": [
+      454,
+      309
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "0995b67dcfe12eb8195f1a8f6c1936dd7e2b024dd987801030d0ba45b07627cc",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "mothers-recipes",
+    "id": "apron-flat-tie",
+    "size": [
+      405,
+      359
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "d37c39024de1f79fbdefb04ea4432ccedf062f90cf648bf01ebe5d77e241443c",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "house-stories",
+    "id": "paper-geranium",
+    "size": [
+      397,
+      432
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "4e9a2e1169450d7735bdeb7770134479e28b4d34ca71f1622fbf98ba8cb60343",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "house-stories",
+    "id": "paper-nasturtium",
+    "size": [
+      432,
+      418
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "370f2da1e8d3f99e9e9892af73a0821c2037c140c1554c541a40954de7a42052",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "house-stories",
+    "id": "pencil-rocking-chair",
+    "size": [
+      406,
+      448
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "10df39e6ca6a7849071afc70298f2cb4c0532299070438c525012a4e3a12f9c0",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "house-stories",
+    "id": "faded-wallpaper-strip",
+    "size": [
+      249,
+      472
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "89cf51baf11f67cfe418b6b2818eee57dc35182960c3489c26e8a594e5820893",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "house-stories",
+    "id": "curtain-ring-tie",
+    "size": [
+      341,
+      456
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "45c6ecd4334f227663fb7b6cb6a908e050745c8d011963b6d732100ed5ed8ac8",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "house-stories",
+    "id": "jacquard-curtain-trim",
+    "size": [
+      359,
+      262
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "62ac5750fc29a156e6f43d14b57ef6284346693134cbaee95cf03dc6203750cf",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "family-celebration",
+    "id": "crepe-peony",
+    "size": [
+      460,
+      429
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "3b63f4fac3d1ff79fc6e23cca3cf24bc2db9dd372e51184ba0bae08d3584cc84",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "family-celebration",
+    "id": "satin-dahlia",
+    "size": [
+      451,
+      438
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "ac12e0cebc011d7852503b044ea688ce342f39f2fca80c8832d016c255ea13c8",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "family-celebration",
+    "id": "pencil-paper-crown",
+    "size": [
+      427,
+      341
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "b027141c7408199cf48b15c1034b21a6db98ea0f50f96981bfeb1848ecdcc183",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "family-celebration",
+    "id": "folded-place-card",
+    "size": [
+      473,
+      316
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "4603a19759c6726f9797696ec3adbc7e9987c68ff56cc13fa05096c9a0d4d3b4",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "family-celebration",
+    "id": "lace-cake-band",
+    "size": [
+      440,
+      284
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "3555a2d601f4d02808d0155a8557a2d6375b4cc7713df93f91116bd9eebd4d8e",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "family-celebration",
+    "id": "woven-gift-ribbons",
+    "size": [
+      447,
+      399
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "7111f182316270c9f909711117f2321bdaf2f2dfd3df531e3473eeea3800d19c",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "little-treasures",
+    "id": "pressed-cosmos",
+    "size": [
+      371,
+      440
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "ab77b869a9a9cd00fecb3e28d19b3701e9596787abb6df156e0ba6cf676512fc",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "little-treasures",
+    "id": "dried-strawflower",
+    "size": [
+      283,
+      401
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "d1661fef741abca45d367b030410228bf3af34c297c4f59a2f68de930eac57c6",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "little-treasures",
+    "id": "pencil-toy-sailboat",
+    "size": [
+      418,
+      347
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "ffa866f114564844f9904292b600369b680d4e43969bdd7d02d17ebe08e94b68",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "little-treasures",
+    "id": "notched-keepsake-bookmark",
+    "size": [
+      181,
+      440
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "8de638092a48650b6bfb4802bdbfb58e29bbfee7f7fa49f3a5e7445713472d9b",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "little-treasures",
+    "id": "woven-friendship-band",
+    "size": [
+      469,
+      217
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "093df6dc8f34842eb11d7120c1f7416eb2958c5a26b5268f57cf96f0ae79caa2",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "little-treasures",
+    "id": "cotton-ribbon-tassel",
+    "size": [
+      309,
+      436
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "574b9091ab4b6aad8a4bda04fcfbddc92cb696538e5eba9ec39a08de5b51aa2b",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "light-on-dark",
+    "id": "embossed-magnolia",
+    "size": [
+      415,
+      407
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "57588ab71d67bd715c923ab2092ac584c888327804ec64b4ce8d2db39c97fa1a",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "light-on-dark",
+    "id": "ivory-laceflower",
+    "size": [
+      339,
+      450
+    ],
+    "alphaRange": [
+      0,
+      253
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "a66a3b3fbb797c24cc99226af6e4b5e520b4f80f25c3b13c2c6672d802469927",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "light-on-dark",
+    "id": "chalk-wall-clock",
+    "size": [
+      285,
+      472
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "70ea1a2f02ebf6039172992bb16970609eaa77a9812ae06976d59de14996595a",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "light-on-dark",
+    "id": "black-herringbone-paper",
+    "size": [
+      461,
+      285
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "e7d6e4bc9ad5228265bdf8d79c7a5e65990156a9547eff2d17051e77b97a8d1f",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "light-on-dark",
+    "id": "cream-perforated-note",
+    "size": [
+      479,
+      232
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 1,
+    "sha256": "22a82cebca6ca15d9c1db519926d89b45d09b2583402622d542a6f16d5f77ef7",
+    "sourceUnchanged": true
+  },
+  {
+    "style": "light-on-dark",
+    "id": "antique-gold-braid",
+    "size": [
+      465,
+      108
+    ],
+    "alphaRange": [
+      0,
+      254
+    ],
+    "edgeMaxAlpha": 0,
+    "sha256": "c4f88d10da1e82e070c1a80057da92ea16772eb1b117b7ab82a572320804eb5b",
+    "sourceUnchanged": true
+  }
+]

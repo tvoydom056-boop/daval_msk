@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-29",
+  "method": "CUA live in-app browser",
+  "url": "http://127.0.0.1:8794/?view=povod-ten-directions#grid",
+  "scope": "Catalog of ten new static landing-page design concepts",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "cards": 10,
+      "columns": 2,
+      "scrollWidth": 1425,
+      "overflow": false,
+      "allImageNaturalSizes": [
+        887,
+        1774
+      ],
+      "objectFit": "contain"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "columns": 1,
+      "scrollWidth": 360,
+      "overflow": false
+    }
+  ],
+  "checks": {
+    "searchComicReturns1": true,
+    "clearSearchReturns10": true,
+    "all10ModalImagesVisited": true,
+    "wrap10To1": true,
+    "escapeCloses": true,
+    "focusRestoredTo06FigureAfterEscape": true,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "viewportReset": true,
+    "finalModalClosed": true,
+    "finalCards": 10,
+    "tabMarkedDeliverable": true
+  },
+  "visualReview": {
+    "all10OriginalImagesIndividuallyViewed": true,
+    "distinctConceptStructures": true,
+    "noAudioPlayersOrWaveforms": true,
+    "mobileComicEnlargementViewed": true
+  },
+  "notes": [
+    "After resetting viewport a subsequent category click opened01 instead; closed it using current UI and verified final gallery has10 cards with modal closed. No gallery code changed for this automation interaction."
+  ],
+  "limitations": [
+    "Static PNGs, not implemented product sites",
+    "No HTML typography/reflow or product-flow test",
+    "Conceptual map/dialogue are illustrative, not verified product features"
+  ],
+  "version": {
+    "branch": "site/unified-work",
+    "headAtStart": "5af1c8e",
+    "headAtFinalHashCheck": "d7cd1ed",
+    "testedImageHashes": "QA.json",
+    "all10ImageHashesStillMatch": true
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-29",
+  "branch": "site/unified-work",
+  "baseHead": "d7cd1ed50e10be322e6e440f2b5ee59cf3550334",
+  "scope": "30 raster concept images and local catalog category only; product website source unchanged",
+  "generation": {
+    "provider": "Built-in image_gen",
+    "count": 30,
+    "dimensions": "1024x1536",
+    "uniqueSha256": 30,
+    "decode": "All PNG decoded with Pillow",
+    "originalsPreserved": true
+  },
+  "visualReview": {
+    "root": "Viewed native generator output and standalone PNG, checking main text, faces, two sections and distinct style",
+    "gptReviewer1": [
+      5,
+      8,
+      13,
+      17,
+      20
+    ],
+    "gptReviewer2": [
+      22,
+      24
+    ],
+    "notes": "Closed background books in domestic scenes are props; no open book or album interface. No material rendering or text defect requiring regeneration."
+  },
+  "catalog": {
+    "url": "http://127.0.0.1:8794/?view=letopis-thirty#grid",
+    "generatorSha256": "bd010adf3f4645306b5e63d7615c31b97f3ce9f97f2a96fbf6fdce45a442f285",
+    "before": 1240,
+    "after": 1270,
+    "existingRemoved": 0,
+    "existingChanged": 0,
+    "added": 30,
+    "browser": {
+      "tool": "CUA in-app browser",
+      "columns": {
+        "375": 1,
+        "820": 2,
+        "1440": 3
+      },
+      "horizontalOverflow": false,
+      "search": {
+        "query": "Цианотипия",
+        "found": 1,
+        "afterClear": 30
+      },
+      "lightbox": "Full ordered cycle 01-30, 30->01 and 01->30, Escape and focus return verified",
+      "mobileModal": {
+        "width": 360,
+        "originalWidth": 1024
+      },
+      "consoleErrorsOrWarnings": 0
+    },
+    "originals": "All30 HTTP200 and SHA256 equal to saved PNG"
+  },
+  "archive": {
+    "file": "letopis-30-concepts.zip",
+    "pngCount": 30,
+    "integrity": "ZipFile.testzip PASS"
+  },
+  "limits": "Static style concepts only. Navigation/buttons depicted in the images are not implemented sites. Local-only, no external publication or deploy."
+}

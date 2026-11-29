@@ -1,0 +1,1059 @@
+{
+  "date": "2026-11-29",
+  "before": {
+    "branch": "site/unified-work",
+    "media_files": 1721,
+    "unique_media": 1473,
+    "kinds": {
+      "image": 1454,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "after": {
+    "branch": "site/unified-work",
+    "media_files": 1814,
+    "unique_media": 1556,
+    "kinds": {
+      "image": 1537,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "preservedCanonicalPaths": 1473,
+  "missing": [],
+  "identicalCanonicalEntries": 1473,
+  "changedCanonicalEntries": [],
+  "addedUniqueCount": 83,
+  "requestedCategoryCount": 5,
+  "requestedNumbers": [
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "requestedPngShaVerified": true,
+  "addedRequestedPaths": [
+    "output/album-warm/letopis-scattered-five-2026-11-29/61-quiet-accents.png",
+    "output/album-warm/letopis-scattered-five-2026-11-29/62-photo-edge-details.png",
+    "output/album-warm/letopis-scattered-five-2026-11-29/63-vertical-margins.png",
+    "output/album-warm/letopis-scattered-five-2026-11-29/64-free-rhythm.png",
+    "output/album-warm/letopis-scattered-five-2026-11-29/65-paired-keepsakes-v2.png"
+  ],
+  "addedSpriteEntries": [
+    {
+      "path": "assets/collections/letopis-retro-sprites/png/01-five-storey-house-v2.png",
+      "url": "http://127.0.0.1:8793/assets/collections/letopis-retro-sprites/png/01-five-storey-house-v2.png",
+      "title": "Пятиэтажка",
+      "categories": [
+        "PNG и спрайты"
+      ],
+      "copies": 1,
+      "bytes": 2747081,
+      "kind": "image"
+    },
+    {
+      "path": "assets/collections/letopis-retro-sprites/png/02-red-tram.png",
+      "url": "http://127.0.0.1:8793/assets/collections/letopis-retro-sprites/png/02-red-tram.png",
+      "title": "Красный трамвай",
+      "categories": [
+        "PNG и спрайты"
+      ],
+      "copies": 1,
+      "bytes": 1536400,
+      "kind": "image"
+    },
+    {
+      "path": "assets/collections/letopis-retro-sprites/png/03-press-kiosk.png",
+      "url": "http://127.0.0.1:8793/assets/collections/letopis-retro-sprites/png/03-press-kiosk.png",
+      "title": "Газетный киоск",
+      "categories": [
+        "PNG и спрайты"
+      ],
+      "copies": 1,
+      "bytes": 2016654,
+      "kind": "image"
+    },
+    {
+      "path": "assets/collections/letopis-retro-sprites/png/04-grocery-shop.png",
+      "url": "http://127.0.0.1:8793/assets/collections/letopis-retro-sprites/png/04-grocery-shop.png",
+      "title": "Магазин «Продукты»",
+      "categories": [
+        "PNG и спрайты"
+      ],
+      "copies": 1,
+      "bytes": 1852306,
+      "kind": "image"
+    },
+    {
+      "path": "assets/collections/letopis-retro-sprites/png/05-soda-machine.png",
+      "url": "http://127.0.0.1:8793/assets/collections/letopis-retro-sprites/png/05-soda-machine.png",
+      "title": "Автомат газводы",
+      "categories": [
+        "PNG и спрайты"
+      ],
+      "copies": 1,
+      "bytes": 1373208,
+      "kind": "image"
+    },
+    {
+      "path": "assets/collections/letopis-retro-sprites/png/06-courtyard-bench.png",
+      "url": "http://127.0.0.1:8793/assets/collections/letopis-retro-sprites/png/06-courtyard-bench.png",
+      "title": "Дворовая скамейка",
+      "categories": [
+        "PNG и спрайты"
+      ],
+      "copies": 1,
+      "bytes": 1351111,
+      "kind": "image"
+    }
+  ],
+  "addedParallelEntries": [
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--02.webp",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--02.webp",
+      "title": "first stitches  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 368274,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--03.webp",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--03.webp",
+      "title": "first stitches  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 371720,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--04.webp",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--04.webp",
+      "title": "first stitches  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 354536,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--05.webp",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--05.webp",
+      "title": "first stitches  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 374422,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/evening-kite--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/evening-kite--02.png",
+      "title": "evening kite  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3296150,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/evening-kite--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/evening-kite--03.png",
+      "title": "evening kite  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3501709,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png",
+      "title": "first stitches  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3483865,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png",
+      "title": "first stitches  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3625470,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png",
+      "title": "first stitches  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3422352,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png",
+      "title": "first stitches  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3721627,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--02.png",
+      "title": "good round day  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2989239,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--03.png",
+      "title": "good round day  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3015952,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--04.png",
+      "title": "good round day  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2981773,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--05.png",
+      "title": "good round day  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3069754,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--02.png",
+      "title": "notebook moments  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2651560,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--03.png",
+      "title": "notebook moments  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2926063,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--04.png",
+      "title": "notebook moments  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2659334,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--05.png",
+      "title": "notebook moments  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2686206,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--02.png",
+      "title": "paper weekend  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3041739,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--03.png",
+      "title": "paper weekend  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2758056,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--04.png",
+      "title": "paper weekend  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2686544,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--05.png",
+      "title": "paper weekend  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2996047,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--02-v1.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--02-v1.png",
+      "title": "notebook moments  02 v1",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2861827,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--04-v1.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--04-v1.png",
+      "title": "notebook moments  04 v1",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2952205,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--05-v1.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--05-v1.png",
+      "title": "notebook moments  05 v1",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2957285,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/paper-weekend--03-v1.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/paper-weekend--03-v1.png",
+      "title": "paper weekend  03 v1",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3033864,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/paper-weekend--04-v1.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/paper-weekend--04-v1.png",
+      "title": "paper weekend  04 v1",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3114079,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--02.png",
+      "title": "striped summer  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3418137,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--03.png",
+      "title": "striped summer  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3492321,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--04.png",
+      "title": "striped summer  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3463899,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--05.png",
+      "title": "striped summer  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3206441,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--02.png",
+      "title": "summer pockets  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2981301,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--03.png",
+      "title": "summer pockets  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2940515,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--04.png",
+      "title": "summer pockets  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2981550,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--05.png",
+      "title": "summer pockets  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2911337,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--02.png",
+      "title": "sunny windowsill  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2867991,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--03.png",
+      "title": "sunny windowsill  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3198372,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--04.png",
+      "title": "sunny windowsill  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3279236,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--05.png",
+      "title": "sunny windowsill  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2935923,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--02.png",
+      "title": "threads of generations  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3224932,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--03.png",
+      "title": "threads of generations  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3394763,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--04.png",
+      "title": "threads of generations  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3152461,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--05.png",
+      "title": "threads of generations  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 2,
+      "bytes": 3288347,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--02.webp",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--02.webp",
+      "title": "first stitches  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 47372,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--03.webp",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--03.webp",
+      "title": "first stitches  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 44634,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--04.webp",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--04.webp",
+      "title": "first stitches  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 47916,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--05.webp",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--05.webp",
+      "title": "first stitches  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 33826,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--01.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--01.png",
+      "title": "carpet red  01",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2742590,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--02.png",
+      "title": "carpet red  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2486136,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--03.png",
+      "title": "carpet red  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2596058,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--04.png",
+      "title": "carpet red  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2521419,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--05.png",
+      "title": "carpet red  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2504407,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+      "title": "courtyard blue  01",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 3065504,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--02.png",
+      "title": "courtyard blue  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2636546,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--03.png",
+      "title": "courtyard blue  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2823814,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--04.png",
+      "title": "courtyard blue  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2752039,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--05.png",
+      "title": "courtyard blue  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2797116,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--01.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--01.png",
+      "title": "cream notes  01",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2699746,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--02.png",
+      "title": "cream notes  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2520479,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--03.png",
+      "title": "cream notes  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2563231,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--04.png",
+      "title": "cream notes  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2470648,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--05.png",
+      "title": "cream notes  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2577136,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--01.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--01.png",
+      "title": "pencil house  01",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2727193,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--02.png",
+      "title": "pencil house  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2676351,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--03.png",
+      "title": "pencil house  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2638043,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--04.png",
+      "title": "pencil house  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2617647,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--05.png",
+      "title": "pencil house  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2615214,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--01.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--01.png",
+      "title": "spoon days  01",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2284742,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--02.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--02.png",
+      "title": "spoon days  02",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2165149,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--03.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--03.png",
+      "title": "spoon days  03",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2241233,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--04.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--04.png",
+      "title": "spoon days  04",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2180591,
+      "kind": "image"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--05.png",
+      "url": "http://127.0.0.1:8793/concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--05.png",
+      "title": "spoon days  05",
+      "categories": [
+        "Онлайн-альбомы"
+      ],
+      "copies": 1,
+      "bytes": 2213536,
+      "kind": "image"
+    }
+  ],
+  "parallelAdditionGroups": {
+    "concepts/online-albums/styles/assets/book-pages-20261129/full": [
+      "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--02.webp",
+      "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--03.webp",
+      "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--04.webp",
+      "concepts/online-albums/styles/assets/book-pages-20261129/full/first-stitches--05.webp"
+    ],
+    "concepts/online-albums/styles/assets/book-pages-20261129/originals": [
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/evening-kite--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/evening-kite--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--04.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--05.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--04.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/good-round-day--05.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--04.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/notebook-moments--05.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--04.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/paper-weekend--05.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--04.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--05.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--04.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/summer-pockets--05.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--04.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--05.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--02.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--03.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--04.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--05.png"
+    ],
+    "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions": [
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--02-v1.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--04-v1.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/notebook-moments--05-v1.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/paper-weekend--03-v1.png",
+      "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions/paper-weekend--04-v1.png"
+    ],
+    "concepts/online-albums/styles/assets/book-pages-20261129/small": [
+      "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--02.webp",
+      "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--03.webp",
+      "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--04.webp",
+      "concepts/online-albums/styles/assets/book-pages-20261129/small/first-stitches--05.webp"
+    ],
+    "concepts/online-albums/styles/assets/retro-collage-20261129/originals": [
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--01.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--02.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--03.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--04.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/carpet-red--05.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--01.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--02.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--03.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--04.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/courtyard-blue--05.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--01.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--02.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--03.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--04.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/cream-notes--05.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--01.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--02.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--03.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--04.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/pencil-house--05.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--01.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--02.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--03.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--04.png",
+      "concepts/online-albums/styles/assets/retro-collage-20261129/originals/spoon-days--05.png"
+    ]
+  },
+  "categoryChanges": {
+    "PNG и спрайты": {
+      "before": 316,
+      "after": 322
+    },
+    "Летопись: детали между строк": {
+      "before": 0,
+      "after": 5
+    },
+    "Онлайн-альбомы": {
+      "before": 211,
+      "after": 283
+    }
+  },
+  "additionalCopiesOfNewMedia": [
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/evening-kite--02.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/evening-kite--03.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--02.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--03.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--04.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/striped-summer--05.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--02.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--03.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--04.png",
+      "copies": 2,
+      "extraCopies": 1
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/threads-of-generations--05.png",
+      "copies": 2,
+      "extraCopies": 1
+    }
+  ],
+  "additionalCopyCount": 10
+}

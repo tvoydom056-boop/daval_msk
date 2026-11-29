@@ -1,0 +1,424 @@
+{
+  "date": "2026-11-29",
+  "count": 10,
+  "decodedCount": 10,
+  "rgbaCount": 10,
+  "uniqueHashes": 10,
+  "allAlphaRange0To255": true,
+  "allVisibleObjectsWithinFrameAlphaOver16": true,
+  "strictZeroAlphaEdges": false,
+  "edgeWarning": "All 10 files retain near-transparent alpha=1 residue on some outer-edge pixels. No pixels or masks edited.",
+  "pixelsUnchanged": true,
+  "newLibraryPngCount": 6,
+  "reusePhysicalDuplicatesInLibrary": 0,
+  "visualReview": {
+    "rootViewedAllSixNew": true,
+    "independentViewed": [
+      "01-five-storey-house-v2.png",
+      "03-press-kiosk.png"
+    ],
+    "house": "Exactly five residential storeys, basement vents not counted",
+    "kiosk": "Press label readable, intact standalone object, no surrounding scene",
+    "limits": "Four reused files checked for decode/metadata/alpha; old visual inspections for phone, radio, recorder, not a fresh complete visual review of all 10"
+  },
+  "zip": {
+    "file": "letopis-10-retro-sprites.zip",
+    "entries": [
+      "01-five-storey-house-v2.png",
+      "02-red-tram.png",
+      "03-press-kiosk.png",
+      "04-grocery-shop.png",
+      "05-soda-machine.png",
+      "06-courtyard-bench.png",
+      "07-rotary-telephone.png",
+      "08-transistor-radio.png",
+      "09-enamel-mug.png",
+      "10-reel-to-reel-recorder.png"
+    ],
+    "crc": "PASS",
+    "allEntryHashesMatchSources": true,
+    "bytes": 18122931
+  },
+  "items": [
+    {
+      "file": "assets/collections/letopis-retro-sprites/png/01-five-storey-house-v2.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 2747081,
+      "sha256": "100535c70f92830eaefa97723518a0a6542704b409558b36d74b4d6e54ec0e84",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        0,
+        1204,
+        1192
+      ],
+      "objectBBoxAlphaOver16": [
+        58,
+        28,
+        1197,
+        1184
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 392983,
+      "transparentPixelFraction": 0.24990715515772177,
+      "edgeNonzeroPixels": 12,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/letopis-retro-sprites/png/02-red-tram.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1536400,
+      "sha256": "d4a96796d212b42fe27cf6dd468b187907e04e26cb7cf6994114b4eabc8f9277",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        36,
+        1238,
+        1254
+      ],
+      "objectBBoxAlphaOver16": [
+        47,
+        143,
+        1209,
+        1121
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 852385,
+      "transparentPixelFraction": 0.5420517183926904,
+      "edgeNonzeroPixels": 52,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/letopis-retro-sprites/png/03-press-kiosk.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 2016654,
+      "sha256": "381c0306b22d6167b7015584aa03a38930aa11f4f7524a395abd1b51b92c3dd7",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        17,
+        1186,
+        1254
+      ],
+      "objectBBoxAlphaOver16": [
+        92,
+        120,
+        1166,
+        1161
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 670624,
+      "transparentPixelFraction": 0.4264656130684839,
+      "edgeNonzeroPixels": 76,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/letopis-retro-sprites/png/04-grocery-shop.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1852306,
+      "sha256": "563bc5e47f4a5ad964f9713d328ab80a556a7936cd60f099ed13949daf65fce2",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        19,
+        1253,
+        1254
+      ],
+      "objectBBoxAlphaOver16": [
+        50,
+        262,
+        1200,
+        1062
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 764607,
+      "transparentPixelFraction": 0.48623161862899966,
+      "edgeNonzeroPixels": 724,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/letopis-retro-sprites/png/05-soda-machine.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1373208,
+      "sha256": "5c6a744037ab397ba61ab640f2b4cec7ec1b8c82621985e94c07b7ee9ea7cbc4",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        61,
+        1240,
+        1254
+      ],
+      "objectBBoxAlphaOver16": [
+        328,
+        70,
+        925,
+        1202
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 917386,
+      "transparentPixelFraction": 0.5833873868373994,
+      "edgeNonzeroPixels": 42,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/letopis-retro-sprites/png/06-courtyard-bench.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1351111,
+      "sha256": "f7f0e4107b6f9d94f09a40a7d7838b2b04527e07cc46f090a2049ad68febcc40",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        9,
+        1226,
+        1239
+      ],
+      "objectBBoxAlphaOver16": [
+        77,
+        199,
+        1209,
+        1100
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 1021441,
+      "transparentPixelFraction": 0.6495584146679588,
+      "edgeNonzeroPixels": 24,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/everyday-history/png/01-rotary-telephone.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1580813,
+      "sha256": "411634c895d3da171e9ad6a45d3e416d26ed7438b38a1e2bfe04d783d00a551d",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        121,
+        1198,
+        1198
+      ],
+      "objectBBoxAlphaOver16": [
+        39,
+        216,
+        1196,
+        1066
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 841262,
+      "transparentPixelFraction": 0.5349783404429589,
+      "edgeNonzeroPixels": 7,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/everyday-history/png/02-transistor-radio.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 2244304,
+      "sha256": "87b493bf38b81bbe8195606312d627598524615cb2c53d1299fa4e87d48f7dc2",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        32,
+        1184,
+        1254
+      ],
+      "objectBBoxAlphaOver16": [
+        77,
+        134,
+        1173,
+        1136
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 665924,
+      "transparentPixelFraction": 0.4234767722554174,
+      "edgeNonzeroPixels": 20,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/everyday-history/png/07-enamel-mug.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 1146564,
+      "sha256": "45c15639ed1c144bdb938e1ff54c854907fe604b4108c051b7a9f7fd3cfb9d6f",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        27,
+        1200,
+        1254
+      ],
+      "objectBBoxAlphaOver16": [
+        131,
+        148,
+        1133,
+        1121
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 886733,
+      "transparentPixelFraction": 0.5638944214240109,
+      "edgeNonzeroPixels": 41,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "assets/collections/everyday-history/png/08-reel-to-reel-recorder.png",
+      "width": 1254,
+      "height": 1254,
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "bytes": 2273286,
+      "sha256": "151faf87478f936718fa7747a0be63133f7cb82a696f523f15fa3b5302d3a313",
+      "decode": "PASS",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        0,
+        19,
+        1193,
+        1254
+      ],
+      "objectBBoxAlphaOver16": [
+        70,
+        114,
+        1184,
+        1147
+      ],
+      "objectHasClearMarginsAlphaOver16": true,
+      "zeroAlphaPixels": 504681,
+      "transparentPixelFraction": 0.32093854688918905,
+      "edgeNonzeroPixels": 106,
+      "edgeMaxAlpha": 1,
+      "strictZeroAlphaEdges": false,
+      "cornerAlpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,604 @@
+{
+  "date": "2026-11-29T12:54:26.187166+04:00",
+  "scope": "Addition of concepts 11-30; all 30 current PNGs decoded and checked. Static image render and local catalogue assets only, not interactions depicted inside the concept images.",
+  "method": "Pillow Image.open + Image.load, SHA-256 of complete PNG bytes, manifest equality against series-11-30-baseline.json, original SHA comparison against baseline and previous QA.json.",
+  "headAtCheck": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "branchAtCheck": "site/album-art-redesign",
+  "fileCount": 30,
+  "newFileCount": 20,
+  "checks": {
+    "manifestContainsNumbers1Through30": true,
+    "all30Decoded": true,
+    "all30Unique": true,
+    "all30PortraitAtLeast768pxWide": true,
+    "originalManifestEntriesExactlyPreserved": true,
+    "original10SHAsMatchBaseline": true,
+    "original10SizesMatchBaseline": true,
+    "original10SHAsMatchPreviousQA": true,
+    "new20NotExactDuplicatesOfOriginal10": true,
+    "previousConceptCountIs34": true,
+    "new20NotExactDuplicatesOfPrevious34": true,
+    "previousQAJsonUnchanged": true
+  },
+  "passed": true,
+  "visualReview": {
+    "performedBy": "root",
+    "source": "Parent agent reported completed individual visual review of all 20 new PNGs. This record does not attribute that review to the Pillow checker.",
+    "all20NewIndividuallyReviewed": true,
+    "audioBlocksPresent": false,
+    "renderOnlyNotDepictedWebsiteFunctionality": true
+  },
+  "previousQAJsonPreservedSha256": "d5086da8b95fd542c098c3eb3ad7f57c66224f8a41beb76e6bcff7d3e575d013",
+  "previousConceptFilesCompared": 34,
+  "previousSeriesCounts": {
+    "occasion-sites-2026-11-28": 10,
+    "calm-travel-2026-11-28": 6,
+    "occasion-styles-2026-11-29": 8,
+    "bright-five-2026-11-29": 5,
+    "povod-soft-five-2026-11-29": 5
+  },
+  "entries": [
+    {
+      "number": 1,
+      "file": "01-swiss-photojournal.png",
+      "bytes": 1895615,
+      "sha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 2,
+      "file": "02-midnight-cinema.png",
+      "bytes": 2040104,
+      "sha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 3,
+      "file": "03-fashion-editorial.png",
+      "bytes": 2015316,
+      "sha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 4,
+      "file": "04-geometric-modernism.png",
+      "bytes": 1872854,
+      "sha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 5,
+      "file": "05-living-garden.png",
+      "bytes": 2062753,
+      "sha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 6,
+      "file": "06-comic-story.png",
+      "bytes": 2513316,
+      "sha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 7,
+      "file": "07-memory-map.png",
+      "bytes": 2394229,
+      "sha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 8,
+      "file": "08-soft-3d.png",
+      "bytes": 2056438,
+      "sha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 9,
+      "file": "09-ceramic-mosaic.png",
+      "bytes": 2563967,
+      "sha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 10,
+      "file": "10-message-story.png",
+      "bytes": 2013969,
+      "sha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 11,
+      "file": "11-blueprint-house.png",
+      "bytes": 2045766,
+      "sha256": "3650e0f56197eb1254819e8ad6d4f2e98067409abe36107652e0026adf225759",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 12,
+      "file": "12-magnetic-board.png",
+      "bytes": 2186006,
+      "sha256": "c5ec4effe55968936d990d3d48634dbd92c6e8d72fad9ceda5c535e99ee55157",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 13,
+      "file": "13-stained-glass.png",
+      "bytes": 2238783,
+      "sha256": "8c4358307e6ece05124dbf67cbe0940b9ce40ca1c8fa4817911d1f9fc57f448c",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 14,
+      "file": "14-postal-stamp.png",
+      "bytes": 2023579,
+      "sha256": "c5e080d5a694e0401e46848fc6bd10d6eceb612e04edbf6b89d5fd2a5196c4da",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 15,
+      "file": "15-amber-terminal.png",
+      "bytes": 2213552,
+      "sha256": "b856c7dc882c46d8139ead4722ea9a202c25342f9695e299b5a708423928731b",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 16,
+      "file": "16-linocut.png",
+      "bytes": 2778992,
+      "sha256": "6432f8aa906b8675b452122a3a423b9f89cde3effed549b27a9f9c26baac5175",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 17,
+      "file": "17-varsity-team.png",
+      "bytes": 2146718,
+      "sha256": "d4557f965c6f2b9e9e34be665a4336b3ed7ab2e4860ff29a29e424b32725ae93",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 18,
+      "file": "18-isometric-studio.png",
+      "bytes": 1828920,
+      "sha256": "10460c88107e5ccf80b8bf26ea5b51c37b52372fa9e716de28efe0a21e50d903",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 19,
+      "file": "19-velvet-foil.png",
+      "bytes": 2126997,
+      "sha256": "0023e4042c0b40ee97d191b427a76a7288f6ae7cc09236821852b1b801dc07aa",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 20,
+      "file": "20-pixel-adventure.png",
+      "bytes": 2287979,
+      "sha256": "8a054a3f82a0eb34d0a41d0ca4cfd6b3b2d7691c6fe5e922ba8b6d72aa63913e",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 21,
+      "file": "21-photo-lab.png",
+      "bytes": 2020145,
+      "sha256": "6429b842301703405521dbed619f0377c2847cdcefe779be824f88a839ca1281",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 22,
+      "file": "22-glass-prism.png",
+      "bytes": 1918113,
+      "sha256": "33d73d2b964465b7bd7574736e96171e70900fcbb70037955c181d5797a6aed4",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 23,
+      "file": "23-meaning-builder.png",
+      "bytes": 1866168,
+      "sha256": "70ee0f290c96ecbb48c880dc8516aadddcb1087e262cb56b2970f327fd27d158",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 24,
+      "file": "24-memory-calendar.png",
+      "bytes": 1615697,
+      "sha256": "c0cfefc54488c92b146146c023b599e13c309999f713af07c541ba510774204f",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 25,
+      "file": "25-coastal-lighthouse.png",
+      "bytes": 1939164,
+      "sha256": "2f12a1ef45de78ebd22cd4033dc08733e9eda71c378d079d9ccc04900e2cc811",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 26,
+      "file": "26-surreal-door.png",
+      "bytes": 2122246,
+      "sha256": "37b68232d6ae658c2a56bf1cf93d163033eb9198ddbc5241d1c8f8ffc811ec03",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 27,
+      "file": "27-photo-booth.png",
+      "bytes": 2093464,
+      "sha256": "3093cd0d697888882434b09145c3dca69a69d4bd1255e095fe03b745ee7f48d6",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 28,
+      "file": "28-concrete-brutalism.png",
+      "bytes": 2479841,
+      "sha256": "95bca03f5406fc04a5ac15295c12c4f35176a126fbda895e60974c0763fb0995",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 29,
+      "file": "29-optical-fold.png",
+      "bytes": 1890864,
+      "sha256": "2887be193fe26402f9531ccfad755347fe2c8fe996997d36b2cfd1ee748d1705",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 30,
+      "file": "30-star-map.png",
+      "bytes": 1899038,
+      "sha256": "a3d44fa8754dd8da3924bcc7ba92fa5b1d027a10900b049249cd1c74ec4fd177",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    }
+  ],
+  "previous34Files": [
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "01-birthday-a.png",
+      "sha256": "5a06094a6535851394a22def326fb68d0d9946f64b3c81319dfefa39aa9259cb"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "02-birthday-b.png",
+      "sha256": "07fb3932855b191dd693e11281c72990ac1d403180ad5cdea421ed37f2b49dbd"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "03-valentine-a.png",
+      "sha256": "acfeb850f51213ff6e764c8aa67b0c2da27d7ad14d5f16af25484242f501906c"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "04-valentine-b.png",
+      "sha256": "01418a7d5d53778d5a01e8e695cfd92cfeba38a6c624c9dfe9663e4e2c290a39"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "05-wedding-a.png",
+      "sha256": "ab4fa92e19bc7cd74ff6f9d20dd9d44099caab308f75d7c585fb7f72a607e5b9"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "06-wedding-b.png",
+      "sha256": "0bc9066da55d1cb9709c3f3fb6e53659cdbe56906b635693305e2f7d49da19a2"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "07-travel-a.png",
+      "sha256": "1e2ca84393e9e4b3eb002f7e0ba84aab93b541f8b792ba0fb4b4356c14f8cd98"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "08-travel-b.png",
+      "sha256": "704e820a60838b513dfe25622c19190e2d6aa0105909623a9885fefab15fc4ac"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "09-new-year-a.png",
+      "sha256": "6c0d3ef8eceba5cddca127310e44312a457df4d12ae3c1d547545b64d7a890bf"
+    },
+    {
+      "series": "occasion-sites-2026-11-28",
+      "file": "10-new-year-b.png",
+      "sha256": "8c7a54de6945b06eab3aece0b78157396324012808844cf98b668f664b4172c5"
+    },
+    {
+      "series": "calm-travel-2026-11-28",
+      "file": "01-classic-olive.png",
+      "sha256": "a75784195e3bd75cd9f1c46ea388c96cabcc1c0ee4ad9d7aa3c8f957f3258061"
+    },
+    {
+      "series": "calm-travel-2026-11-28",
+      "file": "02-light-photobook.png",
+      "sha256": "c8a25121ac8a2d61a1b8ea2d576429a37a5005aeabce51ac996ab32f6f6209ad"
+    },
+    {
+      "series": "calm-travel-2026-11-28",
+      "file": "03-cinema-terracotta.png",
+      "sha256": "6d38247ea699c6e3223f858274db4313e4d6d7f17cc4cd18456bdd1936c98989"
+    },
+    {
+      "series": "calm-travel-2026-11-28",
+      "file": "04-photo-essay.png",
+      "sha256": "bf13123f2fe29f101735d86b1f1ef5456e1cd7912a972651549f97cab9e0d351"
+    },
+    {
+      "series": "calm-travel-2026-11-28",
+      "file": "05-route-journal.png",
+      "sha256": "c8fd8dbe1095af8b33d3fbf9765ccd0756dcb3dff446e0b21c80515d30b27387"
+    },
+    {
+      "series": "calm-travel-2026-11-28",
+      "file": "06-postcard-pages.png",
+      "sha256": "983512a49cf0eb5725c03509378f357b81664d797880dc01b95c8c06366102eb"
+    },
+    {
+      "series": "occasion-styles-2026-11-29",
+      "file": "01-birthday-risograph.png",
+      "sha256": "e1455a2061137015abb0ea4dd9f1e6794020e3f1eafa35d0df272177e34c244d"
+    },
+    {
+      "series": "occasion-styles-2026-11-29",
+      "file": "02-valentine-washi.png",
+      "sha256": "2975bab3c1a2d1413b99c71ee9e05377eaa57431c00e745b0f24ab2406ee4bcd"
+    },
+    {
+      "series": "occasion-styles-2026-11-29",
+      "file": "03-march-eight-embroidery.png",
+      "sha256": "58ef63fee315ba3ea85de273a27d09aec639fc7d38d21215351ea9ebf233a399"
+    },
+    {
+      "series": "occasion-styles-2026-11-29",
+      "file": "04-wedding-newspaper.png",
+      "sha256": "7c1ffacad99431d2b531383eef03f035b9859c49581bcd2e1305f283d9136765"
+    },
+    {
+      "series": "occasion-styles-2026-11-29",
+      "file": "05-anniversary-vinyl.png",
+      "sha256": "ac887b2117d43b44b73ece651107084ddba7a3d650c2fc3078fb1ad7d07cfe6e"
+    },
+    {
+      "series": "occasion-styles-2026-11-29",
+      "file": "06-graduation-silver.png",
+      "sha256": "159f1055fdaae337fce1693b3aab66bf01f1054d8d88e0c24ab81e2564cf13ff"
+    },
+    {
+      "series": "occasion-styles-2026-11-29",
+      "file": "07-jubilee-home-museum.png",
+      "sha256": "e8deae691b86c88038d6d5aa6e5914b179bee396b18021eeb18fa489b272b615"
+    },
+    {
+      "series": "occasion-styles-2026-11-29",
+      "file": "08-new-year-paper-theatre.png",
+      "sha256": "41247c139635cc2541122a4da18c63fe11116454d6b137e68304a03e04125f4c"
+    },
+    {
+      "series": "bright-five-2026-11-29",
+      "file": "01-birthday-cobalt.png",
+      "sha256": "1093761c4529a603a0754fef7ea18a2763db45e426bc1079010193b81a35b449"
+    },
+    {
+      "series": "bright-five-2026-11-29",
+      "file": "02-travel-turquoise.png",
+      "sha256": "39d12045d98d9e734c22189db3d5d3e156faccc4525580e6e77bf29b56a90a53"
+    },
+    {
+      "series": "bright-five-2026-11-29",
+      "file": "03-valentine-coral.png",
+      "sha256": "d64460797f8f92e35a4214947e92cffd24a8b93fbfd51350b2ae142d78dafbdb"
+    },
+    {
+      "series": "bright-five-2026-11-29",
+      "file": "04-graduation-lime.png",
+      "sha256": "b2243f8296cf4e4a367c530762ead5140290a2f537975426d87dc9c16f4dfaf1"
+    },
+    {
+      "series": "bright-five-2026-11-29",
+      "file": "05-new-year-orange.png",
+      "sha256": "245e5f0af74596526465616e890142536a21adda3119a12d1a5cea50347736e6"
+    },
+    {
+      "series": "povod-soft-five-2026-11-29",
+      "file": "01-warm-coral.png",
+      "sha256": "a046252471ca13fc5c0f4f74329d80e6677507fe51e56ab510393713f6b26b95"
+    },
+    {
+      "series": "povod-soft-five-2026-11-29",
+      "file": "02-editorial-paper.png",
+      "sha256": "44282dedafe02e13d10dfb3f9fb9466865043e697d4a69236d5db7a26659cd66"
+    },
+    {
+      "series": "povod-soft-five-2026-11-29",
+      "file": "03-soft-retro.png",
+      "sha256": "c22d97dada801e3b3bb55b17c134ff3805bd0e008997b0e5c7f0e89a2c7d728b"
+    },
+    {
+      "series": "povod-soft-five-2026-11-29",
+      "file": "04-linen-craft.png",
+      "sha256": "50655c067bf691e3d0e83696a12d6cf6edd1b46b67a9b6b8d3d06b35d24c9b74"
+    },
+    {
+      "series": "povod-soft-five-2026-11-29",
+      "file": "05-peach-photostudio.png",
+      "sha256": "49921b28b30e2c1d91b11ec8e1100e117b96597a071a5d42eacd530a889c6518"
+    }
+  ]
+}

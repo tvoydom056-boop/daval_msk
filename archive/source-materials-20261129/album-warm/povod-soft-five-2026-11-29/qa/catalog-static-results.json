@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-29T01:54:29.801469+04:00",
+  "status": "STATIC_AND_HTTP_PASS",
+  "browser_execution": "Root performs separate live CUA checks.",
+  "files": [
+    {
+      "file": "01-warm-coral.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "a046252471ca13fc5c0f4f74329d80e6677507fe51e56ab510393713f6b26b95"
+    },
+    {
+      "file": "02-editorial-paper.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "44282dedafe02e13d10dfb3f9fb9466865043e697d4a69236d5db7a26659cd66"
+    },
+    {
+      "file": "03-soft-retro.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "c22d97dada801e3b3bb55b17c134ff3805bd0e008997b0e5c7f0e89a2c7d728b"
+    },
+    {
+      "file": "04-linen-craft.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "50655c067bf691e3d0e83696a12d6cf6edd1b46b67a9b6b8d3d06b35d24c9b74"
+    },
+    {
+      "file": "05-peach-photostudio.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "49921b28b30e2c1d91b11ec8e1100e117b96597a071a5d42eacd530a889c6518"
+    }
+  ],
+  "prior_categories": [
+    {
+      "category": "Яркие без аудио",
+      "count": 5,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "3351518cc3969216f0732f12a2f946ecd0dc31255dc1497faaaa846570907905"
+    },
+    {
+      "category": "Новые стилистики",
+      "count": 8,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "d8e8a7afab37cb866a5fb39d9a6858e31801b191dda85ff5c1dc892459fd0ca0"
+    },
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    }
+  ],
+  "image_size_note": "Actual generated images are 887x1774, displayed at natural aspect ratio.",
+  "new_category_count": 5,
+  "unique_sha256": 5,
+  "generator_sha256": "0594ae99e19a47bd264b53c10c26be6f2078452531e9796f07f53336da20f9b3",
+  "python_syntax": "PASS",
+  "javascript_syntax": "PASS"
+}

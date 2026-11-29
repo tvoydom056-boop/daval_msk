@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Летопись - 50 бумажных концепций</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="concepts.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <header class="masthead wrap">
+    <a class="brand" href="#top">Летопись</a>
+    <p>Бумага. Фотографии. Память.</p>
+    <a href="#concepts">Смотреть концепции</a>
+  </header>
+  <main id="top">
+    <section class="intro wrap" aria-labelledby="intro-title">
+      <div>
+        <p class="eyebrow">Поиск оформления / 2026</p>
+        <h1 id="intro-title">Пятьдесят способов<br>сохранить память.</h1>
+        <p class="lead">Чёрно-белый архив, старые письма и потемневшие краски. Разные композиции одной семейной истории.</p>
+        <p class="muted">30 концепций в первой серии. Ещё 20 - во второй.</p>
+        <a class="text-link" href="#concepts">Открыть подборку</a>
+      </div>
+      <figure class="reference">
+        <button id="open-reference" type="button" aria-label="Увеличить исходный вариант 1: Тёплый отпечаток">
+          <img src="reference/01-warm-blue.png" width="1024" height="1536" alt="Исходный вариант: кремовая бумага, синие чернила и семейная фотография в рамке-марке">
+        </button>
+        <figcaption>Исходный вариант 1. Тёплый отпечаток.</figcaption>
+      </figure>
+    </section>
+    <section id="concepts" class="collection wrap" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <h2 id="collection-title">Визуальные концепции</h2>
+        <p id="result-count" role="status" aria-live="polite"></p>
+      </div>
+      <div class="controls">
+        <div class="series" role="group" aria-label="Серия">
+          <button type="button" class="active" data-batch="all" aria-pressed="true">Все 50</button>
+          <button type="button" data-batch="1" aria-pressed="false">Первая серия: 01-30</button>
+          <button type="button" data-batch="2" aria-pressed="false">Вторая серия: 31-50</button>
+        </div>
+        <div class="filter-row">
+          <label class="search-label" for="search">Найти концепцию
+            <input id="search" type="search" placeholder="Номер, название или материал" autocomplete="off">
+          </label>
+          <label for="palette">Палитра
+            <select id="palette">
+              <option value="all">Все палитры</option>
+              <option value="mono">ЧБ и нейтральная бумага</option>
+              <option value="accent">Приглушённые краски</option>
+            </select>
+          </label>
+          <button id="favorites-filter" type="button" aria-pressed="false">Избранное: 0</button>
+        </div>
+      </div>
+      <div id="grid" class="grid"></div>
+      <div id="empty" class="empty" hidden>
+        <p>В этой подборке пока нет концепций.</p>
+        <button id="reset" type="button">Сбросить фильтры</button>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <p>Изображения для выбора оформления. Нарисованные кнопки и формы в макетах неактивны.</p>
+    <p>Все люди и истории вымышлены. Цены на изображениях тестовые.</p>
+  </footer>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-bar">
+      <div><p id="viewer-counter"></p><h2 id="viewer-title"></h2></div>
+      <button id="close-viewer" type="button">Закрыть</button>
+    </div>
+    <p id="viewer-description"></p>
+    <div class="viewer-tools">
+      <button id="previous" type="button">Предыдущая</button>
+      <button id="next" type="button">Следующая</button>
+      <button id="viewer-favorite" type="button">В избранное</button>
+      <a id="original" href="#" target="_blank" rel="noopener">Оригинал PNG</a>
+      <a id="download" href="#" download>Скачать PNG</a>
+    </div>
+    <div class="viewer-image-wrap"><img id="viewer-image" alt=""></div>
+  </dialog>
+</body>
+</html>

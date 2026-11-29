@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-29",
+  "status": "10 PNG-концепций: 5 про время и 5 в формате чека; развитие выбранных 42 и 45",
+  "audio": false,
+  "visualReferencesUsed": true,
+  "generator": "built-in image_gen",
+  "generationType": "reference-guided concept variations",
+  "references": [
+    {
+      "file": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "title": "45. Мастерская времени",
+      "role": "Стилистика вариантов 51-55"
+    },
+    {
+      "file": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "title": "42. Чек важных вещей",
+      "role": "Формат чека и спокойный тон вариантов 56-60"
+    }
+  ],
+  "entries": [
+    {
+      "number": 51,
+      "id": "51-life-arc",
+      "title": "Дуга жизни",
+      "theme": "Время",
+      "variant": "51",
+      "file": "51-life-arc.png",
+      "direction": "Большая медная дуга и четыре возраста одного человека",
+      "conceptLogic": "Четыре портрета по дуге ведут к сегодняшнему дню",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "lifeStages": [
+        "Детство",
+        "Подросток",
+        "Взрослый",
+        "Пожилой"
+      ],
+      "oneFictionalPersonAcrossStages": true
+    },
+    {
+      "number": 52,
+      "id": "52-one-life-line",
+      "title": "Одна линия жизни",
+      "theme": "Время",
+      "variant": "52",
+      "file": "52-one-life-line.png",
+      "direction": "Тонкая вертикаль и четыре просторных фотографических главы",
+      "conceptLogic": "Один человек проходит детство, юность, зрелость и сегодняшний день",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "lifeStages": [
+        "Детство",
+        "Подросток",
+        "Взрослый",
+        "Пожилой"
+      ],
+      "oneFictionalPersonAcrossStages": true
+    },
+    {
+      "number": 53,
+      "id": "53-four-ages",
+      "title": "Четыре возраста",
+      "theme": "Время",
+      "variant": "53",
+      "file": "53-four-ages.png",
+      "direction": "Чистый фотодиптих 2x2 и сдержанная современная антиква",
+      "conceptLogic": "Четыре сопоставимых портрета показывают одного человека в разные годы",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "lifeStages": [
+        "Детство",
+        "Подросток",
+        "Взрослый",
+        "Пожилой"
+      ],
+      "oneFictionalPersonAcrossStages": true
+    },
+    {
+      "number": 54,
+      "id": "54-rings-of-time",
+      "title": "Круги времени",
+      "theme": "Время",
+      "variant": "54",
+      "file": "54-rings-of-time.png",
+      "direction": "Редкие широкие дуги и асимметричные фотографии",
+      "conceptLogic": "Четыре возраста расположены вокруг одного спокойного центра",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "lifeStages": [
+        "Детство",
+        "Подросток",
+        "Взрослый",
+        "Пожилой"
+      ],
+      "oneFictionalPersonAcrossStages": true
+    },
+    {
+      "number": 55,
+      "id": "55-now-and-a-life",
+      "title": "Сейчас и вся жизнь",
+      "theme": "Время",
+      "variant": "55",
+      "file": "55-now-and-a-life.png",
+      "direction": "Крупный сегодняшний портрет и три лаконичных окна прошлого",
+      "conceptLogic": "Современный портрет человека соседствует с его детством, юностью и зрелостью",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "lifeStages": [
+        "Детство",
+        "Подросток",
+        "Взрослый",
+        "Пожилой"
+      ],
+      "oneFictionalPersonAcrossStages": true
+    },
+    {
+      "number": 56,
+      "id": "56-receipt-of-words",
+      "title": "Чек тёплых слов",
+      "theme": "Чек",
+      "variant": "56",
+      "file": "56-receipt-of-words.png",
+      "direction": "Чёрно-белая термолента и крупная строгая типографика",
+      "conceptLogic": "Один длинный чек собирает фотографию, несколько человеческих строк и письмо",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "receiptFormat": true
+    },
+    {
+      "number": 57,
+      "id": "57-blue-copy",
+      "title": "Голубая копия",
+      "theme": "Чек",
+      "variant": "57",
+      "file": "57-blue-copy.png",
+      "direction": "Светло-голубая квитанционная бумага, тёмно-синий и редкий красный акцент",
+      "conceptLogic": "Чек посвящения собран из крупных строк на одной непрерывной голубой ленте",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "receiptFormat": true
+    },
+    {
+      "number": 58,
+      "id": "58-everyday-receipt",
+      "title": "Чек обычного дня",
+      "theme": "Чек",
+      "variant": "58",
+      "file": "58-everyday-receipt.png",
+      "direction": "Кораллово-кремовая графика и белая ровная чековая лента",
+      "conceptLogic": "Утро, день и вечер становятся тремя короткими строками личного чека",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "receiptFormat": true
+    },
+    {
+      "number": 59,
+      "id": "59-receipt-of-moments",
+      "title": "Чек впечатлений",
+      "theme": "Чек",
+      "variant": "59",
+      "file": "59-receipt-of-moments-v2.png",
+      "direction": "Тёмно-зелёная печать, светлая бумага и два крупных спокойных кадра",
+      "conceptLogic": "Три сохранённых момента и письменное посвящение проходят по одной ленте",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "receiptFormat": true,
+      "initialDraftFile": "qa/drafts/59-receipt-of-moments.png",
+      "textCorrected": true
+    },
+    {
+      "number": 60,
+      "id": "60-paid-with-attention",
+      "title": "Оплачено вниманием",
+      "theme": "Чек",
+      "variant": "60",
+      "file": "60-paid-with-attention-v2.png",
+      "direction": "Светлый современный чек на тёмно-синем поле",
+      "conceptLogic": "Состав подарка завершается человеческим итогом вместо денежной суммы",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "origin": "built-in image_gen; вариация по выбранному пользователем референсу",
+      "audio": false,
+      "peopleMood": "Спокойные лица, закрытый рот, лёгкая улыбка без зубов",
+      "receiptFormat": true,
+      "initialDraftFile": "qa/drafts/60-paid-with-attention.png",
+      "textCorrected": true
+    }
+  ]
+}

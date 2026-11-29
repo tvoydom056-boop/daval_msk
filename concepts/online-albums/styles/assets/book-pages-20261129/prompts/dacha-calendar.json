@@ -7,8 +7,8 @@
       "albumId": "dacha-calendar",
       "page": 2,
       "title": "Первый полив",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Дедушка с внучкой несут лейку; рядом ростки и рисунок грядок.",
+      "alt": "Бордовый дачный альбом: слева дедушка с девочкой и лейкой, справа прямоугольный снимок полива и бумажный план огорода.",
       "source": "originals/dacha-calendar--02.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/dacha-calendar.png"
@@ -16,15 +16,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain burgundy cloth binding, warm kraft and cream leaves, muted sage torn-paper garden plots, tiny paper shed details and a small red/cream gingham scrap. No copy of original large redcurrant family scene.\nNEW PAGE TITLE: 'Первый полив'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTWO rectangular photographs: LEFT large vertical photograph of grandfather and child quietly carrying a watering can along raised beds, RIGHT small wide close-up of seedlings with water droplets mounted near the top. A spare kraft garden-plan drawing occupies lower right with three sage paper rectangles, no text beyond title upper right. Long paper walkway travels near outer edges, never through a head. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "dacha-calendar--03",
       "albumId": "dacha-calendar",
       "page": 3,
       "title": "Собрали смородину",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Смородина в ладони, сортировка ягод и общий урожай.",
+      "alt": "Три прямоугольные фотографии в дачном альбоме: ягоды в руке, бабушка за столом, мама и девочка с миской смородины.",
       "source": "originals/dacha-calendar--03.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/dacha-calendar.png"
@@ -32,15 +32,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain burgundy cloth binding, warm kraft and cream leaves, muted sage torn-paper garden plots, tiny paper shed details and a small red/cream gingham scrap. No copy of original large redcurrant family scene.\nNEW PAGE TITLE: 'Собрали смородину'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nTHREE rectangular photographs arranged around a broad ivory L-shaped blank: LEFT top small detail of redcurrants in a hand, LEFT lower medium landscape photograph grandmother sorting berries at a garden table; RIGHT one tall portrait of mother and daughter calmly carrying a bowl. Thin gingham cloth hinge along the bottom right print, tiny paper shed upper left, title upper right. No circle photos or group picking scene. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "dacha-calendar--04",
       "albumId": "dacha-calendar",
       "page": 4,
       "title": "Наши шесть соток",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Починка забора, помидоры, семена и садовый шланг.",
+      "alt": "Открытый альбом с четырьмя прямоугольными снимками: папа и подросток чинят забор, бабушка ухаживает за томатами, пакеты семян и шланг.",
       "source": "originals/dacha-calendar--04.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/dacha-calendar.png"
@@ -48,15 +48,15 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain burgundy cloth binding, warm kraft and cream leaves, muted sage torn-paper garden plots, tiny paper shed details and a small red/cream gingham scrap. No copy of original large redcurrant family scene.\nNEW PAGE TITLE: 'Наши шесть соток'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nFOUR documentary rectangular prints in an asymmetric garden inventory: one tall LEFT photograph father repairs a wooden fence with teen son quietly holding nails; two small lower RIGHT detail photographs of seed packets and a hose reel; one medium upper RIGHT photograph grandmother beside a tomato bed. Offset handmade kraft mats in different sizes, modest sage paper fence strip on far left. Title on open lower-left cream margin. All heads kept away from center. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     },
     {
       "id": "dacha-calendar--05",
       "albumId": "dacha-calendar",
       "page": 5,
       "title": "У калитки",
-      "note": "Новый разворот семейной истории.",
-      "alt": "Открытый семейный альбом с фотографиями и бумажными деталями.",
+      "note": "Три поколения отдыхают у дачной калитки.",
+      "alt": "Слева большой прямоугольный семейный снимок у калитки, справа бумажный пакет семян, листья смородины и заголовок.",
       "source": "originals/dacha-calendar--05.png",
       "references": [
         "concepts/online-albums/styles/assets/art-20261129/originals/dacha-calendar.png"
@@ -64,7 +64,7 @@
       "prompt": "You are creating a NEW interior double-page spread of the EXACT SAME handmade family photo album shown in reference Image1. Treat Image1 as the material/book/camera reference, NOT a layout template. Replace the interior collage with the new art direction below. Preserve this book's cover, binding, paper thickness, outer framing, top-down camera, light and shadows. One whole open book, both outer edges visible, landscape 3:2 1536x1024. The vertical center gutter MUST stay exactly x=768. Keep the same book rectangle and same quiet table margins; inner leaf artwork lies approximately x84..1452 and y87..932. This will be used for a real page-turn animation; the book and camera must not change. Face/hair contours and essential titles stay at least60px away from the center gutter. Background, cloth and unimportant objects may cross it. Use entirely new photographic moments and a substantially DIFFERENT macro-composition, photo scale/count, and mounting gesture from Image1, while preserving its specific material identity. Photographs have authentic natural lighting, ordinary calm people, CLOSED-LIP small smiles or neutral attentive expressions, no toothy grins, no staged laughing, no faces gazing ecstatically. Depict the same fictional family world in a quiet domestic moment; no real identities. Soft tactile handmade paper/fabric details, restrained layering and abundant breathing room. All people anatomically natural. No UI, no buttons, no voice/audio elements, no extra captions, no paragraphs. Only the requested short Russian page title, legible, positioned completely on one leaf. This is a finished standalone spread, not a contact sheet or a collage of multiple open books.\n\nNEW SPREAD DIRECTION:\nRetain burgundy cloth binding, warm kraft and cream leaves, muted sage torn-paper garden plots, tiny paper shed details and a small red/cream gingham scrap. No copy of original large redcurrant family scene.\nNEW PAGE TITLE: 'У калитки'. Replace ALL previous titles with exactly this title. Place it fully on one leaf, with its nearest letter at least60px from the gutter.\nONE quiet large landscape rectangular photograph on the LEFT leaf, three generations resting at the dacha gate in soft evening light, closed-lip relaxed expressions. RIGHT leaf mostly warm cream paper with a small folded kraft seed packet, three paper cut currant leaves, narrow gingham corner and title upper right. Wide straight photographic border with corner mounts, no extra photographs. Strict page safety: NO photograph may cross the gutter. Every rectangular print must lie wholly inside LEFT x100..695 or RIGHT x840..1435. All complete heads including hair must lie inside those areas, never at the center seam. Never imitate a reference photo spilling across the spine. Keep the title inside x120..690 on left or x860..1410 on right, smaller lettering if needed.",
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
-      "accepted": false
+      "accepted": true
     }
   ]
 }

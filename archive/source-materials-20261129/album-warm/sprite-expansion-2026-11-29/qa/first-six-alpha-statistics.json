@@ -1,0 +1,491 @@
+{
+  "date": "2026-11-28T21:39:49.194810+00:00",
+  "sheets": [
+    {
+      "file": "childhood-extra.png",
+      "sha256": "a244abe6c7638401f53209d5a3e6cbbde4c47f53be1c2bc8ed37dcb8a1bb1fae",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 0.0,
+      "emptyTopBandAlpha": [
+        1,
+        8
+      ],
+      "emptyTopBandMean": 3.44,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            147,
+            98,
+            450,
+            472
+          ],
+          "margin": 40
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            62,
+            81,
+            424,
+            480
+          ],
+          "margin": 32
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            31,
+            125,
+            413,
+            444
+          ],
+          "margin": 31
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            107,
+            62,
+            466,
+            414
+          ],
+          "margin": 46
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            160,
+            42,
+            347,
+            414
+          ],
+          "margin": 42
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            36,
+            113,
+            391,
+            342
+          ],
+          "margin": 36
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "cutout-home-extra.png",
+      "sha256": "63221321b0a63382c51b9e30dd8481bb12e02aa42a8f7f0186f558b6c8aaa72e",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 36.04,
+      "emptyTopBandAlpha": [
+        0,
+        2
+      ],
+      "emptyTopBandMean": 0.66,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            97,
+            68,
+            425,
+            475
+          ],
+          "margin": 37
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            86,
+            49,
+            422,
+            469
+          ],
+          "margin": 43
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            80,
+            40,
+            368,
+            485
+          ],
+          "margin": 27
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            61,
+            99,
+            457,
+            420
+          ],
+          "margin": 55
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            28,
+            106,
+            475,
+            377
+          ],
+          "margin": 28
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            32,
+            50,
+            462,
+            457
+          ],
+          "margin": 32
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "starry-childhood-extra.png",
+      "sha256": "3d8e494d8b97540d4ab842c76fc48058395033d7ddea77610a8a79f5730ee5de",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 72.84,
+      "emptyTopBandAlpha": [
+        0,
+        1
+      ],
+      "emptyTopBandMean": 0.0,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            126,
+            69,
+            399,
+            471
+          ],
+          "margin": 41
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            79,
+            72,
+            426,
+            471
+          ],
+          "margin": 41
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            88,
+            67,
+            394,
+            472
+          ],
+          "margin": 40
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            54,
+            106,
+            463,
+            411
+          ],
+          "margin": 49
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            38,
+            145,
+            473,
+            371
+          ],
+          "margin": 38
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            29,
+            147,
+            469,
+            374
+          ],
+          "margin": 29
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "photo-box-extra.png",
+      "sha256": "61b34885d92e610fdd65b5620f954e833dd44178ce61023d6579946a07dcb73f",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 46.28,
+      "emptyTopBandAlpha": [
+        0,
+        1
+      ],
+      "emptyTopBandMean": 0.05,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            100,
+            111,
+            447,
+            461
+          ],
+          "margin": 51
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            103,
+            86,
+            405,
+            487
+          ],
+          "margin": 25
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            66,
+            108,
+            428,
+            471
+          ],
+          "margin": 41
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            57,
+            137,
+            477,
+            370
+          ],
+          "margin": 35
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            56,
+            110,
+            452,
+            391
+          ],
+          "margin": 56
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            32,
+            157,
+            457,
+            352
+          ],
+          "margin": 32
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "letters-home-extra.png",
+      "sha256": "5d6e3635fb12d1eecc249aa963d819c0380dacd14a963d569ae59fb8da59f7da",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 52.45,
+      "emptyTopBandAlpha": [
+        0,
+        2
+      ],
+      "emptyTopBandMean": 0.29,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            125,
+            50,
+            421,
+            477
+          ],
+          "margin": 35
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            161,
+            42,
+            372,
+            478
+          ],
+          "margin": 34
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            107,
+            60,
+            420,
+            474
+          ],
+          "margin": 38
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            65,
+            49,
+            446,
+            482
+          ],
+          "margin": 30
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            62,
+            80,
+            436,
+            438
+          ],
+          "margin": 62
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            45,
+            127,
+            441,
+            386
+          ],
+          "margin": 45
+        }
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "file": "travel-notes-extra.png",
+      "sha256": "dd218f9fbf38c2db56576502b63425265093c4923dc0a8a24ac1692ffa303064",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": [
+        0,
+        254
+      ],
+      "zeroPercent": 59.17,
+      "emptyTopBandAlpha": [
+        0,
+        1
+      ],
+      "emptyTopBandMean": 0.01,
+      "cellsAtAlpha16": [
+        {
+          "cell": 1,
+          "bbox": [
+            48,
+            67,
+            468,
+            465
+          ],
+          "margin": 44
+        },
+        {
+          "cell": 2,
+          "bbox": [
+            84,
+            58,
+            431,
+            474
+          ],
+          "margin": 38
+        },
+        {
+          "cell": 3,
+          "bbox": [
+            0,
+            110,
+            487,
+            417
+          ],
+          "margin": 0
+        },
+        {
+          "cell": 4,
+          "bbox": [
+            99,
+            38,
+            408,
+            471
+          ],
+          "margin": 38
+        },
+        {
+          "cell": 5,
+          "bbox": [
+            19,
+            107,
+            482,
+            408
+          ],
+          "margin": 19
+        },
+        {
+          "cell": 6,
+          "bbox": [
+            67,
+            82,
+            443,
+            419
+          ],
+          "margin": 67
+        }
+      ],
+      "sourceUnchanged": true
+    }
+  ]
+}

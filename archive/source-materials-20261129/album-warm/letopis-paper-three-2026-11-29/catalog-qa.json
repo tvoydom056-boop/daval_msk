@@ -1,0 +1,125 @@
+{
+  "date": "2026-11-29",
+  "branch": "site/unified-work",
+  "head": "5af1c8e43ac7c8182efcc88456fc01e7bf37e3b4",
+  "scope": "Local gallery generator diff, three new copied PNG and manifest; pre-existing project changes excluded",
+  "generatorSha256": "03e7b6ad16a9e8438dd421a4491717dab62c6a843268d5fe3f49e13b1e6b6d47",
+  "before": 1223,
+  "after": 1228,
+  "added": [
+    "output/album-warm/letopis-paper-three-2026-11-29/01-warm-blue.png",
+    "output/album-warm/letopis-paper-three-2026-11-29/02-documentary-red.png",
+    "output/album-warm/letopis-paper-three-2026-11-29/03-quiet-collage.png",
+    "concepts/online-albums/assets/materials/linen-source.png",
+    "concepts/online-albums/assets/materials/linen.webp"
+  ],
+  "removed": [],
+  "changedExisting": [],
+  "http": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "title": "01. Тёплый отпечаток",
+        "url": "http://127.0.0.1:8793/output/album-warm/letopis-paper-three-2026-11-29/01-warm-blue.png",
+        "status": 200,
+        "mime": "image/png",
+        "sha256": "6e9e4c5e45ed919847c3bdb104956c5dddfc22b6c6f4afdd2a16e4f02170d581",
+        "taskAsset": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "title": "02. Документальная память",
+        "url": "http://127.0.0.1:8793/output/album-warm/letopis-paper-three-2026-11-29/02-documentary-red.png",
+        "status": 200,
+        "mime": "image/png",
+        "sha256": "7ce1acd2f256e7694b833a3347e29caa51cd0a0c5980bdd30a499a86712407ff",
+        "taskAsset": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "title": "03. Тихий коллаж",
+        "url": "http://127.0.0.1:8793/output/album-warm/letopis-paper-three-2026-11-29/03-quiet-collage.png",
+        "status": 200,
+        "mime": "image/png",
+        "sha256": "9ef88ab02cf5e20111adc0e56fca50b2088a6914624abc5bd2d8ec268208fae8",
+        "taskAsset": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "title": "linen source",
+        "url": "http://127.0.0.1:8793/concepts/online-albums/assets/materials/linen-source.png",
+        "status": 200,
+        "mime": "image/png",
+        "sha256": "3d1eda07061c8422a41317db38650ccf9b6f173b565925dff83c8697a31a9a95",
+        "taskAsset": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "title": "linen",
+        "url": "http://127.0.0.1:8793/concepts/online-albums/assets/materials/linen.webp",
+        "status": 200,
+        "mime": "application/octet-stream",
+        "sha256": "3d243b98605d482b39ef8d49b43ac14056e820e22b602303f1eac35e117a1dae",
+        "taskAsset": false
+      }
+    }
+  ],
+  "browser": {
+    "tool": "CUA in-app browser",
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "columns": 2,
+      "loadedImages": 3,
+      "horizontalOverflow": false
+    },
+    "mobile": {
+      "viewport": [
+        375,
+        812
+      ],
+      "columns": 1,
+      "loadedImages": 3,
+      "horizontalOverflow": false,
+      "modalWidth": 360
+    },
+    "search": {
+      "query": "Документальная",
+      "found": 1,
+      "afterClear": 3
+    },
+    "viewer": {
+      "cycle": [
+        1,
+        2,
+        3,
+        1
+      ],
+      "escapeCloses": true,
+      "focusReturns": true
+    },
+    "consoleErrorsAndWarnings": 0
+  },
+  "limitations": "Three static design images only; product site code and drawn controls not implemented. No external publication.",
+  "addedByTask": [
+    "output/album-warm/letopis-paper-three-2026-11-29/01-warm-blue.png",
+    "output/album-warm/letopis-paper-three-2026-11-29/02-documentary-red.png",
+    "output/album-warm/letopis-paper-three-2026-11-29/03-quiet-collage.png"
+  ],
+  "automaticallyDiscovered": [
+    "concepts/online-albums/assets/materials/linen-source.png",
+    "concepts/online-albums/assets/materials/linen.webp"
+  ],
+  "note": "The rebuild also discovered two existing linen assets from parallel album work. No previous catalog rows were removed or changed. An initial total-delta assertion expected only the three task assets; final verification separately checks task assets and automatic discoveries against their own local bytes.",
+  "status": "PASS"
+}

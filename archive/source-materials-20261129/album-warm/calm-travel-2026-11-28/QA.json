@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-28",
+  "fileCount": 6,
+  "newSeries": [
+    4,
+    5,
+    6
+  ],
+  "allDecoded": true,
+  "all1024x1536": true,
+  "allUnique": true,
+  "previous01to03BytesUnchanged": true,
+  "visualReview": "All six concepts reviewed; new 04-06 reviewed individually in current turn. Static PNGs do not verify functioning audio or navigation.",
+  "entries": [
+    {
+      "number": 1,
+      "file": "01-classic-olive.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "a75784195e3bd75cd9f1c46ea388c96cabcc1c0ee4ad9d7aa3c8f957f3258061",
+      "bytes": 2615419
+    },
+    {
+      "number": 2,
+      "file": "02-light-photobook.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "c8a25121ac8a2d61a1b8ea2d576429a37a5005aeabce51ac996ab32f6f6209ad",
+      "bytes": 2316319
+    },
+    {
+      "number": 3,
+      "file": "03-cinema-terracotta.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "6d38247ea699c6e3223f858274db4313e4d6d7f17cc4cd18456bdd1936c98989",
+      "bytes": 2609246
+    },
+    {
+      "number": 4,
+      "file": "04-photo-essay.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "bf13123f2fe29f101735d86b1f1ef5456e1cd7912a972651549f97cab9e0d351",
+      "bytes": 2607019
+    },
+    {
+      "number": 5,
+      "file": "05-route-journal.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "c8fd8dbe1095af8b33d3fbf9765ccd0756dcb3dff446e0b21c80515d30b27387",
+      "bytes": 2662240
+    },
+    {
+      "number": 6,
+      "file": "06-postcard-pages.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "983512a49cf0eb5725c03509378f357b81664d797880dc01b95c8c06366102eb",
+      "bytes": 2581490
+    }
+  ]
+}

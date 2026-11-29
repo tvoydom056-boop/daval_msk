@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "purpose": "Generated visual reference boards only; not individual sprite assets or final concepts",
+  "boards": [
+    {
+      "id": "architecture",
+      "refs": [
+        "assets/collections/letopis-retro-sprites/png/01-five-storey-house-v2.png",
+        "assets/collections/letopis-retro-sprites/png/02-red-tram.png",
+        "assets/collections/letopis-retro-sprites/png/03-press-kiosk.png",
+        "assets/collections/letopis-retro-sprites/png/04-grocery-shop.png",
+        "assets/collections/letopis-retro-sprites/png/05-soda-machine.png"
+      ],
+      "description": "five-storey apartment house, red/cream tram, turquoise press kiosk, small grocery shop, burgundy soda-water machine",
+      "prompt": "Use case: compositing, visual reference board ONLY. Arrange the FIVE supplied isolated project object sprites onto ONE transparent1536x1024 landscape reference sheet. Exact5objects, one of each supplied input, no other objects. Preserve their individual recognizable silhouettes, colors, materials, complete edges and proportions, including all FIVE residential window rows on the apartment house if present. Objects: five-storey apartment house, red/cream tram, turquoise press kiosk, small grocery shop, burgundy soda-water machine.\nKeep the five cutouts physically SEPARATE, with ample transparent air around each. Neat reference sheet arrangement only, three across upper row and two across lower, similar readable thumb scale. Do not connect objects into a street, skyline, shelf, stage, road, diorama or landscape. No shared ground line, floor, base, horizon, table, labels, numbers, watermarks or UI. No green/black/white backdrop rectangle: genuine transparent alpha outside each individual object. This board will be used only as visual input for later design mockups; the original individual assets remain separate."
+    },
+    {
+      "id": "everyday",
+      "refs": [
+        "assets/collections/letopis-retro-sprites/png/06-courtyard-bench.png",
+        "assets/collections/everyday-history/png/01-rotary-telephone.png",
+        "assets/collections/everyday-history/png/02-transistor-radio.png",
+        "assets/collections/everyday-history/png/07-enamel-mug.png",
+        "assets/collections/everyday-history/png/08-reel-to-reel-recorder.png"
+      ],
+      "description": "wooden courtyard bench, brown rotary telephone, tan transistor radio, cream enamel mug, wooden reel-to-reel recorder",
+      "prompt": "Use case: compositing, visual reference board ONLY. Arrange the FIVE supplied isolated project object sprites onto ONE transparent1536x1024 landscape reference sheet. Exact5objects, one of each supplied input, no other objects. Preserve their individual recognizable silhouettes, colors, materials, complete edges and proportions, including all FIVE residential window rows on the apartment house if present. Objects: wooden courtyard bench, brown rotary telephone, tan transistor radio, cream enamel mug, wooden reel-to-reel recorder.\nKeep the five cutouts physically SEPARATE, with ample transparent air around each. Neat reference sheet arrangement only, three across upper row and two across lower, similar readable thumb scale. Do not connect objects into a street, skyline, shelf, stage, road, diorama or landscape. No shared ground line, floor, base, horizon, table, labels, numbers, watermarks or UI. No green/black/white backdrop rectangle: genuine transparent alpha outside each individual object. This board will be used only as visual input for later design mockups; the original individual assets remain separate."
+    }
+  ]
+}

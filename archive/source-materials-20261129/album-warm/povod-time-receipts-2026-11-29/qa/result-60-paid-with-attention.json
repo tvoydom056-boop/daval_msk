@@ -1,0 +1,6 @@
+{
+  "id": "60-paid-with-attention",
+  "source": "<local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-bdf9b1cc-3f08-41b5-ad00-20e8ac284d49.png",
+  "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+  "output_hint": "Generated images are saved to <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3 as <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-bdf9b1cc-3f08-41b5-ad00-20e8ac284d49.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+}

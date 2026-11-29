@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": 1,
+  "generatedDate": "2026-11-28",
+  "styles": [
+    {
+      "id": "childhood",
+      "title": "Детство от руки",
+      "description": "Тёплые рисунки мелками и наивные домашние детали.",
+      "sourceConcept": 1,
+      "palette": [
+        "#E9B848",
+        "#B8674D",
+        "#8C9B71",
+        "#6C9AB3"
+      ],
+      "sheet": "source-sheets/childhood.png",
+      "assets": [
+        {
+          "id": "sun",
+          "title": "Солнышко",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "flower",
+          "title": "Цветок мелками",
+          "kind": "flower",
+          "tags": [
+            "цветы",
+            "растения"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "house",
+          "title": "Нарисованный домик",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "cloud",
+          "title": "Облачко",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "snail",
+          "title": "Улитка",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "underline",
+          "title": "Волнистая линия",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "cutout-home",
+      "title": "Дом из вырезок",
+      "description": "Бумажные вырезки, тёплая клетка и домашние мелочи.",
+      "sourceConcept": 2,
+      "palette": [
+        "#B55839",
+        "#D7A050",
+        "#ECE1CA",
+        "#7C929D"
+      ],
+      "sheet": "source-sheets/cutout-home.png",
+      "assets": [
+        {
+          "id": "terracotta-paper",
+          "title": "Терракотовый лоскут",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "gingham-paper",
+          "title": "Бумага в клетку",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "caption-label",
+          "title": "Плашка для подписи",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "bench",
+          "title": "Бумажная скамейка",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "turned-corner",
+          "title": "Бумажный уголок",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "rays",
+          "title": "Рисованные лучики",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "starry-childhood",
+      "title": "Звёздное детство",
+      "description": "Меловые следы, тканевые звёзды и бумажная луна.",
+      "sourceConcept": 7,
+      "palette": [
+        "#356D99",
+        "#F0D66E",
+        "#B34836",
+        "#EDE6D1"
+      ],
+      "sheet": "source-sheets/starry-childhood.png",
+      "assets": [
+        {
+          "id": "moon",
+          "title": "Бумажный месяц",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "felt-star",
+          "title": "Фетровая звезда",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "red-star",
+          "title": "Красная звёздочка",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "constellation",
+          "title": "Созвездие мелом",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "denim-cloud",
+          "title": "Джинсовое облако",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "orbit",
+          "title": "Меловая орбита",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "photo-box",
+      "title": "Коробка с фотографиями",
+      "description": "Старая фотобумага и спокойные архивные детали.",
+      "sourceConcept": 4,
+      "palette": [
+        "#D8B77D",
+        "#E9DEC7",
+        "#BB9877",
+        "#F1E4D2"
+      ],
+      "sheet": "source-sheets/photo-box.png",
+      "assets": [
+        {
+          "id": "photo-corner",
+          "title": "Медовый фотоуголок",
+          "kind": "mount",
+          "tags": [
+            "крепление"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "print-frame",
+          "title": "Рамка отпечатка",
+          "kind": "frame",
+          "tags": [
+            "рамка"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "date-card",
+          "title": "Карточка даты",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "photo-backs",
+          "title": "Обороты фотографий",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "archive-tab",
+          "title": "Архивная вкладка",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "cup-ring",
+          "title": "След от чашки",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "letters-home",
+      "title": "Письма из дома",
+      "description": "Конверты, складки бумаги и тонкие чернильные следы.",
+      "sourceConcept": 5,
+      "palette": [
+        "#EADBBE",
+        "#8B5149",
+        "#9D8770",
+        "#9EAEB3"
+      ],
+      "sheet": "source-sheets/letters-home.png",
+      "assets": [
+        {
+          "id": "envelope",
+          "title": "Раскрытый конверт",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "folded-letter",
+          "title": "Лист со сгибами",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "wax-seal",
+          "title": "Цветочная печать",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "linen-ribbon",
+          "title": "Льняная лента",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "postmark",
+          "title": "Почтовый штемпель",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "ink-flourish",
+          "title": "Росчерк пером",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "travel-notes",
+      "title": "Путевые записки",
+      "description": "Крафт, билетики и следы дороги для тёплых путешествий.",
+      "sourceConcept": 10,
+      "palette": [
+        "#C8AB7B",
+        "#829078",
+        "#AF6547",
+        "#73999F"
+      ],
+      "sheet": "source-sheets/travel-notes.png",
+      "assets": [
+        {
+          "id": "ticket",
+          "title": "Билет с перфорацией",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "map",
+          "title": "Кусочек карты",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "train",
+          "title": "Бумажный поезд",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "luggage-tag",
+          "title": "Багажная бирка",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "compass",
+          "title": "Роза ветров",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "route",
+          "title": "Пунктирный маршрут",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "calico-memory",
+      "title": "Ситцевая память",
+      "description": "Лоскуты хлопка, строчки и мягкие тканевые аппликации.",
+      "sourceConcept": 11,
+      "palette": [
+        "#B77C72",
+        "#D4B36D",
+        "#E9DDC2",
+        "#9BA48A"
+      ],
+      "sheet": "source-sheets/calico-memory.png",
+      "assets": [
+        {
+          "id": "gingham",
+          "title": "Ситцевый лоскут",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "quilt-frame",
+          "title": "Стёганая рамка",
+          "kind": "frame",
+          "tags": [
+            "рамка"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "stitch",
+          "title": "Шов зигзагом",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "wood-button",
+          "title": "Деревянная пуговица",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "fabric-heart",
+          "title": "Тканевое сердечко",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "cotton-bow",
+          "title": "Хлопковый бантик",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "mothers-recipes",
+      "title": "Мамины рецепты",
+      "description": "Домашняя кухня в бумаге, ткани и тёплом дереве.",
+      "sourceConcept": 12,
+      "palette": [
+        "#EBDDC1",
+        "#A75B46",
+        "#7D8D65",
+        "#B69265"
+      ],
+      "sheet": "source-sheets/mothers-recipes.png",
+      "assets": [
+        {
+          "id": "recipe-card",
+          "title": "Карточка рецепта",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "rolling-pin",
+          "title": "Деревянная скалка",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "tea-towel",
+          "title": "Уголок полотенца",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "apple",
+          "title": "Красное яблоко",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "rosemary",
+          "title": "Веточка розмарина",
+          "kind": "flower",
+          "tags": [
+            "цветы",
+            "растения"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "tea-ring",
+          "title": "Чайный круг",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "house-stories",
+      "title": "Дом с историями",
+      "description": "Бумажные окошки, ставни и маленькие детали дома.",
+      "sourceConcept": 15,
+      "palette": [
+        "#E7D5B5",
+        "#839076",
+        "#B56B4A",
+        "#BAA77D"
+      ],
+      "sheet": "source-sheets/house-stories.png",
+      "assets": [
+        {
+          "id": "window",
+          "title": "Бумажное окно",
+          "kind": "frame",
+          "tags": [
+            "рамка"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "shutter",
+          "title": "Зелёная ставня",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "door",
+          "title": "Арочная дверца",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "roof",
+          "title": "Полоска черепицы",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "lamp",
+          "title": "Домашний фонарь",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "ivy",
+          "title": "Веточка плюща",
+          "kind": "flower",
+          "tags": [
+            "цветы",
+            "растения"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "family-celebration",
+      "title": "Праздник для своих",
+      "description": "Спокойные бумажные украшения домашнего праздника.",
+      "sourceConcept": 16,
+      "palette": [
+        "#E9B698",
+        "#EADBC0",
+        "#BD8A84",
+        "#A9594B"
+      ],
+      "sheet": "source-sheets/family-celebration.png",
+      "assets": [
+        {
+          "id": "rosette",
+          "title": "Бумажная розетка",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "bunting",
+          "title": "Гирлянда из флажков",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "round-label",
+          "title": "Круглая плашка",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "confetti",
+          "title": "Бумажное конфетти",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "ribbon-curl",
+          "title": "Завиток ленты",
+          "kind": "textile",
+          "tags": [
+            "ткань",
+            "лента"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "candle",
+          "title": "Полосатая свечка",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "little-treasures",
+      "title": "Маленькие сокровища",
+      "description": "Кармашки и найденные мелочи для дорогих сердцу вещей.",
+      "sourceConcept": 19,
+      "palette": [
+        "#E9DFC8",
+        "#C4A16A",
+        "#8C9271",
+        "#B9B6A4"
+      ],
+      "sheet": "source-sheets/little-treasures.png",
+      "assets": [
+        {
+          "id": "glassine-pocket",
+          "title": "Бумажный кармашек",
+          "kind": "paper",
+          "tags": [
+            "бумага"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "pull-tab",
+          "title": "Крафтовый язычок",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "pearl-button",
+          "title": "Перламутровая пуговица",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "drawing-card",
+          "title": "Карточка с домиком",
+          "kind": "drawing",
+          "tags": [
+            "рисунок",
+            "мелки"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "key",
+          "title": "Старый ключик",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "paperclip",
+          "title": "Матовая скрепка",
+          "kind": "object",
+          "tags": [
+            "предмет"
+          ],
+          "cell": 5
+        }
+      ]
+    },
+    {
+      "id": "light-on-dark",
+      "title": "Светлое на тёмном",
+      "description": "Светлая фотобумага и тихое золото для тёмных страниц.",
+      "sourceConcept": 20,
+      "palette": [
+        "#EDE2C9",
+        "#B8AD98",
+        "#B59B65",
+        "#5B4637"
+      ],
+      "sheet": "source-sheets/light-on-dark.png",
+      "assets": [
+        {
+          "id": "light-corner",
+          "title": "Светлый фотоуголок",
+          "kind": "mount",
+          "tags": [
+            "крепление"
+          ],
+          "cell": 0
+        },
+        {
+          "id": "cream-frame",
+          "title": "Кремовая рамка",
+          "kind": "frame",
+          "tags": [
+            "рамка"
+          ],
+          "cell": 1
+        },
+        {
+          "id": "torn-label",
+          "title": "Рваная подпись",
+          "kind": "label",
+          "tags": [
+            "подпись",
+            "карточка"
+          ],
+          "cell": 2
+        },
+        {
+          "id": "pencil-line",
+          "title": "Молочная линия",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 3
+        },
+        {
+          "id": "brass-clamp",
+          "title": "Латунный уголок",
+          "kind": "mount",
+          "tags": [
+            "крепление"
+          ],
+          "cell": 4
+        },
+        {
+          "id": "gold-line",
+          "title": "Линия тиснения",
+          "kind": "mark",
+          "tags": [
+            "линия",
+            "штрих"
+          ],
+          "cell": 5
+        }
+      ]
+    }
+  ],
+  "common": {
+    "id": "common",
+    "title": "Общие детали",
+    "description": "Пятнадцать готовых предметов для смешивания с любым набором.",
+    "palette": [
+      "#EAE0C9",
+      "#B89861",
+      "#81906F"
+    ],
+    "assets": [
+      {
+        "id": "tape",
+        "title": "Рваная малярная лента",
+        "kind": "paper",
+        "tags": [
+          "бумага"
+        ],
+        "source": "assets/collections/family-archive/png/18-torn-masking-tape-strip.png"
+      },
+      {
+        "id": "corner",
+        "title": "Коричневый фотоуголок",
+        "kind": "mount",
+        "tags": [
+          "крепление"
+        ],
+        "source": "assets/collections/family-archive/png/15-photo-mount-corner.png"
+      },
+      {
+        "id": "clip",
+        "title": "Золотистая скрепка",
+        "kind": "object",
+        "tags": [
+          "предмет"
+        ],
+        "source": "assets/collections/family-archive/png/17-wire-paper-clip.png"
+      },
+      {
+        "id": "envelope",
+        "title": "Кремовый конверт",
+        "kind": "object",
+        "tags": [
+          "предмет"
+        ],
+        "source": "assets/collections/family-archive/png/02-open-envelope.png"
+      },
+      {
+        "id": "letters",
+        "title": "Пачка писем",
+        "kind": "paper",
+        "tags": [
+          "бумага"
+        ],
+        "source": "assets/collections/family-archive/png/03-tied-letters.png"
+      },
+      {
+        "id": "postcard",
+        "title": "Старая открытка",
+        "kind": "label",
+        "tags": [
+          "подпись",
+          "карточка"
+        ],
+        "source": "assets/collections/family-archive/png/06-blank-postcard.png"
+      },
+      {
+        "id": "ticket",
+        "title": "Железнодорожный билет",
+        "kind": "label",
+        "tags": [
+          "подпись",
+          "карточка"
+        ],
+        "source": "assets/collections/travel/png/06-blank-railway-ticket.png"
+      },
+      {
+        "id": "pencil",
+        "title": "Карандаш с ластиком",
+        "kind": "object",
+        "tags": [
+          "предмет"
+        ],
+        "source": "assets/collections/education/png/06-wooden-pencil.png"
+      },
+      {
+        "id": "apple-blossom",
+        "title": "Цветущая яблоня",
+        "kind": "flower",
+        "tags": [
+          "цветы",
+          "растения"
+        ],
+        "source": "assets/collections/plants/png/03-apple-blossom-twig.png"
+      },
+      {
+        "id": "lily",
+        "title": "Ветка ландыша",
+        "kind": "flower",
+        "tags": [
+          "цветы",
+          "растения"
+        ],
+        "source": "assets/collections/plants/png/07-lily-of-the-valley-stem.png"
+      },
+      {
+        "id": "graph-paper",
+        "title": "Бумага в клетку",
+        "kind": "paper",
+        "tags": [
+          "бумага"
+        ],
+        "source": "assets/collections/family-archive/png/21-unnumbered-graph-paper.png"
+      },
+      {
+        "id": "kraft-paper",
+        "title": "Рваный крафт",
+        "kind": "paper",
+        "tags": [
+          "бумага"
+        ],
+        "source": "assets/collections/family-archive/png/22-deckle-edge-kraft-paper.png"
+      },
+      {
+        "id": "bow",
+        "title": "Светлый атласный бант",
+        "kind": "textile",
+        "tags": [
+          "ткань",
+          "лента"
+        ],
+        "source": "assets/collections/family-archive/png/11-wedding-ribbon-bow.png"
+      },
+      {
+        "id": "button",
+        "title": "Перламутровая пуговица",
+        "kind": "object",
+        "tags": [
+          "предмет"
+        ],
+        "source": "assets/collections/hobbies/png/18-mother-of-pearl-button.png"
+      },
+      {
+        "id": "mat",
+        "title": "Кремовое паспарту",
+        "kind": "frame",
+        "tags": [
+          "рамка"
+        ],
+        "source": "assets/collections/frames/png/06-single-window-mat.png"
+      }
+    ]
+  }
+}

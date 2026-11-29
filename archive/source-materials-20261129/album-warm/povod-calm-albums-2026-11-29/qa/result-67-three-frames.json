@@ -1,0 +1,6 @@
+{
+  "id": "67-three-frames",
+  "source": "<local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-cf79b8b2-f5bc-4e5d-81af-746f25866340.png",
+  "referenceFile": "../design-studies-2026-11-28/30-light-photolab.png",
+  "output_hint": "Generated images are saved to <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3 as <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-cf79b8b2-f5bc-4e5d-81af-746f25866340.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+}

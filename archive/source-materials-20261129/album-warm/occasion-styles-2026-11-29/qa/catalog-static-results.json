@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-28T21:06:17.715906+00:00",
+  "status": "STATIC_AND_HTTP_PASS",
+  "browser_execution": "Root performs separate live CUA checks.",
+  "files": [
+    {
+      "file": "01-birthday-risograph.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "e1455a2061137015abb0ea4dd9f1e6794020e3f1eafa35d0df272177e34c244d"
+    },
+    {
+      "file": "02-valentine-washi.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "2975bab3c1a2d1413b99c71ee9e05377eaa57431c00e745b0f24ab2406ee4bcd"
+    },
+    {
+      "file": "03-march-eight-embroidery.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "58ef63fee315ba3ea85de273a27d09aec639fc7d38d21215351ea9ebf233a399"
+    },
+    {
+      "file": "04-wedding-newspaper.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "7c1ffacad99431d2b531383eef03f035b9859c49581bcd2e1305f283d9136765"
+    },
+    {
+      "file": "05-anniversary-vinyl.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "ac887b2117d43b44b73ece651107084ddba7a3d650c2fc3078fb1ad7d07cfe6e"
+    },
+    {
+      "file": "06-graduation-silver.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "159f1055fdaae337fce1693b3aab66bf01f1054d8d88e0c24ab81e2564cf13ff"
+    },
+    {
+      "file": "07-jubilee-home-museum.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "e8deae691b86c88038d6d5aa6e5914b179bee396b18021eeb18fa489b272b615"
+    },
+    {
+      "file": "08-new-year-paper-theatre.png",
+      "http": 200,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "41247c139635cc2541122a4da18c63fe11116454d6b137e68304a03e04125f4c"
+    }
+  ],
+  "prior_categories": [
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    }
+  ],
+  "new_category_count": 8,
+  "unique_sha256": 8,
+  "generator_sha256": "0b90e371bb28fa6f04349fe4dd775afd4d05882a85b29d1a856f7565205ee005",
+  "python_syntax": "PASS",
+  "javascript_syntax": "PASS"
+}

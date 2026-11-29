@@ -1,0 +1,789 @@
+{
+  "date": "2026-11-29",
+  "generator": "image_gen",
+  "base": "Летопись v1 / Тёплый отпечаток",
+  "entries": [
+    {
+      "number": 1,
+      "title": "Чистый фотоархив",
+      "family": "mono",
+      "description": "Светлая бумага, архивная сетка, крупный семейный снимок",
+      "artDirection": "Pure black and white cotton paper, refined Swiss archival grid, one wide family photograph above a large editorial serif headline, fine rules and catalogue labels. Quiet and beautifully restrained.",
+      "palette": [
+        "#f3f0e8",
+        "#232321"
+      ],
+      "batch": 1,
+      "file": "01.png",
+      "status": "generated",
+      "prompt": "Create ONE portrait full-page Russian memorial website design concept for «Летопись». The attached screenshots establish the paper and analog archive aesthetic, especially the first cream and blue website, our variant 1. Concept 01 «Чистый фотоархив»: PURE BLACK AND WHITE, warm-white textured cotton paper, no colored accents, elegant large Literata-style editorial serif Russian typography, precise Swiss archival grid, one giant black-and-white fictional family photograph across the top, ample white space, small inventory labels, fine black rules, quiet documentary catalogue. Rebuild the ENTIRE landing page as a tall crisp website screenshot, not a physical object or moodboard. Portrait output. Include header «Летопись», nav «Пример», «Древо», «Как это работает», «Цены»; big main heading «Память, которую можно открыть» and button «Посмотреть пример». Below a marked «Демонстрационный пример» with fictional «Николай Соколов», portrait, life chapters and compact family tree, then footer «Сохраним историю вместе». Readable headings, brief body text. Respectful quiet mood, invented people only, no testimonials or invented sales, no discounts. No arrows or round icon badges. One distinctive complete WEBSITE layout, not just hero. No concept title strip, no Pinterest, no screen frame.",
+      "references": "3 recent reference images passed to image_gen"
+    },
+    {
+      "number": 2,
+      "title": "Рваная хроника",
+      "family": "accent",
+      "description": "Серый архив и тёмная красная полоса",
+      "artDirection": "Torn newspaper composition on pale gray rough paper, large ragged documentary photo panels, offset ripped charcoal strips and ONE deep brick-red horizontal band. Headline split across two left aligned editorial columns. Mature documentary collage, not a political poster.",
+      "palette": [
+        "#e4e2dc",
+        "#282725",
+        "#8b3d37"
+      ],
+      "batch": 1,
+      "file": "02.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Torn newspaper composition on pale gray rough paper, large ragged documentary photo panels, offset ripped charcoal strips and ONE deep brick-red horizontal band. Headline split across two left aligned editorial columns. Mature documentary collage, not a political poster."
+    },
+    {
+      "number": 3,
+      "title": "Синие чернила",
+      "family": "accent",
+      "description": "Жёлтая бумага, синий отпечаток, фотография-марка",
+      "artDirection": "Closest to cream-blue source mood: aged yellow paper, dusty Prussian-blue ink, a large scalloped postage-stamp family photograph on right, generous large serif headline left, blue engraved country-house panorama stretching beneath hero, one dried translucent seed pod. Deep muted ink, analog screenprint.",
+      "palette": [
+        "#e6d4ad",
+        "#345367"
+      ],
+      "batch": 1,
+      "file": "03.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Closest to cream-blue source mood: aged yellow paper, dusty Prussian-blue ink, a large scalloped postage-stamp family photograph on right, generous large serif headline left, blue engraved country-house panorama stretching beneath hero, one dried translucent seed pod. Deep muted ink, analog screenprint."
+    },
+    {
+      "number": 4,
+      "title": "Чёрный картон",
+      "family": "mono",
+      "description": "Тёмный альбом с белыми подписями",
+      "artDirection": "Nearly black textured photo-album cardboard, ivory typography, black and white portraits mounted with tiny white photo corners. Large centered heading over a staggered horizontal collage. Thin chalk handwriting only as tiny captions, muted white paper chapter dividers. Entire page dark.",
+      "palette": [
+        "#232423",
+        "#e5e3db"
+      ],
+      "batch": 1,
+      "file": "04.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Nearly black textured photo-album cardboard, ivory typography, black and white portraits mounted with tiny white photo corners. Large centered heading over a staggered horizontal collage. Thin chalk handwriting only as tiny captions, muted white paper chapter dividers. Entire page dark."
+    },
+    {
+      "number": 5,
+      "title": "Письма домой",
+      "family": "mono",
+      "description": "Письма и конверты в почти монохромной гамме",
+      "artDirection": "Soft aged ivory letter paper, black fountain-pen ink, open fictional envelopes and black-white vintage photos arranged in a diagonal letter correspondence. Large serif heading upper right, folded stationery as section backgrounds, simple ruled contact area. Near monochrome neutral taupe only.",
+      "palette": [
+        "#e2dccd",
+        "#302f2c"
+      ],
+      "batch": 1,
+      "file": "05.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Soft aged ivory letter paper, black fountain-pen ink, open fictional envelopes and black-white vintage photos arranged in a diagonal letter correspondence. Large serif heading upper right, folded stationery as section backgrounds, simple ruled contact area. Near monochrome neutral taupe only. Footer must contain ONLY «Сохраним историю вместе». Do not add any email address, phone number, URL, domain, social-media handle or real contact details anywhere. Use very short literary headings and keep a complete single-page design.",
+      "revision": "Заменён исходный вариант, в котором генератор добавил выдуманный контакт."
+    },
+    {
+      "number": 6,
+      "title": "Газета семьи",
+      "family": "mono",
+      "description": "Газетная вёрстка в четыре колонки",
+      "artDirection": "Beautiful historical family newspaper, yellow-white newsprint, black ink only, oversized masthead Летопись, asymmetric four-column editorial typography, panoramic monochrome hero photo, crisp column rules and one large pull quote. Main headline arranged like a front-page feature. No artificial old-fashioned ads.",
+      "palette": [
+        "#e7e1d2",
+        "#292823"
+      ],
+      "batch": 1,
+      "file": "06.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Beautiful historical family newspaper, yellow-white newsprint, black ink only, oversized masthead Летопись, asymmetric four-column editorial typography, panoramic monochrome hero photo, crisp column rules and one large pull quote. Main headline arranged like a front-page feature. No artificial old-fashioned ads."
+    },
+    {
+      "number": 7,
+      "title": "Контактный лист",
+      "family": "mono",
+      "description": "Плёночные кадры и белые поля",
+      "artDirection": "Black and white film contact-sheet composition with rich charcoal contact strips on off-white paper, horizontal sequence of fictional family frames, large uncluttered typography on blank margin, film edge perforations for one large main photo. Lower page changes into quiet white archival contact prints.",
+      "palette": [
+        "#eeece6",
+        "#1e1e1e"
+      ],
+      "batch": 1,
+      "file": "07.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Black and white film contact-sheet composition with rich charcoal contact strips on off-white paper, horizontal sequence of fictional family frames, large uncluttered typography on blank margin, film edge perforations for one large main photo. Lower page changes into quiet white archival contact prints."
+    },
+    {
+      "number": 8,
+      "title": "Папка с делом",
+      "family": "mono",
+      "description": "Серая папка, карточки, машинописные подписи",
+      "artDirection": "Warm-gray archive folder aesthetic, overlapping cream file sheets, rectangular folder tabs as navigation, a carefully centered vertical hero portrait mounted on a dossier card, typewritten small labels contrasted with elegant large serif heading. Black ink and gray only; no actual confidential or governmental identifiers.",
+      "palette": [
+        "#c9c6bc",
+        "#f1eee4",
+        "#292a28"
+      ],
+      "batch": 1,
+      "file": "08.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Warm-gray archive folder aesthetic, overlapping cream file sheets, rectangular folder tabs as navigation, a carefully centered vertical hero portrait mounted on a dossier card, typewritten small labels contrasted with elegant large serif heading. Black ink and gray only; no actual confidential or governmental identifiers."
+    },
+    {
+      "number": 9,
+      "title": "Тихий гербарий",
+      "family": "mono",
+      "description": "ЧБ-фото и графика засушенных растений",
+      "artDirection": "Delicate pure grayscale botanical archive on pale cotton rag paper, hero of one large framed black-white family photograph centered between very fine graphite wildflower studies, headline centered high, abundant blank margins. Realistic pressed stems only in grayscale, two flowing vertical editorial columns below.",
+      "palette": [
+        "#ebe9e2",
+        "#4b4b46"
+      ],
+      "batch": 1,
+      "file": "09.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Delicate pure grayscale botanical archive on pale cotton rag paper, hero of one large framed black-white family photograph centered between very fine graphite wildflower studies, headline centered high, abundant blank margins. Realistic pressed stems only in grayscale, two flowing vertical editorial columns below."
+    },
+    {
+      "number": 10,
+      "title": "Калька памяти",
+      "family": "mono",
+      "description": "Полупрозрачные слои и мягкий графит",
+      "artDirection": "Translucent vellum layers over black-and-white photos, fog-gray handmade paper, one tall left-aligned photograph partially covered by semi-transparent tracing-paper title sheet. Soft realistic paper edges, subtle layered typography and narrow asymmetrical side notes. Entirely grayscale, no blue or sepia.",
+      "palette": [
+        "#e8e7e1",
+        "#686862",
+        "#242522"
+      ],
+      "batch": 1,
+      "file": "10.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Translucent vellum layers over black-and-white photos, fog-gray handmade paper, one tall left-aligned photograph partially covered by semi-transparent tracing-paper title sheet. Soft realistic paper edges, subtle layered typography and narrow asymmetrical side notes. Entirely grayscale, no blue or sepia."
+    },
+    {
+      "number": 11,
+      "title": "Гравюра дома",
+      "family": "mono",
+      "description": "Большая гравюра и чёрно-белая фотолетопись",
+      "artDirection": "A fine black copperplate engraving of a fictional family house spans the hero beneath a huge elegant serif headline on ivory rag paper. A small black-white family photo is pasted off-center. Lower content alternating broad panoramic engraving and tidy museum-style photographic story panels. Pure charcoal ink on ivory.",
+      "palette": [
+        "#f0ede2",
+        "#272720"
+      ],
+      "batch": 1,
+      "file": "11.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: A fine black copperplate engraving of a fictional family house spans the hero beneath a huge elegant serif headline on ivory rag paper. A small black-white family photo is pasted off-center. Lower content alternating broad panoramic engraving and tidy museum-style photographic story panels. Pure charcoal ink on ivory."
+    },
+    {
+      "number": 12,
+      "title": "Библиотечная карточка",
+      "family": "mono",
+      "description": "Каталожные карточки и вертикальные разделители",
+      "artDirection": "Library catalogue card system made into a sophisticated website, off-white index cards with rounded top corners but squared buttons, grid rules and tiny punched holes, large serif title on left and a stack of large black-white photo catalogue cards on right. Section structure looks like a carefully sorted family card catalogue, black ink only.",
+      "palette": [
+        "#e4e0d4",
+        "#31302c"
+      ],
+      "batch": 1,
+      "file": "12.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Library catalogue card system made into a sophisticated website, off-white index cards with rounded top corners but squared buttons, grid rules and tiny punched holes, large serif title on left and a stack of large black-white photo catalogue cards on right. Section structure looks like a carefully sorted family card catalogue, black ink only."
+    },
+    {
+      "number": 13,
+      "title": "Пишущая машинка",
+      "family": "mono",
+      "description": "Машинописные строки и широкие поля",
+      "artDirection": "Literary typescript archive on white textured paper, wide left manuscript margin, an enormous offset black serif headline, a single black-white vertical family photo on far right, typewritten short prose on clean torn strips. Strong asymmetrical whitespace, handwritten proofreading underlines in graphite, no colored markings.",
+      "palette": [
+        "#f1eee7",
+        "#20221f"
+      ],
+      "batch": 1,
+      "file": "13.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Literary typescript archive on white textured paper, wide left manuscript margin, an enormous offset black serif headline, a single black-white vertical family photo on far right, typewritten short prose on clean torn strips. Strong asymmetrical whitespace, handwritten proofreading underlines in graphite, no colored markings."
+    },
+    {
+      "number": 14,
+      "title": "Серебряный отпечаток",
+      "family": "mono",
+      "description": "Холодное серебро и большие фотопанели",
+      "artDirection": "Silver gelatin photographic print visual language: cool silver-gray paper, deep black-and-white photo tonal range, full-width black-white family image with a pale translucent title block in lower left, large white margins around dark panels. Elegant understated high-contrast gallery design. Grayscale, no metallic gold.",
+      "palette": [
+        "#c5c7c7",
+        "#1e2020",
+        "#eff0eb"
+      ],
+      "batch": 1,
+      "file": "14.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Silver gelatin photographic print visual language: cool silver-gray paper, deep black-and-white photo tonal range, full-width black-white family image with a pale translucent title block in lower left, large white margins around dark panels. Elegant understated high-contrast gallery design. Grayscale, no metallic gold."
+    },
+    {
+      "number": 15,
+      "title": "Карта корней",
+      "family": "mono",
+      "description": "Семейное древо как главная композиция",
+      "artDirection": "Family roots as a sophisticated grayscale fold-out atlas: cream paper, hand-drawn graphite family tree branching across hero with small square black-white portraits at nodes, a large serif heading occupying the left third. Faint contour and map-fold lines, clean dense but readable lower biography spread. No geographical claims, a fictional family.",
+      "palette": [
+        "#e8e4d9",
+        "#3f4038"
+      ],
+      "batch": 1,
+      "file": "15.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Family roots as a sophisticated grayscale fold-out atlas: cream paper, hand-drawn graphite family tree branching across hero with small square black-white portraits at nodes, a large serif heading occupying the left third. Faint contour and map-fold lines, clean dense but readable lower biography spread. No geographical claims, a fictional family."
+    },
+    {
+      "number": 16,
+      "title": "Фотобудка",
+      "family": "mono",
+      "description": "Узкие полосы портретов и свободный центр",
+      "artDirection": "Two slender black-and-white photo-booth strips form opposite outer page edges, vast warm-white central field with a centered large serif headline, a single horizontal family print beneath. Long vertical rhythm, restrained graphite captions, later story sections alternate left and right photo strip motifs. Pure monochrome.",
+      "palette": [
+        "#eceae1",
+        "#262722"
+      ],
+      "batch": 1,
+      "file": "16.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Two slender black-and-white photo-booth strips form opposite outer page edges, vast warm-white central field with a centered large serif headline, a single horizontal family print beneath. Long vertical rhythm, restrained graphite captions, later story sections alternate left and right photo strip motifs. Pure monochrome."
+    },
+    {
+      "number": 17,
+      "title": "Тетрадь в клетку",
+      "family": "mono",
+      "description": "Старая клетчатая тетрадь и графит",
+      "artDirection": "Faded squared school notebook in light gray, stitched center fold offset to the left, charcoal ink, one broad black-white family snapshot pinned over grid at an angle, large disciplined serif title on blank pasted paper. Chapter section uses margin labels and pencil timeline ticks, grayscale only.",
+      "palette": [
+        "#e4e2d9",
+        "#3b3d39"
+      ],
+      "batch": 1,
+      "file": "17.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Faded squared school notebook in light gray, stitched center fold offset to the left, charcoal ink, one broad black-white family snapshot pinned over grid at an angle, large disciplined serif title on blank pasted paper. Chapter section uses margin labels and pencil timeline ticks, grayscale only."
+    },
+    {
+      "number": 18,
+      "title": "Белая стена",
+      "family": "mono",
+      "description": "Семейная музейная экспозиция",
+      "artDirection": "Calm museum exhibition wall with subtle paper texture: white-on-white tonal panels, oversized serif headline high left, a gallery arrangement of three large differently sized black-white photographs mounted flat with precise small curatorial labels. No actual room perspective; flat complete website screenshot. Quiet spacious lower sections with hairline dividers.",
+      "palette": [
+        "#f3f2ed",
+        "#323530"
+      ],
+      "batch": 1,
+      "file": "18.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Calm museum exhibition wall with subtle paper texture: white-on-white tonal panels, oversized serif headline high left, a gallery arrangement of three large differently sized black-white photographs mounted flat with precise small curatorial labels. No actual room perspective; flat complete website screenshot. Quiet spacious lower sections with hairline dividers."
+    },
+    {
+      "number": 19,
+      "title": "Чернильная ночь",
+      "family": "accent",
+      "description": "Тёмные синие чернила и светлый архив",
+      "artDirection": "Very dark midnight-blue ink-washed paper throughout, warm-cream typography and grayscale family photos; central large ivory deckle-edged letter sheet with the headline, a large photo anchored below right. Small pale-blue etching of a tree near footer, quiet solemn dark archival atmosphere. No stars or glowing fantasy.",
+      "palette": [
+        "#1d2b35",
+        "#ded9c9",
+        "#586b79"
+      ],
+      "batch": 1,
+      "file": "19.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Very dark midnight-blue ink-washed paper throughout, warm-cream typography and grayscale family photos; central large ivory deckle-edged letter sheet with the headline, a large photo anchored below right. Small pale-blue etching of a tree near footer, quiet solemn dark archival atmosphere. No stars or glowing fantasy."
+    },
+    {
+      "number": 20,
+      "title": "Пожелтевший архив",
+      "family": "mono",
+      "description": "Патина старой бумаги и почти ЧБ-снимки",
+      "artDirection": "Antique yellowed paper with uneven age-darkened edges, nearly monochrome neutral sepia-gray family photographs, a big centered classically typeset headline, one large scalloped family print and small archive tags arranged symmetrically. Dry paper fibers and gentle patina rather than stains. No saturated colors or ornate luxury motifs.",
+      "palette": [
+        "#ded0ad",
+        "#3d382b"
+      ],
+      "batch": 1,
+      "file": "20.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Antique yellowed paper with uneven age-darkened edges, nearly monochrome neutral sepia-gray family photographs, a big centered classically typeset headline, one large scalloped family print and small archive tags arranged symmetrically. Dry paper fibers and gentle patina rather than stains. No saturated colors or ornate luxury motifs."
+    },
+    {
+      "number": 21,
+      "title": "Красная нить",
+      "family": "accent",
+      "description": "Монохромный коллаж с тонкой красной нитью",
+      "artDirection": "Mostly black-white archival collage on pale gray handmade paper, ONE fine dark oxblood-red thread travels vertically through family-photo corners linking generations; left serif hero headline and right stacked portraits, occasional deep-red tiny chapter numerals and ripped paper slivers. At least 90 percent grayscale, no political imagery.",
+      "palette": [
+        "#e4e1da",
+        "#252624",
+        "#7b3435"
+      ],
+      "batch": 1,
+      "file": "21.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Mostly black-white archival collage on pale gray handmade paper, ONE fine dark oxblood-red thread travels vertically through family-photo corners linking generations; left serif hero headline and right stacked portraits, occasional deep-red tiny chapter numerals and ripped paper slivers. At least 90 percent grayscale, no political imagery."
+    },
+    {
+      "number": 22,
+      "title": "Оливковый гербарий",
+      "family": "accent",
+      "description": "Старые фотографии и приглушённый оливковый",
+      "artDirection": "Ivory herbarium paper and black-white photography with dusty olive-green botanical stamps, tall central family portrait, left aligned serif heading and large field of quiet paper. Pressed fern and tiny handwritten plant labels at edges, sage green lower chapter bands, no bright leaves.",
+      "palette": [
+        "#dfddca",
+        "#4d5846",
+        "#2a2d27"
+      ],
+      "batch": 1,
+      "file": "22.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Ivory herbarium paper and black-white photography with dusty olive-green botanical stamps, tall central family portrait, left aligned serif heading and large field of quiet paper. Pressed fern and tiny handwritten plant labels at edges, sage green lower chapter bands, no bright leaves."
+    },
+    {
+      "number": 23,
+      "title": "Выцветшая открытка",
+      "family": "accent",
+      "description": "Старая открытка с дымчатым бирюзовым",
+      "artDirection": "Faded vintage postcard website, aged light paper, charcoal typography, a single desaturated teal-blue panorama printed behind a large scalloped black-white family photo. Back-of-postcard ruled columns and fictional postage stamps structure lower sections; composition centered with an oversized two-line serif headline. No real postal addresses.",
+      "palette": [
+        "#e7dec9",
+        "#557979",
+        "#3a3a31"
+      ],
+      "batch": 1,
+      "file": "23.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Faded vintage postcard website, aged light paper, charcoal typography, a single desaturated teal-blue panorama printed behind a large scalloped black-white family photo. Back-of-postcard ruled columns and fictional postage stamps structure lower sections; composition centered with an oversized two-line serif headline. No real postal addresses."
+    },
+    {
+      "number": 24,
+      "title": "Медь и уголь",
+      "family": "accent",
+      "description": "Тёмная бумага с тусклой медной краской",
+      "artDirection": "Dark charcoal fibrous paper, restrained oxidized copper-brown screenprint brush blocks behind black-white family portraits, warm ivory serif lettering. Left half oversized headline with right half mosaic of three broad photos, lower sections layered pale archive pages on dark ground. Matte ink, no gold shine or luxury gradients.",
+      "palette": [
+        "#292b29",
+        "#a1765b",
+        "#ded8c9"
+      ],
+      "batch": 1,
+      "file": "24.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Dark charcoal fibrous paper, restrained oxidized copper-brown screenprint brush blocks behind black-white family portraits, warm ivory serif lettering. Left half oversized headline with right half mosaic of three broad photos, lower sections layered pale archive pages on dark ground. Matte ink, no gold shine or luxury gradients."
+    },
+    {
+      "number": 25,
+      "title": "Дом на синей бумаге",
+      "family": "accent",
+      "description": "Цианотипия на потемневшей бумаге",
+      "artDirection": "Deep faded cyanotype-blue prints on buttery aged cream paper: broad blue botanical-house panorama, large black-white family picture in a torn white matte centered above it, dark ink elegant serif heading. Alternating cyanotype full-width chapter strips and pale paper panels, distinctive historical photographic-process texture.",
+      "palette": [
+        "#e7d9b9",
+        "#2f526b",
+        "#252e32"
+      ],
+      "batch": 1,
+      "file": "25.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Deep faded cyanotype-blue prints on buttery aged cream paper: broad blue botanical-house panorama, large black-white family picture in a torn white matte centered above it, dark ink elegant serif heading. Alternating cyanotype full-width chapter strips and pale paper panels, distinctive historical photographic-process texture."
+    },
+    {
+      "number": 26,
+      "title": "Винный альбом",
+      "family": "accent",
+      "description": "Бордовый переплёт и светлые листы",
+      "artDirection": "Deep muted burgundy album endpaper with cream deckle-edged pages, grayscale family portraits pasted with dark old photo corners, large ivory centered serif masthead and broad collage below. Lower sections open into warm pale paper chapters with restrained burgundy rules. Moody tactile paper, no floral wedding or celebration feel.",
+      "palette": [
+        "#4b2e34",
+        "#e4d8c3",
+        "#302c2b"
+      ],
+      "batch": 1,
+      "file": "26.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Deep muted burgundy album endpaper with cream deckle-edged pages, grayscale family portraits pasted with dark old photo corners, large ivory centered serif masthead and broad collage below. Lower sections open into warm pale paper chapters with restrained burgundy rules. Moody tactile paper, no floral wedding or celebration feel."
+    },
+    {
+      "number": 27,
+      "title": "Чернильный дождь",
+      "family": "accent",
+      "description": "Дымчатая акварель и архивные кадры",
+      "artDirection": "White-gray cotton paper with smoky desaturated blue watercolor bleeding quietly behind a large black-white family photograph, airy offset serif headline in a clean white region. Wide asymmetrical watercolour brush field in hero, torn strips of letters below; the photo itself remains sharp grayscale. Refined dark blue-gray, never bright.",
+      "palette": [
+        "#e9e6dc",
+        "#506477",
+        "#30383c"
+      ],
+      "batch": 1,
+      "file": "27.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: White-gray cotton paper with smoky desaturated blue watercolor bleeding quietly behind a large black-white family photograph, airy offset serif headline in a clean white region. Wide asymmetrical watercolour brush field in hero, torn strips of letters below; the photo itself remains sharp grayscale. Refined dark blue-gray, never bright."
+    },
+    {
+      "number": 28,
+      "title": "Осенняя марка",
+      "family": "accent",
+      "description": "Пожелтевшая бумага и один охристый лепесток",
+      "artDirection": "Aged yellow postcard paper, one enormous scalloped black-white family postage print angled slightly right, large elegant black serif heading on left, fine dark sepia line drawing of a garden behind, one amber dried seed pod for the sole muted color. Lower site uses stamp-like portrait chapters and broad empty paper areas.",
+      "palette": [
+        "#e2ceaa",
+        "#9a7045",
+        "#39352e"
+      ],
+      "batch": 1,
+      "file": "28.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Aged yellow postcard paper, one enormous scalloped black-white family postage print angled slightly right, large elegant black serif heading on left, fine dark sepia line drawing of a garden behind, one amber dried seed pod for the sole muted color. Lower site uses stamp-like portrait chapters and broad empty paper areas."
+    },
+    {
+      "number": 29,
+      "title": "Льняной переплёт",
+      "family": "mono",
+      "description": "Серый лён и нейтральный фотоколлаж",
+      "artDirection": "Natural gray flax linen texture as a subtle background, warm-white album sheets bound by visible understated linen thread along left gutter. Grayscale family snapshots on vellum mounts, large Literata-like editorial headline balanced in split hero. Restrained beige-gray neutral-only palette, tailored tactile page edges.",
+      "palette": [
+        "#c8c4b7",
+        "#efeadf",
+        "#383a34"
+      ],
+      "batch": 1,
+      "file": "29.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Natural gray flax linen texture as a subtle background, warm-white album sheets bound by visible understated linen thread along left gutter. Grayscale family snapshots on vellum mounts, large Literata-like editorial headline balanced in split hero. Restrained beige-gray neutral-only palette, tailored tactile page edges."
+    },
+    {
+      "number": 30,
+      "title": "Тихий кинозал",
+      "family": "mono",
+      "description": "Тёмный киноархив и широкие ЧБ-кадры",
+      "artDirection": "Monochrome dark cinema archive, charcoal matte paper, one extra-wide black-and-white fictional family film still with thin white frame, large centered ivory serif title above. A horizontal film timeline of three small contact prints and quiet white paper biography lower down. No player controls or fake playable content; cinematic still-image editorial layout.",
+      "palette": [
+        "#1c1e1d",
+        "#dbd9d0",
+        "#72736e"
+      ],
+      "batch": 1,
+      "file": "30.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Monochrome dark cinema archive, charcoal matte paper, one extra-wide black-and-white fictional family film still with thin white frame, large centered ivory serif title above. A horizontal film timeline of three small contact prints and quiet white paper biography lower down. No player controls or fake playable content; cinematic still-image editorial layout."
+    },
+    {
+      "number": 31,
+      "title": "Атлас памяти",
+      "family": "mono",
+      "description": "Складная карта и фотографии по маршруту",
+      "artDirection": "Black-white folded family atlas, faded graphite contour map on light gray paper; hero photo collage follows a diagonal pencil route across the page, immense right-aligned serif heading. Small folded map inset and a branching family tree beside biographies. Grayscale map symbolism, no real addresses or actual personal locations.",
+      "palette": [
+        "#e7e4d9",
+        "#55574d",
+        "#2d302a"
+      ],
+      "batch": 2,
+      "file": "31.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Black-white folded family atlas, faded graphite contour map on light gray paper; hero photo collage follows a diagonal pencil route across the page, immense right-aligned serif heading. Small folded map inset and a branching family tree beside biographies. Grayscale map symbolism, no real addresses or actual personal locations."
+    },
+    {
+      "number": 32,
+      "title": "Складной альбом",
+      "family": "mono",
+      "description": "Гармошка из светлых и тёмных архивных полос",
+      "artDirection": "Graphic accordion-album rhythm, alternating wide off-white and charcoal vertical panels across hero, each panel holds a black-white family portrait or chapter title. Website remains flat front-on, with subtle paper-fold shadows only. Lower sections continue as broad horizontal fold-out story spreads, large clear serif typography.",
+      "palette": [
+        "#eae6da",
+        "#343732"
+      ],
+      "batch": 2,
+      "file": "32.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Graphic accordion-album rhythm, alternating wide off-white and charcoal vertical panels across hero, each panel holds a black-white family portrait or chapter title. Website remains flat front-on, with subtle paper-fold shadows only. Lower sections continue as broad horizontal fold-out story spreads, large clear serif typography."
+    },
+    {
+      "number": 33,
+      "title": "Архивный конверт",
+      "family": "mono",
+      "description": "Большой конверт как рамка семейной истории",
+      "artDirection": "Cream archival envelope construction interpreted as a website grid: broad triangular folded-paper edges frame one large black-white photo peeking from a sleeve; heading occupies clean lower-left paper face. Black type, paper seals and simple inventory tags, lower sections as open letter sheets and portrait cards. Avoid physical product mockup; full front-on web design.",
+      "palette": [
+        "#e0d9c7",
+        "#393a32"
+      ],
+      "batch": 2,
+      "file": "33.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Cream archival envelope construction interpreted as a website grid: broad triangular folded-paper edges frame one large black-white photo peeking from a sleeve; heading occupies clean lower-left paper face. Black type, paper seals and simple inventory tags, lower sections as open letter sheets and portrait cards. Avoid physical product mockup; full front-on web design."
+    },
+    {
+      "number": 34,
+      "title": "Хроника поколений",
+      "family": "mono",
+      "description": "Вертикальная хроника с крупными датами",
+      "artDirection": "Bold historical editorial chronicle, huge narrow black serif chapter dates at left, alternating broad ragged-edge family photos to right on gray newsprint. Hero title tall and stacked, two generational portraits arranged asymmetrically. Clean photographic story timeline running the entire page, no red color, no political imagery.",
+      "palette": [
+        "#e1dfd7",
+        "#282b26"
+      ],
+      "batch": 2,
+      "file": "34.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Bold historical editorial chronicle, huge narrow black serif chapter dates at left, alternating broad ragged-edge family photos to right on gray newsprint. Hero title tall and stacked, two generational portraits arranged asymmetrically. Clean photographic story timeline running the entire page, no red color, no political imagery."
+    },
+    {
+      "number": 35,
+      "title": "Негатив и свет",
+      "family": "mono",
+      "description": "Чёрные негативы на белой бумаге",
+      "artDirection": "High-contrast photographic negative archive, white cotton paper and huge black rectangular negative borders. A diagonal black film strip crosses only the right hero area while a very large elegant title sits isolated left; lower sections use contact prints floating on wide white fields and narrow typed captions. Pure black and white.",
+      "palette": [
+        "#f1f0e9",
+        "#161916"
+      ],
+      "batch": 2,
+      "file": "35.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: High-contrast photographic negative archive, white cotton paper and huge black rectangular negative borders. A diagonal black film strip crosses only the right hero area while a very large elegant title sits isolated left; lower sections use contact prints floating on wide white fields and narrow typed captions. Pure black and white."
+    },
+    {
+      "number": 36,
+      "title": "Угольный рисунок",
+      "family": "mono",
+      "description": "Портретные фотографии и угольные наброски",
+      "artDirection": "Soft charcoal sketchbook on gray rag paper: realistic black-white fictional portrait photo intertwined with expressive fine charcoal contour studies of a family house and hands, large calm serif heading on blank ivory torn sheet. Broad charcoal smudge only at edges; clear readable main content and airy offset rhythm.",
+      "palette": [
+        "#d6d4ca",
+        "#44463f",
+        "#f0ecdf"
+      ],
+      "batch": 2,
+      "file": "36.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Soft charcoal sketchbook on gray rag paper: realistic black-white fictional portrait photo intertwined with expressive fine charcoal contour studies of a family house and hands, large calm serif heading on blank ivory torn sheet. Broad charcoal smudge only at edges; clear readable main content and airy offset rhythm."
+    },
+    {
+      "number": 37,
+      "title": "Графитовый отпечаток",
+      "family": "mono",
+      "description": "Графитовые оттиски и строгая музейная сетка",
+      "artDirection": "Graphite rubbings and blind impression paper: near-white fibrous paper, pale graphite blocks and deep black-white photos in a formal grid. Hero consists of enormous serif title across top and three portrait-sized images arranged on a lower baseline, huge margins, subtle embossed fine tree linework, monochrome.",
+      "palette": [
+        "#ecece5",
+        "#7b7f73",
+        "#30352c"
+      ],
+      "batch": 2,
+      "file": "37.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Graphite rubbings and blind impression paper: near-white fibrous paper, pale graphite blocks and deep black-white photos in a formal grid. Hero consists of enormous serif title across top and three portrait-sized images arranged on a lower baseline, huge margins, subtle embossed fine tree linework, monochrome."
+    },
+    {
+      "number": 38,
+      "title": "Кружево бумаги",
+      "family": "mono",
+      "description": "Перфорированные бумажные края и ЧБ-портрет",
+      "artDirection": "Elegant perforated archival-paper borders, warm white and soft black, delicate scallops used as page dividers around large rectangular monochrome photos. One tall side portrait, headline center-left with ample blank paper and tiny handwritten captions. Paper craft remains sober and minimal, no wedding decoration or ornate lace overload.",
+      "palette": [
+        "#e9e5d9",
+        "#47463e"
+      ],
+      "batch": 2,
+      "file": "38.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Elegant perforated archival-paper borders, warm white and soft black, delicate scallops used as page dividers around large rectangular monochrome photos. One tall side portrait, headline center-left with ample blank paper and tiny handwritten captions. Paper craft remains sober and minimal, no wedding decoration or ornate lace overload."
+    },
+    {
+      "number": 39,
+      "title": "Реставрационная мастерская",
+      "family": "mono",
+      "description": "Японская реставрационная бумага и архивные поля",
+      "artDirection": "Museum paper-conservation visual language, layers of translucent Japanese repair tissue crossing corners of a black-white family photograph, large right-aligned classical serif heading, generous conservation-board margins. Lower portraits and documents sit in precise white mounts with soft gray archival labels. Extremely restrained pure neutral palette.",
+      "palette": [
+        "#e7e7df",
+        "#92958b",
+        "#2e342b"
+      ],
+      "batch": 2,
+      "file": "39.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Museum paper-conservation visual language, layers of translucent Japanese repair tissue crossing corners of a black-white family photograph, large right-aligned classical serif heading, generous conservation-board margins. Lower portraits and documents sit in precise white mounts with soft gray archival labels. Extremely restrained pure neutral palette."
+    },
+    {
+      "number": 40,
+      "title": "Сухая кисть",
+      "family": "mono",
+      "description": "Чёрная сухая кисть и белая волокнистая бумага",
+      "artDirection": "Black sumi dry-brush strokes on white handmade paper, one wide ragged horizontal brush shape behind a large black-white family photo, large airy Russian serif heading below and above alternately. Strong asymmetrical black ink masses at edges balanced by large empty paper fields; fine brush-rendered tree connects family portraits. No Asian script.",
+      "palette": [
+        "#f0eee5",
+        "#1f2520",
+        "#8b8d80"
+      ],
+      "batch": 2,
+      "file": "40.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Black sumi dry-brush strokes on white handmade paper, one wide ragged horizontal brush shape behind a large black-white family photo, large airy Russian serif heading below and above alternately. Strong asymmetrical black ink masses at edges balanced by large empty paper fields; fine brush-rendered tree connects family portraits. No Asian script."
+    },
+    {
+      "number": 41,
+      "title": "Терракотовый край",
+      "family": "accent",
+      "description": "Почти ЧБ-композиция с кирпичной бумажной кромкой",
+      "artDirection": "At least 90 percent gray-white documentary collage, one deep dusty terracotta torn-paper edge running down far left, large split serif heading top right, central overlapping monochrome snapshots, broad pale paper chapters. Tactile rough deckle edges and tiny terracotta underlines, no bright red or political symbols.",
+      "palette": [
+        "#e5e1d5",
+        "#985d4b",
+        "#30352d"
+      ],
+      "batch": 2,
+      "file": "41.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: At least 90 percent gray-white documentary collage, one deep dusty terracotta torn-paper edge running down far left, large split serif heading top right, central overlapping monochrome snapshots, broad pale paper chapters. Tactile rough deckle edges and tiny terracotta underlines, no bright red or political symbols."
+    },
+    {
+      "number": 42,
+      "title": "Зелёные чернила",
+      "family": "accent",
+      "description": "Бутылочно-зелёная печать на старой бумаге",
+      "artDirection": "Dark bottle-green letterpress ink on antique yellowed paper, broad engraved village scene along hero base, black-white family photograph framed by a restrained green double-rule near center, large editorial serif title to left. Lower sections mix calm cream pages and dark muted green print bands. Only subdued green and paper tones.",
+      "palette": [
+        "#ddd1ac",
+        "#314f40",
+        "#292f27"
+      ],
+      "batch": 2,
+      "file": "42.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Dark bottle-green letterpress ink on antique yellowed paper, broad engraved village scene along hero base, black-white family photograph framed by a restrained green double-rule near center, large editorial serif title to left. Lower sections mix calm cream pages and dark muted green print bands. Only subdued green and paper tones."
+    },
+    {
+      "number": 43,
+      "title": "Индиго и лён",
+      "family": "accent",
+      "description": "Льняные поля и приглушённый индиго",
+      "artDirection": "Deep muted indigo ink, gray linen background, ivory paper chapter sheets with tiny indigo stitched seams along one side. A large square black-white family photo at left and strong serif title on right, lower family tree laid out like a restrained textile pattern with square portrait cards. No embroidery floral overload.",
+      "palette": [
+        "#bdbdaf",
+        "#394b62",
+        "#e3dfcf"
+      ],
+      "batch": 2,
+      "file": "43.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Deep muted indigo ink, gray linen background, ivory paper chapter sheets with tiny indigo stitched seams along one side. A large square black-white family photo at left and strong serif title on right, lower family tree laid out like a restrained textile pattern with square portrait cards. No embroidery floral overload."
+    },
+    {
+      "number": 44,
+      "title": "Пыльная роза",
+      "family": "accent",
+      "description": "Тёмная пыльная роза и полупрозрачные страницы",
+      "artDirection": "Dusky rose-gray tissue paper over warm ivory with deep dried-burgundy serif text, mostly monochrome family photographs in wide overlapping translucent frames. Main title centered on empty upper tissue field; one large landscape photo below, a single dried dark rose petal tucked at far edge. Quiet memorial mood, not romantic gift or wedding.",
+      "palette": [
+        "#d4beb3",
+        "#694b4c",
+        "#eee4d4"
+      ],
+      "batch": 2,
+      "file": "44.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Dusky rose-gray tissue paper over warm ivory with deep dried-burgundy serif text, mostly monochrome family photographs in wide overlapping translucent frames. Main title centered on empty upper tissue field; one large landscape photo below, a single dried dark rose petal tucked at far edge. Quiet memorial mood, not romantic gift or wedding."
+    },
+    {
+      "number": 45,
+      "title": "Балтийский архив",
+      "family": "accent",
+      "description": "Сланцево-синий, соль и светлый архив",
+      "artDirection": "Slate-sea-blue screenprint behind grainy black-white family photos, salt-white rough paper, a faded engraved shoreline line at bottom of hero. An exceptionally large left aligned serif heading occupies two thirds, one narrow portrait on right. Lower page alternates slate blue and cream document panels, cool restrained archive atmosphere.",
+      "palette": [
+        "#c4cecb",
+        "#4e6872",
+        "#e8e4d6"
+      ],
+      "batch": 2,
+      "file": "45.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Slate-sea-blue screenprint behind grainy black-white family photos, salt-white rough paper, a faded engraved shoreline line at bottom of hero. An exceptionally large left aligned serif heading occupies two thirds, one narrow portrait on right. Lower page alternates slate blue and cream document panels, cool restrained archive atmosphere."
+    },
+    {
+      "number": 46,
+      "title": "Табачная бумага",
+      "family": "accent",
+      "description": "Глубокая коричневая бумага и чёрные фотографии",
+      "artDirection": "Muted tobacco-brown archival paper with dark edges, almost black monochrome family photos, cream pasted document sheet hosting the large serif title. Asymmetric hero with a broad family snapshot across lower half and a tiny dated letter above. Lower sections use warm black and rough tan paper; no orange saturation.",
+      "palette": [
+        "#927858",
+        "#e0d1ad",
+        "#2b2b22"
+      ],
+      "batch": 2,
+      "file": "46.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Muted tobacco-brown archival paper with dark edges, almost black monochrome family photos, cream pasted document sheet hosting the large serif title. Asymmetric hero with a broad family snapshot across lower half and a tiny dated letter above. Lower sections use warm black and rough tan paper; no orange saturation."
+    },
+    {
+      "number": 47,
+      "title": "Ночная почта",
+      "family": "accent",
+      "description": "Ночной синий фон, письма и бледные марки",
+      "artDirection": "Very dark desaturated navy paper background with pale cream opened letters and gray-blue stamps, one black-white family photograph tucked into a large envelope on right, prominent ivory serif headline left. Lower pages resemble correspondence illuminated softly on midnight paper. Matte tactile archive, no glowing effects or outer-space motifs.",
+      "palette": [
+        "#222f3a",
+        "#d8cdae",
+        "#697b87"
+      ],
+      "batch": 2,
+      "file": "47.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Very dark desaturated navy paper background with pale cream opened letters and gray-blue stamps, one black-white family photograph tucked into a large envelope on right, prominent ivory serif headline left. Lower pages resemble correspondence illuminated softly on midnight paper. Matte tactile archive, no glowing effects or outer-space motifs."
+    },
+    {
+      "number": 48,
+      "title": "Домашний киноархив",
+      "family": "accent",
+      "description": "Выцветшая коричневая плёнка и архивные титры",
+      "artDirection": "Vintage home-movie archive aesthetic, almost monochrome tobacco-gray film stills on cream paper, one wide grainy family image in film perforation border, oversized dark serif headline under it like a film intertitle. Deep faded brown bands divide biography and family tree; no play button or non-working video controls. Quiet cinematic memory.",
+      "palette": [
+        "#d4c6ab",
+        "#5b5141",
+        "#222821"
+      ],
+      "batch": 2,
+      "file": "48.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Vintage home-movie archive aesthetic, almost monochrome tobacco-gray film stills on cream paper, one wide grainy family image in film perforation border, oversized dark serif headline under it like a film intertitle. Deep faded brown bands divide biography and family tree; no play button or non-working video controls. Quiet cinematic memory."
+    },
+    {
+      "number": 49,
+      "title": "Музей в коробке",
+      "family": "accent",
+      "description": "Тёмная архивная коробка и светлые карточки",
+      "artDirection": "An archival shadow-box grid translated into a FLAT website: deep muted warm brown paper ground, large ivory labels and three monochrome family photo mounts with gentle inset shadows. Upper hero title on one large blank cream label at left, photo collection at right, lower stories as neatly nested archive drawers. No room or physical product perspective.",
+      "palette": [
+        "#4a4439",
+        "#c6baa0",
+        "#f0e7d5"
+      ],
+      "batch": 2,
+      "file": "49.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: An archival shadow-box grid translated into a FLAT website: deep muted warm brown paper ground, large ivory labels and three monochrome family photo mounts with gentle inset shadows. Upper hero title on one large blank cream label at left, photo collection at right, lower stories as neatly nested archive drawers. No room or physical product perspective."
+    },
+    {
+      "number": 50,
+      "title": "Пепел и охра",
+      "family": "accent",
+      "description": "Угольный архив с едва заметной старой охрой",
+      "artDirection": "Nearly monochrome ash-gray and charcoal paper, one broad light-gray torn sheet carrying oversized dark serif headline, moody monochrome family panorama below. Tiny desaturated ochre pencil marks and a fine ochre line through family-tree nodes are the only color, under 3 percent of page. Restrained expressive editorial finale, no gold shine, no luxury styling.",
+      "palette": [
+        "#b9b9ae",
+        "#2f3830",
+        "#a08a52"
+      ],
+      "batch": 2,
+      "file": "50.png",
+      "status": "generated",
+      "prompt": "Create ONE complete tall full-page Russian memorial website concept for project «Летопись», front-on crisp flat website screenshot, portrait aspect ratio 1:2, 1024x2048 preferred. This is a distinct design direction in an analog paper/photo archive family. Textured paper, black-white fictional family photography, refined Literata-like large serif Russian headings, quiet respectful mood. Redesign the entire page: header «Летопись» and small navigation; hero with heading «Память, которую можно открыть» plus button «Посмотреть пример»; a clearly marked «Демонстрационный пример» for fictional «Николай Соколов» with portrait and brief life chapters; compact family tree with a few square portraits; short «Как это работает» three-step band; a small footer «Сохраним историю вместе». Use only a handful of readable headings and short lines, large photos and considered whitespace. If pricing is included, exactly «Страница памяти 3 990 ₽», «История жизни 7 900 ₽», «Семейное древо от 14 900 ₽», marked «Тестовые цены». Invented illustrative people and documents only. No testimonials, no sales metrics, no urgency, no discounts, no celebrity likeness, no political content. No arrows, no circular icon badges, no browser chrome, no concept numbering or external presentation frame. This image must show one cohesive entire landing page, not a collage of different website alternatives. SPECIFIC UNIQUE COMPOSITION AND PALETTE: Nearly monochrome ash-gray and charcoal paper, one broad light-gray torn sheet carrying oversized dark serif headline, moody monochrome family panorama below. Tiny desaturated ochre pencil marks and a fine ochre line through family-tree nodes are the only color, under 3 percent of page. Restrained expressive editorial finale, no gold shine, no luxury styling."
+    }
+  ]
+}

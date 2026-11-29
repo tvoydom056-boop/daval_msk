@@ -1,0 +1,512 @@
+{
+  "date": "2026-11-29T14:09:45.518177+04:00",
+  "status": "STATIC_AND_HTTP_PASS",
+  "browser_execution": "Root performs separate live CUA checks.",
+  "head": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "branch": "site/album-art-redesign",
+  "category": "Повод: 50 разных концепций",
+  "category_count": 50,
+  "subset_category": "Повод: новые спокойные 31-50",
+  "subset_count": 20,
+  "subset_exactly_manifest_numbers_31_50": true,
+  "files": [
+    {
+      "file": "01-swiss-photojournal.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1895615,
+      "sha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6"
+    },
+    {
+      "file": "02-midnight-cinema.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2040104,
+      "sha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12"
+    },
+    {
+      "file": "03-fashion-editorial.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2015316,
+      "sha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008"
+    },
+    {
+      "file": "04-geometric-modernism.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1872854,
+      "sha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f"
+    },
+    {
+      "file": "05-living-garden.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2062753,
+      "sha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760"
+    },
+    {
+      "file": "06-comic-story.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2513316,
+      "sha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1"
+    },
+    {
+      "file": "07-memory-map.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2394229,
+      "sha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6"
+    },
+    {
+      "file": "08-soft-3d.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2056438,
+      "sha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2"
+    },
+    {
+      "file": "09-ceramic-mosaic.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2563967,
+      "sha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110"
+    },
+    {
+      "file": "10-message-story.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2013969,
+      "sha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc"
+    },
+    {
+      "file": "11-blueprint-house.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2045766,
+      "sha256": "3650e0f56197eb1254819e8ad6d4f2e98067409abe36107652e0026adf225759"
+    },
+    {
+      "file": "12-magnetic-board.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2186006,
+      "sha256": "c5ec4effe55968936d990d3d48634dbd92c6e8d72fad9ceda5c535e99ee55157"
+    },
+    {
+      "file": "13-stained-glass.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2238783,
+      "sha256": "8c4358307e6ece05124dbf67cbe0940b9ce40ca1c8fa4817911d1f9fc57f448c"
+    },
+    {
+      "file": "14-postal-stamp.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2023579,
+      "sha256": "c5e080d5a694e0401e46848fc6bd10d6eceb612e04edbf6b89d5fd2a5196c4da"
+    },
+    {
+      "file": "15-amber-terminal.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2213552,
+      "sha256": "b856c7dc882c46d8139ead4722ea9a202c25342f9695e299b5a708423928731b"
+    },
+    {
+      "file": "16-linocut.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2778992,
+      "sha256": "6432f8aa906b8675b452122a3a423b9f89cde3effed549b27a9f9c26baac5175"
+    },
+    {
+      "file": "17-varsity-team.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2146718,
+      "sha256": "d4557f965c6f2b9e9e34be665a4336b3ed7ab2e4860ff29a29e424b32725ae93"
+    },
+    {
+      "file": "18-isometric-studio.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1828920,
+      "sha256": "10460c88107e5ccf80b8bf26ea5b51c37b52372fa9e716de28efe0a21e50d903"
+    },
+    {
+      "file": "19-velvet-foil.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2126997,
+      "sha256": "0023e4042c0b40ee97d191b427a76a7288f6ae7cc09236821852b1b801dc07aa"
+    },
+    {
+      "file": "20-pixel-adventure.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2287979,
+      "sha256": "8a054a3f82a0eb34d0a41d0ca4cfd6b3b2d7691c6fe5e922ba8b6d72aa63913e"
+    },
+    {
+      "file": "21-photo-lab.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2020145,
+      "sha256": "6429b842301703405521dbed619f0377c2847cdcefe779be824f88a839ca1281"
+    },
+    {
+      "file": "22-glass-prism.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1918113,
+      "sha256": "33d73d2b964465b7bd7574736e96171e70900fcbb70037955c181d5797a6aed4"
+    },
+    {
+      "file": "23-meaning-builder.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1866168,
+      "sha256": "70ee0f290c96ecbb48c880dc8516aadddcb1087e262cb56b2970f327fd27d158"
+    },
+    {
+      "file": "24-memory-calendar.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1615697,
+      "sha256": "c0cfefc54488c92b146146c023b599e13c309999f713af07c541ba510774204f"
+    },
+    {
+      "file": "25-coastal-lighthouse.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1939164,
+      "sha256": "2f12a1ef45de78ebd22cd4033dc08733e9eda71c378d079d9ccc04900e2cc811"
+    },
+    {
+      "file": "26-surreal-door.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2122246,
+      "sha256": "37b68232d6ae658c2a56bf1cf93d163033eb9198ddbc5241d1c8f8ffc811ec03"
+    },
+    {
+      "file": "27-photo-booth.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2093464,
+      "sha256": "3093cd0d697888882434b09145c3dca69a69d4bd1255e095fe03b745ee7f48d6"
+    },
+    {
+      "file": "28-concrete-brutalism.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2479841,
+      "sha256": "95bca03f5406fc04a5ac15295c12c4f35176a126fbda895e60974c0763fb0995"
+    },
+    {
+      "file": "29-optical-fold.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1890864,
+      "sha256": "2887be193fe26402f9531ccfad755347fe2c8fe996997d36b2cfd1ee748d1705"
+    },
+    {
+      "file": "30-star-map.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1899038,
+      "sha256": "a3d44fa8754dd8da3924bcc7ba92fa5b1d027a10900b049249cd1c74ec4fd177"
+    },
+    {
+      "file": "31-word-portrait.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1586282,
+      "sha256": "c92c69dde977eecbbc8d60baacef58ec966c68fffd969cf4ee349e62e5b2d370"
+    },
+    {
+      "file": "32-recipe-of-closeness.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2027577,
+      "sha256": "e820e67e5ad9aae7ef8c9846c77f25b2a56ccc217b5c4b2f6b9dadf5bacfcda4"
+    },
+    {
+      "file": "33-personal-dictionary.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1869328,
+      "sha256": "c26b807c14f32acda5ef10254ad53a7ee2b77ba61777a3a7a216fa07b46d57d5"
+    },
+    {
+      "file": "34-inner-weather.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1849597,
+      "sha256": "f00bb667fd9c454c27271cf2ff7805ad0b20cf3919e30adba1926b0d85ecac56"
+    },
+    {
+      "file": "35-geology-of-time.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1800283,
+      "sha256": "fa9a9ae5ee371f1229f9755efead3315988d5d3caaef4538d8666f992984f183"
+    },
+    {
+      "file": "36-gallery-of-shadows.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1992462,
+      "sha256": "40bdcd6d4c40fe3145ca6d8a84e9024789eaded96a36751c10e3ea7b99818be2"
+    },
+    {
+      "file": "37-space-age.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2068139,
+      "sha256": "599f222a7f6c47c31f13f236dcf37ae8076748d8b58b2fb5b333ced4a02efcaa"
+    },
+    {
+      "file": "38-light-writing.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2034334,
+      "sha256": "8d269c9b593cd583c13b38eca0abfa51a6e4ef602756e3a5e6018d712cfefa8f"
+    },
+    {
+      "file": "39-wood-inlay.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2379915,
+      "sha256": "b5c9c08d19281849c8f69f8dbe762cfb2d2b80baffad0f4bff9b34a7ae84d810"
+    },
+    {
+      "file": "40-graphite-portrait.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2352833,
+      "sha256": "edcd17c67eca907f729910e6b38f3042ab8298ef20decda0e17fa4d6af8d51cc"
+    },
+    {
+      "file": "41-warm-trace.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1998008,
+      "sha256": "70b9040aa7e28cbf1ab36a82bac22cda9b9ec79624cb8c60222574de1e2c987b"
+    },
+    {
+      "file": "42-receipt-of-small-things.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2101216,
+      "sha256": "69152d348a46fa2f29b6151abab531b19a6efefcfa46fa9182c417a07fe3e9ff"
+    },
+    {
+      "file": "43-personal-web.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1638189,
+      "sha256": "b724707b3b17aecc60f040aa730c62136975ec290a383becdb84acd7bf2732bd"
+    },
+    {
+      "file": "44-shared-space.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1765300,
+      "sha256": "04a0ba080a8f6c2764f351df534a7ec5c408777ea209e7e36a8532f9cdf46681"
+    },
+    {
+      "file": "45-time-workshop.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1911361,
+      "sha256": "ddab34f7f986d39e5d716db31a9bd6f55992600b6165598c2a017beaccc718aa"
+    },
+    {
+      "file": "46-move-towards.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1971924,
+      "sha256": "236d74cd34eacceb982fdf78075b70333eda413caca01ce1328e3843552fbdb7"
+    },
+    {
+      "file": "47-sand-relief.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2168270,
+      "sha256": "fbc22a92386b6a4e11593675e83eadd00819c11d600eb117576ef159a5dacfff"
+    },
+    {
+      "file": "48-frosted-light.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2265692,
+      "sha256": "11fafde3c1c6a7556a812ea464e0c4886f550c4d8db2f57fc39c126e80083de5"
+    },
+    {
+      "file": "49-wax-pastel.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 2223762,
+      "sha256": "8c715c2501b670992c3c9b48f3bafa642d652d6f4fdca25931b2a5c74a668411"
+    },
+    {
+      "file": "50-two-perspectives.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "bytes": 1998377,
+      "sha256": "7695b6275b9df2da21b3235eec6390998d8dd74c7f2036dbf1026f11e836c69e"
+    }
+  ],
+  "other_categories": [
+    {
+      "category": "Повод: мягкие акценты",
+      "count": 5,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "df55d20a3831281e6c8c2b4a2865552b3689612fc642bbb2cd07b5bf8474ae21"
+    },
+    {
+      "category": "Яркие без аудио",
+      "count": 5,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "3351518cc3969216f0732f12a2f946ecd0dc31255dc1497faaaa846570907905"
+    },
+    {
+      "category": "Новые стилистики",
+      "count": 8,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "d8e8a7afab37cb866a5fb39d9a6858e31801b191dda85ff5c1dc892459fd0ca0"
+    },
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    },
+    {
+      "category": "Летопись: бумажные концепты",
+      "count": 3,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "c29c00b78d0f5fb540a64afea5714c30c08a96e78d5f6d09836fac6d1cfb2a10"
+    },
+    {
+      "category": "Летопись: 30 стилистик",
+      "count": 30,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "4f171e43ff5e46c5f74df2176b3f407990357f9121596a9d8be94cab9feaaf42"
+    },
+    {
+      "category": "Летопись: ещё 20 стилистик",
+      "count": 20,
+      "records_equal_to_previous_generator_on_current_sources": true,
+      "baseline_sha_match": true,
+      "sha256": "83d61586f327275240cf741a22748c5fe911fbd001c4d3dbc287a2a67c8b4b1a"
+    }
+  ],
+  "routes": [
+    {
+      "view": "povod-ten-directions",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-directions",
+      "http": 200,
+      "served_exact_current_html": true
+    },
+    {
+      "view": "povod-calm-new",
+      "http": 200,
+      "served_exact_current_html": true
+    }
+  ],
+  "unique_sha256": 50,
+  "original_manifest_entries_unchanged": true,
+  "original_files_unchanged": true,
+  "original_catalog_records_unchanged_except_category_name": true,
+  "existing_css_unchanged": true,
+  "python_syntax": "PASS",
+  "generator_sha256": "a0493b3d91377dd361baf2e3149ef790bb848b74e2182381973fc7f9ec735325",
+  "javascript_syntax": "PASS",
+  "legacy_alias_and_subset_routing": "PASS"
+}

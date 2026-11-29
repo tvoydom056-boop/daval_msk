@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-29T03:11:22.408701+04:00",
+  "status": "STATIC_AND_HTTP_PASS",
+  "browser_execution": "Root performs separate live CUA checks.",
+  "files": [
+    {
+      "file": "01-swiss-photojournal.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6"
+    },
+    {
+      "file": "02-midnight-cinema.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12"
+    },
+    {
+      "file": "03-fashion-editorial.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008"
+    },
+    {
+      "file": "04-geometric-modernism.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f"
+    },
+    {
+      "file": "05-living-garden.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760"
+    },
+    {
+      "file": "06-comic-story.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1"
+    },
+    {
+      "file": "07-memory-map.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6"
+    },
+    {
+      "file": "08-soft-3d.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2"
+    },
+    {
+      "file": "09-ceramic-mosaic.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110"
+    },
+    {
+      "file": "10-message-story.png",
+      "http": 200,
+      "width": 887,
+      "height": 1774,
+      "sha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc"
+    }
+  ],
+  "prior_categories": [
+    {
+      "category": "Повод: мягкие акценты",
+      "count": 5,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "df55d20a3831281e6c8c2b4a2865552b3689612fc642bbb2cd07b5bf8474ae21"
+    },
+    {
+      "category": "Яркие без аудио",
+      "count": 5,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "3351518cc3969216f0732f12a2f946ecd0dc31255dc1497faaaa846570907905"
+    },
+    {
+      "category": "Новые стилистики",
+      "count": 8,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "d8e8a7afab37cb866a5fb39d9a6858e31801b191dda85ff5c1dc892459fd0ca0"
+    },
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "records_equal_to_original_generator_on_current_sources": true,
+      "baseline_unchanged": true,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    }
+  ],
+  "image_size_note": "Actual generated images are 887x1774, displayed at natural aspect ratio.",
+  "new_category_count": 10,
+  "unique_sha256": 10,
+  "parallel_paper_category_preserved": {
+    "count": 3,
+    "records_equal": true
+  },
+  "generator_sha256": "bd010adf3f4645306b5e63d7615c31b97f3ce9f97f2a96fbf6fdce45a442f285",
+  "python_syntax": "PASS",
+  "javascript_syntax": "PASS"
+}

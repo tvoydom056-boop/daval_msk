@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "tool": "CUA, fresh local gallery build",
+  "url": "http://127.0.0.1:8794/?view=letopis-panel-five#grid",
+  "cards": 5,
+  "order": [
+    51,
+    52,
+    53,
+    54,
+    55
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "columns": 2,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "columns": 1,
+      "overflow": false
+    }
+  ],
+  "fullPortraitRatio": 1.5,
+  "search": {
+    "query": "Синий район",
+    "matches": 1,
+    "cleared": 5
+  },
+  "modal": {
+    "originalWidths": [
+      1024,
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "forwardWrap": "55->51",
+    "backwardWrap": "51->55",
+    "escapeCloses": true,
+    "focusRestored": true,
+    "mobileWidth": 360,
+    "mobileViewport": 375
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "viewportReset": true,
+  "deliveryTabMarked": true,
+  "limitations": "Static raster mockups. Product sites/backend/pricing/PDF unchanged and not retested."
+}

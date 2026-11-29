@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29",
+  "checkedAtUtc": "2026-11-28T23:01:19.415Z",
+  "scope": "File integrity, local resource references and JavaScript data consistency. No browser automation.",
+  "status": "PASS",
+  "checks": [
+    "50 generated concepts",
+    "Exact 01-50 sequence",
+    "First series has 30 concepts",
+    "Second series has 20 concepts",
+    "Monochrome and neutral concepts form majority",
+    "Exactly 50 PNG files and no transfer files",
+    "All 50 PNGs match recorded dimensions and SHA-256",
+    "Gallery data matches manifest",
+    "Unique HTML IDs",
+    "All gallery element references exist",
+    "Static resources and anchors resolve locally",
+    "No long dashes or personal absolute paths in source files"
+  ],
+  "images": 50,
+  "uniqueImages": 50,
+  "series": [
+    30,
+    20
+  ],
+  "monochromeAndNeutral": 29,
+  "mutedAccent": 21,
+  "imageBytes": 153003581,
+  "browser": "NOT RUN: local preview permission declined",
+  "sourceHashes": {
+    "index.html": "e9f5889fb7afab4d8e75c59c5b534bf6ead23f1985e2f4a7a56c188d0bcf9e6c",
+    "styles.css": "59ec9d5d82af42bd26840026aaafcc84dd2d2ae9c8b3d3be1bd4ec5ca184831b",
+    "gallery.js": "f6864ccd5ea01889672ae99ef8509eb31aa50e13838f8a18dc676005e419f527",
+    "concepts.js": "b78e78b08cba2872f46a5f74caad954bc20d6f1004e6cdde761cb4be63bf1281",
+    "manifest.json": "1f47a235ad2a4dae4f3e3e323e74af6684081fd1c7a83884d66f0b1885cd07e9",
+    "update-manifest.mjs": "5a9b2d56854a2bfe5a648f801fa28ccd34f7055f8a2da3dca74657537598cd6f",
+    "verify.mjs": "69f8ea5fc89a2d0429fd176255a0dd84838c5e9253914c3fccf97b95b6b3df2c"
+  }
+}

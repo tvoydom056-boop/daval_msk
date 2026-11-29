@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "method": "CUA live in-app browser",
+  "url": "http://127.0.0.1:8794/?view=occasion-styles#grid",
+  "scope": "Local image gallery; eight static website concept PNGs",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "cards": 8,
+      "columns": 2,
+      "scrollWidth": 1425,
+      "overflow": false,
+      "allImageNaturalSizes": [
+        1024,
+        1536
+      ],
+      "objectFit": "contain"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "columns": 1,
+      "scrollWidth": 360,
+      "overflow": false
+    }
+  ],
+  "checks": {
+    "searchNewYearReturns1": true,
+    "clearSearchReturns8": true,
+    "all8ModalImagesVisited": true,
+    "wrapFrom8To1": true,
+    "escapeCloses": true,
+    "focusRestoredTo08Figure": true,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "viewportReset": true,
+    "tabMarkedDeliverable": true
+  },
+  "visualReview": {
+    "all8FullImagesViewed": true,
+    "desktopGalleryViewed": true,
+    "mobileNewYearEnlargementViewed": true
+  },
+  "limitations": [
+    "No standalone Playwright run; CUA used for actual browser checks",
+    "No implemented audio/navigation inside PNGs",
+    "Generated illustrative dates and body copy need editorial preparation before real implementation"
+  ]
+}

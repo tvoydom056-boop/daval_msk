@@ -1,0 +1,713 @@
+{
+  "date": "2026-11-28",
+  "mode": "Built-in image_gen, one generation call per variant",
+  "intent": "36 new static book-spread concepts, three per user-selected family",
+  "prioritySourceConcepts": [
+    1,
+    2,
+    7
+  ],
+  "selectedSources": [
+    1,
+    2,
+    7,
+    4,
+    5,
+    10,
+    11,
+    12,
+    15,
+    16,
+    19,
+    20
+  ],
+  "variants": [
+    {
+      "number": 21,
+      "title": "Солнечное детство",
+      "file": "21-sunny-childhood.png",
+      "sourceConcept": 1,
+      "sourceTitle": "Детство от руки",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. Butter-yellow and warm ivory paper with terracotta crayon marks. LEFT: an oversized candid mother-and-child photograph is cropped flush to the lower and outside page edges, upper field has uneven child-drawn rays and the exact heading 'Солнечное детство'. RIGHT: three small photographs sit inside distinct torn paper windows in a low diagonal, surrounded by one broad hand-painted ochre hill and tiny blue wax flower stems. Include one paper-cut child silhouette near the outside lower margin, far from the gutter. The entire composition should feel like a child's sunny drawing surrounding real prints, not a row of tilted Polaroids. No lavender page and no pasted title label.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/01-detstvo-ot-ruki.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "764773694acc20c8dbad93f6fb92439c8d157b330831c9c0ad3780a0694558e6",
+      "bytes": 3058431
+    },
+    {
+      "number": 22,
+      "title": "Наши маленькие открытия",
+      "file": "22-little-discoveries.png",
+      "sourceConcept": 1,
+      "sourceTitle": "Детство от руки",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A pale pistachio-and-cream child's discovery notebook, thin warm grey ruled lines and pink/red pencil annotations. LEFT: two mismatched photograph windows are drawn in thick uneven coloured pencil, one upright child portrait and one small messy-hands detail. RIGHT: a big family play photograph sits low, with a broad childlike handmade ruler line and tiny illustrated discoveries (a leaf, a mitten, a simple snail) along the upper margin. One small folded ruled insert overlaps only the photo's white bottom border. Exact title 'Наши маленькие открытия'. A playful coherent pencil/ruled-paper system, no crayon sun/cat trio, no starry blue page. A red cloth spine and visible ivory page block.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/01-detstvo-ot-ruki.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "fecfe5b7e2e6f7c2cfba484885b67634c70da5781b1518133cd787dd3e90ffb3",
+      "bytes": 3042644
+    },
+    {
+      "number": 23,
+      "title": "Акварельные дни",
+      "file": "23-watercolour-days.png",
+      "sourceConcept": 1,
+      "sourceTitle": "Детство от руки",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. Warm white cotton rag paper, airy blush, apricot and pale sage gouache washes, a linen-peach binding. LEFT: a wide quiet family picnic photo occupies the upper two-thirds with an irregular painted translucent peach frame; beneath it, a child's original-looking broad brush drawing of a garden. RIGHT: one large upright laughing toddler photo and two small family detail images in soft scalloped paper apertures of different scale, placed asymmetrically. Exact heading 'Акварельные дни' written in a relaxed dark green pencil. A few uneven child-painted flowers are integrated with the washes, not pasted clipart. Soft fresh daylight and tactile clean paper, no artificial archive ageing, no lavender scrapbook or tape strip over every photo.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/01-detstvo-ot-ruki.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "3f2e8733d185beafb48e38c9bdd6880958a40a7dc1c3b167274806c97c4995ef",
+      "bytes": 2967057
+    },
+    {
+      "number": 24,
+      "title": "Лето во дворе",
+      "file": "24-courtyard-summer.png",
+      "sourceConcept": 2,
+      "sourceTitle": "Дом из вырезок",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A warm 1990s courtyard scrapbook in sun-faded peach, cream and faded sage, subtle old colour-photo grain. LEFT: one large scissor-cut photographic group of siblings and a parent with an ivory paper halo sits over a broad flat peach paper shape; add a small separate family snapshot in the top outside corner. RIGHT: a nearly full-page candid photograph of a family summer yard is partially framed by two small white-bordered prints at the bottom and a thin handwritten paper ribbon. Exact heading 'Лето во дворе', small caption 'до темноты гуляли вместе'. Clear affectionate domestic realism, visible imperfect scissors and fine shadows. Avoid duplicating the red-curtain reference, the ball pose or a wall of rectangles.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/02-dom-iz-vyrezok.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-34-seaside-couple-snapshot.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "a0cb3a4fd3dd0eccce16b2328b325a7466da05c2e47f241e7195d4ac0e7485c0",
+      "bytes": 3194516
+    },
+    {
+      "number": 25,
+      "title": "Домашнее кино",
+      "file": "25-home-movie.png",
+      "sourceConcept": 2,
+      "sourceTitle": "Дом из вырезок",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. An intimate faded burgundy-and-biscuit memory book with cinematic analog photographs and white scissor-cut contours. LEFT: one wide full-bleed candid domestic scene anchors the lower half; across its cream upper area sit two separately cut photographic figures (mother and child), each with a thin creamy halo and softly cast shadow. RIGHT: a large landscape family photograph is placed high and toward the outside edge, and a narrow sequence of three small contact-like colour snapshots forms a strip below. Exact modest serif title 'Домашнее кино', tiny handwritten caption 'так мы жили'. Film-grain warmth and simple white pencil lines guide the eye. No film-player UI, no red-curtain recreation, no giant heading, no star stickers.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/02-dom-iz-vyrezok.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-43-parents-wedding-memory.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "775d7bf0ad125aacc7231dd54106489e74fc30f442a7d0530ddb57c81e9274a1",
+      "bytes": 3231363
+    },
+    {
+      "number": 26,
+      "title": "Бумажные родственники",
+      "file": "26-paper-relatives.png",
+      "sourceConcept": 2,
+      "sourceTitle": "Дом из вырезок",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A sophisticated playful PAPER-CUT FAMILY COLLAGE, warm mustard, oatmeal, faded sky blue and brick-red checked fabric fragments. LEFT: a large full-body photographic cutout of a grandmother and granddaughter with broad ivory paper edging stands over a simple cut-paper bench shape; both remain fully photographic. RIGHT: two smaller family cutout groups are arranged on different levels with one rectangular little archive photograph in an inset cream window. A few fabric patches connect the shapes as backgrounds only; never put a patch across a face or distort anatomy. Exact handwritten title 'Бумажные родственники', tiny caption 'каждый со своим характером'. Clean warm contemporary folk-collage, no cartoon faces, no cluttered retro room background, no copied figures from the parent reference.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/02-dom-iz-vyrezok.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "dd90e15708acc1be662b1d77dd93cb4caf8fa3547944cd71f4ab0c3a56eda640",
+      "bytes": 3542600
+    },
+    {
+      "number": 27,
+      "title": "Под одним небом",
+      "file": "27-under-one-sky.png",
+      "sourceConcept": 7,
+      "sourceTitle": "Звёздное детство",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. Deep dusty indigo art paper, ivory soft-chalk handwriting, two muted red cut-paper stars and a broad cream moon-shaped paper cutout. LEFT: one black-and-white photographic child silhouette with a cream halo appears within an irregular large ivory paper moon, lower outside corner contains a tiny colour photo of family reading. RIGHT: one big horizontal candid evening family photograph is placed low, with two tiny square photos above as loose constellations, joined by only a thin chalk dotted line. Exact title 'Под одним небом', small caption 'вечером все дома'. Quiet luminous blue material, generous clear dark-blue space, tender nighttime feeling without a dark tech look. Keep the original starry scrapbook family recognizable while radically changing its two-page composition.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/07-zvezdnoe-detstvo.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "6ba2f66c6ffe1964e00cfad4a22ef0cfa459ce2c8afdde43faedbed705f3c765",
+      "bytes": 3330233
+    },
+    {
+      "number": 28,
+      "title": "Лоскутное небо",
+      "file": "28-patchwork-sky.png",
+      "sourceConcept": 7,
+      "sourceTitle": "Звёздное детство",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A light powder-blue DENIM-AND-COTTON childhood scrapbook, not the parent's saturated dark blue. Cream and soft ochre felt stars with visible tiny running stitches, one small brick-red gingham patch. LEFT: a large candid colour parent-and-child photo is sewn into an irregular denim mat, and a smaller cream-rimmed child cutout sits at the outer corner below. RIGHT: a broad pale fabric cloud carries two small rectangular prints and one elongated tiny photo strip; a single stitched constellation sits in otherwise open space. Exact embroidered-looking title 'Лоскутное небо'. Make blue cloth grain, soft chalk traces and sewn cut-paper/felt motifs the system; all human subjects remain photographs. No lifted tissue, no large crayon sun or repeated moon layout.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/07-zvezdnoe-detstvo.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "ab44931dfc49317cbcc52e0b12447d2c8311ddce8b54b6b8078bf84bad6afe29",
+      "bytes": 3672739
+    },
+    {
+      "number": 29,
+      "title": "Солнце на синем",
+      "file": "29-sun-on-blue.png",
+      "sourceConcept": 7,
+      "sourceTitle": "Звёздное детство",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A luminous muted cornflower-blue painted-paper spread, warm butter-yellow circular cut-paper sun, ivory handwritten chalk and a few tiny mismatched paper stars. LEFT: a very large off-centre sun disk forms a cream/yellow paper mat behind a freshly generated child photo cutout at play, with a small stitched-looking red gingham fabric accent near the margin. RIGHT: three white-bordered colour snapshots are set in a generous zigzag across the page, one wide family scene and two much smaller detail photos; curved chalk lines echo the sun but do not connect faces. Exact large relaxed title 'Солнце на синем', small caption 'впереди столько всего'. Happy, sunny, friendly to adults, a crafted photo album rather than a children's cartoon or a starry poster.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/07-zvezdnoe-detstvo.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "654fd383857adfeef20ae96bd75aad61bcf5bba4d8a743aec86586359988c4e5",
+      "bytes": 3220228
+    },
+    {
+      "number": 30,
+      "title": "Светлая фотолаборатория",
+      "file": "30-light-photolab.png",
+      "sourceConcept": 4,
+      "sourceTitle": "Коробка с фотографиями",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. Cream heavy uncoated pages, graphite ink and small ochre archive labels, shallow layered photo mats. LEFT: one big upright colour family portrait mounted deliberately low in a wide ivory mat, broad calm upper field for exact small serif heading 'Светлая фотолаборатория'. RIGHT: three smaller archive prints in a narrow stepped column toward the outside, and a wide empty cream field with just the short handwritten caption 'снимки из нашей коробки'. Vary old black-and-white and gently faded colour prints, keep corner holders tiny and real. Precise editorial hierarchy and tactile paper depth, clean but richly photographic; no tape collage, envelopes, confetti, decorative flowers or film-strip border.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/04-korobka-s-fotografiyami.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-43-parents-wedding-memory.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "84b2332165b87ad2f4e201b10e95635329c908560fe9fb5fbd4f1ac860692d48",
+      "bytes": 2927419
+    },
+    {
+      "number": 31,
+      "title": "Фотокоробка у камина",
+      "file": "31-fireside-photo-box.png",
+      "sourceConcept": 4,
+      "sourceTitle": "Коробка с фотографиями",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A deep warm cocoa-and-cream archival album with a shallow BOX-LIKE PHOTO WELL built into the right page. LEFT: a large horizontal family evening photograph near the top, one little archive portrait and a small cream pencilled label below. RIGHT: an elegant low rectangular kraft well inset into the page contains a fan of loose photographic prints; one print is partly lifted to show its creamy pencilled back without hiding the other main faces. The well and prints have believable low thickness, not a huge box placed on the table. Exact cream title 'Фотокоробка у камина', short note 'смотрели всей семьёй'. Warm domestic photo colours, dark velvety card and gently glowing cream prints; no star motifs, no lace, no literal fireplace outside the book.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/04-korobka-s-fotografiyami.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-43-parents-wedding-memory.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "4a491a13d452b92c5eed8aa92270c87e38bbfa5f8fec5b4a1230415435bc9ef9",
+      "bytes": 3082551
+    },
+    {
+      "number": 32,
+      "title": "Солнечный комод",
+      "file": "32-sunny-drawer.png",
+      "sourceConcept": 4,
+      "sourceTitle": "Коробка с фотографиями",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. Honey kraft, faded peach and olive paper in an ingenious paper-storage family album. LEFT: a broad deep cream paper pocket with a semicircular thumb notch holds three differently sized old family photos fanned upward, all photographed faces clear above the pocket; a tiny handwritten date on one border. RIGHT: one large near-square warm family portrait is framed by two thin pull-out paper photo tabs at the outside edge, one slightly extended, showing a small garden snapshot. Exact olive heading 'Солнечный комод'. The pocket and pull-tab architecture sets the page composition; little creases and layered edges create warmth. No generic scattered Polaroids, tissue interleaf, envelope closure or oversized title strip.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/04-korobka-s-fotografiyami.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "42473f38749ded9ee1a8b6590160877f0b6d73a14f35c6ba13f444648bcb5644",
+      "bytes": 3155609
+    },
+    {
+      "number": 33,
+      "title": "Письма на полях",
+      "file": "33-letters-in-margins.png",
+      "sourceConcept": 5,
+      "sourceTitle": "Письма из дома",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A literary family-letter album of warm ivory laid paper, soft wine-red ink and quiet elegant serif typography. LEFT: a beautiful large folded handwritten letter forms most of the page, with exact readable lines 'Помнишь наш дом?' and 'Там всегда ждали нас.' and one small candid photo placed carefully on the wide outer margin. RIGHT: one large upright affectionate portrait of an older family member, with a tiny folded cream note resting below its photo border and a small photo of grandchildren at its side. Exact book heading 'Письма на полях'. Use crease lines, laid-paper fibres and handwritten line rhythm for visual richness, with ample air, no brown envelope pocket, no floral doodle border, no long fake paragraphs.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/05-pisma-iz-doma.png",
+        "research/letopis-life-details-2026-11-28/generated/letopis-113-grandfather-storytime.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "bcf354fb3144b41ec69dac13088dbfc9b7eca0e96a64ef7261fb9842966ce57f",
+      "bytes": 3082914
+    },
+    {
+      "number": 34,
+      "title": "Почта тёплого дома",
+      "file": "34-warm-home-post.png",
+      "sourceConcept": 5,
+      "sourceTitle": "Письма из дома",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. Kraft, muted brick red, dusty pale blue and cream, a personal POSTAL COLLAGE rather than a recipe scrapbook. LEFT: two vertical strips of cream correspondence paper form a soft background, overlaid with two small candid family photographs and a single simple unaddressed round ink stamp mark. RIGHT: one very broad open kraft envelope has a wide horizontal family photograph emerging at a gentle angle; a small blue-paper folded insert and one tiny archive print sit beside it. Exact handwritten title 'Почта тёплого дома', small caption 'несколько слов от своих'. Restrained postal colour rhythm, layered papers of genuinely different textures, no real addresses, no copied postage trademarks or dense microtext. Gentle natural daylight, all main faces unobscured.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/05-pisma-iz-doma.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "6ed31b1404553fae72f72a2f78509dc07029eb866a37a9b7aa04debfdcd61d6d",
+      "bytes": 3227513
+    },
+    {
+      "number": 35,
+      "title": "Вечерние письма",
+      "file": "35-evening-letters.png",
+      "sourceConcept": 5,
+      "sourceTitle": "Письма из дома",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A quiet theatrical album of deep ink-blue mounting paper, one luminous milk-white letter, muted amber photo tones and a thin tobacco-coloured fabric ribbon. LEFT: a large unposed black-and-white family portrait nearly fills the page with just a broad ink-coloured bottom margin for exact cream title 'Вечерние письма'. RIGHT: a single open cream letter sits in the centre of a spacious dark page, exact short handwritten lines 'Я помню этот вечер.' and 'Как хорошо, что мы рядом.'; one small warm colour photo is tucked beside the lower paper edge. A slim fabric ribbon lightly connects the photograph and letter without covering text or faces. No envelope pocket, stars, busy stamps, fairy lights or table props. Realistic folds and a restrained lit-from-within feeling, tender and readable.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/05-pisma-iz-doma.png",
+        "research/letopis-life-details-2026-11-28/generated/letopis-113-grandfather-storytime.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "18a47becf425be212b41df810a30bfeb16750fd71864f0774314bd94a502649b",
+      "bytes": 3227810
+    },
+    {
+      "number": 36,
+      "title": "Побережье в развороте",
+      "file": "36-coast-spread.png",
+      "sourceConcept": 10,
+      "sourceTitle": "Путевые записки",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A sun-bleached coastal family photo book, warm white thick matte pages, sandy linen binding, faded sea-glass-blue fine pencil. LEFT: one breathtaking wide candid photo of a family at the sea takes nearly the whole page, with an unusually deep clean white lower photo border. RIGHT: two narrow panoramic travel photographs separated by a very generous quiet gap, plus a tiny folded cream diary slip in the outer lower corner. Exact small handwritten heading 'Побережье в развороте', short line 'ветер, море и мы'. The sense of travel comes from image scale, calm horizontal rhythms and tactile photo paper, with one almost invisible sand-coloured creased strip. No map backdrop, ticket collage or large overhead flap, no glossy travel-ad colour grade.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/10-putevye-zapiski.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-34-seaside-couple-snapshot.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "58a7e4bee3b7349aeb0f29db441fabb7c12c007b7177057cef99b4da09bd0062",
+      "bytes": 2945884
+    },
+    {
+      "number": 37,
+      "title": "Наш семейный атлас",
+      "file": "37-family-atlas.png",
+      "sourceConcept": 10,
+      "sourceTitle": "Путевые записки",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A hand-assembled family ATLAS in sandy cream, sage and restrained rust-red. A beautifully aged hand-drawn map is the actual page ground. LEFT: three small candid travel photos are mounted at distinct points along a thin pencil route, with two short tiny dates; the path never crosses a face. RIGHT: a wide folded photographic panorama of family by a coastal town opens as a gentle two-part gatefold above the page, revealing a smaller portrait and a cream location label beneath. Exact quiet heading 'Наш семейный атлас', small caption 'места, где мы были вместе'. A substantial cream page block, linen spine, precise shallow paper hinges and a believable folded map edge. No printed real brand logos, fabricated detailed itinerary paragraphs or generic scrapbook tape over every corner.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/10-putevye-zapiski.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-33-train-window-journey.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "20dde0bc8e8cbfd31dd832ed93b171a6deb3852358029a0c351763f3009c325b",
+      "bytes": 3345920
+    },
+    {
+      "number": 38,
+      "title": "Журнал одной поездки",
+      "file": "38-journey-magazine.png",
+      "sourceConcept": 10,
+      "sourceTitle": "Путевые записки",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. An elegant author-made travel MAGAZINE bound as a family album: clean cream matte pages, terracotta rules and dark forest-green type. LEFT: exact expressive editorial title 'Журнал одной поездки' over a wide atmospheric photograph of mother and child at a train window; a tiny date in generous margin. RIGHT: an asymmetrical editorial mosaic of one family portrait, one food detail and one street photograph, tied together by a narrow calm text column containing only 'Ехали медленно.' and 'Запомнили надолго.' The layout is graphic and precise with varied photograph crops, no arbitrary tilts; two thin paper inserts peek from the lower page block. Warm uncoated-paper tactility, soft daylight, emotionally inviting, no maps or tickets dominating, no fake dense article text.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/10-putevye-zapiski.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-33-train-window-journey.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "70d11a1b8c50937645ce7b27ccb270a221c6fc1e8ecfb8a32804b87678990acb",
+      "bytes": 3058519
+    },
+    {
+      "number": 39,
+      "title": "Льняная тишина",
+      "file": "39-linen-quiet.png",
+      "sourceConcept": 11,
+      "sourceTitle": "Ситцевая память",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A deeply tactile natural LINEN family book, cream, flax, warm pale brown and very restrained soft grey. LEFT: one large upright multigenerational candid portrait is sewn into an unusually wide linen window mat, with fine visible running stitches. RIGHT: two horizontal warm family photographs are offset with unequal spacing, a small embroidered date and one modest cream cotton label carrying exact heading 'Льняная тишина'. The main interest is the softly woven cloth grain, stitched apertures, generous negative space and photographic intimacy. Fabric-backed leaves still show a thin visible paper block and a functional sewn gutter. No floral fabric, gingham quilt, bright child doodles or visible kraft envelope. Clean and treasured, not a blank minimal sample.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/11-sittsevaya-pamyat.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "5d8551beff777f0d8e099431c322804edefd2459d1d750c5ad3e1bb95254b44b",
+      "bytes": 3831474
+    },
+    {
+      "number": 40,
+      "title": "Ситцевый двор",
+      "file": "40-calico-yard.png",
+      "sourceConcept": 11,
+      "sourceTitle": "Ситцевая память",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A family summer PATCHWORK book of faded tiny-floral calico, dusty rose, warm cream and olive cotton. LEFT: three differently scaled family photographs are integrated into an irregular hand-sewn patchwork of floral and plain cloth panels, never a rigid equal-size grid. RIGHT: one dominant candid family garden photograph lies above a broad soft floral fabric pocket; the upper edge of a small child snapshot peeks from the pocket. Exact small stitched label 'Ситцевый двор', tiny handwritten caption 'лето с нашими'. Visible delicate seam joins, different cloth weave, softly frayed swatch edges, natural shadows and a muted rose binding. Floral print stays tiny and understated, no lace, wedding bouquet, plastic buttons or repeated original gingham design.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/11-sittsevaya-pamyat.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "72cf91c73762b674dd9583d5f217703b689442fa32f06bbfcbc2fb276f260d2b",
+      "bytes": 3683501
+    },
+    {
+      "number": 41,
+      "title": "Мягкие силуэты",
+      "file": "41-soft-silhouettes.png",
+      "sourceConcept": 11,
+      "sourceTitle": "Ситцевая память",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. Milk cotton, muted caramel, faded powder-blue felt and cream stitched outlines. LEFT: one large carefully scissor-cut photographic family group is stitched over two broad simple cloth shapes, with a soft fabric halo and a small cream exact title label 'Мягкие силуэты'. RIGHT: one small rectangular family photograph in a plain linen mat occupies the top outer area; below it a child photo cutout, an empty little cotton pocket and a thin embroidered line create a genuinely different textile-collage composition. Humans remain photographic, soft felt shapes remain simple and tactile. A barely raised fabric tab and a little running stitch are the signature, no stars, moon, paper letters or floral quilt. Keep every face clear and all limbs plausible.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/11-sittsevaya-pamyat.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "54cb2792d74a17e1746a250209f5f0baed6031601167c8b6e26ba3bbcd446ca8",
+      "bytes": 3677620
+    },
+    {
+      "number": 42,
+      "title": "Синяя кухонная тетрадь",
+      "file": "42-blue-kitchen-notebook.png",
+      "sourceConcept": 12,
+      "sourceTitle": "Мамины рецепты",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A milk-white and muted cobalt handwritten kitchen notebook with butter-yellow paper accents. LEFT: a beautiful broad ruled recipe card is mounted vertically, exact heading 'Семейный пирог', three short ingredient lines 'яблоки', 'мука', 'как учила мама'; beside it a narrow vertical strip of three candid cooking-detail photographs, with tiny blue pen sketches of a whisk and cup in clear margins. RIGHT: one large warm photo of grandmother and grandchildren baking is mounted over a small patch of blue-check kitchen cotton; a shallow little recipe-card pocket occupies the lower outside corner. Exact book heading 'Синяя кухонная тетрадь'. Crisp fresh creamy paper, blue pen rhythm, honest warm photography, no old red gingham recreation or envelope of letters.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/12-maminy-retsepty.png",
+        "assets/stories/mothers-recipe/01-cooking.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "3f69b9e2adf3e276e41cabb17ebf803f2aaf441faac6010640fd639900da68c9",
+      "bytes": 3072391
+    },
+    {
+      "number": 43,
+      "title": "Том семейных рецептов",
+      "file": "43-heirloom-recipes.png",
+      "sourceConcept": 12,
+      "sourceTitle": "Мамины рецепты",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. An heirloom cooking book with olive linen binding, warm fibrous beige paper, burgundy and brown handwritten notes. LEFT: a deeply creased inherited recipe letter lies almost full-page, with exact heading 'Бабушкин пирог' and only the short handwritten lines 'делали вместе' and 'оставляли кусочек на утро'; two small overlapping little addendum notes in visibly different handwriting. RIGHT: three family kitchen photographs at strongly varied scales held by tiny old cream photo corners; two modest paper recipe tabs at the outer page edge read 'пирог' and 'сырники'. The page architecture feels like a used treasured family cookbook, generous clear margins, soft shadows and beautiful paper fibres. No sprinkled flour heap, generic stamps or overflowing envelope.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/12-maminy-retsepty.png",
+        "assets/stories/mothers-recipe/01-cooking.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "118b3c4c62c371344886844e79fcd10ea8e5ae9ece2a4aaf2938523a34738950",
+      "bytes": 3296361
+    },
+    {
+      "number": 44,
+      "title": "Воскресный кулинарный журнал",
+      "file": "44-sunday-cooking-journal.png",
+      "sourceConcept": 12,
+      "sourceTitle": "Мамины рецепты",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A contemporary warm editorial COOKING JOURNAL, clean ivory matte paper, apricot blocks and deep soft graphite type, with a pale cotton binding. LEFT: a nearly full-page candid family kitchen photograph has one tiny calm serif heading in the top ivory margin: 'Воскресенье на кухне'. RIGHT: an elegant asymmetrical magazine grid: a narrow recipe column with exact short lines 'Готовили вместе.' and 'Пробовали первыми.'; three little images of hands, pastry and cups at different scales; one broad vertical apricot paper strip structures the outer edge. Real photographic warmth and precise editorial crop, no artificial ageing, torn paper, crayon doodles, fabric checks or dense fake recipe paragraphs. A thin inserted cream recipe card makes the otherwise clean book tactile.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/12-maminy-retsepty.png",
+        "assets/stories/mothers-recipe/01-cooking.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "2847d9d59f2cc7cb58c42c1c1049f02dfdaca54747358005cb7e2d013fd2f547",
+      "bytes": 2817844
+    },
+    {
+      "number": 45,
+      "title": "Дом из цветной бумаги",
+      "file": "45-coloured-paper-home.png",
+      "sourceConcept": 15,
+      "sourceTitle": "Дом с историями",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A warm flat CUT-PAPER HOUSE album in terracotta, muted mustard, oatmeal and dusty blue card, not a realistic miniature building. LEFT: a large simple house silhouette assembled from three broad slightly uneven coloured paper shapes frames a candid family photograph in its door-sized central aperture, with clearly cut edges and shallow shadows. RIGHT: an irregular floor-plan-like arrangement of two paper room shapes holds three small family photographs, one tiny cream caption tag and a gently raised folded paper window flap. Exact relaxed title 'Дом из цветной бумаги', small caption 'каждому найдётся место'. The architecture is graphic and adult-friendly, a handmade collage rather than a toy, no thick wooden shutters, lamp fixture or photorealistic plaster wall. Keep the real book gutter and cream page block visible.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/15-dom-s-istoriyami.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "0a428f7ec53730d1eb3c79d2488f86f187eed79c894899f0abc86f0fdf0f9075",
+      "bytes": 3339319
+    },
+    {
+      "number": 46,
+      "title": "Окна с секретом",
+      "file": "46-secret-windows.png",
+      "sourceConcept": 15,
+      "sourceTitle": "Дом с историями",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A refined cream cotton-paper and sage/brick card family book with very SHALLOW HINGED WINDOWS. LEFT: a large double paper door, its two thin sage card leaves folded outward, opens onto an affectionate wide family photograph. RIGHT: three differently sized paper window cutouts on ample cream ground: one closed with a small pencil heart, one partly lifted revealing a little child photo, one fully opened over a grandparent portrait. Exact understated title 'Окна с секретом', tiny caption 'загляни к своим'. Thin believable hinges, neat clean cut card, shallow soft shadows, the photographic content as the focus. No heavy miniature-house textures, realistic brass handles, foliage border or massive roof; quiet, elegant, materially convincing.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/15-dom-s-istoriyami.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "0cdc1e10415134205e0d1a047c8d84293dfb8d8ef24c1dc109a10b1e1fa14462",
+      "bytes": 3182710
+    },
+    {
+      "number": 47,
+      "title": "Наш нарисованный дом",
+      "file": "47-painted-family-home.png",
+      "sourceConcept": 15,
+      "sourceTitle": "Дом с историями",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A tender family house album on rough off-white WATERCOLOUR PAPER, dusty sky-blue, soft ochre and grassy-green gouache. LEFT: a large deliberately imperfect child-painted house sits across the page, and a real warm family photograph is pasted exactly into its broad porch/open-door area; one little pencil date below. RIGHT: an uneven painted garden path links three differently sized real family snapshots and a few broad child-painted garden shapes, with a small cut-paper sun in an outer margin. Exact pencil title 'Наш нарисованный дом', short caption 'здесь начинается всё'. Photographs stay fully photographic, painting is sincere and soft, not clipart or a cartoon. A blue-grey linen cover and individual ivory page edges, no card shutters or raised plastic architecture.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/15-dom-s-istoriyami.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "b1876be67eeae26b536cfdd18641ef9da0bd980c19a7428b10307928d6590bb8",
+      "bytes": 3432832
+    },
+    {
+      "number": 48,
+      "title": "Приглашение за стол",
+      "file": "48-invitation-to-table.png",
+      "sourceConcept": 16,
+      "sourceTitle": "Праздник для своих",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A calm elegant family celebration album in cream, soft wine-red and pale peach, lightly embossed heavy paper with a slim natural cloth ribbon. LEFT: a large candid family dinner photograph fills a deep arch-shaped ivory paper aperture below exact serif heading 'Приглашение за стол'. RIGHT: a half-open folded cream greeting card forms the main object, exact handwritten message 'Как хорошо, что вы рядом.'; two small affectionate family portraits are mounted inside and just below the card. Very sparse relief edging and a little peach tab, mature, generous, tender and festive. No giant rosette, confetti shower, birthday-sale styling, stars or floral wedding lace. Real soft page and card thickness, all text unobscured.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/16-prazdnik-dlya-svoikh.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "59ea0a885b636211f84d248e9843d6065035acbedbf62e0ac9d0104920d8eb26",
+      "bytes": 2951940
+    },
+    {
+      "number": 49,
+      "title": "Праздник бумажных гирлянд",
+      "file": "49-paper-garland-party.png",
+      "sourceConcept": 16,
+      "sourceTitle": "Праздник для своих",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A joyous handmade family birthday album of faded red, honey yellow and pale blue tissue/card on warm ivory. LEFT: two large flat overlapping paper arches frame an unposed family birthday-table photograph and a smaller smiling-child snapshot; a tiny string of uneven paper flags sits across upper empty space. RIGHT: a finely folded small cream-and-soft-red rosette contains the older birthday person's portrait near the upper outside corner, while two photographic paper cards hang lower from discreet cloth tabs at different heights. Exact friendly heading 'Праздник бумажных гирлянд', small caption 'собрались для самого дорогого'. Tiny confetti only in outside margins, abundant clear faces and convincing thin paper folds, not a symmetrical greeting-card template or a copy of the parent medallion layout.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/16-prazdnik-dlya-svoikh.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "5ca9067e9cabeca96ad3debab2b3d1fec7852f8f83931e0e3cd5460c4ac09879",
+      "bytes": 3020565
+    },
+    {
+      "number": 50,
+      "title": "Наш праздник на плёнке",
+      "file": "50-party-on-film.png",
+      "sourceConcept": 16,
+      "sourceTitle": "Праздник для своих",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A warm documentary family celebration book on milk-white matte paper, soft graphite photo borders and restrained muted coral typography. LEFT: a strip of FOUR small sequential birthday photographs occupies a broad horizontal band, with an elegant large blank field above for exact title 'Наш праздник на плёнке'; a tiny cream dated slip below. RIGHT: a single large emotional photograph of a grandparent embracing family is offset high toward the outside edge, a very small fold-out cream greeting tab just below carries exact words 'этот вечер был наш'. One fine coral rule ties the scene together. Strong reportorial pacing, different crops and lots of air, warm realistic photo colours, no paper rosette, stars, floral decorations or scrapbook confetti.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/16-prazdnik-dlya-svoikh.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "originalPrompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A warm documentary family celebration book on milk-white matte paper, soft graphite photo borders and restrained muted coral typography. LEFT: a strip of FOUR small sequential birthday photographs occupies a broad horizontal band, with an elegant large blank field above for exact title 'Наш праздник в плёнке'; a tiny cream dated slip below. RIGHT: a single large emotional photograph of a grandparent embracing family is offset high toward the outside edge, a very small fold-out cream greeting tab just below carries exact words 'этот вечер был наш'. One fine coral rule ties the scene together. Strong reportorial pacing, different crops and lots of air, warm realistic photo colours, no paper rosette, stars, floral decorations or scrapbook confetti.",
+      "editPrompt": "Edit ONLY the main heading on the LEFT page of this existing album concept. Replace the exact Russian text 'Наш праздник в плёнке' with 'Наш праздник на плёнке'. Spell it correctly and legibly, retain the same terracotta italic serif type, two-line heading, approximate size and position. Keep all photographs, identities, faces, hands, book binding, page shape, paper texture, small captions, date, frames, lighting and all other details unchanged. Do not add elements, do not redesign or crop the image.",
+      "originalGeneratedPath": "external-user-reference",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "14b38710f2f8a6bebdc181b351b9a9884b6e807105524f5750b6c47802ca722e",
+      "bytes": 2550502
+    },
+    {
+      "number": 51,
+      "title": "Семейная картотека",
+      "file": "51-family-card-index.png",
+      "sourceConcept": 19,
+      "sourceTitle": "Маленькие сокровища",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. An inviting family ARCHIVE CARD-INDEX book, pale warm grey board, creamy glassine, dark navy small handwritten labels and muted ochre tabs. LEFT: four shallow pockets in a deliberately precise but unequal-size arrangement contain a child's drawing, a tiny family snapshot, a single old button on a cloth swatch and a short folded memory note; none of the photographic faces are under an opaque pocket edge. RIGHT: a dominant wide candid family photo occupies the upper two-thirds, a narrow column of just three short labels sits below: 'первый рисунок', 'наша история', 'бережно храним'. Small stepped index tabs at the outside page edge, exact heading 'Семейная картотека'. Warm curated intimacy, glassine translucency and proper fine paper seams; no laboratory aesthetic, full-page tissue or big kraft envelope.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/19-malenkie-sokrovishcha.png",
+        "research/letopis-life-details-2026-11-28/generated/letopis-113-grandfather-storytime.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "78f9a544885078e330d055786cd72a49513f9f11cbda22e519e007ee4d652822",
+      "bytes": 3189772
+    },
+    {
+      "number": 52,
+      "title": "Память под калькой",
+      "file": "52-memories-under-vellum.png",
+      "sourceConcept": 19,
+      "sourceTitle": "Маленькие сокровища",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A soft milk-white, smoky-lilac and warm-grey keepsake album of translucent vellum and thick cotton paper. LEFT: a large child photograph is partly revealed by a gently turned vellum half-sheet bearing a simple pencilled outline drawing of the same house seen in a tiny photo below; keep the child's main face fully uncovered. RIGHT: two small translucent square sleeves contain little affectionate family photographs and one flat child's paper token, with a small visible handwritten label beneath. Exact delicate dark-grey heading 'Память под калькой', short caption 'сквозь годы всё видно'. Intentional veils, layering, softly curved paper edges and clear photographic faces. No herbarium branches, bulky envelope, huge star motif or dense decorative text; the card sleeves are the main device.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/19-malenkie-sokrovishcha.png",
+        "assets/collections/photo-concepts-20/originals/pc010.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d8447f47ffe6fcadb2a1ae9ef68c7f3137859e3ad4ea66df2d06178987e72d56",
+      "bytes": 2964016
+    },
+    {
+      "number": 53,
+      "title": "Лоскутная коллекция",
+      "file": "53-patchwork-keepsakes.png",
+      "sourceConcept": 19,
+      "sourceTitle": "Маленькие сокровища",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A warm ivory and faded denim-blue keepsake book, sage cotton, soft stitched swatch edges and textured paper. LEFT: three mismatched textile pockets sewn onto the page hold a child crayon drawing, one vintage button attached to a cream cloth label and an old small family photo; the pocket heights form a gentle rising rhythm. RIGHT: one large intimate grandfather-and-grandchildren photograph mounted on a broad pale cotton mat, with a tiny sewn blank-name label below and one small flat fabric token in the outside bottom corner. Exact stitched-looking heading 'Лоскутная коллекция', short handwritten line 'из того, что берегли'. Let thread, cotton and raised pocket seams create the whole design language; no paper postal marks, letter envelope, scalloped floral border or generic photographic fan.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/19-malenkie-sokrovishcha.png",
+        "research/letopis-life-details-2026-11-28/generated/letopis-113-grandfather-storytime.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "4af7a099d795cf9750299eb3aaed14e75f037488fbeb84bd2d12f1b580626d6d",
+      "bytes": 3582229
+    },
+    {
+      "number": 54,
+      "title": "Мел на угольной бумаге",
+      "file": "54-chalk-on-charcoal.png",
+      "sourceConcept": 20,
+      "sourceTitle": "Светлое на тёмном",
+      "variant": "А",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A classic family album of matte warm CHARCOAL mounting paper, cream pencil/chalk handwriting and broad white photo-paper edges. LEFT: one large warm colour photograph of grandmother and granddaughter sits low and slightly toward the outside, with one calm soft chalk sweep and exact cream title 'Мел на угольной бумаге' in the wide upper field. RIGHT: two small landscape family photographs are deliberately far apart, one high and one low, plus a single tiny black-and-white archive portrait in a narrow cream paper window between them. Real ivory triangular photo corners and delicate paper edge shadows. Generous exposed dark page, gentle happy photo light, no cosmic stars, moon, neon, tech UI or decorative birthday icons. A quiet treasured object, not a gloomy scene.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/20-svetloe-na-temnom.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-28-four-generations-doorway.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "aefa09f0de81f0d146d0e1d8508e467f955d68a15c3298c92d73e97726d07e6d",
+      "bytes": 3080063
+    },
+    {
+      "number": 55,
+      "title": "Шоколадная семейная хроника",
+      "file": "55-chocolate-family-chronicle.png",
+      "sourceConcept": 20,
+      "sourceTitle": "Светлое на тёмном",
+      "variant": "Б",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. Deep chocolate-brown heavyweight paper, warm cream ink, antique-gold tiny photo corners and restrained classic BOOK TYPOGRAPHY. LEFT: an unusually large exact serif heading 'Наша семейная хроника' above one tall older-family portrait, with a tiny cream date beside the mount. RIGHT: a wide orderly horizontal band of three small archive photographs sits across the middle; above it one small warm candid scene, below it just two short cream lines 'сколько было дорог' and 'и сколько было встреч'. Vary scale and photo age, make the composition a considered typographic chronicle with authentic paper corner shadows, not the parent freely scattered scrapbook. Rich velvety card and aged burgundy cloth spine, no chalk doodles, envelopes, flowers or giant map.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/20-svetloe-na-temnom.png",
+        "research/letopis-visuals-2026-11-28/generated/letopis-43-parents-wedding-memory.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "c644d11faec6137072af67a3b87b5b5d4fdb8e8fae95f92cb73a3859c235a0ac",
+      "bytes": 3135817
+    },
+    {
+      "number": 56,
+      "title": "Синий бархат, домашний вечер",
+      "file": "56-blue-velvet-evening.png",
+      "sourceConcept": 20,
+      "sourceTitle": "Светлое на тёмном",
+      "variant": "В",
+      "prompt": "Use case: editorial product-mockup. Generate ONE beautifully art-directed NEW visual concept for a tactile online family photo album. A single complete open physical book, landscape 3:2 image, near overhead with a very slight front view. All outside edges of the cover, central binding/gutter, a thin layered block of individual pages and a soft contact shadow visible. The book fills about 88% of the image, on a quiet neutral surface. It is for parents, grandparents and millennials: warm, tender, nostalgic, human, sophisticated but approachable. Reference image 1 is the SELECTED PARENT CONCEPT: preserve its core craft language named in the variation, but redesign the layout and material system thoroughly. Do not make a recolour or reproduce the reference composition. Image 2 is existing project family photography for use or inspiration; complementary candid scenes may be created. Faces must remain plausibly photographic and unobscured, never straddling the gutter or a folded edge. 2-6 photographic elements with very intentional scale and breathing room; they tell a small affectionate story rather than stock-model advertising. Use the variation's specified materials, palette, hierarchy and photo arrangement. Convincing gentle paper fibre, natural cloth weave, shallow raised edges and tape translucency where requested. Fine warm daylight, avoid coating everything in the same yellow/sepia grade. Any requested text is exact, restrained, legible Russian: one main heading and at most two tiny captions, no paragraphs of fake microtext. No browser/device/modal/buttons, no surrounding table props or hands holding the book, no logos, watermarks, neon, harsh Gen-Z styling, plastic 3D, lace overload, dirty grunge or repetitive decorative icons. This is a polished static visual design study, not a diagram. A tactile deep muted midnight-BLUE VELVET album with warm ivory photographic prints, peach silk page tab and small stitched card edges. LEFT: one wide warm family evening photograph is mounted high on a broad cream mat, with a tiny upright archive photo far below at the outside corner, lots of blue fabric breathing room. RIGHT: a partially open small creamy photo booklet is stitched to the page; one affectionate candid photograph is visible on its open leaf and a small handwritten note inside reads 'вечером мы рядом'. Exact cream heading 'Домашний вечер'. The soft peach silk pull tab, nap of fabric and raised booklet create gentle richness, all faces clear. No cosmic symbols, children's stars, florals, dark tech styling or flat royal-blue page.",
+      "referenceImages": [
+        "assets/design-studies/design-studies-2026-11-28/20-svetloe-na-temnom.png",
+        "research/letopis-life-details-2026-11-28/generated/letopis-113-grandfather-storytime.png"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "1d1ad9a44313489e667f4ba0a6ef4f42301f370d72622e41cadc933ab6689458",
+      "bytes": 3174755
+    }
+  ]
+}

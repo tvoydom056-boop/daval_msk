@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-29",
+  "scope": "Каталог 30 PNG-концептов, добавлены номера 11-30; не интерфейсы нарисованных сайтов",
+  "method": "CUA, существующая вкладка IAB, текущая сборка локального каталога после reload",
+  "head": "f9de8b6",
+  "branchAtCheck": "site/album-art-redesign",
+  "urls": [
+    "http://127.0.0.1:8794/?view=povod-ten-directions#grid",
+    "http://127.0.0.1:8794/?view=povod-directions#grid"
+  ],
+  "desktop": {
+    "width": 1440,
+    "documentScrollWidth": 1425,
+    "columns": 2,
+    "cards": 30
+  },
+  "mobile": {
+    "width": 375,
+    "documentScrollWidth": 360,
+    "columns": 1,
+    "cards": 30,
+    "viewerImageDimensions": [
+      887,
+      1774
+    ],
+    "fullPortraitVisible": true
+  },
+  "search": {
+    "query": "Фотобудка",
+    "results": 1,
+    "resultNumber": 27,
+    "clearedTo": 30
+  },
+  "viewer": {
+    "visited": 30,
+    "unique": 30,
+    "allLoaded": true,
+    "allDimensions": [
+      887,
+      1774
+    ],
+    "startNumber": 11,
+    "wrappedTo": 11,
+    "escapeClosed": true,
+    "closeButtonClosed": true
+  },
+  "console": {
+    "errors": [],
+    "warnings": []
+  },
+  "final": {
+    "viewportOverrideReset": true,
+    "cards": 30,
+    "modalDisplay": "none",
+    "search": "",
+    "selectedCategory": "Повод: 30 разных концепций",
+    "tabMarkedDeliverable": true
+  },
+  "limits": "Проверены изображения и каталог. Кнопки внутри PNG не интерактивны; адаптивная вёрстка самих концептов не создана и не проверялась."
+}

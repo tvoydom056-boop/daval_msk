@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-28",
+  "scope": "Local production bundle, HEAD 5af1c8e plus task files",
+  "sets": [
+    {
+      "id": "childhood",
+      "png": 6,
+      "zipBytes": 1308611,
+      "status": "PASS"
+    },
+    {
+      "id": "cutout-home",
+      "png": 6,
+      "zipBytes": 1467450,
+      "status": "PASS"
+    },
+    {
+      "id": "starry-childhood",
+      "png": 6,
+      "zipBytes": 1188682,
+      "status": "PASS"
+    },
+    {
+      "id": "photo-box",
+      "png": 6,
+      "zipBytes": 1242397,
+      "status": "PASS"
+    },
+    {
+      "id": "letters-home",
+      "png": 6,
+      "zipBytes": 1377074,
+      "status": "PASS"
+    },
+    {
+      "id": "travel-notes",
+      "png": 6,
+      "zipBytes": 1430292,
+      "status": "PASS"
+    },
+    {
+      "id": "calico-memory",
+      "png": 6,
+      "zipBytes": 1535449,
+      "status": "PASS"
+    },
+    {
+      "id": "mothers-recipes",
+      "png": 6,
+      "zipBytes": 1391487,
+      "status": "PASS"
+    },
+    {
+      "id": "house-stories",
+      "png": 6,
+      "zipBytes": 1292526,
+      "status": "PASS"
+    },
+    {
+      "id": "family-celebration",
+      "png": 6,
+      "zipBytes": 1068404,
+      "status": "PASS"
+    },
+    {
+      "id": "little-treasures",
+      "png": 6,
+      "zipBytes": 1385266,
+      "status": "PASS"
+    },
+    {
+      "id": "light-on-dark",
+      "png": 6,
+      "zipBytes": 796239,
+      "status": "PASS"
+    },
+    {
+      "id": "common",
+      "png": 15,
+      "zipBytes": 15865071,
+      "status": "PASS"
+    }
+  ],
+  "httpPNG": 87,
+  "httpZIP": 13,
+  "nativeDownloads": [
+    "childhood-flower.png",
+    "childhood.zip"
+  ],
+  "ui": {
+    "IAB": [
+      1440,
+      375
+    ],
+    "overflow": false,
+    "search": [
+      "карандаш",
+      "цветы",
+      "empty"
+    ],
+    "backgrounds": [
+      "light",
+      "dark",
+      "checker"
+    ],
+    "EscapeFocusRestore": true,
+    "clipboard": "success",
+    "consoleErrors": 0,
+    "existingReferences": 56
+  },
+  "manifestSHA256": "2b57f2d66d67af4ee7b326a0fbe1846a611d5fd70b5e31be4cdc6f1afcd6fbfe"
+}

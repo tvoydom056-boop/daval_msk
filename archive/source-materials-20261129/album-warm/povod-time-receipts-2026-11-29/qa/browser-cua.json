@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-29",
+  "scope": "10 статичных PNG 51-60 и их локальный каталог, не реализация сайтов",
+  "head": "f9de8b6",
+  "method": "Свежий CUA-прогон актуальной сборки после перехода по новому URL",
+  "url": "http://127.0.0.1:8794/?view=povod-time-receipts#grid",
+  "desktop": {
+    "width": 1440,
+    "documentScrollWidth": 1425,
+    "cards": 10,
+    "columns": 2
+  },
+  "filters": {
+    "time": {
+      "cards": 5,
+      "numbers": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    "receipts": {
+      "cards": 5,
+      "numbers": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "correctedFiles": [
+        "59-receipt-of-moments-v2.png",
+        "60-paid-with-attention-v2.png"
+      ]
+    }
+  },
+  "search": {
+    "query": "Круги",
+    "results": 1,
+    "resultNumber": 54,
+    "clearRestores": 10
+  },
+  "viewer": {
+    "visited": 10,
+    "unique": 10,
+    "allLoaded": true,
+    "allNaturalDimensions": [
+      887,
+      1774
+    ],
+    "startNumber": 51,
+    "wrappedTo": 51,
+    "corrected59And60": true,
+    "escapeClosed": true,
+    "closeButtonClosed": true
+  },
+  "mobile": {
+    "width": 375,
+    "documentScrollWidth": 360,
+    "cards": 10,
+    "columns": 1,
+    "imageRenderedDimensions": [
+      326,
+      652
+    ],
+    "fullPortraitVisible": true,
+    "viewerNumber": 60,
+    "viewerFile": "60-paid-with-attention-v2.png",
+    "viewerNaturalDimensions": [
+      887,
+      1774
+    ],
+    "viewerDisplay": "block"
+  },
+  "console": {
+    "errors": [],
+    "warnings": []
+  },
+  "final": {
+    "cards": 10,
+    "modalDisplay": "none",
+    "search": "",
+    "viewportOverrideReset": true,
+    "width": 907,
+    "documentScrollWidth": 892,
+    "tabMarkedDeliverable": true
+  },
+  "limits": "Проверены PNG и каталог. Кнопки и механики внутри макетов статичны; адаптивная HTML-вёрстка этих концептов не реализована.",
+  "startBranch": "site/album-art-redesign",
+  "branchAtFinalCheck": "site/album-five-spreads"
+}

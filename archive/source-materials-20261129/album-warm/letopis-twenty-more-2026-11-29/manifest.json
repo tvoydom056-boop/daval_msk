@@ -1,0 +1,231 @@
+{
+  "date": "2026-11-29",
+  "status": "20 static raster design concepts, not implemented websites; continuation31-50",
+  "referenceAssets": [
+    "../../../letopis/assets/img/family-1985.jpg",
+    "../../../letopis/assets/img/nikolay-bw.jpg",
+    "../../../letopis/assets/img/bridge-1967.jpg"
+  ],
+  "entries": [
+    {
+      "number": 31,
+      "title": "Дом в разрезе",
+      "family": "Пространство и структура",
+      "file": "31-home-section.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2715146,
+      "sha256": "4cd8ca001714a4a4c47d4862ae48c21dd847bd6035cfd2be653e8da7fcc37c10",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 32,
+      "title": "Созвездие встреч",
+      "family": "Пространство и структура",
+      "file": "32-human-constellation.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2389821,
+      "sha256": "182789f48b599656e1f33afaa1a8c1a5a340dc9dc25d2cff17f733198f85e2ce",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 33,
+      "title": "Геометрия характера",
+      "family": "Пространство и структура",
+      "file": "33-character-geometry.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2280102,
+      "sha256": "3dcb665af575c4209a88b5343af65471a7dd46a33bf92212c2895501b34fd0b1",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 34,
+      "title": "Фотоавтомат",
+      "family": "Пространство и структура",
+      "file": "34-photo-booth.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1936860,
+      "sha256": "45e53f4f71a1927b749c3581ab6ab886ab27499168472804d548a75c3064fe96",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 35,
+      "title": "Письмо на полях",
+      "family": "Пространство и структура",
+      "file": "35-letter-margins.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3027424,
+      "sha256": "5ea24c508886b70929c8439b1ac5c05ce3a41c9bb4891a9d5ed50e3bb2ecba9c",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 36,
+      "title": "Меловые заметки",
+      "family": "Графика и материалы",
+      "file": "36-chalk-notes.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2972186,
+      "sha256": "f9388dfe1a9536c2e6d0c186aaccbc87fcd94e4de418c1ee2122cad3b35c1d35",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 37,
+      "title": "Почтовый маршрут",
+      "family": "Графика и материалы",
+      "file": "37-postal-route.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2826891,
+      "sha256": "307e7a3902969e68eef7f57734f1e6effaf135cfa91bb827f4ffed39196671d3",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 38,
+      "title": "Точка и линия",
+      "family": "Графика и материалы",
+      "file": "38-point-and-line.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2096857,
+      "sha256": "6713b0bb455f63361f571a1fd96dd7b86f3bd1bdafe041c71e0875d0f2369277",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 39,
+      "title": "Домашний интернет",
+      "family": "Графика и материалы",
+      "file": "39-home-internet.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2481854,
+      "sha256": "7c4c6af3347a7ad918f4b9d4725d85850fb97905cd1f2636ce38f338b9926b37",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 40,
+      "title": "Световой стол",
+      "family": "Графика и материалы",
+      "file": "40-light-table.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2305691,
+      "sha256": "a076379b0a7f3b7d2efede2d855bb84e1e453ea181ffb86147075927f2f2a486",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 41,
+      "title": "Шёлковая линия",
+      "family": "Цвет и свет",
+      "file": "41-silk-line.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2486996,
+      "sha256": "92adb230271a73b65c2b89f4ecd196ae03965351f952eb2987e34c6f289b5ad4",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 42,
+      "title": "Каменная мозаика",
+      "family": "Цвет и свет",
+      "file": "42-stone-mosaic.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2944295,
+      "sha256": "38f2f50b1baca79966552d20482eb60ae8786ee3bf229f93dbf80060a08a9b2a",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 43,
+      "title": "Акварельный воздух",
+      "family": "Цвет и свет",
+      "file": "43-watercolor-air.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2278495,
+      "sha256": "a34b4bc1bbfec757b5749d109b0e63c6e0e2076ea911f3188868c5700fa9d713",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 44,
+      "title": "Цветное стекло",
+      "family": "Цвет и свет",
+      "file": "44-colored-glass.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2655652,
+      "sha256": "95c29164d8d36e2f85f52f9d1090d05fd8e9880b9c604c7803d96d16a26958ac",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 45,
+      "title": "Бумажная сцена",
+      "family": "Цвет и свет",
+      "file": "45-paper-stage-v2.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2609254,
+      "sha256": "3d458497b66c497b44d2429caa375abbba0b518ed9337cdb0b52854a82cd62d9",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography; concept45 targeted hero background correction"
+    },
+    {
+      "number": 46,
+      "title": "Буквы и лица",
+      "family": "Типографика и ритм",
+      "file": "46-letters-and-faces.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2142120,
+      "sha256": "b5296ebb3a0e3a4fffc0870cf2e0c496dbf65ab7c9752d8c861ddca26ecc8fbf",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 47,
+      "title": "Кисть и тушь",
+      "family": "Типографика и ритм",
+      "file": "47-ink-and-brush.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2789837,
+      "sha256": "edf4c58000ec37d6b3eb0b7973d43f915ac8383b01e13a49aa83b2107aec8834",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 48,
+      "title": "Ночное окно",
+      "family": "Типографика и ритм",
+      "file": "48-night-window.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2517789,
+      "sha256": "60938ceee4a1ebe16bc0fa8cefea6dbea31a637176394224d275a45688d60067",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 49,
+      "title": "Панорамный рассказ",
+      "family": "Типографика и ритм",
+      "file": "49-panoramic-story.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2446342,
+      "sha256": "a4e2b35ec00b6a41d72f6569139064ebefa4c75ca283f7bbf0c90c16b33bdc18",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    },
+    {
+      "number": 50,
+      "title": "Индекс времени",
+      "family": "Типографика и ритм",
+      "file": "50-time-index.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2171183,
+      "sha256": "e8855b81b64995e0668dfa112ab35ff8f704a089c26dddbcaf9afbc766a08a9c",
+      "origin": "Built-in image_gen, 2026-11-29, fictional project photography"
+    }
+  ]
+}

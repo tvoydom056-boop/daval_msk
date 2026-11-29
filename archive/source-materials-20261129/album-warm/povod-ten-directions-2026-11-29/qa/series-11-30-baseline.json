@@ -1,0 +1,353 @@
+{
+  "date": "2026-11-29T12:38:25.981350+04:00",
+  "head": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "generator_sha256": "24017d6283342ad9c4850d9e7939cb904024651ce2828573301bcc220ff12cb8",
+  "original_manifest_entries": [
+    {
+      "number": 1,
+      "id": "01-swiss-photojournal",
+      "title": "Швейцарский фотожурнал",
+      "theme": "Лендинг Повода",
+      "variant": "01",
+      "file": "01-swiss-photojournal.png",
+      "direction": "Чёрно-белая фотожурналистика, строгая сетка и маленький жёлтый акцент",
+      "conceptLogic": "Редакционный текстовый индекс и асимметричное фотоэссе",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 2,
+      "id": "02-midnight-cinema",
+      "title": "Ночное кино",
+      "theme": "Лендинг Повода",
+      "variant": "02",
+      "file": "02-midnight-cinema.png",
+      "direction": "Тёмная киноафиша, широкие фотокадры и светлая титровая типографика",
+      "conceptLogic": "Последовательность больших кадров и коротких титров",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 3,
+      "id": "03-fashion-editorial",
+      "title": "Модный журнал",
+      "theme": "Лендинг Повода",
+      "variant": "03",
+      "file": "03-fashion-editorial.png",
+      "direction": "Крупная журнальная антиква, вертикальные портреты и пыльно-розовый акцент",
+      "conceptLogic": "Обложка, журнальные развороты и оглавление",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 4,
+      "id": "04-geometric-modernism",
+      "title": "Геометрический модернизм",
+      "theme": "Лендинг Повода",
+      "variant": "04",
+      "file": "04-geometric-modernism.png",
+      "direction": "Плакатная геометрия, ровные блоки и сдержанные красно-сине-жёлтые акценты",
+      "conceptLogic": "Геометрическая типографическая сетка и крупные последовательные полосы",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 5,
+      "id": "05-living-garden",
+      "title": "Живой сад",
+      "theme": "Лендинг Повода",
+      "variant": "05",
+      "file": "05-living-garden.png",
+      "direction": "Белая ботаническая галерея, натуральный зелёный и редкие большие фотографии",
+      "conceptLogic": "Свободная вертикальная фотогалерея, объединённая растительной линией",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 6,
+      "id": "06-comic-story",
+      "title": "Добрый комикс",
+      "theme": "Лендинг Повода",
+      "variant": "06",
+      "file": "06-comic-story.png",
+      "direction": "Оригинальная графическая новелла с крупными панелями и короткими репликами",
+      "conceptLogic": "Три иллюстрированные сцены подарка вместо обычных блоков лендинга",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 7,
+      "id": "07-memory-map",
+      "title": "Карта близости",
+      "theme": "Лендинг Повода",
+      "variant": "07",
+      "file": "07-memory-map.png",
+      "direction": "Фотографии на авторской карте значимых мест вместо обычных секций",
+      "conceptLogic": "Маршрут по значимым местам с фотографиями и письмом",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 8,
+      "id": "08-soft-3d",
+      "title": "Мягкая 3D-графика",
+      "theme": "Лендинг Повода",
+      "variant": "08",
+      "file": "08-soft-3d.png",
+      "direction": "Скульптурный конверт, гладкие формы и чистая современная страница",
+      "conceptLogic": "Крупный 3D-объект и наглядное превращение материалов в подарок",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 9,
+      "id": "09-ceramic-mosaic",
+      "title": "Керамическая мозаика",
+      "theme": "Лендинг Повода",
+      "variant": "09",
+      "file": "09-ceramic-mosaic.png",
+      "direction": "Керамические плитки, индиго и белая затирка как система страницы",
+      "conceptLogic": "Вся страница собрана из крупных смысловых плиток",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    },
+    {
+      "number": 10,
+      "id": "10-message-story",
+      "title": "Страница-переписка",
+      "theme": "Лендинг Повода",
+      "variant": "10",
+      "file": "10-message-story.png",
+      "direction": "Личный текстовый диалог, фотографии и рождение подарка по ходу чтения",
+      "conceptLogic": "Чтение диалога постепенно превращается в пример сайта-подарка",
+      "origin": "built-in image_gen; генерация с нуля без изображений-референсов"
+    }
+  ],
+  "original_catalog_rows": [
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/01-swiss-photojournal.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/01-swiss-photojournal.png",
+      "title": "01. Швейцарский фотожурнал (Лендинг Повода, вариант 01)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1895615,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/02-midnight-cinema.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/02-midnight-cinema.png",
+      "title": "02. Ночное кино (Лендинг Повода, вариант 02)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2040104,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/03-fashion-editorial.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/03-fashion-editorial.png",
+      "title": "03. Модный журнал (Лендинг Повода, вариант 03)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2015316,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/04-geometric-modernism.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/04-geometric-modernism.png",
+      "title": "04. Геометрический модернизм (Лендинг Повода, вариант 04)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 1872854,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/05-living-garden.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/05-living-garden.png",
+      "title": "05. Живой сад (Лендинг Повода, вариант 05)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2062753,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/06-comic-story.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/06-comic-story.png",
+      "title": "06. Добрый комикс (Лендинг Повода, вариант 06)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2513316,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/07-memory-map.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/07-memory-map.png",
+      "title": "07. Карта близости (Лендинг Повода, вариант 07)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2394229,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/08-soft-3d.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/08-soft-3d.png",
+      "title": "08. Мягкая 3D-графика (Лендинг Повода, вариант 08)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2056438,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/09-ceramic-mosaic.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/09-ceramic-mosaic.png",
+      "title": "09. Керамическая мозаика (Лендинг Повода, вариант 09)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2563967,
+      "kind": "image"
+    },
+    {
+      "path": "output/album-warm/povod-ten-directions-2026-11-29/10-message-story.png",
+      "url": "http://127.0.0.1:8793/output/album-warm/povod-ten-directions-2026-11-29/10-message-story.png",
+      "title": "10. Страница-переписка (Лендинг Повода, вариант 10)",
+      "categories": [
+        "Повод: 10 иных концепций"
+      ],
+      "copies": 1,
+      "bytes": 2013969,
+      "kind": "image"
+    }
+  ],
+  "original_files": [
+    {
+      "file": "01-swiss-photojournal.png",
+      "bytes": 1895615,
+      "width": 887,
+      "height": 1774,
+      "sha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6"
+    },
+    {
+      "file": "02-midnight-cinema.png",
+      "bytes": 2040104,
+      "width": 887,
+      "height": 1774,
+      "sha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12"
+    },
+    {
+      "file": "03-fashion-editorial.png",
+      "bytes": 2015316,
+      "width": 887,
+      "height": 1774,
+      "sha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008"
+    },
+    {
+      "file": "04-geometric-modernism.png",
+      "bytes": 1872854,
+      "width": 887,
+      "height": 1774,
+      "sha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f"
+    },
+    {
+      "file": "05-living-garden.png",
+      "bytes": 2062753,
+      "width": 887,
+      "height": 1774,
+      "sha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760"
+    },
+    {
+      "file": "06-comic-story.png",
+      "bytes": 2513316,
+      "width": 887,
+      "height": 1774,
+      "sha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1"
+    },
+    {
+      "file": "07-memory-map.png",
+      "bytes": 2394229,
+      "width": 887,
+      "height": 1774,
+      "sha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6"
+    },
+    {
+      "file": "08-soft-3d.png",
+      "bytes": 2056438,
+      "width": 887,
+      "height": 1774,
+      "sha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2"
+    },
+    {
+      "file": "09-ceramic-mosaic.png",
+      "bytes": 2563967,
+      "width": 887,
+      "height": 1774,
+      "sha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110"
+    },
+    {
+      "file": "10-message-story.png",
+      "bytes": 2013969,
+      "width": 887,
+      "height": 1774,
+      "sha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc"
+    }
+  ],
+  "other_categories": [
+    {
+      "category": "Повод: мягкие акценты",
+      "count": 5,
+      "sha256": "df55d20a3831281e6c8c2b4a2865552b3689612fc642bbb2cd07b5bf8474ae21"
+    },
+    {
+      "category": "Яркие без аудио",
+      "count": 5,
+      "sha256": "3351518cc3969216f0732f12a2f946ecd0dc31255dc1497faaaa846570907905"
+    },
+    {
+      "category": "Новые стилистики",
+      "count": 8,
+      "sha256": "d8e8a7afab37cb866a5fb39d9a6858e31801b191dda85ff5c1dc892459fd0ca0"
+    },
+    {
+      "category": "Сайты по поводам",
+      "count": 10,
+      "sha256": "926f9b48de046b55d5578d2454ea5f35d199ceda7ae81109f2f82c33e51a6a31"
+    },
+    {
+      "category": "Спокойные путешествия",
+      "count": 6,
+      "sha256": "f8ff230c1d248b0ca7fa81247cfb880f9f975ab650995a1319e008a691c73035"
+    },
+    {
+      "category": "Референсы альбомов",
+      "count": 56,
+      "sha256": "16382143d8df9b26c64f02523c2bbc8758d4cf4b88f4d20e0c1df9c92a5ccaa5"
+    },
+    {
+      "category": "Новая серия альбомов",
+      "count": 36,
+      "sha256": "50f2dcbbfa5e9208c73f423a117d976bc19f1c59a7ebb580cb05725f12c62887"
+    },
+    {
+      "category": "Летопись: бумажные концепты",
+      "count": 3,
+      "sha256": "c29c00b78d0f5fb540a64afea5714c30c08a96e78d5f6d09836fac6d1cfb2a10"
+    },
+    {
+      "category": "Летопись: 30 стилистик",
+      "count": 30,
+      "sha256": "4f171e43ff5e46c5f74df2176b3f407990357f9121596a9d8be94cab9feaaf42"
+    },
+    {
+      "category": "Летопись: ещё 20 стилистик",
+      "count": 0,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ]
+}

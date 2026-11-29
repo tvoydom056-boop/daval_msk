@@ -1,0 +1,25 @@
+{
+  "before": {
+    "stitched-ui.css": "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1",
+    "index.html": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+    "album.css": "be40979cc1217b0a0b25609eb938d2854c1dc489e7fcc0c7c630c28a21bd11d9",
+    "qa/check.mjs": "ab2edfb98aff24f9164c97672d2f39339dc7d59c0b33cc23fd78727b789ab129",
+    "prepare_materials.py": "705946a75c43b4da3dee6aa4d60be4edcdc55d7dab15045c85540fa807b98e83",
+    "materials-manifest.json": "9c87bf4ca3e33a9b41d8c74153cb1894ea7144c558cfdda11ed5d3ad45bf7024",
+    "assets/materials/linen-source.png": "3d1eda07061c8422a41317db38650ccf9b6f173b565925dff83c8697a31a9a95",
+    "assets/materials/linen.webp": "3d243b98605d482b39ef8d49b43ac14056e820e22b602303f1eac35e117a1dae",
+    "assets/materials/prompt.json": "55dc2953c15af5675a84cd0e0437a005af3859d99b15961a92edf618baf7aa23"
+  },
+  "after": {
+    "stitched-ui.css": "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1",
+    "index.html": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+    "album.css": "be40979cc1217b0a0b25609eb938d2854c1dc489e7fcc0c7c630c28a21bd11d9",
+    "qa/check.mjs": "ab2edfb98aff24f9164c97672d2f39339dc7d59c0b33cc23fd78727b789ab129",
+    "prepare_materials.py": "705946a75c43b4da3dee6aa4d60be4edcdc55d7dab15045c85540fa807b98e83",
+    "materials-manifest.json": "9c87bf4ca3e33a9b41d8c74153cb1894ea7144c558cfdda11ed5d3ad45bf7024",
+    "assets/materials/linen-source.png": "3d1eda07061c8422a41317db38650ccf9b6f173b565925dff83c8697a31a9a95",
+    "assets/materials/linen.webp": "3d243b98605d482b39ef8d49b43ac14056e820e22b602303f1eac35e117a1dae",
+    "assets/materials/prompt.json": "55dc2953c15af5675a84cd0e0437a005af3859d99b15961a92edf618baf7aa23"
+  },
+  "unchanged": true
+}

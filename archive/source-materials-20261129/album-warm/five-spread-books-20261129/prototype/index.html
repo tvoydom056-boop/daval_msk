@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Real five-image technical page-turn fixture</title>
+<link rel="stylesheet" href="/concepts/online-albums/styles/book.css">
+<style>body{margin:0;padding:24px;background:#e8dfcf;font:16px Arial}main{max-width:1100px;margin:auto}button{min-height:44px;margin:12px 8px 20px 0;padding:10px 20px}p{margin:0 0 16px}.album-artwork{max-width:1000px;margin:auto}</style>
+<main><p>Technical fixture: five real first-stitches images; production data is unchanged.</p><button id="prev">Back</button><button id="next">Forward</button><span id="state">Loading</span>
+<figure class="album-artwork" data-book-view><img class="book-shell" width="1440" height="960" alt=""><img class="whole-spread-art" width="1440" height="960" alt="Current fixture artwork"></figure></main>
+<script type="module">
+import {beginBookTurn,setBookGeometry} from '/concepts/online-albums/styles/book-turn.js';
+const figure=document.querySelector('figure');setBookGeometry(figure);
+const root='/concepts/online-albums/styles/assets/art-20261129/full/';
+const spreads=[{id:'first-stitches',artwork:{full:root+'first-stitches.webp',width:1440,height:960}},...[2,3,4,5].map(n=>({id:'first-stitches--0'+n,artwork:{full:'/concepts/online-albums/styles/assets/book-pages-20261129/originals/first-stitches--0'+n+'.png',width:1536,height:1024}}))];
+const shell=figure.querySelector('.book-shell'),current=figure.querySelector('.whole-spread-art');
+shell.src=spreads[0].artwork.full;current.src=shell.src;
+const state=document.querySelector('#state');
+window.fixture={index:0,ready:false,turn:null,async go(direction){
+ if(this.turn)return;const target=this.index+(direction==='next'?1:-1);if(target<0||target>=spreads.length)return;
+ this.turn=await beginBookTurn(figure,spreads[this.index],spreads[target],direction);
+ state.textContent='Turning';const done=await this.turn.finished;
+ if(done){this.index=target;current.src=spreads[target].artwork.full;await current.decode();}
+ this.turn.dispose();this.turn=null;state.textContent='Idle '+this.index;
+}};
+await Promise.all([shell.decode(),current.decode()]);window.fixture.ready=true;state.textContent='Idle 0';
+document.querySelector('#next').onclick=()=>window.fixture.go('next');document.querySelector('#prev').onclick=()=>window.fixture.go('prev');
+</script></html>

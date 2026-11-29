@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-28",
+  "method": "CUA live in-app browser",
+  "url": "http://127.0.0.1:8794/?view=calm-travel#grid",
+  "scope": "Local image catalog only; generated site pages are static PNGs",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "cards": 3,
+      "columns": 3,
+      "scrollWidth": 1425,
+      "overflow": false,
+      "imageNaturalSizes": [
+        1024,
+        1536
+      ],
+      "objectFit": "contain"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "columns": 1,
+      "scrollWidth": 360,
+      "overflow": false
+    }
+  ],
+  "checks": {
+    "searchLightReturns1": true,
+    "clearSearchReturns3": true,
+    "modalVisitedAll3": true,
+    "modalWraps3To1": true,
+    "escapeCloses": true,
+    "focusRestoredToFigure": true,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "viewportReset": true,
+    "tabMarkedDeliverable": true
+  },
+  "visualReview": "All three full-size PNGs viewed individually; desktop gallery and mobile modal viewed.",
+  "limitations": [
+    "No product site implementation, navigation or audio tested inside PNGs",
+    "No standalone Playwright run; live browser verification used CUA"
+  ]
+}

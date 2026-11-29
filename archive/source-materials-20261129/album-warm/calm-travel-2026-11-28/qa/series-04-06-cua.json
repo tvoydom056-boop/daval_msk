@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-28",
+  "method": "CUA live in-app browser",
+  "series": [
+    4,
+    5,
+    6
+  ],
+  "galleryEntries": 6,
+  "url": "http://127.0.0.1:8794/?view=calm-travel#grid",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "cards": 6,
+      "columns": 3,
+      "scrollWidth": 1425,
+      "overflow": false,
+      "allImages": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "columns": 1,
+      "scrollWidth": 360,
+      "overflow": false
+    }
+  ],
+  "checks": {
+    "searchJournalReturns1": true,
+    "clearSearchReturns6": true,
+    "all6ModalImagesVisited": true,
+    "wrapFrom6To1": true,
+    "escapeCloses": true,
+    "focusRestoredTo04Figure": true,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "viewportReset": true,
+    "deliverableMarked": true
+  },
+  "visualReview": "New PNGs04-06 each reviewed in full; mobile enlargement04 viewed.",
+  "limitations": "Static concept screenshots; no product site implementation or audio/navigation inside PNGs."
+}

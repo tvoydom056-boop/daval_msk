@@ -1,0 +1,304 @@
+{
+  "page": "index.html",
+  "partial": false,
+  "results": [
+    {
+      "w": 1440,
+      "rows": [
+        {
+          "name": "host CPU load (before/after)",
+          "value": "17/20 %",
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "total transfer",
+          "value": "1311.6 KiB",
+          "verdict": "PASS",
+          "note": "html 6.6K  css 14K  js 23.1K  font 135.5K  img 1125.3K  other 7K"
+        },
+        {
+          "name": "requests",
+          "value": 35,
+          "verdict": "PASS",
+          "note": "28 by load"
+        },
+        {
+          "name": "images bytes",
+          "value": "1125.3 KiB",
+          "verdict": "PASS",
+          "note": "18 files"
+        },
+        {
+          "name": "largest image",
+          "value": "156.2 KiB",
+          "verdict": "PASS",
+          "note": "images/recipe-grandmother.webp"
+        },
+        {
+          "name": "JS parsed",
+          "value": "60 KiB",
+          "verdict": "PASS",
+          "note": "5 files, 23.1K gz"
+        },
+        {
+          "name": "CSS",
+          "value": "14 KiB",
+          "verdict": "PASS",
+          "note": "3 files"
+        },
+        {
+          "name": "font families",
+          "value": 2,
+          "verdict": "PASS",
+          "note": "Onest, Caveat"
+        },
+        {
+          "name": "font files",
+          "value": 6,
+          "verdict": "WARN",
+          "note": "135.5K"
+        },
+        {
+          "name": "font bytes",
+          "value": "135.5 KiB",
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "images without width+height",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "below-fold images not lazy",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "oversized images (natural > 2.2x shown)",
+          "value": 2,
+          "verdict": "WARN",
+          "note": "train.webp 1000px for 363; wedding.webp 1000px for 363"
+        },
+        {
+          "name": "WebGL live at load",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "WebGL live at bottom",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "WebGL peak live",
+          "value": 0,
+          "verdict": "PASS",
+          "note": "0 contexts made in all"
+        },
+        {
+          "name": "long tasks",
+          "value": 0,
+          "verdict": "PASS",
+          "note": "runs 3, 0..0, max 0ms"
+        },
+        {
+          "name": "blocking time",
+          "value": "0 ms",
+          "verdict": "PASS",
+          "note": "runs 3, 0..0 ms; at load 0ms"
+        },
+        {
+          "name": "FCP (CPU, relative)",
+          "value": "68 ms",
+          "verdict": "PASS",
+          "note": "runs 3, 64..72"
+        },
+        {
+          "name": "LCP (CPU, relative)",
+          "value": "80 ms",
+          "verdict": "PASS",
+          "note": "runs 3, 68..100, h1"
+        },
+        {
+          "name": "layout shift",
+          "value": "0.000",
+          "verdict": "PASS",
+          "note": "runs 3, 0.000..0.000; at load 0.000"
+        },
+        {
+          "name": "modules loaded, never mounted",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "broken requests",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "page height",
+          "value": "6 screens",
+          "verdict": "PASS",
+          "note": "DOM 225 nodes"
+        }
+      ]
+    },
+    {
+      "w": 390,
+      "rows": [
+        {
+          "name": "host CPU load (before/after)",
+          "value": "17/20 %",
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "total transfer",
+          "value": "692.4 KiB",
+          "verdict": "PASS",
+          "note": "html 6.6K  css 14K  js 23.1K  font 135.5K  img 506.6K  other 6.6K"
+        },
+        {
+          "name": "requests",
+          "value": 34,
+          "verdict": "PASS",
+          "note": "24 by load"
+        },
+        {
+          "name": "images bytes",
+          "value": "506.6 KiB",
+          "verdict": "PASS",
+          "note": "18 files"
+        },
+        {
+          "name": "largest image",
+          "value": "75.8 KiB",
+          "verdict": "PASS",
+          "note": "images/train.webp"
+        },
+        {
+          "name": "JS parsed",
+          "value": "60 KiB",
+          "verdict": "PASS",
+          "note": "5 files, 23.1K gz"
+        },
+        {
+          "name": "CSS",
+          "value": "14 KiB",
+          "verdict": "PASS",
+          "note": "3 files"
+        },
+        {
+          "name": "font families",
+          "value": 2,
+          "verdict": "PASS",
+          "note": "Onest, Caveat"
+        },
+        {
+          "name": "font files",
+          "value": 6,
+          "verdict": "WARN",
+          "note": "135.5K"
+        },
+        {
+          "name": "font bytes",
+          "value": "135.5 KiB",
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "images without width+height",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "below-fold images not lazy",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "oversized images (natural > 2.2x shown)",
+          "value": 2,
+          "verdict": "WARN",
+          "note": "train.webp 1000px for 342; wedding.webp 1000px for 342"
+        },
+        {
+          "name": "WebGL live at load",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "WebGL live at bottom",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "WebGL peak live",
+          "value": 0,
+          "verdict": "PASS",
+          "note": "0 contexts made in all"
+        },
+        {
+          "name": "long tasks",
+          "value": 0,
+          "verdict": "PASS",
+          "note": "runs 3, 0..0, max 0ms"
+        },
+        {
+          "name": "blocking time",
+          "value": "0 ms",
+          "verdict": "PASS",
+          "note": "runs 3, 0..0 ms; at load 0ms"
+        },
+        {
+          "name": "FCP (CPU, relative)",
+          "value": "52 ms",
+          "verdict": "PASS",
+          "note": "runs 3, 44..52"
+        },
+        {
+          "name": "LCP (CPU, relative)",
+          "value": "56 ms",
+          "verdict": "PASS",
+          "note": "runs 3, 52..60, h1"
+        },
+        {
+          "name": "layout shift",
+          "value": "0.000",
+          "verdict": "PASS",
+          "note": "runs 3, 0.000..0.000; at load 0.000"
+        },
+        {
+          "name": "modules loaded, never mounted",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "broken requests",
+          "value": 0,
+          "verdict": "PASS",
+          "note": ""
+        },
+        {
+          "name": "page height",
+          "value": "8 screens",
+          "verdict": "PASS",
+          "note": "DOM 225 nodes"
+        }
+      ]
+    }
+  ]
+}

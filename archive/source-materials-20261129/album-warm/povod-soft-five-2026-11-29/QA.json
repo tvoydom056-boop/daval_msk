@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-29",
+  "fileCount": 5,
+  "allDecoded": true,
+  "allUnique": true,
+  "previousFilesCompared": 29,
+  "noExactDuplicateOfPrevious": true,
+  "visualReviewMethod": "All five full landing-page concepts individually inspected;04and05 additionally loaded locally after tool-output truncation",
+  "visualChecks": {
+    "moderateAccentColours": true,
+    "lightPaperBackground": true,
+    "serviceLandingStructure": true,
+    "fourOccasionsPresent": true,
+    "letterAndPhotosPresent": true,
+    "noAudioPlayer": true,
+    "noWaveform": true,
+    "noVoiceNavigation": true,
+    "mainHeadingAndFinalCTAVisible": true
+  },
+  "entries": [
+    {
+      "number": 1,
+      "file": "01-warm-coral.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2181129,
+      "sha256": "a046252471ca13fc5c0f4f74329d80e6677507fe51e56ab510393713f6b26b95"
+    },
+    {
+      "number": 2,
+      "file": "02-editorial-paper.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2043094,
+      "sha256": "44282dedafe02e13d10dfb3f9fb9466865043e697d4a69236d5db7a26659cd66"
+    },
+    {
+      "number": 3,
+      "file": "03-soft-retro.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2226039,
+      "sha256": "c22d97dada801e3b3bb55b17c134ff3805bd0e008997b0e5c7f0e89a2c7d728b"
+    },
+    {
+      "number": 4,
+      "file": "04-linen-craft.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2322972,
+      "sha256": "50655c067bf691e3d0e83696a12d6cf6edd1b46b67a9b6b8d3d06b35d24c9b74"
+    },
+    {
+      "number": 5,
+      "file": "05-peach-photostudio.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "decoded": true,
+      "bytes": 2093479,
+      "sha256": "49921b28b30e2c1d91b11ec8e1100e117b96597a071a5d42eacd530a889c6518"
+    }
+  ]
+}

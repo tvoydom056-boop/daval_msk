@@ -1,0 +1,101 @@
+{
+  "source": "childhood-extra-v3.png",
+  "sourceSha256": "c91b33a91c85ef9eb6a3f9efbca67bf2dd658aa2b4c2e5714f465cd25638de24",
+  "sourceAlphaRange": [
+    0,
+    254
+  ],
+  "top35AlphaRange": [
+    0,
+    1
+  ],
+  "crops": [
+    {
+      "id": "wax-tulips",
+      "size": [
+        338,
+        410
+      ],
+      "sha256": "3fd37bf2a7c7e950ba8ba02f3d40ec9dada6d854e3383c83816b6aa5981ca771",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "zeroPct": 45.42,
+      "edgeMaxAlpha": 1
+    },
+    {
+      "id": "wax-dandelion",
+      "size": [
+        402,
+        439
+      ],
+      "sha256": "e8b7234c706ab220d9f1b8b6c86d6cc817202de6d05973f0809791b5f022d30e",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "zeroPct": 50.49,
+      "edgeMaxAlpha": 1
+    },
+    {
+      "id": "wax-butterfly",
+      "size": [
+        421,
+        350
+      ],
+      "sha256": "b443f0b99d53007b160b4f01b2e0b91d5d8f8c7c59ee79adf84cf2f24d7086f7",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "zeroPct": 34.92,
+      "edgeMaxAlpha": 1
+    },
+    {
+      "id": "ruled-notebook-leaf",
+      "size": [
+        394,
+        380
+      ],
+      "sha256": "23b9406339c1c8b037fbb6e1e1feed62d429f59c244f706f8a136d788f3edc1a",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "zeroPct": 14.6,
+      "edgeMaxAlpha": 1
+    },
+    {
+      "id": "grosgrain-fork-tab",
+      "size": [
+        227,
+        414
+      ],
+      "sha256": "f7535707cb9d6cafd8ce0bfbf0536eb645211751f3dd881c0c1e83a5a18bf998",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "zeroPct": 28.19,
+      "edgeMaxAlpha": 0
+    },
+    {
+      "id": "cotton-sewn-loop",
+      "size": [
+        398,
+        264
+      ],
+      "sha256": "eaab9479ec7f8142fd685b0b986a918e61d7bc56514bd9ad46a37c632c069c62",
+      "alphaRange": [
+        0,
+        254
+      ],
+      "zeroPct": 33.93,
+      "edgeMaxAlpha": 1
+    }
+  ],
+  "other66HashUnchanged": true,
+  "unchangedCount": 66,
+  "sourceUnchangedDuringQA": true
+}

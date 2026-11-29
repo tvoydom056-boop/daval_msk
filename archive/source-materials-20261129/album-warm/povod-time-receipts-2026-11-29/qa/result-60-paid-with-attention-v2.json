@@ -1,0 +1,8 @@
+{
+  "id": "60-paid-with-attention",
+  "file": "60-paid-with-attention-v2.png",
+  "referenceFile": "60-paid-with-attention.png",
+  "prompt": "Use case: precise-object-edit. Edit ONLY the large conclusion line of this existing complete receipt-form gift website screenshot. The gift is addressed to a mother, so change exact 'Итого: ты важен' to exact feminine Russian 'Итого: ты важна'. Preserve every other pixel as closely as possible: entire page1:2 framing and dimensions, white receipt, deep navy surround, photographs of mother/daughter with calm closed-mouth faces, all remaining copy including 'Оплачено вниманием', copper typography, layout, CTA and paper edges. Do not redesign, add or remove elements, no audio. Only change the single word 'важен' into 'важна', using the same font, colour, size and position.",
+  "source": "<local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-4cd28a6e-106c-42e8-8514-525ede06e641.png",
+  "output_hint": "Generated images are saved to <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3 as <local-codex>\\generated_images\\01a22385-0f8f-7d33-9b5d-cf3849c43cc3\\exec-4cd28a6e-106c-42e8-8514-525ede06e641.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "number": 56,
+    "title": "Двор на подоконнике",
+    "file": "56-courtyard-on-sill.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-cafd33cb-be95-4180-8dd5-0385d4d41f54.png"
+  },
+  {
+    "number": 57,
+    "title": "Трамвай памяти",
+    "file": "57-tram-of-memory.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-3a293165-8b87-47b9-9374-6d9d03a6d498.png"
+  },
+  {
+    "number": 58,
+    "title": "Киоск воспоминаний",
+    "file": "58-memory-kiosk.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-141fbf19-fe3e-4540-b04f-e57eceb8db76.png"
+  },
+  {
+    "number": 59,
+    "title": "Витрина времени",
+    "file": "59-display-of-time.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-2695f795-948a-488f-95c0-e6f910cc307b.png"
+  },
+  {
+    "number": 60,
+    "title": "Наш маленький район",
+    "file": "60-our-little-quarter.png",
+    "sourcePath": "<local-codex>\\generated_images\\01a223ef-55b3-78c2-9bef-791f47025efe\\exec-a32750c2-bab9-4a7d-98f1-f32e19229916.png"
+  }
+]

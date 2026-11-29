@@ -1,0 +1,685 @@
+{
+  "date": "2026-11-29T14:48:47.929267+04:00",
+  "scope": "Only the 10 final PNGs listed in manifest.json, their prompt/reference metadata, and preservation of the 50 original source concept PNGs and manifest. qa/drafts is excluded. No implementation or functionality of the depicted websites is tested.",
+  "method": "Pillow Image.open + Image.load, exact pixel dimensions, full-file SHA-256 and byte lengths, equality of source manifest entries against qa/catalog-baseline.json. No unrelated output directories scanned.",
+  "headAtCheck": "f9de8b63c27c317242d5aba712fc7efbcb6b2994",
+  "branchAtCheck": "site/album-five-spreads",
+  "fileCount": 10,
+  "timeConceptCount": 5,
+  "receiptConceptCount": 5,
+  "checks": {
+    "manifestContainsOnlyNumbers51Through60": true,
+    "manifestReferences10DistinctFiles": true,
+    "all10Decoded": true,
+    "all10Exactly887x1774": true,
+    "all10UniqueSha256": true,
+    "fiveTimeConcepts51Through55": true,
+    "fiveReceiptConcepts56Through60": true,
+    "timeEntriesReference45": true,
+    "receiptEntriesReference42": true,
+    "bothReferencePngsExist": true,
+    "all10DeclareNoAudio": true,
+    "all5TimeEntriesDeclare4LifeStagesOfOneFictionalPerson": true,
+    "final59And60UseV2Files": true,
+    "noDraftPathIsFinal": true,
+    "promptMetadataMatchesAll10FinalEntries": true,
+    "original50ManifestEntriesExactlyPreserved": true,
+    "original50PngSha256MatchBaseline": true,
+    "original50PngSizesAndDimensionsMatchBaseline": true,
+    "new10DoNotDuplicateOriginal50": true,
+    "sourceManifestAndQaReportsUnchanged": true,
+    "currentManifestAndPromptsUnchangedDuringCheck": true
+  },
+  "passed": true,
+  "rootVisualObservation": {
+    "performedBy": "root",
+    "source": "Parent reported personally inspecting all 10 final PNGs. These visual observations are separate from Pillow/SHA checks.",
+    "all10FinalPngsIndividuallyReviewed": true,
+    "all5TimeConceptsShow4AgesOfOneFictionalPerson": true,
+    "calmNaturalExpressions": true,
+    "visibleTeethPresent": false,
+    "audioElementsPresent": false,
+    "final59And60UseTargetedTextCorrections": true,
+    "depictedWebsiteFunctionalityTested": false
+  },
+  "independentVisualObservation": {
+    "performedBy": "recover_generation subagent",
+    "method": "Direct individual view_image inspection of final PNGs 51,52,53,54,55.",
+    "filesReviewed": [
+      "51-life-arc.png",
+      "52-one-life-line.png",
+      "53-four-ages.png",
+      "54-rings-of-time.png",
+      "55-now-and-a-life.png"
+    ],
+    "fourClearlyDistinguishableLifeStagesVisibleInEach": true,
+    "portraitSequenceVisuallyCoherentInEach": true,
+    "concept55HasLargeTodayPortraitAnd3EarlierAgePortraits": true,
+    "visibleTeethOrBroadLaughterObserved": false,
+    "audioElementsObserved": false,
+    "obviousCompositionOrLifeStageProblemsObserved": false,
+    "notes": "All five show childhood, youth, adulthood and an older present-day portrait. Concept55 gives the older present-day portrait the dominant area. This is a design review of fictional generated portraits, not a claim about a real person."
+  },
+  "entries": [
+    {
+      "number": 51,
+      "file": "51-life-arc.png",
+      "theme": "Время",
+      "bytes": 2087545,
+      "sha256": "27b67898cbfff06e9fc57da644024b3331d53bd44b4703a35be16c41e060587f",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 52,
+      "file": "52-one-life-line.png",
+      "theme": "Время",
+      "bytes": 1916721,
+      "sha256": "0b6418537e88d2a44bd83395c0fb4a510904abf2f243c2743d783a188ed7acab",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 53,
+      "file": "53-four-ages.png",
+      "theme": "Время",
+      "bytes": 1941918,
+      "sha256": "eb7e530632866066b894191b402fc0d5d13d10424c54d9d9776260d2d97b1178",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 54,
+      "file": "54-rings-of-time.png",
+      "theme": "Время",
+      "bytes": 1983843,
+      "sha256": "78bd72d8df72ac74158c0eeb2273db6194d791429c8aaaae23b1d8a5620fa4d8",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 55,
+      "file": "55-now-and-a-life.png",
+      "theme": "Время",
+      "bytes": 2105617,
+      "sha256": "bba77d4622eda7a3411a9b7b8de65e69ccbb18c15bac48f4c8a7f2dea66c94da",
+      "referenceFile": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 56,
+      "file": "56-receipt-of-words.png",
+      "theme": "Чек",
+      "bytes": 1857605,
+      "sha256": "3185f194dddaa2f39cffd84b7312c0b20e389d5360be2bee28eed8bf3f1d1742",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 57,
+      "file": "57-blue-copy.png",
+      "theme": "Чек",
+      "bytes": 2271111,
+      "sha256": "d849e0eb0d0d9aa079cc993252ed3aa813141e147097c0178af531c5ee3dc5bc",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 58,
+      "file": "58-everyday-receipt.png",
+      "theme": "Чек",
+      "bytes": 2083586,
+      "sha256": "0d977f47e100bdb0344768ca701b2e2d3eed5b0061dc0be4549c9d2081307f3f",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 59,
+      "file": "59-receipt-of-moments-v2.png",
+      "theme": "Чек",
+      "bytes": 2042690,
+      "sha256": "cc206dfdc633dcf455bed9a43e1c96dd84f89178a05a32842dbd5c39460669c0",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    },
+    {
+      "number": 60,
+      "file": "60-paid-with-attention-v2.png",
+      "theme": "Чек",
+      "bytes": 1906398,
+      "sha256": "9072c512e00e9610c44b08563b593d6b9d9fde875ccb4e3b66dce15c7571d81c",
+      "referenceFile": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "dimensions": [
+        887,
+        1774
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "decoded": true
+    }
+  ],
+  "references": [
+    {
+      "file": "../povod-ten-directions-2026-11-29/45-time-workshop.png",
+      "exists": true,
+      "sha256": "ddab34f7f986d39e5d716db31a9bd6f55992600b6165598c2a017beaccc718aa"
+    },
+    {
+      "file": "../povod-ten-directions-2026-11-29/42-receipt-of-small-things.png",
+      "exists": true,
+      "sha256": "69152d348a46fa2f29b6151abab531b19a6efefcfa46fa9182c417a07fe3e9ff"
+    }
+  ],
+  "preservedSourceManifestSha256": "d142ab3b200b57cc8c95e1ba0caec622209ba4ac905a55d6370aa3b7af912537",
+  "preservedSourceQaReportsSha256": {
+    "QA-11-30.json": "c5062f31e9113a5b9b839007a5fcb5f554f3c1314b75e72122c7c19bb246351e",
+    "QA-31-50.json": "b574eaa104f097d47d57f442b3e0f80f2a175fb92518913aeb2c24c4e5d4cd17",
+    "QA.json": "d5086da8b95fd542c098c3eb3ad7f57c66224f8a41beb76e6bcff7d3e575d013"
+  },
+  "original50Files": [
+    {
+      "file": "01-swiss-photojournal.png",
+      "bytes": 1895615,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "2195ef4ed70575211cd8932938ba26d06982ec910c5f51ea82fe261b40f78aa6"
+    },
+    {
+      "file": "02-midnight-cinema.png",
+      "bytes": 2040104,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "ce06743882b41c94a3a6cfa915559d4f14c9d254f4601ab987302452a5fd6f12"
+    },
+    {
+      "file": "03-fashion-editorial.png",
+      "bytes": 2015316,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "17814e69ab09022ef4baa727e9afc723c3f81eb1dd2ab8a0a3a2867cdfb02008"
+    },
+    {
+      "file": "04-geometric-modernism.png",
+      "bytes": 1872854,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "90ace63f3c3b370867a7d990a2a0f934e44578887c0551189874ed893a7e728f"
+    },
+    {
+      "file": "05-living-garden.png",
+      "bytes": 2062753,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "bba88595b6655a03e923b71d0eb061b1d0c47babe67310a7deb52d2149f8f760"
+    },
+    {
+      "file": "06-comic-story.png",
+      "bytes": 2513316,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "0e56cc0980ddc0e5c62b1f15b557962c51a7e0e7631fc351e7e5bb4929977eb1"
+    },
+    {
+      "file": "07-memory-map.png",
+      "bytes": 2394229,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "5cdb5c13f6317aab6f1c8ca70bfe486b7d80f491357bf53a8c76e3504016b4b6"
+    },
+    {
+      "file": "08-soft-3d.png",
+      "bytes": 2056438,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "63d656cd0615438c3745d5d70b54e57fc52fe16e94a60b51335c23a08234c0d2"
+    },
+    {
+      "file": "09-ceramic-mosaic.png",
+      "bytes": 2563967,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "9b513c4cbb50cc4c55bf2b6da4fadb853f3ad4aa26544e396ed2d8ceba6df110"
+    },
+    {
+      "file": "10-message-story.png",
+      "bytes": 2013969,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "a0f9da72abf149d2394a8bdd5fae2a2025ecea8b5f27f7077b11608ed12348bc"
+    },
+    {
+      "file": "11-blueprint-house.png",
+      "bytes": 2045766,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "3650e0f56197eb1254819e8ad6d4f2e98067409abe36107652e0026adf225759"
+    },
+    {
+      "file": "12-magnetic-board.png",
+      "bytes": 2186006,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "c5ec4effe55968936d990d3d48634dbd92c6e8d72fad9ceda5c535e99ee55157"
+    },
+    {
+      "file": "13-stained-glass.png",
+      "bytes": 2238783,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "8c4358307e6ece05124dbf67cbe0940b9ce40ca1c8fa4817911d1f9fc57f448c"
+    },
+    {
+      "file": "14-postal-stamp.png",
+      "bytes": 2023579,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "c5e080d5a694e0401e46848fc6bd10d6eceb612e04edbf6b89d5fd2a5196c4da"
+    },
+    {
+      "file": "15-amber-terminal.png",
+      "bytes": 2213552,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "b856c7dc882c46d8139ead4722ea9a202c25342f9695e299b5a708423928731b"
+    },
+    {
+      "file": "16-linocut.png",
+      "bytes": 2778992,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "6432f8aa906b8675b452122a3a423b9f89cde3effed549b27a9f9c26baac5175"
+    },
+    {
+      "file": "17-varsity-team.png",
+      "bytes": 2146718,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "d4557f965c6f2b9e9e34be665a4336b3ed7ab2e4860ff29a29e424b32725ae93"
+    },
+    {
+      "file": "18-isometric-studio.png",
+      "bytes": 1828920,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "10460c88107e5ccf80b8bf26ea5b51c37b52372fa9e716de28efe0a21e50d903"
+    },
+    {
+      "file": "19-velvet-foil.png",
+      "bytes": 2126997,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "0023e4042c0b40ee97d191b427a76a7288f6ae7cc09236821852b1b801dc07aa"
+    },
+    {
+      "file": "20-pixel-adventure.png",
+      "bytes": 2287979,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "8a054a3f82a0eb34d0a41d0ca4cfd6b3b2d7691c6fe5e922ba8b6d72aa63913e"
+    },
+    {
+      "file": "21-photo-lab.png",
+      "bytes": 2020145,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "6429b842301703405521dbed619f0377c2847cdcefe779be824f88a839ca1281"
+    },
+    {
+      "file": "22-glass-prism.png",
+      "bytes": 1918113,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "33d73d2b964465b7bd7574736e96171e70900fcbb70037955c181d5797a6aed4"
+    },
+    {
+      "file": "23-meaning-builder.png",
+      "bytes": 1866168,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "70ee0f290c96ecbb48c880dc8516aadddcb1087e262cb56b2970f327fd27d158"
+    },
+    {
+      "file": "24-memory-calendar.png",
+      "bytes": 1615697,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "c0cfefc54488c92b146146c023b599e13c309999f713af07c541ba510774204f"
+    },
+    {
+      "file": "25-coastal-lighthouse.png",
+      "bytes": 1939164,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "2f12a1ef45de78ebd22cd4033dc08733e9eda71c378d079d9ccc04900e2cc811"
+    },
+    {
+      "file": "26-surreal-door.png",
+      "bytes": 2122246,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "37b68232d6ae658c2a56bf1cf93d163033eb9198ddbc5241d1c8f8ffc811ec03"
+    },
+    {
+      "file": "27-photo-booth.png",
+      "bytes": 2093464,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "3093cd0d697888882434b09145c3dca69a69d4bd1255e095fe03b745ee7f48d6"
+    },
+    {
+      "file": "28-concrete-brutalism.png",
+      "bytes": 2479841,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "95bca03f5406fc04a5ac15295c12c4f35176a126fbda895e60974c0763fb0995"
+    },
+    {
+      "file": "29-optical-fold.png",
+      "bytes": 1890864,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "2887be193fe26402f9531ccfad755347fe2c8fe996997d36b2cfd1ee748d1705"
+    },
+    {
+      "file": "30-star-map.png",
+      "bytes": 1899038,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "a3d44fa8754dd8da3924bcc7ba92fa5b1d027a10900b049249cd1c74ec4fd177"
+    },
+    {
+      "file": "31-word-portrait.png",
+      "bytes": 1586282,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "c92c69dde977eecbbc8d60baacef58ec966c68fffd969cf4ee349e62e5b2d370"
+    },
+    {
+      "file": "32-recipe-of-closeness.png",
+      "bytes": 2027577,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "e820e67e5ad9aae7ef8c9846c77f25b2a56ccc217b5c4b2f6b9dadf5bacfcda4"
+    },
+    {
+      "file": "33-personal-dictionary.png",
+      "bytes": 1869328,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "c26b807c14f32acda5ef10254ad53a7ee2b77ba61777a3a7a216fa07b46d57d5"
+    },
+    {
+      "file": "34-inner-weather.png",
+      "bytes": 1849597,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "f00bb667fd9c454c27271cf2ff7805ad0b20cf3919e30adba1926b0d85ecac56"
+    },
+    {
+      "file": "35-geology-of-time.png",
+      "bytes": 1800283,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "fa9a9ae5ee371f1229f9755efead3315988d5d3caaef4538d8666f992984f183"
+    },
+    {
+      "file": "36-gallery-of-shadows.png",
+      "bytes": 1992462,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "40bdcd6d4c40fe3145ca6d8a84e9024789eaded96a36751c10e3ea7b99818be2"
+    },
+    {
+      "file": "37-space-age.png",
+      "bytes": 2068139,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "599f222a7f6c47c31f13f236dcf37ae8076748d8b58b2fb5b333ced4a02efcaa"
+    },
+    {
+      "file": "38-light-writing.png",
+      "bytes": 2034334,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "8d269c9b593cd583c13b38eca0abfa51a6e4ef602756e3a5e6018d712cfefa8f"
+    },
+    {
+      "file": "39-wood-inlay.png",
+      "bytes": 2379915,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "b5c9c08d19281849c8f69f8dbe762cfb2d2b80baffad0f4bff9b34a7ae84d810"
+    },
+    {
+      "file": "40-graphite-portrait.png",
+      "bytes": 2352833,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "edcd17c67eca907f729910e6b38f3042ab8298ef20decda0e17fa4d6af8d51cc"
+    },
+    {
+      "file": "41-warm-trace.png",
+      "bytes": 1998008,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "70b9040aa7e28cbf1ab36a82bac22cda9b9ec79624cb8c60222574de1e2c987b"
+    },
+    {
+      "file": "42-receipt-of-small-things.png",
+      "bytes": 2101216,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "69152d348a46fa2f29b6151abab531b19a6efefcfa46fa9182c417a07fe3e9ff"
+    },
+    {
+      "file": "43-personal-web.png",
+      "bytes": 1638189,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "b724707b3b17aecc60f040aa730c62136975ec290a383becdb84acd7bf2732bd"
+    },
+    {
+      "file": "44-shared-space.png",
+      "bytes": 1765300,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "04a0ba080a8f6c2764f351df534a7ec5c408777ea209e7e36a8532f9cdf46681"
+    },
+    {
+      "file": "45-time-workshop.png",
+      "bytes": 1911361,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "ddab34f7f986d39e5d716db31a9bd6f55992600b6165598c2a017beaccc718aa"
+    },
+    {
+      "file": "46-move-towards.png",
+      "bytes": 1971924,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "236d74cd34eacceb982fdf78075b70333eda413caca01ce1328e3843552fbdb7"
+    },
+    {
+      "file": "47-sand-relief.png",
+      "bytes": 2168270,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "fbc22a92386b6a4e11593675e83eadd00819c11d600eb117576ef159a5dacfff"
+    },
+    {
+      "file": "48-frosted-light.png",
+      "bytes": 2265692,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "11fafde3c1c6a7556a812ea464e0c4886f550c4d8db2f57fc39c126e80083de5"
+    },
+    {
+      "file": "49-wax-pastel.png",
+      "bytes": 2223762,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "8c715c2501b670992c3c9b48f3bafa642d652d6f4fdca25931b2a5c74a668411"
+    },
+    {
+      "file": "50-two-perspectives.png",
+      "bytes": 1998377,
+      "dimensions": [
+        887,
+        1774
+      ],
+      "sha256": "7695b6275b9df2da21b3235eec6390998d8dd74c7f2036dbf1026f11e836c69e"
+    }
+  ]
+}

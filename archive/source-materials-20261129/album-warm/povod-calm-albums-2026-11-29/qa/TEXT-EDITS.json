@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "mode": "built-in image_gen",
+  "reason": "Две точечные правки подписей после визуальной проверки",
+  "edits": [
+    {
+      "id": "62-panorama-spread",
+      "file": "62-panorama-spread-v2.png",
+      "referenceFile": "qa/drafts/62-panorama-spread.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the tiny uppercase caption near the bottom-right of the open album on this complete white personal website screenshot. It currently says 'ЛЕТНИЙ ПОЕЗДКА'. Correct that exact caption to 'ЛЕТНЯЯ ПОЕЗДКА'. Preserve all other text and every other visual as closely as possible: entire portrait1:2 page, plain near-white background and white pages, album, two photos, quiet people, one leaf, typography, margins, title and footer. Same size, same font, same muted ochre colour and placement. No redesign, no new elements, no audio. Only this grammatical caption correction."
+    },
+    {
+      "id": "64-four-winter-moments",
+      "file": "64-four-winter-moments-v2.png",
+      "referenceFile": "qa/drafts/64-four-winter-moments.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the two-line green italic written dedication BELOW the white open photo album on this complete personal website screenshot. Current first line is ungrammatical 'Благодарю вас за рядом,'. Replace that entire two-line dedication with the exact natural Russian text on two lines: 'Спасибо за вашу заботу,' then 'поддержку и тепло.'. Preserve all other pixels as closely as possible: whole portrait1:2 screenshot and size, solid whitish backdrop and white album pages, header, title, all FOUR winter family photographs with calm closed-mouth faces, one tiny pine sprig, book margins and green typography, footer. Keep same dedication style/size/position. No redesign, no added ornament, no audio. Only correct this short written dedication."
+    }
+  ]
+}

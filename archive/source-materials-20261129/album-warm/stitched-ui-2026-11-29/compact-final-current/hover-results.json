@@ -1,0 +1,29 @@
+{
+  "sourceSHA": "221973c64e187f64dcbd5b8d749904e3b06dafc3f3b5a33c3d6dfb0edbc52473",
+  "checks": [
+    {
+      "theme": "sunny",
+      "normal": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "hover": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "pass": true
+    },
+    {
+      "theme": "home",
+      "normal": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "hover": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "pass": true
+    },
+    {
+      "theme": "night",
+      "normal": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "hover": "url(\"http://127.0.0.1:8773/concepts/online-albums/assets/materials/linen.webp\")",
+      "pass": true
+    }
+  ],
+  "servedCssSHA": [
+    "221973c64e187f64dcbd5b8d749904e3b06dafc3f3b5a33c3d6dfb0edbc52473"
+  ],
+  "browser": "158.0.4370.45",
+  "sourceSHAAfter": "221973c64e187f64dcbd5b8d749904e3b06dafc3f3b5a33c3d6dfb0edbc52473",
+  "status": "PASS"
+}

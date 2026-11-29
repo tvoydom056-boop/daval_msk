@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "fileCount": 5,
+  "allDecoded": true,
+  "all1024x1536": true,
+  "allUnique": true,
+  "notExactDuplicatesOfPrevious": 24,
+  "visualReviewMethod": "Individual full-image review of all five outputs in current turn",
+  "visualChecks": {
+    "noVoiceNavigation": true,
+    "noPlayerControls": true,
+    "noWaveformsOrEqualizers": true,
+    "noEmptyAudioPlaceholder": true,
+    "shortWrittenNotes": true,
+    "largeReadableHeadings": true,
+    "limitedPhotoCount": true
+  },
+  "entries": [
+    {
+      "number": 1,
+      "file": "01-birthday-cobalt.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "1093761c4529a603a0754fef7ea18a2763db45e426bc1079010193b81a35b449",
+      "bytes": 2694755,
+      "decoded": true
+    },
+    {
+      "number": 2,
+      "file": "02-travel-turquoise.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "39d12045d98d9e734c22189db3d5d3e156faccc4525580e6e77bf29b56a90a53",
+      "bytes": 2862363,
+      "decoded": true
+    },
+    {
+      "number": 3,
+      "file": "03-valentine-coral.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "d64460797f8f92e35a4214947e92cffd24a8b93fbfd51350b2ae142d78dafbdb",
+      "bytes": 2651033,
+      "decoded": true
+    },
+    {
+      "number": 4,
+      "file": "04-graduation-lime.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "b2243f8296cf4e4a367c530762ead5140290a2f537975426d87dc9c16f4dfaf1",
+      "bytes": 2715851,
+      "decoded": true
+    },
+    {
+      "number": 5,
+      "file": "05-new-year-orange.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "sha256": "245e5f0af74596526465616e890142536a21adda3119a12d1a5cea50347736e6",
+      "bytes": 2557065,
+      "decoded": true
+    }
+  ]
+}

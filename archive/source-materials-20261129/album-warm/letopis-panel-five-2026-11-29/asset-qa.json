@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "count": 5,
+  "numbers": "51-55",
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "allDecoded": true,
+  "uniqueHashes": 5,
+  "noDuplicateOfPrevious50": true,
+  "originalBytesPreserved": true,
+  "referencesExist": true,
+  "visualReview": {
+    "root": [
+      51,
+      52,
+      53,
+      54
+    ],
+    "independentGpt": [
+      55
+    ],
+    "scope": "Complete two-section mockup, Russian name/dates/headings, natural fictional faces, recognizable panel-house theme; no third-party people or copied quotations; not automated OCR or website behavior"
+  },
+  "zipEntries": 5,
+  "zipCrcValid": true,
+  "zipBytes": 14946270
+}

@@ -17,7 +17,9 @@
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "status": "accepted-by-root-visual-inspection",
-      "accepted": true
+      "accepted": true,
+      "actualSceneCount": 2,
+      "sourceSha256": "62dfd1b23f7fafa77a746131b4ae3886595c921a892594b8f5c4907c058ffc90"
     },
     {
       "page": 3,
@@ -34,7 +36,9 @@
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "status": "accepted-by-root-visual-inspection",
-      "accepted": true
+      "accepted": true,
+      "actualSceneCount": 1,
+      "sourceSha256": "398945df9087d19c1f74f48d2589a3a8f4f0638267f50bf96d9b8af4aeba27e7"
     },
     {
       "page": 4,
@@ -51,7 +55,9 @@
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "status": "accepted-by-root-visual-inspection",
-      "accepted": true
+      "accepted": true,
+      "actualSceneCount": 3,
+      "sourceSha256": "8ef9111a941b2eaf51afb667b72286c03d174c6fa488d7c15a18e37cb55e4f01"
     },
     {
       "page": 5,
@@ -68,7 +74,23 @@
       "tool": "OpenAI built-in imagegen",
       "fictional_people": true,
       "status": "accepted-by-root-visual-inspection",
-      "accepted": true
+      "accepted": true,
+      "actualSceneCount": 1,
+      "sourceSha256": "69749b7021c6d56ffbb95977d7e1a090b76fea052b3332c445caf331431cde22"
     }
-  ]
+  ],
+  "visualReview": {
+    "status": "PASS",
+    "reviewer": "root individual native-image review",
+    "reviewedNewPages": 4,
+    "userApproval": false,
+    "checks": [
+      "distinctcomposition",
+      "wholebook",
+      "quietfaces",
+      "legibletitle",
+      "safegutter"
+    ],
+    "contactPending": true
+  }
 }

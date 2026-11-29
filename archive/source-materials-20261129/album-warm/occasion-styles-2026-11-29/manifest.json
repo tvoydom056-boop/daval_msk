@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-29",
+  "status": "Статичные визуальные концепты личных сайтов-подарков в разных стилистиках. Работающие сайты не реализованы.",
+  "entries": [
+    {
+      "number": 1,
+      "id": "01-birthday-risograph",
+      "title": "На твоей волне",
+      "theme": "День рождения",
+      "variant": "А",
+      "file": "01-birthday-risograph.png",
+      "direction": "Ризограф и музыкальный зин: кобальт, оранжевый, крупная типографика"
+    },
+    {
+      "number": 2,
+      "id": "02-valentine-washi",
+      "title": "Между нами",
+      "theme": "14 февраля",
+      "variant": "А",
+      "file": "02-valentine-washi.png",
+      "direction": "Японская бумага васи, тушь и тонкая красная нить"
+    },
+    {
+      "number": 3,
+      "id": "03-march-eight-embroidery",
+      "title": "Ты делаешь мир теплее",
+      "theme": "8 Марта",
+      "variant": "А",
+      "file": "03-march-eight-embroidery.png",
+      "direction": "Льняная вышивка и цветочный текстиль в сиренево-жёлтой палитре"
+    },
+    {
+      "number": 4,
+      "id": "04-wedding-newspaper",
+      "title": "Этот день - наша история",
+      "theme": "Свадьба",
+      "variant": "А",
+      "file": "04-wedding-newspaper.png",
+      "direction": "Свадебная газета: репортажная фотография, колонки и печатные заголовки"
+    },
+    {
+      "number": 5,
+      "id": "05-anniversary-vinyl",
+      "title": "Наша сторона А",
+      "theme": "Годовщина",
+      "variant": "А",
+      "file": "05-anniversary-vinyl.png",
+      "direction": "Виниловый альбом и тёплый соул семидесятых"
+    },
+    {
+      "number": 6,
+      "id": "06-graduation-silver",
+      "title": "Теперь можно всё",
+      "theme": "Выпускной",
+      "variant": "А",
+      "file": "06-graduation-silver.png",
+      "direction": "Серебряный ежегодник: фотоспышка, калька и лавандовая типографика"
+    },
+    {
+      "number": 7,
+      "id": "07-jubilee-home-museum",
+      "title": "Архив счастливых лет",
+      "theme": "Семейный юбилей",
+      "variant": "А",
+      "file": "07-jubilee-home-museum.png",
+      "direction": "Домашний музей: паспарту, архивные фотографии и латунные подписи"
+    },
+    {
+      "number": 8,
+      "id": "08-new-year-paper-theatre",
+      "title": "Пусть дома будет свет",
+      "theme": "Новый год",
+      "variant": "А",
+      "file": "08-new-year-paper-theatre.png",
+      "direction": "Бумажный зимний театр: объёмные вырезки, сливовый фон и тёплый свет"
+    }
+  ]
+}

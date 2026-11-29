@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-29",
+  "status": "5 static raster design concepts, not implemented websites",
+  "entries": [
+    {
+      "number": 51,
+      "title": "Окна напротив",
+      "file": "51-facing-windows.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2593501,
+      "sha256": "108c98f28b262c8624af39d54e8d2785746a7f0b472cf6aebd4d826bf161f355",
+      "origin": "Built-in image_gen, 2026-11-29; user-provided style references and fictional project photography",
+      "references": [
+        "references/02-panel-modules.png",
+        "references/01-night-window.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg"
+      ],
+      "palette": "Deep petrol night, warm amber window-light, ivory type, desaturated gray concrete. Mature large literary serif, clean body."
+    },
+    {
+      "number": 52,
+      "title": "Синий район",
+      "file": "52-blue-quarter.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3257639,
+      "sha256": "26681c81d78d03ff536136b297881a8fe06676d96774f849f57025d094bc6001",
+      "origin": "Built-in image_gen, 2026-11-29; user-provided style references and fictional project photography",
+      "references": [
+        "references/05-blue-concrete.png",
+        "references/08-blue-child-collage.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg"
+      ],
+      "palette": "Electric cobalt blue #246BC3, documentary charcoal/concrete gray, warm paper white. Strong narrow Cyrillic grotesque headlines, precise restrained body."
+    },
+    {
+      "number": 53,
+      "title": "Маршрут домой",
+      "file": "53-route-home.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3011435,
+      "sha256": "bc8f0f5d280e1d6a1494e7e64e0b8c95493b1447bd86b7e00abff52f373e5ff9",
+      "origin": "Built-in image_gen, 2026-11-29; user-provided style references and fictional project photography",
+      "references": [
+        "references/04-yellow-route.png",
+        "references/02-panel-modules.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg"
+      ],
+      "palette": "Graphite apartment-block gray, soft paper cream, faded mustard yellow, one muted brick-red transport detail. Readable compact serif headline, small hand-drawn line details."
+    },
+    {
+      "number": 54,
+      "title": "Собрать дом",
+      "file": "54-build-a-home.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3052016,
+      "sha256": "7f3b0245b55acc644ca570a33d18086b0291b02e8859902bd9c6d4876298d2f1",
+      "origin": "Built-in image_gen, 2026-11-29; user-provided style references and fictional project photography",
+      "references": [
+        "references/02-panel-modules.png",
+        "references/01-night-window.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg"
+      ],
+      "palette": "Dusty blue daytime sky, gray-green concrete, chalk white, muted moss accent. Architectural humanist sans headline with neat serif prose."
+    },
+    {
+      "number": 55,
+      "title": "Письма с нашего двора",
+      "file": "55-yard-letters.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3031087,
+      "sha256": "a7297aa54ad59a2a1c7b3995e749f0ce15fc66e32f08b7d8971361d581f32421",
+      "origin": "Built-in image_gen, 2026-11-29; user-provided style references and fictional project photography",
+      "references": [
+        "references/06-paper-rooftops.png",
+        "references/07-letter-cutouts.png",
+        "../../../letopis/assets/img/family-1985.jpg",
+        "../../../letopis/assets/img/nikolay-bw.jpg",
+        "../../../letopis/assets/img/bridge-1967.jpg"
+      ],
+      "palette": "Soft cream letter paper, dusty cornflower blue, pencil charcoal, a tiny faded ochre accent. Clear literary serif headlines, typewriter small captions, restrained original handwritten chapter words only."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-29",
+  "fileCount": 8,
+  "allDecoded": true,
+  "all1024x1536": true,
+  "allUnique": true,
+  "noExactDuplicateOfPreviousConcepts": true,
+  "previousConceptFilesCompared": 16,
+  "visualReview": "All eight full images viewed individually in current turn. Intended occasion, distinct art direction, complete page and letter/audio artwork present. Generated body copy/dates are illustrative and require editorial preparation before implementation.",
+  "entries": [
+    {
+      "number": 1,
+      "file": "01-birthday-risograph.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "e1455a2061137015abb0ea4dd9f1e6794020e3f1eafa35d0df272177e34c244d",
+      "bytes": 3253929
+    },
+    {
+      "number": 2,
+      "file": "02-valentine-washi.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "2975bab3c1a2d1413b99c71ee9e05377eaa57431c00e745b0f24ab2406ee4bcd",
+      "bytes": 2850719
+    },
+    {
+      "number": 3,
+      "file": "03-march-eight-embroidery.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "58ef63fee315ba3ea85de273a27d09aec639fc7d38d21215351ea9ebf233a399",
+      "bytes": 4000497
+    },
+    {
+      "number": 4,
+      "file": "04-wedding-newspaper.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "7c1ffacad99431d2b531383eef03f035b9859c49581bcd2e1305f283d9136765",
+      "bytes": 2888633
+    },
+    {
+      "number": 5,
+      "file": "05-anniversary-vinyl.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "ac887b2117d43b44b73ece651107084ddba7a3d650c2fc3078fb1ad7d07cfe6e",
+      "bytes": 3052056
+    },
+    {
+      "number": 6,
+      "file": "06-graduation-silver.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "159f1055fdaae337fce1693b3aab66bf01f1054d8d88e0c24ab81e2564cf13ff",
+      "bytes": 2844111
+    },
+    {
+      "number": 7,
+      "file": "07-jubilee-home-museum.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "e8deae691b86c88038d6d5aa6e5914b179bee396b18021eeb18fa489b272b615",
+      "bytes": 2713491
+    },
+    {
+      "number": 8,
+      "file": "08-new-year-paper-theatre.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "decoded": true,
+      "sha256": "41247c139635cc2541122a4da18c63fe11116454d6b137e68304a03e04125f4c",
+      "bytes": 3053295
+    }
+  ]
+}

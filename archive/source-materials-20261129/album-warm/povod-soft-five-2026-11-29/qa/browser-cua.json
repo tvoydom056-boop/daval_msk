@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "method": "CUA live in-app browser",
+  "url": "http://127.0.0.1:8794/?view=povod-soft-five#grid",
+  "scope": "Local catalog of five static service landing-page concepts",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "cards": 5,
+      "columns": 2,
+      "scrollWidth": 1425,
+      "overflow": false,
+      "allImageNaturalSizes": [
+        887,
+        1774
+      ],
+      "objectFit": "contain"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "columns": 1,
+      "scrollWidth": 360,
+      "overflow": false
+    }
+  ],
+  "checks": {
+    "searchLinenReturns1": true,
+    "clearSearchReturns5": true,
+    "all5ModalImagesVisited": true,
+    "wrap5To1": true,
+    "escapeCloses": true,
+    "focusRestoredTo04Figure": true,
+    "consoleErrors": 0,
+    "consoleWarnings": 0,
+    "viewportReset": true,
+    "tabMarkedDeliverable": true
+  },
+  "visualReview": {
+    "all5FullPNGsViewed": true,
+    "noAudioControlsOrWaveforms": true,
+    "moderateAccentColours": true,
+    "mobile04EnlargementViewed": true
+  },
+  "limitations": [
+    "No implementation of the PNG service pages or their buttons",
+    "No HTML type/reflow validation",
+    "Pinterest/Behance full pages returned403; search previews used, documented in SOURCES.md"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "url": "http://127.0.0.1:8773/concepts/online-albums/",
+  "sourceHashes": {
+    "index.html": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9",
+    "styles.css": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582",
+    "album.css": "be40979cc1217b0a0b25609eb938d2854c1dc489e7fcc0c7c630c28a21bd11d9",
+    "stitched-ui.css": "786f9c5eedf854d986bceede213871f0e3e541641f8196b0d8d782d9af4193a9",
+    "app.js": "f4ee5e5f4a0b0d6c263a3c357cc85edccd7a425cdb5e73f477132c32808e881a"
+  },
+  "sourceStable": true,
+  "results": [
+    {
+      "width": 1440,
+      "errors": [],
+      "state": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "documentWidth": 1440,
+        "counter": "Страница 2 из 5",
+        "theme": "night",
+        "brokenImages": [],
+        "controls": [
+          {
+            "text": "Читать крупнее",
+            "rect": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "color": "rgb(73, 57, 39)",
+            "background": "rgb(245, 230, 200)",
+            "font": "25px / 26.25px Caveat, cursive",
+            "textShadow": "rgba(30, 32, 21, 0.17) 0.4px 0.7px 0px, rgba(255, 247, 220, 0.133) -0.3px -0.3px 0px"
+          },
+          {
+            "text": "Закрыть альбом",
+            "rect": [
+              1206.640625,
+              41.78125,
+              184.359375,
+              50.25
+            ],
+            "color": "rgb(73, 57, 39)",
+            "background": "rgb(245, 230, 200)",
+            "font": "25px / 26.25px Caveat, cursive",
+            "textShadow": "rgba(30, 32, 21, 0.17) 0.4px 0.7px 0px, rgba(255, 247, 220, 0.133) -0.3px -0.3px 0px"
+          },
+          {
+            "text": "Назад",
+            "rect": [
+              45,
+              744.75,
+              108,
+              50.25
+            ],
+            "color": "rgb(73, 57, 39)",
+            "background": "rgb(245, 230, 200)",
+            "font": "25px / 26.25px Caveat, cursive",
+            "textShadow": "rgba(30, 32, 21, 0.17) 0.4px 0.7px 0px, rgba(255, 247, 220, 0.133) -0.3px -0.3px 0px"
+          },
+          {
+            "text": "Дальше",
+            "rect": [
+              1282.640625,
+              742.75,
+              112.359375,
+              50.25
+            ],
+            "color": "rgb(73, 57, 39)",
+            "background": "rgb(245, 230, 200)",
+            "font": "25px / 26.25px Caveat, cursive",
+            "textShadow": "rgba(30, 32, 21, 0.17) 0.4px 0.7px 0px, rgba(255, 247, 220, 0.133) -0.3px -0.3px 0px"
+          }
+        ]
+      }
+    },
+    {
+      "width": 375,
+      "errors": [],
+      "state": {
+        "viewport": [
+          375,
+          812
+        ],
+        "documentWidth": 375,
+        "counter": "Страница 2 из 5",
+        "theme": "night",
+        "brokenImages": [],
+        "controls": [
+          {
+            "text": "Читать крупнее",
+            "rect": [
+              29,
+              92.84375,
+              157.375,
+              50
+            ],
+            "color": "rgb(73, 57, 39)",
+            "background": "rgb(245, 230, 200)",
+            "font": "22px / 23.1px Caveat, cursive",
+            "textShadow": "rgba(30, 32, 21, 0.17) 0.4px 0.7px 0px, rgba(255, 247, 220, 0.133) -0.3px -0.3px 0px"
+          },
+          {
+            "text": "Закрыть альбом",
+            "rect": [
+              29,
+              152.84375,
+              161.28125,
+              50
+            ],
+            "color": "rgb(73, 57, 39)",
+            "background": "rgb(245, 230, 200)",
+            "font": "22px / 23.1px Caveat, cursive",
+            "textShadow": "rgba(30, 32, 21, 0.17) 0.4px 0.7px 0px, rgba(255, 247, 220, 0.133) -0.3px -0.3px 0px"
+          },
+          {
+            "text": "Назад",
+            "rect": [
+              25,
+              660.0625,
+              84.0625,
+              50
+            ],
+            "color": "rgb(73, 57, 39)",
+            "background": "rgb(245, 230, 200)",
+            "font": "23px / 24.15px Caveat, cursive",
+            "textShadow": "rgba(30, 32, 21, 0.17) 0.4px 0.7px 0px, rgba(255, 247, 220, 0.133) -0.3px -0.3px 0px"
+          },
+          {
+            "text": "Дальше",
+            "rect": [
+              249.265625,
+              658.0625,
+              100.734375,
+              50
+            ],
+            "color": "rgb(73, 57, 39)",
+            "background": "rgb(245, 230, 200)",
+            "font": "23px / 24.15px Caveat, cursive",
+            "textShadow": "rgba(30, 32, 21, 0.17) 0.4px 0.7px 0px, rgba(255, 247, 220, 0.133) -0.3px -0.3px 0px"
+          }
+        ]
+      }
+    }
+  ]
+}

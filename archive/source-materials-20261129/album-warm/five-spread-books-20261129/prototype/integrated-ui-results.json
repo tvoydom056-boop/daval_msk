@@ -1,0 +1,410 @@
+{
+  "checks": [
+    {
+      "name": "direct link 1440",
+      "pass": true
+    },
+    {
+      "name": "whole book and controls 1440",
+      "pass": true,
+      "details": {
+        "top": 17,
+        "bottom": 882.984375,
+        "stageHeight": 552,
+        "figureHeight": 503.59375,
+        "padding": 48,
+        "controls": [
+          {
+            "top": 42.6875,
+            "bottom": 90.6875,
+            "height": 48
+          },
+          {
+            "top": 679.984375,
+            "bottom": 723.984375,
+            "height": 44
+          },
+          {
+            "top": 749.984375,
+            "bottom": 797.984375,
+            "height": 48
+          },
+          {
+            "top": 749.984375,
+            "bottom": 797.984375,
+            "height": 48
+          },
+          {
+            "top": 821.984375,
+            "bottom": 865.984375,
+            "height": 44
+          },
+          {
+            "top": 821.984375,
+            "bottom": 865.984375,
+            "height": 44
+          }
+        ]
+      }
+    },
+    {
+      "name": "escape restore 1440",
+      "pass": true
+    },
+    {
+      "name": "rapid single commit 1440",
+      "pass": true
+    },
+    {
+      "name": "last edge focus 1440",
+      "pass": true
+    },
+    {
+      "name": "arrow within book 1440",
+      "pass": true
+    },
+    {
+      "name": "separate albums 1440",
+      "pass": true
+    },
+    {
+      "name": "direct link 375",
+      "pass": true
+    },
+    {
+      "name": "whole book and controls 375",
+      "pass": true,
+      "details": {
+        "top": 105.328125,
+        "bottom": 706.671875,
+        "stageHeight": 245,
+        "figureHeight": 205.328125,
+        "padding": 40,
+        "controls": [
+          {
+            "top": 120.328125,
+            "bottom": 188.515625,
+            "height": 68.1875
+          },
+          {
+            "top": 507.53125,
+            "bottom": 551.53125,
+            "height": 44
+          },
+          {
+            "top": 507.53125,
+            "bottom": 551.53125,
+            "height": 44
+          },
+          {
+            "top": 577.53125,
+            "bottom": 625.671875,
+            "height": 48.140625
+          },
+          {
+            "top": 577.53125,
+            "bottom": 625.671875,
+            "height": 48.140625
+          },
+          {
+            "top": 647.671875,
+            "bottom": 691.671875,
+            "height": 44
+          },
+          {
+            "top": 647.671875,
+            "bottom": 691.671875,
+            "height": 44
+          }
+        ]
+      }
+    },
+    {
+      "name": "zoom 375",
+      "pass": true
+    },
+    {
+      "name": "escape restore 375",
+      "pass": true
+    },
+    {
+      "name": "rapid single commit 375",
+      "pass": true
+    },
+    {
+      "name": "last edge focus 375",
+      "pass": true
+    },
+    {
+      "name": "arrow within book 375",
+      "pass": true
+    },
+    {
+      "name": "separate albums 375",
+      "pass": true
+    },
+    {
+      "name": "direct link 320",
+      "pass": true
+    },
+    {
+      "name": "whole book and controls 320",
+      "pass": true,
+      "details": {
+        "top": 9,
+        "bottom": 559,
+        "stageHeight": 143,
+        "figureHeight": 103.46875,
+        "padding": 40,
+        "controls": [
+          {
+            "top": 21,
+            "bottom": 83,
+            "height": 62
+          },
+          {
+            "top": 316,
+            "bottom": 360,
+            "height": 44
+          },
+          {
+            "top": 368,
+            "bottom": 412,
+            "height": 44
+          },
+          {
+            "top": 438,
+            "bottom": 486,
+            "height": 48
+          },
+          {
+            "top": 438,
+            "bottom": 486,
+            "height": 48
+          },
+          {
+            "top": 506,
+            "bottom": 550,
+            "height": 44
+          },
+          {
+            "top": 506,
+            "bottom": 550,
+            "height": 44
+          }
+        ]
+      }
+    },
+    {
+      "name": "zoom 320",
+      "pass": true
+    },
+    {
+      "name": "escape restore 320",
+      "pass": true
+    },
+    {
+      "name": "rapid single commit 320",
+      "pass": true
+    },
+    {
+      "name": "last edge focus 320",
+      "pass": true
+    },
+    {
+      "name": "arrow within book 320",
+      "pass": true
+    },
+    {
+      "name": "separate albums 320",
+      "pass": true
+    },
+    {
+      "name": "decode fault retains state",
+      "pass": true
+    },
+    {
+      "name": "retry",
+      "pass": true
+    },
+    {
+      "name": "cancel close",
+      "pass": true
+    },
+    {
+      "name": "cancel resize",
+      "pass": true
+    },
+    {
+      "name": "cancel reduced",
+      "pass": true
+    },
+    {
+      "name": "reduced immediate",
+      "pass": true
+    },
+    {
+      "name": "cancel pending decode",
+      "pass": true
+    },
+    {
+      "name": "140 protected sources",
+      "pass": true
+    },
+    {
+      "name": "no runtime errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "sizes": [
+    {
+      "width": 1440,
+      "height": 900,
+      "top": 17,
+      "bottom": 882.984375,
+      "stageHeight": 552,
+      "figureHeight": 503.59375,
+      "padding": 48,
+      "controls": [
+        {
+          "top": 42.6875,
+          "bottom": 90.6875,
+          "height": 48
+        },
+        {
+          "top": 679.984375,
+          "bottom": 723.984375,
+          "height": 44
+        },
+        {
+          "top": 749.984375,
+          "bottom": 797.984375,
+          "height": 48
+        },
+        {
+          "top": 749.984375,
+          "bottom": 797.984375,
+          "height": 48
+        },
+        {
+          "top": 821.984375,
+          "bottom": 865.984375,
+          "height": 44
+        },
+        {
+          "top": 821.984375,
+          "bottom": 865.984375,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "top": 105.328125,
+      "bottom": 706.671875,
+      "stageHeight": 245,
+      "figureHeight": 205.328125,
+      "padding": 40,
+      "controls": [
+        {
+          "top": 120.328125,
+          "bottom": 188.515625,
+          "height": 68.1875
+        },
+        {
+          "top": 507.53125,
+          "bottom": 551.53125,
+          "height": 44
+        },
+        {
+          "top": 507.53125,
+          "bottom": 551.53125,
+          "height": 44
+        },
+        {
+          "top": 577.53125,
+          "bottom": 625.671875,
+          "height": 48.140625
+        },
+        {
+          "top": 577.53125,
+          "bottom": 625.671875,
+          "height": 48.140625
+        },
+        {
+          "top": 647.671875,
+          "bottom": 691.671875,
+          "height": 44
+        },
+        {
+          "top": 647.671875,
+          "bottom": 691.671875,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "top": 9,
+      "bottom": 559,
+      "stageHeight": 143,
+      "figureHeight": 103.46875,
+      "padding": 40,
+      "controls": [
+        {
+          "top": 21,
+          "bottom": 83,
+          "height": 62
+        },
+        {
+          "top": 316,
+          "bottom": 360,
+          "height": 44
+        },
+        {
+          "top": 368,
+          "bottom": 412,
+          "height": 44
+        },
+        {
+          "top": 438,
+          "bottom": 486,
+          "height": 48
+        },
+        {
+          "top": 438,
+          "bottom": 486,
+          "height": 48
+        },
+        {
+          "top": 506,
+          "bottom": 550,
+          "height": 44
+        },
+        {
+          "top": 506,
+          "bottom": 550,
+          "height": 44
+        }
+      ]
+    }
+  ],
+  "sourceHashes": {
+    "atlas.js": "1fa2f94a34284d174026883b61152c5ad00ae2d0c157be0955e75fa1e96e85a3",
+    "book-turn.js": "db126bf48bf61b4c1838b83ba600ec73ccf206fb936bc20dac154197ca632488",
+    "book.css": "e7d9a117d6247490de847956b285e8a42239acf479ad3b91fd36500e1a3f33d8",
+    "atlas.css": "b1c7aef523f9ba30682b2f1e8f57817daf7b17de494b27ce9b4e0abb5da32034",
+    "index.html": "6d8c3a90d903013bbccd5c2f0f4d12d3627a3d7402f5569d28604bc8151bbd19"
+  },
+  "sourceHashesAfter": {
+    "atlas.js": "1fa2f94a34284d174026883b61152c5ad00ae2d0c157be0955e75fa1e96e85a3",
+    "book-turn.js": "db126bf48bf61b4c1838b83ba600ec73ccf206fb936bc20dac154197ca632488",
+    "book.css": "e7d9a117d6247490de847956b285e8a42239acf479ad3b91fd36500e1a3f33d8",
+    "atlas.css": "b1c7aef523f9ba30682b2f1e8f57817daf7b17de494b27ce9b4e0abb5da32034",
+    "index.html": "6d8c3a90d903013bbccd5c2f0f4d12d3627a3d7402f5569d28604bc8151bbd19"
+  }
+}

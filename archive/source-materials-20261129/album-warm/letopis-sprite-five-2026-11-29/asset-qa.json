@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "count": 5,
+  "numbers": "56-60",
+  "dimensions": [
+    1024,
+    1536
+  ],
+  "allDecoded": true,
+  "uniqueHashes": 5,
+  "noDuplicateOfPrevious55": true,
+  "originalBytesPreserved": true,
+  "referencesExist": true,
+  "visualReview": {
+    "root": [
+      56,
+      57,
+      59,
+      60
+    ],
+    "independentGpt": [
+      58
+    ],
+    "scope": "Complete two-section mockup, selected concept48 identity, warm family window and realistic separate house/tram/kiosk sprites, readable headings/name/dates and natural faces. Not automated OCR or actual interaction implementation."
+  },
+  "zipEntries": 5,
+  "zipCrcValid": true,
+  "zipBytes": 12661468
+}

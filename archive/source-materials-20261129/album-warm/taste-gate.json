@@ -1,0 +1,2480 @@
+{
+  "start": "2026-11-25T22:34:31.910Z",
+  "round": 3,
+  "idle": 0,
+  "errors": 0,
+  "status": "open",
+  "history": [
+    {
+      "at": "2026-11-25T23:16:58.641Z",
+      "mode": "manual",
+      "status": "fail",
+      "fails": 92,
+      "round": 1,
+      "reused": false,
+      "stopHookActive": false
+    },
+    {
+      "at": "2026-11-25T23:26:32.202Z",
+      "mode": "manual",
+      "status": "fail",
+      "fails": 92,
+      "round": 1,
+      "reused": true,
+      "stopHookActive": false
+    },
+    {
+      "at": "2026-11-28T14:24:28.838Z",
+      "mode": "manual",
+      "status": "fail",
+      "fails": 71,
+      "round": 2,
+      "reused": false,
+      "stopHookActive": false
+    },
+    {
+      "at": "2026-11-28T14:28:49.738Z",
+      "mode": "manual",
+      "status": "open",
+      "fails": 65,
+      "round": 3,
+      "reused": false,
+      "stopHookActive": false
+    }
+  ],
+  "max": 3,
+  "marker": {
+    "page": "concepts/online-albums/index.html",
+    "url": null,
+    "root": null,
+    "kind": "service",
+    "category": "онлайн-альбомы из фотографий",
+    "primary": "Собрать альбом",
+    "rounds": 3,
+    "start": "2026-11-25T22:34:31.910Z",
+    "by": "gate.mjs --start"
+  },
+  "manual": true,
+  "roundKey": "52cd549130c7f28b:da39a3ee",
+  "roundFree": false,
+  "idleFree": false,
+  "blockKey": null,
+  "fp": "52cd549130c7f28b",
+  "page": "concepts/online-albums/index.html",
+  "found": {
+    "fails": [
+      {
+        "check": "nav",
+        "where": "header.site-header > div.wrap.header-inner > a.wordmark \"повод . личные альбомы\"",
+        "msg": "nav link wraps to a second line",
+        "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "nav"
+        ],
+        "wheres": [
+          "header.site-header > div.wrap.header-inner > a.wordmark \"повод . личные альбомы\""
+        ]
+      },
+      {
+        "check": "spill",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > img.tape.tape--top \"img: tape.webp\"",
+        "msg": "runs 23px past the top edge of the panel it sits on (section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > div.memory-photo)",
+        "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "spill"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > img.tape.tape--top \"img: tape.webp\""
+        ]
+      },
+      {
+        "check": "spill",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > img.tape.tape--top \"img: tape.webp\"",
+        "msg": "runs 14px past the top edge of the panel it sits on (section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three)",
+        "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "spill"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > img.tape.tape--top \"img: tape.webp\""
+        ]
+      },
+      {
+        "check": "spill",
+        "where": "section#home > div.wrap.memory-strip > img.hero-blossom \"img: apple-blossom.webp\"",
+        "msg": "runs 73px past the top edge of the panel it sits on (section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--four)",
+        "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "spill"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > img.hero-blossom \"img: apple-blossom.webp\""
+        ]
+      },
+      {
+        "check": "spill",
+        "where": "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > img.cover-ticket \"img: ticket.webp\"",
+        "msg": "runs 36px past the bottom edge of the panel it sits on (div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > img.cover-photo)",
+        "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "spill"
+        ],
+        "wheres": [
+          "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > img.cover-ticket \"img: ticket.webp\""
+        ]
+      },
+      {
+        "check": "spill",
+        "where": "div.wrap.detail-layout > div.paper-composition > div.letter-paper > img.note-tape \"img: tape.webp\"",
+        "msg": "runs 13px past the top edge of the panel it sits on (section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper)",
+        "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "spill"
+        ],
+        "wheres": [
+          "div.wrap.detail-layout > div.paper-composition > div.letter-paper > img.note-tape \"img: tape.webp\""
+        ]
+      },
+      {
+        "check": "spill",
+        "where": "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжку каждый вечер. И каж\"",
+        "msg": "runs 72px past the right edge of the panel it sits on (div.wrap.detail-layout > div.paper-composition > figure.detail-photograph > img)",
+        "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "spill"
+        ],
+        "wheres": [
+          "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжку каждый вечер. И каж\""
+        ]
+      },
+      {
+        "check": "spill",
+        "where": "section#details > div.wrap.detail-layout > div.paper-composition > img.detail-letters \"img: letters.webp\"",
+        "msg": "runs 62px past the bottom edge of the panel it sits on (div.wrap.detail-layout > div.paper-composition > figure.detail-photograph > img)",
+        "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "spill"
+        ],
+        "wheres": [
+          "section#details > div.wrap.detail-layout > div.paper-composition > img.detail-letters \"img: letters.webp\""
+        ]
+      },
+      {
+        "check": "copy-fact",
+        "where": "h1#hero-title \"Альбомы о самом хорошем.\"",
+        "msg": "the first screen holds no number, price, date, place, platform or genre",
+        "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "copy-fact"
+        ],
+        "wheres": [
+          "h1#hero-title \"Альбомы о самом хорошем.\""
+        ]
+      },
+      {
+        "check": "heading-scale",
+        "where": "h2#start-title \"Что хорошего сохраним?\"",
+        "msg": "h2 headings in 3 sizes, 50.4px (\"Билетик, почерк, мамино \") to 76.3px (x1.51)",
+        "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "heading-scale"
+        ],
+        "wheres": [
+          "h2#start-title \"Что хорошего сохраним?\""
+        ]
+      },
+      {
+        "check": "top-stagger",
+        "where": "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\"",
+        "msg": "4 boxes side by side start at different heights (+6, +0, +1, +10px)",
+        "fix": "align the tops of the boxes in the row (one floor, one ceiling)",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "top-stagger"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\""
+        ]
+      },
+      {
+        "check": "off-grid",
+        "where": "section#start > div.wrap.start-layout > div.start-copy > img.start-envelope \"img: envelope.webp\"",
+        "msg": "left edge at 103px, 23px off the page margin at 80px (21 elements, like p.section-lead)",
+        "fix": "move it onto the page margin, or the column edge its section uses",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "off-grid"
+        ],
+        "wheres": [
+          "section#start > div.wrap.start-layout > div.start-copy > img.start-envelope \"img: envelope.webp\""
+        ]
+      },
+      {
+        "check": "right-edge",
+        "where": "section#home > div.wrap.memory-strip > img.hero-blossom \"img: apple-blossom.webp\"",
+        "msg": "its right edge runs 22px past the content's right edge (1360px, where 3 boxes end) (and 1 more like it: \"Дед читал эту книжку каж\")",
+        "fix": "end it on the content's right edge, like the other blocks of its section",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "right-edge"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > img.hero-blossom \"img: apple-blossom.webp\""
+        ]
+      },
+      {
+        "check": "tilt",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one \"там, где все рядом\"",
+        "msg": "rotated -4.0° (and 6 more like it: \"то самое лето\", \"img: Мама с ребёнком смо\", svg.doodle.doodle-sun, figure.detail-photograph, ...)",
+        "fix": "set it straight",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "tilt"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one \"там, где все рядом\""
+        ]
+      },
+      {
+        "check": "tilt",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three \"ещё одну историю, мам\"",
+        "msg": "rotated 1.7° (and 7 more like it: \"хочется запомнить всё\", \"img: apple-blossom.webp\", \"img: ticket.webp\", svg.doodle.doodle-heart, ...)",
+        "fix": "set it straight",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "tilt"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three \"ещё одну историю, мам\""
+        ]
+      },
+      {
+        "check": "visual-caption",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > figcaption \"там, где все рядом\"",
+        "msg": "a figcaption under the picture first-steps-small.webp: \"там, где все рядом\"; no caption or description under any image, render or visual (house rule)",
+        "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "visual-caption"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > figcaption \"там, где все рядом\""
+        ]
+      },
+      {
+        "check": "visual-caption",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--two > figcaption \"то самое лето\"",
+        "msg": "a figcaption under the picture seaside-small.webp: \"то самое лето\"; no caption or description under any image, render or visual (house rule)",
+        "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "visual-caption"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--two > figcaption \"то самое лето\""
+        ]
+      },
+      {
+        "check": "visual-caption",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > figcaption \"ещё одну историю, мам\"",
+        "msg": "a figcaption under the picture family-album-small.webp: \"ещё одну историю, мам\"; no caption or description under any image, render or visual (house rule)",
+        "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "visual-caption"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > figcaption \"ещё одну историю, мам\""
+        ]
+      },
+      {
+        "check": "visual-caption",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--four > figcaption \"хочется запомнить всё\"",
+        "msg": "a figcaption under the picture summer-table.webp: \"хочется запомнить всё\"; no caption or description under any image, render or visual (house rule)",
+        "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "visual-caption"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--four > figcaption \"хочется запомнить всё\""
+        ]
+      },
+      {
+        "check": "hero-enter",
+        "where": "section#home",
+        "msg": "the hero does not enter on load: no head line setting html.m-enter (motion.md, The hero's entrance)",
+        "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "hero-enter"
+        ],
+        "wheres": [
+          "section#home"
+        ]
+      },
+      {
+        "check": "moment-none",
+        "where": "(the page)",
+        "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+        "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "moment-none"
+        ],
+        "wheres": [
+          "(the page)"
+        ]
+      },
+      {
+        "check": "hero-screen",
+        "where": "section#home \"Онлайн-альбомы из ваших фотографий Альбо\"",
+        "msg": "the hero ends at 920px on a 900px screen, 20px below the fold: it ends at the fold, 1px either way (SR-1)",
+        "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "hero-screen"
+        ],
+        "wheres": [
+          "section#home \"Онлайн-альбомы из ваших фотографий Альбо\""
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\"",
+        "msg": "the section is 172px tall (0.2 screens), 728px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+        "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "section-height"
+        ],
+        "wheres": [
+          "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\""
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "section#details \"Фотографии помнят большеБилетик, почерк,\"",
+        "msg": "the section is 784px tall (0.9 screens), 116px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+        "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "section-height",
+          "screen-short",
+          "screen-height"
+        ],
+        "wheres": [
+          "section#details \"Фотографии помнят большеБилетик, почерк,\"",
+          "#details section.section.details-section \"Фотографии помнят большеБилетик,\""
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "section#process \"Вы приносите воспоминания.Мы собираем ал\"",
+        "msg": "the section is 999px tall (1.1 screens), 99px over one screen (900px): every section after the hero is one screen or two, 2px either way (and 2 more like it: \"У каждой истории своё на\", \"У хорошегобывают разные \") (SR-2)",
+        "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "section-height",
+          "screen-height"
+        ],
+        "wheres": [
+          "section#process \"Вы приносите воспоминания.Мы собираем ал\"",
+          "#process section.section.process-section \"Вы приносите воспоминания.Мы соб\""
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "section#home \"Онлайн-альбомы из ваших фотографий Альбо\"",
+        "msg": "the section starts at 88px, 88px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+        "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "section-height",
+          "screen-short"
+        ],
+        "wheres": [
+          "section#home \"Онлайн-альбомы из ваших фотографий Альбо\"",
+          "#home section.hero \"Онлайн-альбомы из ваших фотограф\""
+        ]
+      },
+      {
+        "check": "section-height",
+        "where": "section#start \"У каждой истории своё началоЧто хорошего\"",
+        "msg": "the section starts at 3662px, 62px below the screen grid (4 x 900px): sections start on whole screens (and 3 more like it: \"Вы приносите воспоминани\", \"повод.личные альбомыПосм\", \"У хорошегобывают разные \") (SR-2)",
+        "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "section-height",
+          "screen-short",
+          "screen-height"
+        ],
+        "wheres": [
+          "section#start \"У каждой истории своё началоЧто хорошего\"",
+          "#start section.section.start-section \"У каждой истории своё началоЧто \""
+        ]
+      },
+      {
+        "check": "one-section",
+        "where": "section#process \"Вы приносите воспоминания.Мы собираем ал\"",
+        "msg": "the screen at scroll 1879px (the top of section 3) shows 116px of section 4 beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+        "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "one-section",
+          "neighbour"
+        ],
+        "wheres": [
+          "section#process \"Вы приносите воспоминания.Мы собираем ал\"",
+          "#process section.section.process-section \"Вы приносите воспоминания.Мы соб\""
+        ]
+      },
+      {
+        "check": "one-section",
+        "where": "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\"",
+        "msg": "the screen at scroll 3662px (the top of section 5) shows 91px of section 6 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+        "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "one-section"
+        ],
+        "wheres": [
+          "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\""
+        ]
+      },
+      {
+        "check": "one-section",
+        "where": "section#albums \"У хорошегобывают разные поводыБольшое пу\"",
+        "msg": "the screen at scroll 1800px (stride 2) shows 79px of section 2 beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (and 3 more like it: scroll 88px, scroll 3600px, scroll 900px) (SR-4)",
+        "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "one-section"
+        ],
+        "wheres": [
+          "section#albums \"У хорошегобывают разные поводыБольшое пу\""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "header.site-header \"К содержимому повод.личные альбомы Меню \"",
+        "msg": "the nav's first box starts at 16px and its last ends at 1360px, not on its .wrap at 80-1360px (SR-6)",
+        "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "header.site-header \"К содержимому повод.личные альбомы Меню \""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\"",
+        "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+        "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "section#home \"Онлайн-альбомы из ваших фотографий Альбо\"",
+        "msg": "the section needs exactly one in-flow child .wrap (it has 3 in-flow children, 2 .wrap) (and 1 more like it: \"Онлайн-альбомы из ваших \") (SR-6)",
+        "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "section#home \"Онлайн-альбомы из ваших фотографий Альбо\""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "header.site-header > div.wrap.header-inner > a.skip-link \"К содержимому\"",
+        "msg": "a box runs 16-187px, outside the container lines of the nav at 80-1360px: full width is for background layers and grounds only (SR-6)",
+        "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "header.site-header > div.wrap.header-inner > a.skip-link \"К содержимому\""
+        ]
+      },
+      {
+        "check": "container-edges",
+        "where": "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжкукаждый вечер.И кажды\"",
+        "msg": "a box runs 1063-1366px, outside the container lines of section 3 at 80-1360px: full width is for background layers and grounds only (SR-6)",
+        "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "container-edges"
+        ],
+        "wheres": [
+          "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжкукаждый вечер.И кажды\""
+        ]
+      },
+      {
+        "check": "row-lines",
+        "where": "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\"",
+        "msg": "a row of 2 items: its first item starts at 407px, the container's left line at 80px; its last item ends at 1033px, the container's right line at 1360px (2px either way) (SR-7)",
+        "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "row-lines"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\""
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "section#details > div.wrap.detail-layout \"Фотографии помнят большеБилетик, почерк,\"",
+        "msg": "the two columns of the split start 44px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+        "fix": "top-align both columns of the split (align-items: start)",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "split-pair"
+        ],
+        "wheres": [
+          "section#details > div.wrap.detail-layout \"Фотографии помнят большеБилетик, почерк,\""
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "section#process > div.wrap > div.section-heading \"Вы приносите воспоминания.Мы собираем ал\"",
+        "msg": "the two columns of the split start 44px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+        "fix": "top-align both columns of the split (align-items: start)",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "split-pair"
+        ],
+        "wheres": [
+          "section#process > div.wrap > div.section-heading \"Вы приносите воспоминания.Мы собираем ал\""
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "section#albums > div.wrap > div.section-heading \"У хорошегобывают разные поводыБольшое пу\"",
+        "msg": "the two columns of the split start 16px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (and 1 more like it: \"Перед началом Если фотог\") (SR-8)",
+        "fix": "top-align both columns of the split (align-items: start)",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "split-pair"
+        ],
+        "wheres": [
+          "section#albums > div.wrap > div.section-heading \"У хорошегобывают разные поводыБольшое пу\""
+        ]
+      },
+      {
+        "check": "split-pair",
+        "where": "section#process > div.wrap > div.faq-layout \"Перед началом Если фотографии совсем раз\"",
+        "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 545, the first split's at 970; its right column starts at x 545, on none of the split lines 623 (k=5), 732 (k=6), 841 (k=7) (and 2 more like it: \"У каждой истории своё на\", \"Фотографии помнят больше\") (SR-8)",
+        "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+        "widths": [
+          1440
+        ],
+        "from": "consistency",
+        "ids": [
+          "split-pair"
+        ],
+        "wheres": [
+          "section#process > div.wrap > div.faq-layout \"Перед началом Если фотографии совсем раз\""
+        ]
+      },
+      {
+        "check": "no-visual",
+        "where": "section#start \"Что хорошего сохраним?\"",
+        "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+        "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+        "widths": [
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "no-visual"
+        ],
+        "wheres": [
+          "section#start \"Что хорошего сохраним?\""
+        ]
+      },
+      {
+        "check": "heading-scale",
+        "where": "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > h3 \"Где-то у моря\"",
+        "msg": "an h3 at 46px, as large as the smallest h2 (39px) or larger (and 2 more like it: \"Когда мы рядом\", \"Всё началось до нас\")",
+        "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+        "widths": [
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "heading-scale"
+        ],
+        "wheres": [
+          "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > h3 \"Где-то у моря\""
+        ]
+      },
+      {
+        "check": "off-grid",
+        "where": "section#details > div.wrap.detail-layout > div.paper-composition > figure.detail-photograph",
+        "msg": "left edge at 17.5px, 6.5px off a common edge of its section at 24px (5 elements); 1 more in this section off the grid too (img.detail-letters at 7.5px)",
+        "fix": "move it onto the page margin, or the column edge its section uses",
+        "widths": [
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "off-grid"
+        ],
+        "wheres": [
+          "section#details > div.wrap.detail-layout > div.paper-composition > figure.detail-photograph"
+        ]
+      },
+      {
+        "check": "right-edge",
+        "where": "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжку каждый вечер. И каж\"",
+        "msg": "its right edge runs 6px past the content's right edge (366px, where 6 boxes end)",
+        "fix": "end it on the content's right edge, like the other blocks of its section",
+        "widths": [
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "right-edge"
+        ],
+        "wheres": [
+          "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжку каждый вечер. И каж\""
+        ]
+      },
+      {
+        "check": "tilt",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--two \"то самое лето\"",
+        "msg": "rotated 3.0° (and 7 more like it: \"img: apple-blossom.webp\", \"хочется запомнить всё\", \"img: ticket.webp\", svg.doodle.doodle-heart, ...)",
+        "fix": "set it straight",
+        "widths": [
+          390
+        ],
+        "from": "consistency",
+        "ids": [
+          "tilt"
+        ],
+        "wheres": [
+          "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--two \"то самое лето\""
+        ]
+      },
+      {
+        "check": "edge-right",
+        "where": "#home figure.memory-frame.memory-frame--one \"там, где все рядом\"",
+        "msg": "ends at x 396.9; the right line is 1360",
+        "fix": "end it on the .wrap right line",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-right"
+        ],
+        "wheres": [
+          "#home figure.memory-frame.memory-frame--one \"там, где все рядом\""
+        ]
+      },
+      {
+        "check": "edge-right",
+        "where": "#home figure.memory-frame.memory-frame--two \"то самое лето\"",
+        "msg": "ends at x 711.8; the right line is 1360",
+        "fix": "end it on the .wrap right line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-right"
+        ],
+        "wheres": [
+          "#home figure.memory-frame.memory-frame--two \"то самое лето\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#home figure.memory-frame.memory-frame--three \"ещё одну историю, мам\"",
+        "msg": "starts at x 727.7; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#home figure.memory-frame.memory-frame--three \"ещё одну историю, мам\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#home figure.memory-frame.memory-frame--four \"хочется запомнить всё\"",
+        "msg": "starts at x 1043.1; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#home figure.memory-frame.memory-frame--four \"хочется запомнить всё\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#albums p \"Большое путешествие или обычное \"",
+        "msg": "starts at x 970; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#albums p \"Большое путешествие или обычное \""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#albums p \"Семья и события\"",
+        "msg": "starts at x 517.3; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#albums p \"Семья и события\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#albums p \"Старые фотографии\"",
+        "msg": "starts at x 954.7; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#albums p \"Старые фотографии\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#details div.paper-composition \"Дед читал эту книжкукаждый вечер\"",
+        "msg": "starts at x 647.8; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#details div.paper-composition \"Дед читал эту книжкукаждый вечер\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#process p \"Можно начать с папки в телефоне.\"",
+        "msg": "starts at x 970; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#process p \"Можно начать с папки в телефоне.\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#process h3 \"Смотрите первый вариант\"",
+        "msg": "starts at x 523.3; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#process h3 \"Смотрите первый вариант\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#process h3 \"Открываете готовую историю\"",
+        "msg": "starts at x 966.7; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#process h3 \"Открываете готовую историю\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#process p \"Альбом живёт в браузере. Его мож\"",
+        "msg": "starts at x 966.7; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#process p \"Альбом живёт в браузере. Его мож\""
+        ]
+      },
+      {
+        "check": "edge-right",
+        "where": "#start div.start-copy \"У каждой истории своё началоЧто \"",
+        "msg": "ends at x 650.7; the right line is 1360",
+        "fix": "end it on the .wrap right line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-right"
+        ],
+        "wheres": [
+          "#start div.start-copy \"У каждой истории своё началоЧто \""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#start form.brief-form \"Маленькая заметка о будущем альб\"",
+        "msg": "starts at x 760.7; the lines are 80 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#start form.brief-form \"Маленькая заметка о будущем альб\""
+        ]
+      },
+      {
+        "check": "screen-height",
+        "where": "#albums section.section.albums-section \"У хорошегобывают разные поводыБо\"",
+        "msg": "960px, 1.07 screens; a section is exactly one or two (--h)",
+        "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "screen-height"
+        ],
+        "wheres": [
+          "#albums section.section.albums-section \"У хорошегобывают разные поводыБо\""
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "#details section.section.details-section \"Фотографии помнят большеБилетик,\"",
+        "msg": "framed, 4px of #process section.section.process-section \"Вы приносите воспоминания.Мы соб\" shows",
+        "fix": "keep the next section's heading and picture out of this screen",
+        "widths": [
+          1440
+        ],
+        "from": "layout",
+        "ids": [
+          "neighbour"
+        ],
+        "wheres": [
+          "#details section.section.details-section \"Фотографии помнят большеБилетик,\""
+        ]
+      },
+      {
+        "check": "neighbour",
+        "where": "#start section.section.start-section \"У каждой истории своё началоЧто \"",
+        "msg": "framed, 111px of the footer shows",
+        "fix": "keep the next section's heading and picture out of this screen",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "neighbour"
+        ],
+        "wheres": [
+          "#start section.section.start-section \"У каждой истории своё началоЧто \""
+        ]
+      },
+      {
+        "check": "hero-fold",
+        "where": "#home section.hero \"Онлайн-альбомы из ваших фотограф\"",
+        "msg": "starts at y 88, not under the nav",
+        "fix": "the hero fills the first screen alone, its button inside it",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "hero-fold"
+        ],
+        "wheres": [
+          "#home section.hero \"Онлайн-альбомы из ваших фотограф\""
+        ]
+      },
+      {
+        "check": "edge-left",
+        "where": "#home figure.memory-frame.memory-frame--two \"то самое лето\"",
+        "msg": "starts at x 199.1; the lines are 24 and the column starts",
+        "fix": "start it on the .wrap left line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-left"
+        ],
+        "wheres": [
+          "#home figure.memory-frame.memory-frame--two \"то самое лето\""
+        ]
+      },
+      {
+        "check": "edge-right",
+        "where": "#home figure.memory-frame.memory-frame--three \"ещё одну историю, мам\"",
+        "msg": "ends at x 189.8; the right line is 366",
+        "fix": "end it on the .wrap right line",
+        "widths": [
+          390
+        ],
+        "from": "layout",
+        "ids": [
+          "edge-right"
+        ],
+        "wheres": [
+          "#home figure.memory-frame.memory-frame--three \"ещё одну историю, мам\""
+        ]
+      }
+    ],
+    "warns": [
+      {
+        "check": "caption",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > figcaption \"там, где все рядом\"",
+        "msg": "3 lines of words sit right under a picture, like \"там, где все рядом\": the section's text says it, or the picture speaks for itself",
+        "fix": "no line under a picture: never how it was made, what it shows, what is missing or what will follow (credits: one footer line)",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "no-visual",
+        "where": "section#albums \"У хорошего бывают разные поводы\"",
+        "msg": "pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)",
+        "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "text-only",
+        "where": "section#process \"Вы приносите воспоминания. Мы собираем а\"",
+        "msg": "the section is only text: no picture, icon, mock or effect in it",
+        "fix": "give the section a visual: a photograph that fits, the real icons, or a UI fragment on a ground",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "card-layout",
+        "where": "section#home > div.wrap.memory-strip \"там, где все рядом\"",
+        "msg": "4 cards with 1 placement of their UI (vary them: rise, corner, a low stack, right)",
+        "fix": "vary the cards of a group: at least three placements, and the ground in its own light on each",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "copy-headline",
+        "where": "h1#hero-title \"Альбомы о самом хорошем.\"",
+        "msg": "\"Альбомы о самом хорошем.\": no category known to check it against (pass --category, or write the <title> as \"Name: what it is for whom\")",
+        "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "off-grid",
+        "where": "div.wrap > div.process-grid > article:nth-of-type(2) > span.step-number \"02\"",
+        "msg": "two common left edges of one section 22px apart: 524px (3 elements, like this one) and 546px (4)",
+        "fix": "move it onto the page margin, or the column edge its section uses",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "col-edge",
+        "where": "section#details > div.wrap.detail-layout > div.paper-composition \"Дед читал эту книжку каждый вечер. И каж\"",
+        "msg": "the second column starts at 3 places: 648px (section#details), 761px (section#start), 970px (section#albums, section#process)",
+        "fix": "start the second column of every split on the same one or two grid columns",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "section-gaps",
+        "where": "section#home / section#albums",
+        "msg": "138px between these sections, -34% against the median 210px of gaps at a change of ground",
+        "fix": "use one gap between sections (all within 25% of each other)",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "section-gaps",
+        "where": "section#start / footer.site-footer",
+        "msg": "139px between these sections, -32% against the median 203px",
+        "fix": "use one gap between sections (all within 25% of each other)",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "proximity",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > figcaption \"там, где все рядом\"",
+        "msg": "touches the picture or panel above it (2px) (and 1 more like it: \"ещё одну историю, мам\")",
+        "fix": "leave 8px or more between a picture and its caption, and more between rows than inside a row",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "photo-set",
+        "where": "div.album-grid > article.album-card.album-card--family > div.album-cover.cover-family > img.cover-photo \"generations.webp\"",
+        "msg": "11 photographs in more than one look: lightness from 0.37 to 0.81; the odd one out is generations.webp",
+        "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "visual-caption",
+        "where": "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > span.cover-bottom \"дороги, разговоры, долгие дни\"",
+        "msg": "a muted 12px line of 1 row sits 21px under the picture train.webp: it reads as a caption: \"дороги, разговоры, долгие дни\"; no caption or description under any image, render or visual (house rule)",
+        "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "visual-caption",
+        "where": "div.album-grid > article.album-card.album-card--family > div.album-cover.cover-family > span.cover-bottom \"встречи, объятия и наш общий дом\"",
+        "msg": "a muted 12px line of 1 row sits 17px under the picture generations.webp: it reads as a caption: \"встречи, объятия и наш общий дом\"; no caption or description under any image, render or visual (house rule)",
+        "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "visual-caption",
+        "where": "div.album-grid > article.album-card.album-card--archive > div.album-cover.cover-archive > span.cover-bottom \"узнавать близких заново\"",
+        "msg": "a muted 12px line of 1 row sits 21px under the picture wedding.webp: it reads as a caption: \"узнавать близких заново\"; no caption or description under any image, render or visual (house rule)",
+        "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+        "widths": [
+          1440,
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "skip-link",
+        "where": "header.site-header > div.wrap.header-inner > a.skip-link:nth-of-type(1) \"К содержимому\"",
+        "msg": "the first Tab stop is \"К содержимому\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+        "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+        "widths": [
+          1440
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "tap-size",
+        "where": "header.site-header > div.wrap.header-inner > a.wordmark \"повод . личные альбомы\"",
+        "msg": "a 201x29px tap target: under the 44px a phone needs",
+        "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "tap-size",
+        "where": "footer.site-footer > div.wrap > div.footer-row > a.wordmark \"повод . личные альбомы\"",
+        "msg": "a 342x29px tap target: under the 44px a phone needs",
+        "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "cut-text",
+        "where": "div.wrap.detail-layout > div.paper-composition > div.letter-paper > p.handwriting \"Дед читал эту книжку каждый вечер. И каж\"",
+        "msg": "sits across the edge of a panel behind it",
+        "fix": "give the text room: no overflow clipping a line, no line past its box",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "cta",
+        "where": "section#process \"Вы приносите воспоминания. Мы собираем а\"",
+        "msg": "a section over 1.5 screens long with no link or button in it",
+        "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "top-stagger",
+        "where": "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\"",
+        "msg": "2 boxes side by side start at different heights (+7, +0px)",
+        "fix": "align the tops of the boxes in the row (one floor, one ceiling)",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "section-gaps",
+        "where": "section#process / section#start",
+        "msg": "166px between these sections, +25% against the median 133px of gaps at a change of ground",
+        "fix": "use one gap between sections (all within 25% of each other)",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "photo-set",
+        "where": "section#details > div.wrap.detail-layout > div.paper-composition > img.detail-letters \"letters.webp\"",
+        "msg": "9 photographs in more than one look: lightness from 0.39 to 0.83; saturation from 0.17 to 0.49; the odd one out is letters.webp",
+        "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "orphan",
+        "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > figcaption \"ещё одну историю, мам\"",
+        "msg": "its last line holds only \"мам\"",
+        "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "grounds",
+        "where": "div.wrap > div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel \"записки из поездки Где-то у моря дороги,\"",
+        "msg": "6 flat grounds across the page (#f5f0e8 section x2, #e8ebdf section x3, #bdccd1 band, #e8c5ba band, #eee6d5 band, #fdfbf5 section x2): three at most (the base, a surface, an inverse)",
+        "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+        "widths": [
+          390
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "tap-size",
+        "where": "header.site-header > div.wrap.header-inner > a.wordmark \"повод .\"",
+        "msg": "a 80x29px tap target: under the 44px a phone needs",
+        "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+        "widths": [
+          320
+        ],
+        "from": "consistency"
+      },
+      {
+        "check": "tap-size",
+        "where": "footer.site-footer > div.wrap > div.footer-row > a.wordmark \"повод .\"",
+        "msg": "a 272x29px tap target: under the 44px a phone needs",
+        "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+        "widths": [
+          320
+        ],
+        "from": "consistency"
+      }
+    ],
+    "crashed": [],
+    "seconds": {
+      "consistency": 93,
+      "layout": 14
+    }
+  },
+  "open": [
+    {
+      "check": "nav",
+      "where": "header.site-header > div.wrap.header-inner > a.wordmark \"повод . личные альбомы\"",
+      "msg": "nav link wraps to a second line",
+      "fix": "make the nav one bar from the content's left edge to its right edge, with every link and action inside it",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "nav"
+      ],
+      "wheres": [
+        "header.site-header > div.wrap.header-inner > a.wordmark \"повод . личные альбомы\""
+      ]
+    },
+    {
+      "check": "spill",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > img.tape.tape--top \"img: tape.webp\"",
+      "msg": "runs 23px past the top edge of the panel it sits on (section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > div.memory-photo)",
+      "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "spill"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > img.tape.tape--top \"img: tape.webp\""
+      ]
+    },
+    {
+      "check": "spill",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > img.tape.tape--top \"img: tape.webp\"",
+      "msg": "runs 14px past the top edge of the panel it sits on (section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three)",
+      "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "spill"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > img.tape.tape--top \"img: tape.webp\""
+      ]
+    },
+    {
+      "check": "spill",
+      "where": "section#home > div.wrap.memory-strip > img.hero-blossom \"img: apple-blossom.webp\"",
+      "msg": "runs 73px past the top edge of the panel it sits on (section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--four)",
+      "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "spill"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > img.hero-blossom \"img: apple-blossom.webp\""
+      ]
+    },
+    {
+      "check": "spill",
+      "where": "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > img.cover-ticket \"img: ticket.webp\"",
+      "msg": "runs 36px past the bottom edge of the panel it sits on (div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > img.cover-photo)",
+      "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "spill"
+      ],
+      "wheres": [
+        "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > img.cover-ticket \"img: ticket.webp\""
+      ]
+    },
+    {
+      "check": "spill",
+      "where": "div.wrap.detail-layout > div.paper-composition > div.letter-paper > img.note-tape \"img: tape.webp\"",
+      "msg": "runs 13px past the top edge of the panel it sits on (section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper)",
+      "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "spill"
+      ],
+      "wheres": [
+        "div.wrap.detail-layout > div.paper-composition > div.letter-paper > img.note-tape \"img: tape.webp\""
+      ]
+    },
+    {
+      "check": "spill",
+      "where": "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжку каждый вечер. И каж\"",
+      "msg": "runs 72px past the right edge of the panel it sits on (div.wrap.detail-layout > div.paper-composition > figure.detail-photograph > img)",
+      "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "spill"
+      ],
+      "wheres": [
+        "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжку каждый вечер. И каж\""
+      ]
+    },
+    {
+      "check": "spill",
+      "where": "section#details > div.wrap.detail-layout > div.paper-composition > img.detail-letters \"img: letters.webp\"",
+      "msg": "runs 62px past the bottom edge of the panel it sits on (div.wrap.detail-layout > div.paper-composition > figure.detail-photograph > img)",
+      "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "spill"
+      ],
+      "wheres": [
+        "section#details > div.wrap.detail-layout > div.paper-composition > img.detail-letters \"img: letters.webp\""
+      ]
+    },
+    {
+      "check": "copy-fact",
+      "where": "h1#hero-title \"Альбомы о самом хорошем.\"",
+      "msg": "the first screen holds no number, price, date, place, platform or genre",
+      "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "copy-fact"
+      ],
+      "wheres": [
+        "h1#hero-title \"Альбомы о самом хорошем.\""
+      ]
+    },
+    {
+      "check": "heading-scale",
+      "where": "h2#start-title \"Что хорошего сохраним?\"",
+      "msg": "h2 headings in 3 sizes, 50.4px (\"Билетик, почерк, мамино \") to 76.3px (x1.51)",
+      "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "heading-scale"
+      ],
+      "wheres": [
+        "h2#start-title \"Что хорошего сохраним?\""
+      ]
+    },
+    {
+      "check": "top-stagger",
+      "where": "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\"",
+      "msg": "4 boxes side by side start at different heights (+6, +0, +1, +10px)",
+      "fix": "align the tops of the boxes in the row (one floor, one ceiling)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "top-stagger"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\""
+      ]
+    },
+    {
+      "check": "off-grid",
+      "where": "section#start > div.wrap.start-layout > div.start-copy > img.start-envelope \"img: envelope.webp\"",
+      "msg": "left edge at 103px, 23px off the page margin at 80px (21 elements, like p.section-lead)",
+      "fix": "move it onto the page margin, or the column edge its section uses",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "off-grid"
+      ],
+      "wheres": [
+        "section#start > div.wrap.start-layout > div.start-copy > img.start-envelope \"img: envelope.webp\""
+      ]
+    },
+    {
+      "check": "right-edge",
+      "where": "section#home > div.wrap.memory-strip > img.hero-blossom \"img: apple-blossom.webp\"",
+      "msg": "its right edge runs 22px past the content's right edge (1360px, where 3 boxes end) (and 1 more like it: \"Дед читал эту книжку каж\")",
+      "fix": "end it on the content's right edge, like the other blocks of its section",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "right-edge"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > img.hero-blossom \"img: apple-blossom.webp\""
+      ]
+    },
+    {
+      "check": "tilt",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one \"там, где все рядом\"",
+      "msg": "rotated -4.0° (and 6 more like it: \"то самое лето\", \"img: Мама с ребёнком смо\", svg.doodle.doodle-sun, figure.detail-photograph, ...)",
+      "fix": "set it straight",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "tilt"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one \"там, где все рядом\""
+      ]
+    },
+    {
+      "check": "tilt",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three \"ещё одну историю, мам\"",
+      "msg": "rotated 1.7° (and 7 more like it: \"хочется запомнить всё\", \"img: apple-blossom.webp\", \"img: ticket.webp\", svg.doodle.doodle-heart, ...)",
+      "fix": "set it straight",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "tilt"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three \"ещё одну историю, мам\""
+      ]
+    },
+    {
+      "check": "visual-caption",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > figcaption \"там, где все рядом\"",
+      "msg": "a figcaption under the picture first-steps-small.webp: \"там, где все рядом\"; no caption or description under any image, render or visual (house rule)",
+      "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "visual-caption"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--one > figcaption \"там, где все рядом\""
+      ]
+    },
+    {
+      "check": "visual-caption",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--two > figcaption \"то самое лето\"",
+      "msg": "a figcaption under the picture seaside-small.webp: \"то самое лето\"; no caption or description under any image, render or visual (house rule)",
+      "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "visual-caption"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--two > figcaption \"то самое лето\""
+      ]
+    },
+    {
+      "check": "visual-caption",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > figcaption \"ещё одну историю, мам\"",
+      "msg": "a figcaption under the picture family-album-small.webp: \"ещё одну историю, мам\"; no caption or description under any image, render or visual (house rule)",
+      "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "visual-caption"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--three > figcaption \"ещё одну историю, мам\""
+      ]
+    },
+    {
+      "check": "visual-caption",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--four > figcaption \"хочется запомнить всё\"",
+      "msg": "a figcaption under the picture summer-table.webp: \"хочется запомнить всё\"; no caption or description under any image, render or visual (house rule)",
+      "fix": "take the line away: no caption or description under, over or on any image, render or visual; a licence credit goes in one footer line",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "visual-caption"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--four > figcaption \"хочется запомнить всё\""
+      ]
+    },
+    {
+      "check": "hero-enter",
+      "where": "section#home",
+      "msg": "the hero does not enter on load: no head line setting html.m-enter (motion.md, The hero's entrance)",
+      "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "hero-enter"
+      ],
+      "wheres": [
+        "section#home"
+      ]
+    },
+    {
+      "check": "moment-none",
+      "where": "(the page)",
+      "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+      "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "moment-none"
+      ],
+      "wheres": [
+        "(the page)"
+      ]
+    },
+    {
+      "check": "hero-screen",
+      "where": "section#home \"Онлайн-альбомы из ваших фотографий Альбо\"",
+      "msg": "the hero ends at 920px on a 900px screen, 20px below the fold: it ends at the fold, 1px either way (SR-1)",
+      "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "hero-screen"
+      ],
+      "wheres": [
+        "section#home \"Онлайн-альбомы из ваших фотографий Альбо\""
+      ]
+    },
+    {
+      "check": "section-height",
+      "where": "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\"",
+      "msg": "the section is 172px tall (0.2 screens), 728px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+      "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "section-height"
+      ],
+      "wheres": [
+        "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\""
+      ]
+    },
+    {
+      "check": "section-height",
+      "where": "section#details \"Фотографии помнят большеБилетик, почерк,\"",
+      "msg": "the section is 784px tall (0.9 screens), 116px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+      "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "section-height",
+        "screen-short",
+        "screen-height"
+      ],
+      "wheres": [
+        "section#details \"Фотографии помнят большеБилетик, почерк,\"",
+        "#details section.section.details-section \"Фотографии помнят большеБилетик,\""
+      ]
+    },
+    {
+      "check": "section-height",
+      "where": "section#process \"Вы приносите воспоминания.Мы собираем ал\"",
+      "msg": "the section is 999px tall (1.1 screens), 99px over one screen (900px): every section after the hero is one screen or two, 2px either way (and 2 more like it: \"У каждой истории своё на\", \"У хорошегобывают разные \") (SR-2)",
+      "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "section-height",
+        "screen-height"
+      ],
+      "wheres": [
+        "section#process \"Вы приносите воспоминания.Мы собираем ал\"",
+        "#process section.section.process-section \"Вы приносите воспоминания.Мы соб\""
+      ]
+    },
+    {
+      "check": "section-height",
+      "where": "section#home \"Онлайн-альбомы из ваших фотографий Альбо\"",
+      "msg": "the section starts at 88px, 88px below the screen grid (0 x 900px): sections start on whole screens (SR-2)",
+      "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "section-height",
+        "screen-short"
+      ],
+      "wheres": [
+        "section#home \"Онлайн-альбомы из ваших фотографий Альбо\"",
+        "#home section.hero \"Онлайн-альбомы из ваших фотограф\""
+      ]
+    },
+    {
+      "check": "section-height",
+      "where": "section#start \"У каждой истории своё началоЧто хорошего\"",
+      "msg": "the section starts at 3662px, 62px below the screen grid (4 x 900px): sections start on whole screens (and 3 more like it: \"Вы приносите воспоминани\", \"повод.личные альбомыПосм\", \"У хорошегобывают разные \") (SR-2)",
+      "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "section-height",
+        "screen-short",
+        "screen-height"
+      ],
+      "wheres": [
+        "section#start \"У каждой истории своё началоЧто хорошего\"",
+        "#start section.section.start-section \"У каждой истории своё началоЧто \""
+      ]
+    },
+    {
+      "check": "one-section",
+      "where": "section#process \"Вы приносите воспоминания.Мы собираем ал\"",
+      "msg": "the screen at scroll 1879px (the top of section 3) shows 116px of section 4 beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+      "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "one-section",
+        "neighbour"
+      ],
+      "wheres": [
+        "section#process \"Вы приносите воспоминания.Мы собираем ал\"",
+        "#process section.section.process-section \"Вы приносите воспоминания.Мы соб\""
+      ]
+    },
+    {
+      "check": "one-section",
+      "where": "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\"",
+      "msg": "the screen at scroll 3662px (the top of section 5) shows 91px of section 6 and the content of 2 sections, over 24px each beside section 5: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+      "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "one-section"
+      ],
+      "wheres": [
+        "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\""
+      ]
+    },
+    {
+      "check": "one-section",
+      "where": "section#albums \"У хорошегобывают разные поводыБольшое пу\"",
+      "msg": "the screen at scroll 1800px (stride 2) shows 79px of section 2 beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (and 3 more like it: scroll 88px, scroll 3600px, scroll 900px) (SR-4)",
+      "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "one-section"
+      ],
+      "wheres": [
+        "section#albums \"У хорошегобывают разные поводыБольшое пу\""
+      ]
+    },
+    {
+      "check": "container-edges",
+      "where": "header.site-header \"К содержимому повод.личные альбомы Меню \"",
+      "msg": "the nav's first box starts at 16px and its last ends at 1360px, not on its .wrap at 80-1360px (SR-6)",
+      "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "container-edges"
+      ],
+      "wheres": [
+        "header.site-header \"К содержимому повод.личные альбомы Меню \""
+      ]
+    },
+    {
+      "check": "container-edges",
+      "where": "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\"",
+      "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+      "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "container-edges"
+      ],
+      "wheres": [
+        "footer.site-footer \"повод.личные альбомыПосмотреть примерыСл\""
+      ]
+    },
+    {
+      "check": "container-edges",
+      "where": "section#home \"Онлайн-альбомы из ваших фотографий Альбо\"",
+      "msg": "the section needs exactly one in-flow child .wrap (it has 3 in-flow children, 2 .wrap) (and 1 more like it: \"Онлайн-альбомы из ваших \") (SR-6)",
+      "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "container-edges"
+      ],
+      "wheres": [
+        "section#home \"Онлайн-альбомы из ваших фотографий Альбо\""
+      ]
+    },
+    {
+      "check": "container-edges",
+      "where": "header.site-header > div.wrap.header-inner > a.skip-link \"К содержимому\"",
+      "msg": "a box runs 16-187px, outside the container lines of the nav at 80-1360px: full width is for background layers and grounds only (SR-6)",
+      "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "container-edges"
+      ],
+      "wheres": [
+        "header.site-header > div.wrap.header-inner > a.skip-link \"К содержимому\""
+      ]
+    },
+    {
+      "check": "container-edges",
+      "where": "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжкукаждый вечер.И кажды\"",
+      "msg": "a box runs 1063-1366px, outside the container lines of section 3 at 80-1360px: full width is for background layers and grounds only (SR-6)",
+      "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "container-edges"
+      ],
+      "wheres": [
+        "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжкукаждый вечер.И кажды\""
+      ]
+    },
+    {
+      "check": "row-lines",
+      "where": "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\"",
+      "msg": "a row of 2 items: its first item starts at 407px, the container's left line at 80px; its last item ends at 1033px, the container's right line at 1360px (2px either way) (SR-7)",
+      "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "row-lines"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip \"там, где все рядом то самое лето ещё одн\""
+      ]
+    },
+    {
+      "check": "split-pair",
+      "where": "section#details > div.wrap.detail-layout \"Фотографии помнят большеБилетик, почерк,\"",
+      "msg": "the two columns of the split start 44px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (SR-8)",
+      "fix": "top-align both columns of the split (align-items: start)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "split-pair"
+      ],
+      "wheres": [
+        "section#details > div.wrap.detail-layout \"Фотографии помнят большеБилетик, почерк,\""
+      ]
+    },
+    {
+      "check": "split-pair",
+      "where": "section#process > div.wrap > div.section-heading \"Вы приносите воспоминания.Мы собираем ал\"",
+      "msg": "the two columns of the split start 44px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+      "fix": "top-align both columns of the split (align-items: start)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "split-pair"
+      ],
+      "wheres": [
+        "section#process > div.wrap > div.section-heading \"Вы приносите воспоминания.Мы собираем ал\""
+      ]
+    },
+    {
+      "check": "split-pair",
+      "where": "section#albums > div.wrap > div.section-heading \"У хорошегобывают разные поводыБольшое пу\"",
+      "msg": "the two columns of the split start 16px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (and 1 more like it: \"Перед началом Если фотог\") (SR-8)",
+      "fix": "top-align both columns of the split (align-items: start)",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "split-pair"
+      ],
+      "wheres": [
+        "section#albums > div.wrap > div.section-heading \"У хорошегобывают разные поводыБольшое пу\""
+      ]
+    },
+    {
+      "check": "split-pair",
+      "where": "section#process > div.wrap > div.faq-layout \"Перед началом Если фотографии совсем раз\"",
+      "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 545, the first split's at 970; its right column starts at x 545, on none of the split lines 623 (k=5), 732 (k=6), 841 (k=7) (and 2 more like it: \"У каждой истории своё на\", \"Фотографии помнят больше\") (SR-8)",
+      "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+      "widths": [
+        1440
+      ],
+      "from": "consistency",
+      "ids": [
+        "split-pair"
+      ],
+      "wheres": [
+        "section#process > div.wrap > div.faq-layout \"Перед началом Если фотографии совсем раз\""
+      ]
+    },
+    {
+      "check": "no-visual",
+      "where": "section#start \"Что хорошего сохраним?\"",
+      "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+      "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "no-visual"
+      ],
+      "wheres": [
+        "section#start \"Что хорошего сохраним?\""
+      ]
+    },
+    {
+      "check": "heading-scale",
+      "where": "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > h3 \"Где-то у моря\"",
+      "msg": "an h3 at 46px, as large as the smallest h2 (39px) or larger (and 2 more like it: \"Когда мы рядом\", \"Всё началось до нас\")",
+      "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "heading-scale"
+      ],
+      "wheres": [
+        "div.album-grid > article.album-card.album-card--travel > div.album-cover.cover-travel > h3 \"Где-то у моря\""
+      ]
+    },
+    {
+      "check": "off-grid",
+      "where": "section#details > div.wrap.detail-layout > div.paper-composition > figure.detail-photograph",
+      "msg": "left edge at 17.5px, 6.5px off a common edge of its section at 24px (5 elements); 1 more in this section off the grid too (img.detail-letters at 7.5px)",
+      "fix": "move it onto the page margin, or the column edge its section uses",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "off-grid"
+      ],
+      "wheres": [
+        "section#details > div.wrap.detail-layout > div.paper-composition > figure.detail-photograph"
+      ]
+    },
+    {
+      "check": "right-edge",
+      "where": "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжку каждый вечер. И каж\"",
+      "msg": "its right edge runs 6px past the content's right edge (366px, where 6 boxes end)",
+      "fix": "end it on the content's right edge, like the other blocks of its section",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "right-edge"
+      ],
+      "wheres": [
+        "section#details > div.wrap.detail-layout > div.paper-composition > div.letter-paper \"Дед читал эту книжку каждый вечер. И каж\""
+      ]
+    },
+    {
+      "check": "tilt",
+      "where": "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--two \"то самое лето\"",
+      "msg": "rotated 3.0° (and 7 more like it: \"img: apple-blossom.webp\", \"хочется запомнить всё\", \"img: ticket.webp\", svg.doodle.doodle-heart, ...)",
+      "fix": "set it straight",
+      "widths": [
+        390
+      ],
+      "from": "consistency",
+      "ids": [
+        "tilt"
+      ],
+      "wheres": [
+        "section#home > div.wrap.memory-strip > figure.memory-frame.memory-frame--two \"то самое лето\""
+      ]
+    },
+    {
+      "check": "edge-right",
+      "where": "#home figure.memory-frame.memory-frame--one \"там, где все рядом\"",
+      "msg": "ends at x 396.9; the right line is 1360",
+      "fix": "end it on the .wrap right line",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-right"
+      ],
+      "wheres": [
+        "#home figure.memory-frame.memory-frame--one \"там, где все рядом\""
+      ]
+    },
+    {
+      "check": "edge-right",
+      "where": "#home figure.memory-frame.memory-frame--two \"то самое лето\"",
+      "msg": "ends at x 711.8; the right line is 1360",
+      "fix": "end it on the .wrap right line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-right"
+      ],
+      "wheres": [
+        "#home figure.memory-frame.memory-frame--two \"то самое лето\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#home figure.memory-frame.memory-frame--three \"ещё одну историю, мам\"",
+      "msg": "starts at x 727.7; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#home figure.memory-frame.memory-frame--three \"ещё одну историю, мам\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#home figure.memory-frame.memory-frame--four \"хочется запомнить всё\"",
+      "msg": "starts at x 1043.1; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#home figure.memory-frame.memory-frame--four \"хочется запомнить всё\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#albums p \"Большое путешествие или обычное \"",
+      "msg": "starts at x 970; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#albums p \"Большое путешествие или обычное \""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#albums p \"Семья и события\"",
+      "msg": "starts at x 517.3; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#albums p \"Семья и события\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#albums p \"Старые фотографии\"",
+      "msg": "starts at x 954.7; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#albums p \"Старые фотографии\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#details div.paper-composition \"Дед читал эту книжкукаждый вечер\"",
+      "msg": "starts at x 647.8; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#details div.paper-composition \"Дед читал эту книжкукаждый вечер\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#process p \"Можно начать с папки в телефоне.\"",
+      "msg": "starts at x 970; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#process p \"Можно начать с папки в телефоне.\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#process h3 \"Смотрите первый вариант\"",
+      "msg": "starts at x 523.3; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#process h3 \"Смотрите первый вариант\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#process h3 \"Открываете готовую историю\"",
+      "msg": "starts at x 966.7; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#process h3 \"Открываете готовую историю\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#process p \"Альбом живёт в браузере. Его мож\"",
+      "msg": "starts at x 966.7; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#process p \"Альбом живёт в браузере. Его мож\""
+      ]
+    },
+    {
+      "check": "edge-right",
+      "where": "#start div.start-copy \"У каждой истории своё началоЧто \"",
+      "msg": "ends at x 650.7; the right line is 1360",
+      "fix": "end it on the .wrap right line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-right"
+      ],
+      "wheres": [
+        "#start div.start-copy \"У каждой истории своё началоЧто \""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#start form.brief-form \"Маленькая заметка о будущем альб\"",
+      "msg": "starts at x 760.7; the lines are 80 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#start form.brief-form \"Маленькая заметка о будущем альб\""
+      ]
+    },
+    {
+      "check": "screen-height",
+      "where": "#albums section.section.albums-section \"У хорошегобывают разные поводыБо\"",
+      "msg": "960px, 1.07 screens; a section is exactly one or two (--h)",
+      "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "screen-height"
+      ],
+      "wheres": [
+        "#albums section.section.albums-section \"У хорошегобывают разные поводыБо\""
+      ]
+    },
+    {
+      "check": "neighbour",
+      "where": "#details section.section.details-section \"Фотографии помнят большеБилетик,\"",
+      "msg": "framed, 4px of #process section.section.process-section \"Вы приносите воспоминания.Мы соб\" shows",
+      "fix": "keep the next section's heading and picture out of this screen",
+      "widths": [
+        1440
+      ],
+      "from": "layout",
+      "ids": [
+        "neighbour"
+      ],
+      "wheres": [
+        "#details section.section.details-section \"Фотографии помнят большеБилетик,\""
+      ]
+    },
+    {
+      "check": "neighbour",
+      "where": "#start section.section.start-section \"У каждой истории своё началоЧто \"",
+      "msg": "framed, 111px of the footer shows",
+      "fix": "keep the next section's heading and picture out of this screen",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "neighbour"
+      ],
+      "wheres": [
+        "#start section.section.start-section \"У каждой истории своё началоЧто \""
+      ]
+    },
+    {
+      "check": "hero-fold",
+      "where": "#home section.hero \"Онлайн-альбомы из ваших фотограф\"",
+      "msg": "starts at y 88, not under the nav",
+      "fix": "the hero fills the first screen alone, its button inside it",
+      "widths": [
+        1440,
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "hero-fold"
+      ],
+      "wheres": [
+        "#home section.hero \"Онлайн-альбомы из ваших фотограф\""
+      ]
+    },
+    {
+      "check": "edge-left",
+      "where": "#home figure.memory-frame.memory-frame--two \"то самое лето\"",
+      "msg": "starts at x 199.1; the lines are 24 and the column starts",
+      "fix": "start it on the .wrap left line",
+      "widths": [
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-left"
+      ],
+      "wheres": [
+        "#home figure.memory-frame.memory-frame--two \"то самое лето\""
+      ]
+    },
+    {
+      "check": "edge-right",
+      "where": "#home figure.memory-frame.memory-frame--three \"ещё одну историю, мам\"",
+      "msg": "ends at x 189.8; the right line is 366",
+      "fix": "end it on the .wrap right line",
+      "widths": [
+        390
+      ],
+      "from": "layout",
+      "ids": [
+        "edge-right"
+      ],
+      "wheres": [
+        "#home figure.memory-frame.memory-frame--three \"ещё одну историю, мам\""
+      ]
+    }
+  ],
+  "waived": [],
+  "warnCount": 26,
+  "at": "2026-11-28T14:28:49.739Z",
+  "openTold": true
+}

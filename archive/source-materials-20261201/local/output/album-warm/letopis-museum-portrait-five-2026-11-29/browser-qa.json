@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-29",
+  "url": "http://127.0.0.1:8794/?view=letopis-museum-portrait-five#grid",
+  "desktop": {
+    "viewport": [
+      1440,
+      1000
+    ],
+    "columns": 2,
+    "cards": 5,
+    "naturalSize": [
+      1024,
+      1536
+    ],
+    "renderedSize": [
+      665.5,
+      998.25
+    ],
+    "horizontalOverflow": false
+  },
+  "mobile": {
+    "viewport": [
+      375,
+      900
+    ],
+    "columns": 1,
+    "cards": 5,
+    "documentWidth": 360,
+    "modalWidth": 360,
+    "originalWidth": 1024,
+    "horizontalOverflow": false
+  },
+  "search": {
+    "query": "Человек и время",
+    "found": 1,
+    "afterClear": 5
+  },
+  "modal": {
+    "cycle": [
+      71,
+      72,
+      73,
+      74,
+      75,
+      71
+    ],
+    "backFrom71": 75,
+    "escapeCloses": true,
+    "focusRestoredTo71": true
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "viewportReset": true,
+  "deliverableShown": true,
+  "scope": "Static gallery and original PNGs only; product website, pricing, memorial reader and forms not changed or checked."
+}

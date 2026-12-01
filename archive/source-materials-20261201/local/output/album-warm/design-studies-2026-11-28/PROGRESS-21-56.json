@@ -1,0 +1,376 @@
+{
+  "phase": "complete",
+  "date": "2026-11-28",
+  "completed": 36,
+  "total": 36,
+  "visualReviewPassed": 36,
+  "sourceFamilies": 12,
+  "prioritySources": [
+    1,
+    2,
+    7
+  ],
+  "catalog": "http://127.0.0.1:8794/?view=album-variations#grid",
+  "variants": [
+    {
+      "number": 21,
+      "file": "21-sunny-childhood.png",
+      "title": "Солнечное детство",
+      "sourceConcept": 1,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-26e090f0-43ea-42db-babb-6193b0cf3074.png"
+    },
+    {
+      "number": 22,
+      "file": "22-little-discoveries.png",
+      "title": "Наши маленькие открытия",
+      "sourceConcept": 1,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-684a7fe5-1241-4bb4-acab-3c2f642a8253.png"
+    },
+    {
+      "number": 23,
+      "file": "23-watercolour-days.png",
+      "title": "Акварельные дни",
+      "sourceConcept": 1,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-24cfe82c-ecdb-4e77-88e6-72a922bc92f6.png"
+    },
+    {
+      "number": 24,
+      "file": "24-courtyard-summer.png",
+      "title": "Лето во дворе",
+      "sourceConcept": 2,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-b7a8978b-151f-459f-abf6-4203adef1ad2.png"
+    },
+    {
+      "number": 25,
+      "file": "25-home-movie.png",
+      "title": "Домашнее кино",
+      "sourceConcept": 2,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-992d1d5b-62f0-4bb6-a89d-a328f708ddf3.png"
+    },
+    {
+      "number": 26,
+      "file": "26-paper-relatives.png",
+      "title": "Бумажные родственники",
+      "sourceConcept": 2,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-0a024391-7f8f-4f8a-80e7-83bb5d5d9179.png"
+    },
+    {
+      "number": 27,
+      "file": "27-under-one-sky.png",
+      "title": "Под одним небом",
+      "sourceConcept": 7,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-779d8dfe-edf4-425a-938d-9ebe2607979d.png"
+    },
+    {
+      "number": 28,
+      "file": "28-patchwork-sky.png",
+      "title": "Лоскутное небо",
+      "sourceConcept": 7,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-d4109f71-cf6c-42a1-be6d-62071e7dd808.png"
+    },
+    {
+      "number": 29,
+      "file": "29-sun-on-blue.png",
+      "title": "Солнце на синем",
+      "sourceConcept": 7,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-2ea2e796-c2eb-4bf1-a267-1f06a378fd5c.png"
+    },
+    {
+      "number": 30,
+      "file": "30-light-photolab.png",
+      "title": "Светлая фотолаборатория",
+      "sourceConcept": 4,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-db028fe8-92a1-451c-a903-ed55989f26fc.png"
+    },
+    {
+      "number": 31,
+      "file": "31-fireside-photo-box.png",
+      "title": "Фотокоробка у камина",
+      "sourceConcept": 4,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-bf210113-4391-465c-82df-4a9b7f15922f.png"
+    },
+    {
+      "number": 32,
+      "file": "32-sunny-drawer.png",
+      "title": "Солнечный комод",
+      "sourceConcept": 4,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-67b263ea-ab22-49d2-8d6f-475272591ee1.png"
+    },
+    {
+      "number": 33,
+      "file": "33-letters-in-margins.png",
+      "title": "Письма на полях",
+      "sourceConcept": 5,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-990f13e8-d433-4ed1-b406-e07a4284a45f.png"
+    },
+    {
+      "number": 34,
+      "file": "34-warm-home-post.png",
+      "title": "Почта тёплого дома",
+      "sourceConcept": 5,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-ff091003-533a-4b7b-9eb6-8030580b2c9e.png"
+    },
+    {
+      "number": 35,
+      "file": "35-evening-letters.png",
+      "title": "Вечерние письма",
+      "sourceConcept": 5,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-45fb0086-ed62-4c0f-833e-2389cbad3277.png"
+    },
+    {
+      "number": 36,
+      "file": "36-coast-spread.png",
+      "title": "Побережье в развороте",
+      "sourceConcept": 10,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-82be3086-1f40-43ed-a847-24ce0870d028.png"
+    },
+    {
+      "number": 37,
+      "file": "37-family-atlas.png",
+      "title": "Наш семейный атлас",
+      "sourceConcept": 10,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-4fd45ea3-ac15-4248-8b52-c9ff54c08821.png"
+    },
+    {
+      "number": 38,
+      "file": "38-journey-magazine.png",
+      "title": "Журнал одной поездки",
+      "sourceConcept": 10,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-4f9bfc00-ed7f-4984-9a3c-01039eb5da69.png"
+    },
+    {
+      "number": 39,
+      "file": "39-linen-quiet.png",
+      "title": "Льняная тишина",
+      "sourceConcept": 11,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-59272b54-f98a-4d89-a486-3a29dc8ed38b.png"
+    },
+    {
+      "number": 40,
+      "file": "40-calico-yard.png",
+      "title": "Ситцевый двор",
+      "sourceConcept": 11,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-f13606ce-f414-45e4-88d6-5b55c5a26bf7.png"
+    },
+    {
+      "number": 41,
+      "file": "41-soft-silhouettes.png",
+      "title": "Мягкие силуэты",
+      "sourceConcept": 11,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-589ef2c2-c38b-4429-b372-deb0125217b6.png"
+    },
+    {
+      "number": 42,
+      "file": "42-blue-kitchen-notebook.png",
+      "title": "Синяя кухонная тетрадь",
+      "sourceConcept": 12,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-d19431d6-607f-41c9-aeab-db0d24b968f5.png"
+    },
+    {
+      "number": 43,
+      "file": "43-heirloom-recipes.png",
+      "title": "Том семейных рецептов",
+      "sourceConcept": 12,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-6137ad1a-3c8a-4ec0-8fe0-0606e298ec8b.png"
+    },
+    {
+      "number": 44,
+      "file": "44-sunday-cooking-journal.png",
+      "title": "Воскресный кулинарный журнал",
+      "sourceConcept": 12,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-19052854-38d6-4122-ad87-7b8690105120.png"
+    },
+    {
+      "number": 45,
+      "file": "45-coloured-paper-home.png",
+      "title": "Дом из цветной бумаги",
+      "sourceConcept": 15,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-aca65397-7189-4f8f-aa4b-80186d57be72.png"
+    },
+    {
+      "number": 46,
+      "file": "46-secret-windows.png",
+      "title": "Окна с секретом",
+      "sourceConcept": 15,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-b190f010-1c4b-4a8d-8c60-049d5150fc12.png"
+    },
+    {
+      "number": 47,
+      "file": "47-painted-family-home.png",
+      "title": "Наш нарисованный дом",
+      "sourceConcept": 15,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-fc8a4d0f-f4a7-4145-a819-cf63e1d47063.png"
+    },
+    {
+      "number": 48,
+      "file": "48-invitation-to-table.png",
+      "title": "Приглашение за стол",
+      "sourceConcept": 16,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-2fbf39ea-f934-43ee-b9da-14929a6df1fa.png"
+    },
+    {
+      "number": 49,
+      "file": "49-paper-garland-party.png",
+      "title": "Праздник бумажных гирлянд",
+      "sourceConcept": 16,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-0db88cb3-803d-4ade-b9a0-fa4a61fad579.png"
+    },
+    {
+      "number": 50,
+      "file": "50-party-on-film.png",
+      "title": "Наш праздник на плёнке",
+      "sourceConcept": 16,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-a7814c3e-767f-4efa-91c5-4277eb916b37.png"
+    },
+    {
+      "number": 51,
+      "file": "51-family-card-index.png",
+      "title": "Семейная картотека",
+      "sourceConcept": 19,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-e675dcec-542e-4169-82a7-946b79bc8ca5.png"
+    },
+    {
+      "number": 52,
+      "file": "52-memories-under-vellum.png",
+      "title": "Память под калькой",
+      "sourceConcept": 19,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-adab9c33-044b-4e32-ba15-816ddabf24b7.png"
+    },
+    {
+      "number": 53,
+      "file": "53-patchwork-keepsakes.png",
+      "title": "Лоскутная коллекция",
+      "sourceConcept": 19,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-23e9e7ea-9f9f-4986-ae76-2b5c25f58f7a.png"
+    },
+    {
+      "number": 54,
+      "file": "54-chalk-on-charcoal.png",
+      "title": "Мел на угольной бумаге",
+      "sourceConcept": 20,
+      "variant": "А",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-bb9dda01-7110-4c13-9165-938c19e0abaf.png"
+    },
+    {
+      "number": 55,
+      "file": "55-chocolate-family-chronicle.png",
+      "title": "Шоколадная семейная хроника",
+      "sourceConcept": 20,
+      "variant": "Б",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-93bb9a0e-209c-4b4a-b984-60b31cdbe2e8.png"
+    },
+    {
+      "number": 56,
+      "file": "56-blue-velvet-evening.png",
+      "title": "Синий бархат, домашний вечер",
+      "sourceConcept": 20,
+      "variant": "В",
+      "status": "saved",
+      "visualReview": "PASS",
+      "generatedPath": "<user-home>/.codex/generated_images/01a22263-3349-74e3-870f-54058477b18f/exec-b50ab19e-5de6-476b-ac8f-e2fd80b7da3b.png"
+    }
+  ]
+}

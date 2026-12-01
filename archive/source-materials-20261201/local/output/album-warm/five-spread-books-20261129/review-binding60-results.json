@@ -1,0 +1,71 @@
+{
+  "entries": 60,
+  "albums": 15,
+  "sourcePngsUnchanged": 60,
+  "receipt": {
+    "path": "concepts/online-albums/styles/assets/book-pages-20261129/review-receipts-context.json",
+    "sha256": "296f5574618b428eda692bd0dc37e12804a521bebaec53e0105a858635370946"
+  },
+  "metadata": [
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/dacha-calendar.json",
+      "sha256": "e20c4a8fb327cca1450f086d0e57d2f9af9582e63fe9bbd5e9c5c9ad828b171e"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/dark-velvet.json",
+      "sha256": "a35412db8188fabb085a16b1c221921a5e225cb8c0f34b05d7de89e8d203c4d6"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/family-date-ribbon.json",
+      "sha256": "3c85603e1da375bfeca4608b0e5bee418e1fb02d1f757beb6f653fb53c03e6dd"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/good-round-day.json",
+      "sha256": "738ceaaf85f5ebf620f5e1f10ae23415a070238862c6315b9dec7e65fc33d522"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/inventory-of-precious.json",
+      "sha256": "2c80186b33c4fa962dd91f52a36aaeadec3b805e2bee7b86e78ea3d909997222"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/letter-between-years.json",
+      "sha256": "3a72044796b564b85687965abadf86a3c4318a11076abe429e088be218112b25"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/linen-suitcase.json",
+      "sha256": "76d8ffbbfb8c215d497fc5fe37a110dca64b65f2e4ed548aba030ff5c533922c"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/open-air-morning.json",
+      "sha256": "25a772e9a7a9d52d7c526ff6bb7907d9b708560b8de5015b4feddc571938ad99"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/photo-reverse.json",
+      "sha256": "99ed3dc64c50ebaa7d4db9ca97f9f406946f731eea8ed5a76d9bed396789b5c8"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/road-home.json",
+      "sha256": "2a0729de99a78bb1c21b4768549a1ab77c3f5979db6d8690b6b378afcb3a75a9"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/shore-between-pages.json",
+      "sha256": "971cc343aeb58825e636712ee35e2cb5d3a1f261d7b6dfc7f86aab960a84702d"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/summer-herbs.json",
+      "sha256": "6db5f9b58ff804041ec138ef71accc67e28421be7ab723ab7e4468e70bac658e"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/summer-pockets.json",
+      "sha256": "37b58c5e7ea5ea451b391d1dc128644b9fe613d2f890610f95884982fb26c386"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/sunny-windowsill.json",
+      "sha256": "8a54c6036d35977e95999072c98a90cc76130576e5de47133836dee116ef2089"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/prompts/train-windows.json",
+      "sha256": "95183f3c68fb4ef46d10c955cabf1fed50763aee160238cd5c50f5562d234bbb"
+    }
+  ]
+}

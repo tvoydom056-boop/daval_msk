@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-11-29",
+  "reviewer": "GPT Codex worker project_album_context",
+  "status": "PASS",
+  "userApproval": false,
+  "scope": {
+    "albums": [
+      "first-stitches",
+      "courtyard-blue"
+    ],
+    "spreads": "01 to02 and02 to01",
+    "directions": [
+      "next",
+      "prev"
+    ],
+    "viewportWidths": [
+      1440,
+      375
+    ],
+    "fractions": [
+      0,
+      0.25,
+      0.49,
+      0.51,
+      0.75,
+      1
+    ],
+    "frameCount": 48
+  },
+  "resultsSha256": "077891950a9a45758d928d9bfa3ac3f9f03fc249f9484e4c887bbcbe632c82e8",
+  "method": "All48 supplied PNGs compared in8 six-frame technical book-region contact sheets;2 midpoint PNGs additionally inspected at native screenshot size. No browser rerun, product edit or new generation.",
+  "observations": [
+    "No ghost or doubled faces observed in reviewed frames.",
+    "Visible title text is readable in its expected orientation; no mirrored backface text observed.",
+    "Book cover and surrounding background remain stationary; only the inner leaf turns around the gutter.",
+    "Old and new stationary halves appear in the expected forward/back order; no unexpected face clipping or background rotation observed.",
+    "Near-vertical leaf at49/51percent is expected perspective occlusion; no blocking visual defect found."
+  ],
+  "findings": [],
+  "limitations": [
+    "Paused frames do not establish continuous-motion pacing, frame rate or performance.",
+    "Coverage is two album01/02 transitions in both directions at1440 and375px, not every transition of all40 albums.",
+    "This GPT visual review is not user approval and does not replace the separate runtime QA or full artwork review."
+  ],
+  "nativeFrameChecks": [
+    "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-49-1440.png",
+    "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-51-375.png"
+  ],
+  "contactSheets": [
+    "output/album-warm/five-spread-books-20261129/qa-final/visual-turn-review-context/first-stitches-next-1440-sequence.png",
+    "output/album-warm/five-spread-books-20261129/qa-final/visual-turn-review-context/first-stitches-next-375-sequence.png",
+    "output/album-warm/five-spread-books-20261129/qa-final/visual-turn-review-context/first-stitches-prev-1440-sequence.png",
+    "output/album-warm/five-spread-books-20261129/qa-final/visual-turn-review-context/first-stitches-prev-375-sequence.png",
+    "output/album-warm/five-spread-books-20261129/qa-final/visual-turn-review-context/courtyard-blue-next-1440-sequence.png",
+    "output/album-warm/five-spread-books-20261129/qa-final/visual-turn-review-context/courtyard-blue-next-375-sequence.png",
+    "output/album-warm/five-spread-books-20261129/qa-final/visual-turn-review-context/courtyard-blue-prev-1440-sequence.png",
+    "output/album-warm/five-spread-books-20261129/qa-final/visual-turn-review-context/courtyard-blue-prev-375-sequence.png"
+  ],
+  "frames": [
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-0-1440.png",
+      "sha256": "3dc3c2e04a8a5bf7c25bd84c5a1175d262ad46b84c46258d05b1880f81f611cb",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.0,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-25-1440.png",
+      "sha256": "4ef63dbe34df59e6fc8f0bb4114f42c839eea6fe19fe267f3c6408b5c9eb86b5",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.25,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-49-1440.png",
+      "sha256": "02a5d99ec78ea5045cd225809dc8bf82d89d1da013d69354e92c2c893bca587c",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.49,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-51-1440.png",
+      "sha256": "46959accfd33f64a96bf46a37bb89d07fe40f499a05b1a63056348325a71fe64",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.51,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-75-1440.png",
+      "sha256": "469dfc08274578ff5e0cf234a5691cd461681df2127f1314dc4f68cbd0f7a25e",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.75,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-100-1440.png",
+      "sha256": "2e76f0a3a012b8450205f9b2527108172d4bb0dde413dd67c2ea7067b5e49c8f",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 1.0,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-0-375.png",
+      "sha256": "c7c0a086f4113bfb850ad9125df98f64a9278fc458f717c84af54784f1f2089e",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.0,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-25-375.png",
+      "sha256": "a24f8acc2a67dd376695fb18d1002e2781251947aaa45dfda3c0d8342863ed97",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.25,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-49-375.png",
+      "sha256": "f3b0aa04fa4cc6f3509c61fced4980e82a6714a5669b8005c939c3a0e2a4571d",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.49,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-51-375.png",
+      "sha256": "32291f44df2df439cb78e3c896f9286c9360d78266cde2ef7fe9fb4b8d14c355",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.51,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-75-375.png",
+      "sha256": "aecc7de6f9a55f5136574effe80f636a0dafaa2b47bcbae471e6f27065f9e4b6",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 0.75,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-next-100-375.png",
+      "sha256": "48f7e5cafbf509e3d76ef712aac1e170da7cba810e996a09252532fa13e10a95",
+      "album": "first-stitches",
+      "direction": "next",
+      "fraction": 1.0,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-0-1440.png",
+      "sha256": "f6645ef4b31b4d674d23ce8fd61bf93cb754fc8a1e9521708ee49fe0b4698f72",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.0,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-25-1440.png",
+      "sha256": "0df6e1f2bc720b8ffb9350e8973ff3f4de284f2e82f009bd66bb99389df60d5b",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.25,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-49-1440.png",
+      "sha256": "ceed0654617a166d226a0c80b3eb1e1b7de253cf26aa0cf3ea1a99e6336333b9",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.49,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-51-1440.png",
+      "sha256": "0066d21bceb28231ef1e7e1061a058eeb884cf7ab3aca2e15cd458f80ed9f33d",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.51,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-75-1440.png",
+      "sha256": "9c4a2abb1566c7c65102c5da4345ecd5d1dc07d5bf989b7b47e2917279054bff",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.75,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-100-1440.png",
+      "sha256": "ee908f271927a10085be7445366838b9ef0235bd3a26e84095964a627b9d14f6",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 1.0,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-0-375.png",
+      "sha256": "17657e7a957537ba007f51153a2296137d908b539bc1046de0f8aada4a7dd33a",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.0,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-25-375.png",
+      "sha256": "013cd60ac284ab1ee8f0025bab7316de77d759742184ccb99f907aaf48925f60",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.25,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-49-375.png",
+      "sha256": "f0eda10ab5ae422fb1520a90fd36151dd7dda116200079dd312a8a559ccc7d6d",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.49,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-51-375.png",
+      "sha256": "0821af7a9bd3a39e8957a9ad75de589b5b8ecadfec9bc2044ea886252da94361",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.51,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-75-375.png",
+      "sha256": "12e62ff66f0e3701cf48b0daef056eb35cef3ed2b7e76983de9e34dc31a2c866",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 0.75,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-first-stitches-prev-100-375.png",
+      "sha256": "4235492a141d03ed2d7ddb560ccf10e3d77621be1d79e1fa47de473b529566ac",
+      "album": "first-stitches",
+      "direction": "prev",
+      "fraction": 1.0,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-0-1440.png",
+      "sha256": "433a2fd0a6e2fb9b618ff1e1a5d673092eba1b4d2892a7966a9d961ef8657300",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.0,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-25-1440.png",
+      "sha256": "a86eaa0eb8709d26f53a3914b0541a6ff2df858d2d8bed051a99bc1cae824fae",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.25,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-49-1440.png",
+      "sha256": "12d3479852b28e16bf10852b647638043408386ee1c9884f640a27ff0d086914",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.49,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-51-1440.png",
+      "sha256": "dc2ae4a99a21fb6cbf24978c6eceab5bcfd497afdd4e54e2df334f70fb65a13f",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.51,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-75-1440.png",
+      "sha256": "0c70cd44249249ccb0284c95785258c6d599b98925f03fa6af16e2fd9ec44a5c",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.75,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-100-1440.png",
+      "sha256": "6358d9343c560fa801c5d12d7766a363c14a60117854862b163f8a0dd9ffaeb9",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 1.0,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-0-375.png",
+      "sha256": "019259c72ee0622340c9631541a6ad86338854180574ff0050cb207a18fb87c5",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.0,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-25-375.png",
+      "sha256": "315cb21c0724dd9920ddcfbea4abcc2e0baa956109c3210f2487f12b800f94cf",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.25,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-49-375.png",
+      "sha256": "8798ceeb99cf0ded97d22f4f70cba8035cb7be42498edcf1951b5fccf30012ee",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.49,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-51-375.png",
+      "sha256": "7cc8364e33627e5e9ed2d6bafcbdf98ab89380f0c5d7f18af8daea1107f5dca1",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.51,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-75-375.png",
+      "sha256": "f3feca670716bedd20ddcc1d4ce76530acc9773a978c5dd2bcd37b77580934ff",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 0.75,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-next-100-375.png",
+      "sha256": "26cdbdbeeabf1d4fca93dec6e7f6b0cc2f19ec3a723288374ff5e3e9fe8a2f30",
+      "album": "courtyard-blue",
+      "direction": "next",
+      "fraction": 1.0,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-0-1440.png",
+      "sha256": "16bb8e5d8cc44fbbd256e01e45495c7719a2f4a3844f7b99337d4282451ec666",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.0,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-25-1440.png",
+      "sha256": "e6571b3e0c31933bedbaf5b4ddd15e7eac1b5e49d33d5e913d37d16b3099dd5e",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.25,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-49-1440.png",
+      "sha256": "a52a2a07b660ee6137a1715cf019fe2f78c84c5f9d90990ba2b8b7aee27bc218",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.49,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-51-1440.png",
+      "sha256": "22b504e212a2d2f8c694b9075e31f195dd1656ed0353bde1c9fe1a3c5c45877a",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.51,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-75-1440.png",
+      "sha256": "e0b6beae481324c4fc7f196f253ee37afb64602ea278abd7bf7467a49612f186",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.75,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-100-1440.png",
+      "sha256": "edea3cd7538d101267a10514980022b52042c9285765cffb87a8014ab018996c",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 1.0,
+      "viewportWidth": 1440,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-0-375.png",
+      "sha256": "57efe56bbc7f758ddff77c3d246b792684d9b28ce89c153ed73d11dc3cb49ef3",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.0,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-25-375.png",
+      "sha256": "e251d17a1b482eb69a5f5cd59e41fbfc23ab769ff8c4e0fc64eddf91fe3be8d2",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.25,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-49-375.png",
+      "sha256": "dc3b04293f9aa8a0845f05c1a8ee8fe4692a00d01693182aee500a3c5179b4ad",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.49,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-51-375.png",
+      "sha256": "7b1958c6db3049781452b07e09cc5c3562dc00d231f98dfc16e506eb3128b5d5",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.51,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-75-375.png",
+      "sha256": "6ebb0dfa490cf178f3576b7d4b8c5db1611762f735767b4a43db489209409d5b",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 0.75,
+      "viewportWidth": 375,
+      "status": "PASS"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/qa-final/previews/turn-courtyard-blue-prev-100-375.png",
+      "sha256": "547fc570d9a3c8b1ea0dc9ea9dcfdd95c6ac9b6ba72cd5e745d36b7fb37033e1",
+      "album": "courtyard-blue",
+      "direction": "prev",
+      "fraction": 1.0,
+      "viewportWidth": 375,
+      "status": "PASS"
+    }
+  ]
+}

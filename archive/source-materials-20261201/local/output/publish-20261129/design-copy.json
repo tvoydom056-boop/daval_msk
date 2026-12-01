@@ -1,0 +1,935 @@
+{
+  "capturedAt": "2026-11-28T22:36:32.827Z",
+  "entries": [
+    {
+      "id": "01-detstvo-ot-ruki",
+      "title": "Детство от руки",
+      "file": "design-studies-2026-11-28/01-detstvo-ot-ruki.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3067336,
+      "sha256": "bd126b382c8b9215cf4f7419259ae28bc19344c9deb66acd571b31f016f2422c",
+      "source": "output/album-warm/design-studies-2026-11-28/01-detstvo-ot-ruki.png"
+    },
+    {
+      "id": "02-dom-iz-vyrezok",
+      "title": "Дом из вырезок",
+      "file": "design-studies-2026-11-28/02-dom-iz-vyrezok.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3106963,
+      "sha256": "d3f1e6804ace8b333a347c318b4ca1da2ce31d857ff37a04e7636c75203d401b",
+      "source": "output/album-warm/design-studies-2026-11-28/02-dom-iz-vyrezok.png"
+    },
+    {
+      "id": "03-leto-v-kletochku",
+      "title": "Лето в клеточку",
+      "file": "design-studies-2026-11-28/03-leto-v-kletochku.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3144032,
+      "sha256": "8a01bdb52c36ac9305560767cdaa6ab3414707963aa6579a21ec899a20601935",
+      "source": "output/album-warm/design-studies-2026-11-28/03-leto-v-kletochku.png"
+    },
+    {
+      "id": "04-korobka-s-fotografiyami",
+      "title": "Коробка с фотографиями",
+      "file": "design-studies-2026-11-28/04-korobka-s-fotografiyami.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3078748,
+      "sha256": "c1b3a405ed2f19a5d4e9c402ecbce740965f271a6c10e25ff4d5fd7b371a1943",
+      "source": "output/album-warm/design-studies-2026-11-28/04-korobka-s-fotografiyami.png"
+    },
+    {
+      "id": "05-pisma-iz-doma",
+      "title": "Письма из дома",
+      "file": "design-studies-2026-11-28/05-pisma-iz-doma.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3206306,
+      "sha256": "91cd527cdc57516b5fe965a8257caf8a4e13cff5a510f189b5735aa164b22f3e",
+      "source": "output/album-warm/design-studies-2026-11-28/05-pisma-iz-doma.png"
+    },
+    {
+      "id": "06-krasnaya-nit",
+      "title": "Красная нить",
+      "file": "design-studies-2026-11-28/06-krasnaya-nit.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3213116,
+      "sha256": "49b63b72ca41a6eb9cb852051b010b676e17996732e3cfa89f4dcf8969b6c3e5",
+      "source": "output/album-warm/design-studies-2026-11-28/06-krasnaya-nit.png"
+    },
+    {
+      "id": "07-zvezdnoe-detstvo",
+      "title": "Звёздное детство",
+      "file": "design-studies-2026-11-28/07-zvezdnoe-detstvo.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3486342,
+      "sha256": "087161cd1dd7bd9438016c4e8efd761855b15bcac8cf99d5e20c254262a4a33d",
+      "source": "output/album-warm/design-studies-2026-11-28/07-zvezdnoe-detstvo.png"
+    },
+    {
+      "id": "08-dachnyi-gerbarii",
+      "title": "Дачный гербарий",
+      "file": "design-studies-2026-11-28/08-dachnyi-gerbarii.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3253295,
+      "sha256": "4e4cd5b09200b3bd7ad928348409d19d96e4029af763249c4ab3ec24c86f9afd",
+      "source": "output/album-warm/design-studies-2026-11-28/08-dachnyi-gerbarii.png"
+    },
+    {
+      "id": "09-kino-pro-nas",
+      "title": "Кино про нас",
+      "file": "design-studies-2026-11-28/09-kino-pro-nas.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3091592,
+      "sha256": "e7d7d18a929145d88d74269f174f4a37e30b9c7741b8b3b905f204dd29fd3f3e",
+      "source": "output/album-warm/design-studies-2026-11-28/09-kino-pro-nas.png"
+    },
+    {
+      "id": "10-putevye-zapiski",
+      "title": "Путевые записки",
+      "file": "design-studies-2026-11-28/10-putevye-zapiski.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3132175,
+      "sha256": "82da271dea1df3e7ead84175954e3b3a19bb2ff54f3307cde99c521ba4a6c3e9",
+      "source": "output/album-warm/design-studies-2026-11-28/10-putevye-zapiski.png"
+    },
+    {
+      "id": "11-sittsevaya-pamyat",
+      "title": "Ситцевая память",
+      "file": "design-studies-2026-11-28/11-sittsevaya-pamyat.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3689284,
+      "sha256": "d8c36d2ad7a64b18f4b2e6c1e2f87e74dda55f2d6b955332c959131ed0d613ce",
+      "source": "output/album-warm/design-studies-2026-11-28/11-sittsevaya-pamyat.png"
+    },
+    {
+      "id": "12-maminy-retsepty",
+      "title": "Мамины рецепты",
+      "file": "design-studies-2026-11-28/12-maminy-retsepty.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3216047,
+      "sha256": "5244b476d252086dd55d879d2ee19ee0005deb155e00b82cb3fe73074323a380",
+      "source": "output/album-warm/design-studies-2026-11-28/12-maminy-retsepty.png"
+    },
+    {
+      "id": "13-dlinnoe-voskresene",
+      "title": "Длинное воскресенье",
+      "file": "design-studies-2026-11-28/13-dlinnoe-voskresene.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3098930,
+      "sha256": "d4d3d99d070a10139b90b58489c6c22926c1f9c0473cf1d73ba9cc26ef2ac89a",
+      "source": "output/album-warm/design-studies-2026-11-28/13-dlinnoe-voskresene.png"
+    },
+    {
+      "id": "14-litsa-nashei-semyi",
+      "title": "Лица нашей семьи",
+      "file": "design-studies-2026-11-28/14-litsa-nashei-semyi.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3232236,
+      "sha256": "2ef15844e13e83477cf96adbb60bfbe8889215bddabbe2f5a640a7e3740b6c47",
+      "source": "output/album-warm/design-studies-2026-11-28/14-litsa-nashei-semyi.png"
+    },
+    {
+      "id": "15-dom-s-istoriyami",
+      "title": "Дом с историями",
+      "file": "design-studies-2026-11-28/15-dom-s-istoriyami.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3358011,
+      "sha256": "1e74d54d18f3400956eb1ff4ea838b2fbfad260f94f92164649ef05b4f55ab63",
+      "source": "output/album-warm/design-studies-2026-11-28/15-dom-s-istoriyami.png"
+    },
+    {
+      "id": "16-prazdnik-dlya-svoikh",
+      "title": "Праздник для своих",
+      "file": "design-studies-2026-11-28/16-prazdnik-dlya-svoikh.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3048188,
+      "sha256": "09cf1398e41f623a70a407f718520ec2d380b74320dd74a56bcd4710913486a3",
+      "source": "output/album-warm/design-studies-2026-11-28/16-prazdnik-dlya-svoikh.png"
+    },
+    {
+      "id": "17-chetyre-vremeni-doma",
+      "title": "Четыре времени дома",
+      "file": "design-studies-2026-11-28/17-chetyre-vremeni-doma.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3405227,
+      "sha256": "96dce66bfd169aed8e53a73c6a59711b1a562e37507f824d5a90da660b2900ad",
+      "source": "output/album-warm/design-studies-2026-11-28/17-chetyre-vremeni-doma.png"
+    },
+    {
+      "id": "18-kak-my-rosli",
+      "title": "Как мы росли",
+      "file": "design-studies-2026-11-28/18-kak-my-rosli.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3115343,
+      "sha256": "477ff08067ee1681f18451b2dcc6110b07fd71a8c453969b857b45339ddf9087",
+      "source": "output/album-warm/design-studies-2026-11-28/18-kak-my-rosli.png"
+    },
+    {
+      "id": "19-malenkie-sokrovishcha",
+      "title": "Маленькие сокровища",
+      "file": "design-studies-2026-11-28/19-malenkie-sokrovishcha.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3284578,
+      "sha256": "0ab1650b316b5c9ab852ed2c9d83da24a3c4b19bbaa8fbff77b31d643f269d15",
+      "source": "output/album-warm/design-studies-2026-11-28/19-malenkie-sokrovishcha.png"
+    },
+    {
+      "id": "20-svetloe-na-temnom",
+      "title": "Светлое на тёмном",
+      "file": "design-studies-2026-11-28/20-svetloe-na-temnom.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3206763,
+      "sha256": "72ae90a24fce3e19605d36659175c825d70676401a11b6131733595624688d78",
+      "source": "output/album-warm/design-studies-2026-11-28/20-svetloe-na-temnom.png"
+    },
+    {
+      "id": "21-sunny-childhood",
+      "title": "Солнечное детство",
+      "file": "design-studies-2026-11-28/21-sunny-childhood.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3058431,
+      "sha256": "764773694acc20c8dbad93f6fb92439c8d157b330831c9c0ad3780a0694558e6",
+      "source": "output/album-warm/design-studies-2026-11-28/21-sunny-childhood.png"
+    },
+    {
+      "id": "22-little-discoveries",
+      "title": "Наши маленькие открытия",
+      "file": "design-studies-2026-11-28/22-little-discoveries.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3042644,
+      "sha256": "fecfe5b7e2e6f7c2cfba484885b67634c70da5781b1518133cd787dd3e90ffb3",
+      "source": "output/album-warm/design-studies-2026-11-28/22-little-discoveries.png"
+    },
+    {
+      "id": "23-watercolour-days",
+      "title": "Акварельные дни",
+      "file": "design-studies-2026-11-28/23-watercolour-days.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2967057,
+      "sha256": "3f2e8733d185beafb48e38c9bdd6880958a40a7dc1c3b167274806c97c4995ef",
+      "source": "output/album-warm/design-studies-2026-11-28/23-watercolour-days.png"
+    },
+    {
+      "id": "24-courtyard-summer",
+      "title": "Лето во дворе",
+      "file": "design-studies-2026-11-28/24-courtyard-summer.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3194516,
+      "sha256": "a0cb3a4fd3dd0eccce16b2328b325a7466da05c2e47f241e7195d4ac0e7485c0",
+      "source": "output/album-warm/design-studies-2026-11-28/24-courtyard-summer.png"
+    },
+    {
+      "id": "25-home-movie",
+      "title": "Домашнее кино",
+      "file": "design-studies-2026-11-28/25-home-movie.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3231363,
+      "sha256": "775d7bf0ad125aacc7231dd54106489e74fc30f442a7d0530ddb57c81e9274a1",
+      "source": "output/album-warm/design-studies-2026-11-28/25-home-movie.png"
+    },
+    {
+      "id": "26-paper-relatives",
+      "title": "Бумажные родственники",
+      "file": "design-studies-2026-11-28/26-paper-relatives.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3542600,
+      "sha256": "dd90e15708acc1be662b1d77dd93cb4caf8fa3547944cd71f4ab0c3a56eda640",
+      "source": "output/album-warm/design-studies-2026-11-28/26-paper-relatives.png"
+    },
+    {
+      "id": "27-under-one-sky",
+      "title": "Под одним небом",
+      "file": "design-studies-2026-11-28/27-under-one-sky.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3330233,
+      "sha256": "6ba2f66c6ffe1964e00cfad4a22ef0cfa459ce2c8afdde43faedbed705f3c765",
+      "source": "output/album-warm/design-studies-2026-11-28/27-under-one-sky.png"
+    },
+    {
+      "id": "28-patchwork-sky",
+      "title": "Лоскутное небо",
+      "file": "design-studies-2026-11-28/28-patchwork-sky.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3672739,
+      "sha256": "ab44931dfc49317cbcc52e0b12447d2c8311ddce8b54b6b8078bf84bad6afe29",
+      "source": "output/album-warm/design-studies-2026-11-28/28-patchwork-sky.png"
+    },
+    {
+      "id": "29-sun-on-blue",
+      "title": "Солнце на синем",
+      "file": "design-studies-2026-11-28/29-sun-on-blue.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3220228,
+      "sha256": "654fd383857adfeef20ae96bd75aad61bcf5bba4d8a743aec86586359988c4e5",
+      "source": "output/album-warm/design-studies-2026-11-28/29-sun-on-blue.png"
+    },
+    {
+      "id": "30-light-photolab",
+      "title": "Светлая фотолаборатория",
+      "file": "design-studies-2026-11-28/30-light-photolab.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2927419,
+      "sha256": "84b2332165b87ad2f4e201b10e95635329c908560fe9fb5fbd4f1ac860692d48",
+      "source": "output/album-warm/design-studies-2026-11-28/30-light-photolab.png"
+    },
+    {
+      "id": "31-fireside-photo-box",
+      "title": "Фотокоробка у камина",
+      "file": "design-studies-2026-11-28/31-fireside-photo-box.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3082551,
+      "sha256": "4a491a13d452b92c5eed8aa92270c87e38bbfa5f8fec5b4a1230415435bc9ef9",
+      "source": "output/album-warm/design-studies-2026-11-28/31-fireside-photo-box.png"
+    },
+    {
+      "id": "32-sunny-drawer",
+      "title": "Солнечный комод",
+      "file": "design-studies-2026-11-28/32-sunny-drawer.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3155609,
+      "sha256": "42473f38749ded9ee1a8b6590160877f0b6d73a14f35c6ba13f444648bcb5644",
+      "source": "output/album-warm/design-studies-2026-11-28/32-sunny-drawer.png"
+    },
+    {
+      "id": "33-letters-in-margins",
+      "title": "Письма на полях",
+      "file": "design-studies-2026-11-28/33-letters-in-margins.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3082914,
+      "sha256": "bcf354fb3144b41ec69dac13088dbfc9b7eca0e96a64ef7261fb9842966ce57f",
+      "source": "output/album-warm/design-studies-2026-11-28/33-letters-in-margins.png"
+    },
+    {
+      "id": "34-warm-home-post",
+      "title": "Почта тёплого дома",
+      "file": "design-studies-2026-11-28/34-warm-home-post.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3227513,
+      "sha256": "6ed31b1404553fae72f72a2f78509dc07029eb866a37a9b7aa04debfdcd61d6d",
+      "source": "output/album-warm/design-studies-2026-11-28/34-warm-home-post.png"
+    },
+    {
+      "id": "35-evening-letters",
+      "title": "Вечерние письма",
+      "file": "design-studies-2026-11-28/35-evening-letters.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3227810,
+      "sha256": "18a47becf425be212b41df810a30bfeb16750fd71864f0774314bd94a502649b",
+      "source": "output/album-warm/design-studies-2026-11-28/35-evening-letters.png"
+    },
+    {
+      "id": "36-coast-spread",
+      "title": "Побережье в развороте",
+      "file": "design-studies-2026-11-28/36-coast-spread.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2945884,
+      "sha256": "58a7e4bee3b7349aeb0f29db441fabb7c12c007b7177057cef99b4da09bd0062",
+      "source": "output/album-warm/design-studies-2026-11-28/36-coast-spread.png"
+    },
+    {
+      "id": "37-family-atlas",
+      "title": "Наш семейный атлас",
+      "file": "design-studies-2026-11-28/37-family-atlas.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3345920,
+      "sha256": "20dde0bc8e8cbfd31dd832ed93b171a6deb3852358029a0c351763f3009c325b",
+      "source": "output/album-warm/design-studies-2026-11-28/37-family-atlas.png"
+    },
+    {
+      "id": "38-journey-magazine",
+      "title": "Журнал одной поездки",
+      "file": "design-studies-2026-11-28/38-journey-magazine.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3058519,
+      "sha256": "70d11a1b8c50937645ce7b27ccb270a221c6fc1e8ecfb8a32804b87678990acb",
+      "source": "output/album-warm/design-studies-2026-11-28/38-journey-magazine.png"
+    },
+    {
+      "id": "39-linen-quiet",
+      "title": "Льняная тишина",
+      "file": "design-studies-2026-11-28/39-linen-quiet.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3831474,
+      "sha256": "5d8551beff777f0d8e099431c322804edefd2459d1d750c5ad3e1bb95254b44b",
+      "source": "output/album-warm/design-studies-2026-11-28/39-linen-quiet.png"
+    },
+    {
+      "id": "40-calico-yard",
+      "title": "Ситцевый двор",
+      "file": "design-studies-2026-11-28/40-calico-yard.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3683501,
+      "sha256": "72cf91c73762b674dd9583d5f217703b689442fa32f06bbfcbc2fb276f260d2b",
+      "source": "output/album-warm/design-studies-2026-11-28/40-calico-yard.png"
+    },
+    {
+      "id": "41-soft-silhouettes",
+      "title": "Мягкие силуэты",
+      "file": "design-studies-2026-11-28/41-soft-silhouettes.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3677620,
+      "sha256": "54cb2792d74a17e1746a250209f5f0baed6031601167c8b6e26ba3bbcd446ca8",
+      "source": "output/album-warm/design-studies-2026-11-28/41-soft-silhouettes.png"
+    },
+    {
+      "id": "42-blue-kitchen-notebook",
+      "title": "Синяя кухонная тетрадь",
+      "file": "design-studies-2026-11-28/42-blue-kitchen-notebook.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3072391,
+      "sha256": "3f69b9e2adf3e276e41cabb17ebf803f2aaf441faac6010640fd639900da68c9",
+      "source": "output/album-warm/design-studies-2026-11-28/42-blue-kitchen-notebook.png"
+    },
+    {
+      "id": "43-heirloom-recipes",
+      "title": "Том семейных рецептов",
+      "file": "design-studies-2026-11-28/43-heirloom-recipes.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3296361,
+      "sha256": "118b3c4c62c371344886844e79fcd10ea8e5ae9ece2a4aaf2938523a34738950",
+      "source": "output/album-warm/design-studies-2026-11-28/43-heirloom-recipes.png"
+    },
+    {
+      "id": "44-sunday-cooking-journal",
+      "title": "Воскресный кулинарный журнал",
+      "file": "design-studies-2026-11-28/44-sunday-cooking-journal.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2817844,
+      "sha256": "2847d9d59f2cc7cb58c42c1c1049f02dfdaca54747358005cb7e2d013fd2f547",
+      "source": "output/album-warm/design-studies-2026-11-28/44-sunday-cooking-journal.png"
+    },
+    {
+      "id": "45-coloured-paper-home",
+      "title": "Дом из цветной бумаги",
+      "file": "design-studies-2026-11-28/45-coloured-paper-home.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3339319,
+      "sha256": "0a428f7ec53730d1eb3c79d2488f86f187eed79c894899f0abc86f0fdf0f9075",
+      "source": "output/album-warm/design-studies-2026-11-28/45-coloured-paper-home.png"
+    },
+    {
+      "id": "46-secret-windows",
+      "title": "Окна с секретом",
+      "file": "design-studies-2026-11-28/46-secret-windows.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3182710,
+      "sha256": "0cdc1e10415134205e0d1a047c8d84293dfb8d8ef24c1dc109a10b1e1fa14462",
+      "source": "output/album-warm/design-studies-2026-11-28/46-secret-windows.png"
+    },
+    {
+      "id": "47-painted-family-home",
+      "title": "Наш нарисованный дом",
+      "file": "design-studies-2026-11-28/47-painted-family-home.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3432832,
+      "sha256": "b1876be67eeae26b536cfdd18641ef9da0bd980c19a7428b10307928d6590bb8",
+      "source": "output/album-warm/design-studies-2026-11-28/47-painted-family-home.png"
+    },
+    {
+      "id": "48-invitation-to-table",
+      "title": "Приглашение за стол",
+      "file": "design-studies-2026-11-28/48-invitation-to-table.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2951940,
+      "sha256": "59ea0a885b636211f84d248e9843d6065035acbedbf62e0ac9d0104920d8eb26",
+      "source": "output/album-warm/design-studies-2026-11-28/48-invitation-to-table.png"
+    },
+    {
+      "id": "49-paper-garland-party",
+      "title": "Праздник бумажных гирлянд",
+      "file": "design-studies-2026-11-28/49-paper-garland-party.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3020565,
+      "sha256": "5ca9067e9cabeca96ad3debab2b3d1fec7852f8f83931e0e3cd5460c4ac09879",
+      "source": "output/album-warm/design-studies-2026-11-28/49-paper-garland-party.png"
+    },
+    {
+      "id": "50-party-on-film",
+      "title": "Наш праздник на плёнке",
+      "file": "design-studies-2026-11-28/50-party-on-film.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2550502,
+      "sha256": "14b38710f2f8a6bebdc181b351b9a9884b6e807105524f5750b6c47802ca722e",
+      "source": "output/album-warm/design-studies-2026-11-28/50-party-on-film.png"
+    },
+    {
+      "id": "51-family-card-index",
+      "title": "Семейная картотека",
+      "file": "design-studies-2026-11-28/51-family-card-index.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3189772,
+      "sha256": "78f9a544885078e330d055786cd72a49513f9f11cbda22e519e007ee4d652822",
+      "source": "output/album-warm/design-studies-2026-11-28/51-family-card-index.png"
+    },
+    {
+      "id": "52-memories-under-vellum",
+      "title": "Память под калькой",
+      "file": "design-studies-2026-11-28/52-memories-under-vellum.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2964016,
+      "sha256": "d8447f47ffe6fcadb2a1ae9ef68c7f3137859e3ad4ea66df2d06178987e72d56",
+      "source": "output/album-warm/design-studies-2026-11-28/52-memories-under-vellum.png"
+    },
+    {
+      "id": "53-patchwork-keepsakes",
+      "title": "Лоскутная коллекция",
+      "file": "design-studies-2026-11-28/53-patchwork-keepsakes.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3582229,
+      "sha256": "4af7a099d795cf9750299eb3aaed14e75f037488fbeb84bd2d12f1b580626d6d",
+      "source": "output/album-warm/design-studies-2026-11-28/53-patchwork-keepsakes.png"
+    },
+    {
+      "id": "54-chalk-on-charcoal",
+      "title": "Мел на угольной бумаге",
+      "file": "design-studies-2026-11-28/54-chalk-on-charcoal.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3080063,
+      "sha256": "aefa09f0de81f0d146d0e1d8508e467f955d68a15c3298c92d73e97726d07e6d",
+      "source": "output/album-warm/design-studies-2026-11-28/54-chalk-on-charcoal.png"
+    },
+    {
+      "id": "55-chocolate-family-chronicle",
+      "title": "Шоколадная семейная хроника",
+      "file": "design-studies-2026-11-28/55-chocolate-family-chronicle.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3135817,
+      "sha256": "c644d11faec6137072af67a3b87b5b5d4fdb8e8fae95f92cb73a3859c235a0ac",
+      "source": "output/album-warm/design-studies-2026-11-28/55-chocolate-family-chronicle.png"
+    },
+    {
+      "id": "56-blue-velvet-evening",
+      "title": "Синий бархат, домашний вечер",
+      "file": "design-studies-2026-11-28/56-blue-velvet-evening.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3174755,
+      "sha256": "1d1ad9a44313489e667f4ba0a6ef4f42301f370d72622e41cadc933ab6689458",
+      "source": "output/album-warm/design-studies-2026-11-28/56-blue-velvet-evening.png"
+    },
+    {
+      "id": "01-birthday-a",
+      "title": "Твоё лето внутри",
+      "file": "occasion-sites-2026-11-28/01-birthday-a.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3140778,
+      "sha256": "5a06094a6535851394a22def326fb68d0d9946f64b3c81319dfefa39aa9259cb",
+      "source": "output/album-warm/occasion-sites-2026-11-28/01-birthday-a.png"
+    },
+    {
+      "id": "02-birthday-b",
+      "title": "Все звёзды для тебя",
+      "file": "occasion-sites-2026-11-28/02-birthday-b.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3447026,
+      "sha256": "07fb3932855b191dd693e11281c72990ac1d403180ad5cdea421ed37f2b49dbd",
+      "source": "output/album-warm/occasion-sites-2026-11-28/02-birthday-b.png"
+    },
+    {
+      "id": "03-valentine-a",
+      "title": "Ты - моё любимое место",
+      "file": "occasion-sites-2026-11-28/03-valentine-a.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3211942,
+      "sha256": "acfeb850f51213ff6e764c8aa67b0c2da27d7ad14d5f16af25484242f501906c",
+      "source": "output/album-warm/occasion-sites-2026-11-28/03-valentine-a.png"
+    },
+    {
+      "id": "04-valentine-b",
+      "title": "Из всех совпадений - ты",
+      "file": "occasion-sites-2026-11-28/04-valentine-b.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3216547,
+      "sha256": "01418a7d5d53778d5a01e8e695cfd92cfeba38a6c624c9dfe9663e4e2c290a39",
+      "source": "output/album-warm/occasion-sites-2026-11-28/04-valentine-b.png"
+    },
+    {
+      "id": "05-wedding-a",
+      "title": "Этот день останется с нами",
+      "file": "occasion-sites-2026-11-28/05-wedding-a.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3041214,
+      "sha256": "ab4fa92e19bc7cd74ff6f9d20dd9d44099caab308f75d7c585fb7f72a607e5b9",
+      "source": "output/album-warm/occasion-sites-2026-11-28/05-wedding-a.png"
+    },
+    {
+      "id": "06-wedding-b",
+      "title": "Наше маленькое кино",
+      "file": "occasion-sites-2026-11-28/06-wedding-b.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3147423,
+      "sha256": "0bc9066da55d1cb9709c3f3fb6e53659cdbe56906b635693305e2f7d49da19a2",
+      "source": "output/album-warm/occasion-sites-2026-11-28/06-wedding-b.png"
+    },
+    {
+      "id": "07-travel-a",
+      "title": "Все дороги ведут к нам",
+      "file": "occasion-sites-2026-11-28/07-travel-a.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3287617,
+      "sha256": "1e2ca84393e9e4b3eb002f7e0ba84aab93b541f8b792ba0fb4b4356c14f8cd98",
+      "source": "output/album-warm/occasion-sites-2026-11-28/07-travel-a.png"
+    },
+    {
+      "id": "08-travel-b",
+      "title": "Куда глаза, туда и мы",
+      "file": "occasion-sites-2026-11-28/08-travel-b.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3450351,
+      "sha256": "704e820a60838b513dfe25622c19190e2d6aa0105909623a9885fefab15fc4ac",
+      "source": "output/album-warm/occasion-sites-2026-11-28/08-travel-b.png"
+    },
+    {
+      "id": "09-new-year-a",
+      "title": "Самое тёплое - рядом",
+      "file": "occasion-sites-2026-11-28/09-new-year-a.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3344623,
+      "sha256": "6c0d3ef8eceba5cddca127310e44312a457df4d12ae3c1d547545b64d7a890bf",
+      "source": "output/album-warm/occasion-sites-2026-11-28/09-new-year-a.png"
+    },
+    {
+      "id": "10-new-year-b",
+      "title": "Загадай наше завтра",
+      "file": "occasion-sites-2026-11-28/10-new-year-b.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3416857,
+      "sha256": "8c7a54de6945b06eab3aece0b78157396324012808844cf98b668f664b4172c5",
+      "source": "output/album-warm/occasion-sites-2026-11-28/10-new-year-b.png"
+    },
+    {
+      "id": "01-classic-olive",
+      "title": "Классический альбом",
+      "file": "calm-travel-2026-11-28/01-classic-olive.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2615419,
+      "sha256": "a75784195e3bd75cd9f1c46ea388c96cabcc1c0ee4ad9d7aa3c8f957f3258061",
+      "source": "output/album-warm/calm-travel-2026-11-28/01-classic-olive.png"
+    },
+    {
+      "id": "02-light-photobook",
+      "title": "Светлая фотокнига",
+      "file": "calm-travel-2026-11-28/02-light-photobook.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2316319,
+      "sha256": "c8a25121ac8a2d61a1b8ea2d576429a37a5005aeabce51ac996ab32f6f6209ad",
+      "source": "output/album-warm/calm-travel-2026-11-28/02-light-photobook.png"
+    },
+    {
+      "id": "03-cinema-terracotta",
+      "title": "Путевое кино",
+      "file": "calm-travel-2026-11-28/03-cinema-terracotta.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2609246,
+      "sha256": "6d38247ea699c6e3223f858274db4313e4d6d7f17cc4cd18456bdd1936c98989",
+      "source": "output/album-warm/calm-travel-2026-11-28/03-cinema-terracotta.png"
+    },
+    {
+      "id": "04-photo-essay",
+      "title": "Дорога в кадрах",
+      "file": "calm-travel-2026-11-28/04-photo-essay.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2607019,
+      "sha256": "bf13123f2fe29f101735d86b1f1ef5456e1cd7912a972651549f97cab9e0d351",
+      "source": "output/album-warm/calm-travel-2026-11-28/04-photo-essay.png"
+    },
+    {
+      "id": "05-route-journal",
+      "title": "Наш путевой дневник",
+      "file": "calm-travel-2026-11-28/05-route-journal.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2662240,
+      "sha256": "c8fd8dbe1095af8b33d3fbf9765ccd0756dcb3dff446e0b21c80515d30b27387",
+      "source": "output/album-warm/calm-travel-2026-11-28/05-route-journal.png"
+    },
+    {
+      "id": "06-postcard-pages",
+      "title": "Письма из наших городов",
+      "file": "calm-travel-2026-11-28/06-postcard-pages.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2581490,
+      "sha256": "983512a49cf0eb5725c03509378f357b81664d797880dc01b95c8c06366102eb",
+      "source": "output/album-warm/calm-travel-2026-11-28/06-postcard-pages.png"
+    },
+    {
+      "id": "01-birthday-risograph",
+      "title": "На твоей волне",
+      "file": "occasion-styles-2026-11-29/01-birthday-risograph.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3253929,
+      "sha256": "e1455a2061137015abb0ea4dd9f1e6794020e3f1eafa35d0df272177e34c244d",
+      "source": "output/album-warm/occasion-styles-2026-11-29/01-birthday-risograph.png"
+    },
+    {
+      "id": "02-valentine-washi",
+      "title": "Между нами",
+      "file": "occasion-styles-2026-11-29/02-valentine-washi.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2850719,
+      "sha256": "2975bab3c1a2d1413b99c71ee9e05377eaa57431c00e745b0f24ab2406ee4bcd",
+      "source": "output/album-warm/occasion-styles-2026-11-29/02-valentine-washi.png"
+    },
+    {
+      "id": "03-march-eight-embroidery",
+      "title": "Ты делаешь мир теплее",
+      "file": "occasion-styles-2026-11-29/03-march-eight-embroidery.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 4000497,
+      "sha256": "58ef63fee315ba3ea85de273a27d09aec639fc7d38d21215351ea9ebf233a399",
+      "source": "output/album-warm/occasion-styles-2026-11-29/03-march-eight-embroidery.png"
+    },
+    {
+      "id": "04-wedding-newspaper",
+      "title": "Этот день - наша история",
+      "file": "occasion-styles-2026-11-29/04-wedding-newspaper.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2888633,
+      "sha256": "7c1ffacad99431d2b531383eef03f035b9859c49581bcd2e1305f283d9136765",
+      "source": "output/album-warm/occasion-styles-2026-11-29/04-wedding-newspaper.png"
+    },
+    {
+      "id": "05-anniversary-vinyl",
+      "title": "Наша сторона А",
+      "file": "occasion-styles-2026-11-29/05-anniversary-vinyl.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3052056,
+      "sha256": "ac887b2117d43b44b73ece651107084ddba7a3d650c2fc3078fb1ad7d07cfe6e",
+      "source": "output/album-warm/occasion-styles-2026-11-29/05-anniversary-vinyl.png"
+    },
+    {
+      "id": "06-graduation-silver",
+      "title": "Теперь можно всё",
+      "file": "occasion-styles-2026-11-29/06-graduation-silver.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2844111,
+      "sha256": "159f1055fdaae337fce1693b3aab66bf01f1054d8d88e0c24ab81e2564cf13ff",
+      "source": "output/album-warm/occasion-styles-2026-11-29/06-graduation-silver.png"
+    },
+    {
+      "id": "07-jubilee-home-museum",
+      "title": "Архив счастливых лет",
+      "file": "occasion-styles-2026-11-29/07-jubilee-home-museum.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2713491,
+      "sha256": "e8deae691b86c88038d6d5aa6e5914b179bee396b18021eeb18fa489b272b615",
+      "source": "output/album-warm/occasion-styles-2026-11-29/07-jubilee-home-museum.png"
+    },
+    {
+      "id": "08-new-year-paper-theatre",
+      "title": "Пусть дома будет свет",
+      "file": "occasion-styles-2026-11-29/08-new-year-paper-theatre.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3053295,
+      "sha256": "41247c139635cc2541122a4da18c63fe11116454d6b137e68304a03e04125f4c",
+      "source": "output/album-warm/occasion-styles-2026-11-29/08-new-year-paper-theatre.png"
+    },
+    {
+      "id": "01-birthday-cobalt",
+      "title": "Сегодня твой день",
+      "file": "bright-five-2026-11-29/01-birthday-cobalt.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2694755,
+      "sha256": "1093761c4529a603a0754fef7ea18a2763db45e426bc1079010193b81a35b449",
+      "source": "output/album-warm/bright-five-2026-11-29/01-birthday-cobalt.png"
+    },
+    {
+      "id": "02-travel-turquoise",
+      "title": "Едем за историями",
+      "file": "bright-five-2026-11-29/02-travel-turquoise.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2862363,
+      "sha256": "39d12045d98d9e734c22189db3d5d3e156faccc4525580e6e77bf29b56a90a53",
+      "source": "output/album-warm/bright-five-2026-11-29/02-travel-turquoise.png"
+    },
+    {
+      "id": "03-valentine-coral",
+      "title": "Хорошо, что мы есть",
+      "file": "bright-five-2026-11-29/03-valentine-coral.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2651033,
+      "sha256": "d64460797f8f92e35a4214947e92cffd24a8b93fbfd51350b2ae142d78dafbdb",
+      "source": "output/album-warm/bright-five-2026-11-29/03-valentine-coral.png"
+    },
+    {
+      "id": "04-graduation-lime",
+      "title": "Большое начинается",
+      "file": "bright-five-2026-11-29/04-graduation-lime.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2715851,
+      "sha256": "b2243f8296cf4e4a367c530762ead5140290a2f537975426d87dc9c16f4dfaf1",
+      "source": "output/album-warm/bright-five-2026-11-29/04-graduation-lime.png"
+    },
+    {
+      "id": "05-new-year-orange",
+      "title": "Этот год был нашим",
+      "file": "bright-five-2026-11-29/05-new-year-orange.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2557065,
+      "sha256": "245e5f0af74596526465616e890142536a21adda3119a12d1a5cea50347736e6",
+      "source": "output/album-warm/bright-five-2026-11-29/05-new-year-orange.png"
+    },
+    {
+      "id": "01-warm-coral",
+      "title": "Тёплый коллаж",
+      "file": "povod-soft-five-2026-11-29/01-warm-coral.png",
+      "width": 887,
+      "height": 1774,
+      "bytes": 2181129,
+      "sha256": "a046252471ca13fc5c0f4f74329d80e6677507fe51e56ab510393713f6b26b95",
+      "source": "output/album-warm/povod-soft-five-2026-11-29/01-warm-coral.png"
+    },
+    {
+      "id": "02-editorial-paper",
+      "title": "Редакционная открытка",
+      "file": "povod-soft-five-2026-11-29/02-editorial-paper.png",
+      "width": 887,
+      "height": 1774,
+      "bytes": 2043094,
+      "sha256": "44282dedafe02e13d10dfb3f9fb9466865043e697d4a69236d5db7a26659cd66",
+      "source": "output/album-warm/povod-soft-five-2026-11-29/02-editorial-paper.png"
+    },
+    {
+      "id": "03-soft-retro",
+      "title": "Мягкое ретро",
+      "file": "povod-soft-five-2026-11-29/03-soft-retro.png",
+      "width": 887,
+      "height": 1774,
+      "bytes": 2226039,
+      "sha256": "c22d97dada801e3b3bb55b17c134ff3805bd0e008997b0e5c7f0e89a2c7d728b",
+      "source": "output/album-warm/povod-soft-five-2026-11-29/03-soft-retro.png"
+    },
+    {
+      "id": "04-linen-craft",
+      "title": "Льняная мастерская",
+      "file": "povod-soft-five-2026-11-29/04-linen-craft.png",
+      "width": 887,
+      "height": 1774,
+      "bytes": 2322972,
+      "sha256": "50655c067bf691e3d0e83696a12d6cf6edd1b46b67a9b6b8d3d06b35d24c9b74",
+      "source": "output/album-warm/povod-soft-five-2026-11-29/04-linen-craft.png"
+    },
+    {
+      "id": "05-peach-photostudio",
+      "title": "Персиковая фотостудия",
+      "file": "povod-soft-five-2026-11-29/05-peach-photostudio.png",
+      "width": 887,
+      "height": 1774,
+      "bytes": 2093479,
+      "sha256": "49921b28b30e2c1d91b11ec8e1100e117b96597a071a5d42eacd530a889c6518",
+      "source": "output/album-warm/povod-soft-five-2026-11-29/05-peach-photostudio.png"
+    },
+    {
+      "id": "01-warm-blue",
+      "title": "Тёплый отпечаток",
+      "file": "letopis-paper-three-2026-11-29/01-warm-blue.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3110809,
+      "sha256": "6e9e4c5e45ed919847c3bdb104956c5dddfc22b6c6f4afdd2a16e4f02170d581",
+      "source": "output/album-warm/letopis-paper-three-2026-11-29/01-warm-blue.png"
+    },
+    {
+      "id": "02-documentary-red",
+      "title": "Документальная память",
+      "file": "letopis-paper-three-2026-11-29/02-documentary-red.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 3104975,
+      "sha256": "7ce1acd2f256e7694b833a3347e29caa51cd0a0c5980bdd30a499a86712407ff",
+      "source": "output/album-warm/letopis-paper-three-2026-11-29/02-documentary-red.png"
+    },
+    {
+      "id": "03-quiet-collage",
+      "title": "Тихий коллаж",
+      "file": "letopis-paper-three-2026-11-29/03-quiet-collage.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2451187,
+      "sha256": "9ef88ab02cf5e20111adc0e56fca50b2088a6914624abc5bd2d8ec268208fae8",
+      "source": "output/album-warm/letopis-paper-three-2026-11-29/03-quiet-collage.png"
+    }
+  ]
+}

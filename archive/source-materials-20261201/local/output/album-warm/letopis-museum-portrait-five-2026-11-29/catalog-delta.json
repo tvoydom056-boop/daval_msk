@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-29",
+  "head": "1796039",
+  "before": {
+    "branch": "site/unified-work",
+    "media_files": 2772,
+    "unique_media": 2516,
+    "kinds": {
+      "image": 2497,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "after": {
+    "branch": "site/unified-work",
+    "media_files": 3035,
+    "unique_media": 2779,
+    "kinds": {
+      "image": 2760,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "buildRuns": 1,
+  "generatorChangedDuringBuild": false,
+  "preservedCanonicalPaths": 2516,
+  "missingCanonicalPaths": [],
+  "identicalCanonicalEntries": 2512,
+  "changedCanonicalEntries": [
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/full/sunny-windowsill--05.webp",
+      "changes": {
+        "bytes": {
+          "before": 260966,
+          "after": 221488
+        }
+      },
+      "currentSha256": "4ad1d2831159eb2f7d94e01b307f20dadadceeafa6d3af7b651e9158bb7dd913",
+      "source": "Parallel album changes; not modified by this task"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/dark-velvet--03.png",
+      "changes": {
+        "bytes": {
+          "before": 3086166,
+          "after": 2821128
+        }
+      },
+      "currentSha256": "adf55c2ae218b4f7bee1a75d4bfe7fb50718e7a629a717240eb1f9204492ad90",
+      "source": "Parallel album changes; not modified by this task"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/lucky-loop--02.png",
+      "changes": {
+        "bytes": {
+          "before": 3296575,
+          "after": 2997902
+        }
+      },
+      "currentSha256": "e912e5eccd0117ba7a6d0464cc59216c9b2c31684605e58a90125f258c0dadcd",
+      "source": "Parallel album changes; not modified by this task"
+    },
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/small/sunny-windowsill--05.webp",
+      "changes": {
+        "bytes": {
+          "before": 41982,
+          "after": 36490
+        }
+      },
+      "currentSha256": "10a2ec7a34719ac8774297f25cbe01ad51af0eddf362355370d60d8d9c6623a9",
+      "source": "Parallel album changes; not modified by this task"
+    }
+  ],
+  "addedUniqueCount": 263,
+  "requestedCategory": "Летопись: развитие 67 и 68",
+  "requestedCategoryCount": 5,
+  "requestedNumbers": [
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "requestedPngShaChecks": [
+    {
+      "number": 71,
+      "path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/71-red-catalogue.png",
+      "sha256": "2e882e54e254de2ceafde27e7f91a10a011cfdec384bc1f7ffb656912c65a3e4"
+    },
+    {
+      "number": 72,
+      "path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/72-biography-margins.png",
+      "sha256": "697e5f01a085622b0fdf0c5d0be001ae43e8bce8dcc890c7514e4a71b814e847"
+    },
+    {
+      "number": 73,
+      "path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/73-family-exhibition.png",
+      "sha256": "2f5f4c732f01010975eb4da8afb4acc730b4377f8c32c90bd6a1d051dd2c8d75"
+    },
+    {
+      "number": 74,
+      "path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/74-person-and-time.png",
+      "sha256": "f3da1d331c273662dc32aa49bcc9cf0333fecc0bd36ce5f67e2afb9011abf5a1"
+    },
+    {
+      "number": 75,
+      "path": "output/album-warm/letopis-museum-portrait-five-2026-11-29/75-quiet-index.png",
+      "sha256": "a28720961bff299cd576064018f3b4fbb4f0aae61b2087d9302f2be3019fd99f"
+    }
+  ],
+  "otherAddedUniqueCount": 258,
+  "otherAdditionGroups": {
+    "concepts/online-albums/styles/assets/book-pages-20261129/full": 88,
+    "concepts/online-albums/styles/assets/book-pages-20261129/originals": 20,
+    "concepts/online-albums/styles/assets/book-pages-20261129/originals/revisions": 3,
+    "concepts/online-albums/styles/assets/book-pages-20261129/revisions": 1,
+    "concepts/online-albums/styles/assets/book-pages-20261129/small": 88,
+    "concepts/online-albums/styles/assets/retro-collage-20261129/full": 25,
+    "concepts/online-albums/styles/assets/retro-collage-20261129/originals": 8,
+    "concepts/online-albums/styles/assets/retro-collage-20261129/small": 25
+  },
+  "categoryChanges": {
+    "Летопись: развитие 67 и 68": {
+      "before": 0,
+      "after": 5
+    },
+    "Онлайн-альбомы": {
+      "before": 1096,
+      "after": 1354
+    }
+  },
+  "scope": "Canonical catalog metadata comparison and new five PNG hashes; four preexisting album images updated by parallel work. No old-image SHA assertions because prebuild HTML contains no image hashes."
+}

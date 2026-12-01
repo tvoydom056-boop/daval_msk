@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "galleryStatus": 200,
+  "inlineJsSyntax": true,
+  "syntaxMessage": "",
+  "categoryCount": 5,
+  "titles": [
+    "66. Семейное дело",
+    "67. Музей одной жизни",
+    "68. Лицо и поля",
+    "69. Слои времени",
+    "70. Личная хроника"
+  ],
+  "assets": [
+    {
+      "number": 66,
+      "status": 200,
+      "bytes": 2814112,
+      "hashMatches": true
+    },
+    {
+      "number": 67,
+      "status": 200,
+      "bytes": 2757249,
+      "hashMatches": true
+    },
+    {
+      "number": 68,
+      "status": 200,
+      "bytes": 2114472,
+      "hashMatches": true
+    },
+    {
+      "number": 69,
+      "status": 200,
+      "bytes": 2515967,
+      "hashMatches": true
+    },
+    {
+      "number": 70,
+      "status": 200,
+      "bytes": 2292322,
+      "hashMatches": true
+    }
+  ],
+  "zipStatus": 200,
+  "zipBytes": 12494734,
+  "zipMatchesLocal": true
+}

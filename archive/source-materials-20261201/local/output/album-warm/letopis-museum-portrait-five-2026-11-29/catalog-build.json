@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "integrationMarkers": [
+    "manifest",
+    "category",
+    "ordering",
+    "paths",
+    "css",
+    "route",
+    "render"
+  ],
+  "compile": "PASS",
+  "generatorSha256BeforeBuild": "fc65affa20eb30f5084f177c7f617415d6be8dd092f5b2facb501fab647ecacb",
+  "generatorChangedDuringBuild": false,
+  "buildRuns": 1,
+  "exitCode": 0,
+  "stdout": "{\"styles\": 12, \"sets\": 13, \"png\": 159, \"zip\": 13, \"files\": 176, \"bytes\": 99249992}\n{\"files\": 3035, \"unique\": 2779, \"kinds\": {\"image\": 2760, \"video\": 16, \"audio\": 3}, \"sites\": 11}\n",
+  "stderr": ""
+}

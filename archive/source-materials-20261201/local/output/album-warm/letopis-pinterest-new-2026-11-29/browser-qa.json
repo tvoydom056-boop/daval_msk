@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "url": "http://127.0.0.1:8794/?view=letopis-pinterest-new#grid",
+  "desktop": {
+    "viewport": [
+      1440,
+      1000
+    ],
+    "gridColumns": 2,
+    "cards": 5,
+    "renderedImages": [
+      665.5,
+      998.25
+    ],
+    "naturalImages": [
+      1024,
+      1536
+    ],
+    "horizontalOverflow": false
+  },
+  "mobile": {
+    "viewport": [
+      375,
+      900
+    ],
+    "gridColumns": 1,
+    "cards": 5,
+    "documentWidth": 360,
+    "modalWidth": 360,
+    "originalWidth": 1024,
+    "horizontalOverflow": false
+  },
+  "search": {
+    "query": "Слои времени",
+    "matched": 1,
+    "afterClear": 5
+  },
+  "modal": {
+    "open": true,
+    "forwardCycle": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      66
+    ],
+    "backFrom66": 70,
+    "escapeCloses": true,
+    "focusRestoredTo66": true
+  },
+  "consoleErrors": [],
+  "consoleWarnings": [],
+  "viewportReset": true,
+  "deliverableShown": true,
+  "scope": "Static gallery only. Product website, pricing, application and memorial reader not modified or checked."
+}

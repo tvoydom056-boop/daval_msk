@@ -1,0 +1,71 @@
+{
+  "files": 382,
+  "textFiles": 77,
+  "bytes": 225331481,
+  "findings": [
+    {
+      "file": "concepts/online-albums/album-manifest.json",
+      "kind": "personalPath",
+      "count": 10,
+      "lines": [
+        171,
+        178,
+        200,
+        207,
+        229,
+        236,
+        258,
+        265,
+        287,
+        294
+      ]
+    },
+    {
+      "file": "concepts/online-albums/index.html",
+      "kind": "personalPath",
+      "count": 7,
+      "lines": [
+        74,
+        78
+      ]
+    },
+    {
+      "file": "concepts/online-albums/qa/draw-on-verification-20261129.json",
+      "kind": "personalPath",
+      "count": 12,
+      "lines": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        943,
+        1016
+      ]
+    },
+    {
+      "file": "concepts/online-albums/qa/verification.json",
+      "kind": "personalPath",
+      "count": 12,
+      "lines": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        912,
+        930
+      ]
+    }
+  ]
+}

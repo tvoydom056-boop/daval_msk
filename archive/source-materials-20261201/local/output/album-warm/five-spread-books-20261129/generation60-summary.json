@@ -1,0 +1,142 @@
+{
+  "task": "Assigned60 new spreads,15 existing books",
+  "acceptedPngs": 60,
+  "pngDimensions": [
+    1536,
+    1024
+  ],
+  "bytes": 188084085,
+  "oldFirstOriginalsUnchanged": 15,
+  "copiesByteIdenticalToBuiltInOutputs": 60,
+  "states": [
+    {
+      "path": "output/album-warm/five-spread-books-20261129/garden-travel-state.json",
+      "sha256": "613e7145beb01397e4666315d98fac221e50cb535e85a4e61796efdfe9f8a55e"
+    },
+    {
+      "path": "output/album-warm/five-spread-books-20261129/archive-state.json",
+      "sha256": "d3554034fc78a6ed329033a063589f917c80dec188893e541c6e8e29b54647d2"
+    }
+  ],
+  "fivePageContacts": [
+    "output/album-warm/five-spread-books-20261129/dacha-calendar-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/dark-velvet-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/family-date-ribbon-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/good-round-day-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/inventory-of-precious-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/letter-between-years-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/linen-suitcase-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/open-air-morning-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/photo-reverse-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/road-home-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/shore-between-pages-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/summer-herbs-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/summer-pockets-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/sunny-windowsill-five-contact.jpg",
+    "output/album-warm/five-spread-books-20261129/train-windows-five-contact.jpg"
+  ],
+  "scenesByAlbum": {
+    "dacha-calendar": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "dark-velvet": [
+      1,
+      3,
+      1,
+      2
+    ],
+    "family-date-ribbon": [
+      3,
+      2,
+      4,
+      2
+    ],
+    "good-round-day": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "inventory-of-precious": [
+      2,
+      1,
+      3,
+      2
+    ],
+    "letter-between-years": [
+      1,
+      3,
+      2,
+      1
+    ],
+    "linen-suitcase": [
+      1,
+      4,
+      2,
+      3
+    ],
+    "open-air-morning": [
+      2,
+      3,
+      1,
+      4
+    ],
+    "photo-reverse": [
+      2,
+      2,
+      1,
+      2
+    ],
+    "road-home": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "shore-between-pages": [
+      2,
+      4,
+      1,
+      3
+    ],
+    "summer-herbs": [
+      2,
+      3,
+      4,
+      1
+    ],
+    "summer-pockets": [
+      3,
+      1,
+      4,
+      2
+    ],
+    "sunny-windowsill": [
+      3,
+      2,
+      4,
+      1
+    ],
+    "train-windows": [
+      3,
+      1,
+      4,
+      2
+    ]
+  },
+  "knownLimits": [
+    "GPT art review is not user acceptance or browser verification.",
+    "Final viewer alignment and page-turn geometry remain with root integration QA.",
+    "good-round-day05 last title flourish remains about45px from gutter, wholly on left leaf, unobstructed."
+  ],
+  "acceptedRevisions": [
+    "sunny-windowsill02v2",
+    "sunny-windowsill05v3",
+    "train-windows05v2",
+    "photo-reverse05v2",
+    "dark-velvet03v2"
+  ]
+}

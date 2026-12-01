@@ -1,0 +1,1917 @@
+{
+  "capturedAt": "2026-11-28T22:37:02.991Z",
+  "head": "5af1c8e43ac7c8182efcc88456fc01e7bf37e3b4",
+  "entries": [
+    {
+      "path": ".gitignore",
+      "bytes": 1851,
+      "sha256": "a4c2da3b9c490df752726b6d685adc7b8f9885f6efeb708824e49ac145d93414"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 17095,
+      "sha256": "1c483e08e53217af1ea325ae12d5b46b93e3e6a5e86ef13f4effb681ec183378"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 31000,
+      "sha256": "8a4ec82976f4a70e4be58e227ae7b400fbe35f7a23c02fb40f2ac949eeb02622"
+    },
+    {
+      "path": "HANDOFF_HISTORY.md",
+      "bytes": 172058,
+      "sha256": "248508027c7f7a211ccbd622e4290b927246e7064df0951f19cffc95fc061daa"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8156,
+      "sha256": "0ca9177b980264ae14fac562edd2a3ba4cf577877cfa79d068baf0c4d0b44216"
+    },
+    {
+      "path": "letopis/app.js",
+      "bytes": 33711,
+      "sha256": "a3088f886ac8ccd84729688f33057978da4eaf214986d5609cb40763aed6959b"
+    },
+    {
+      "path": "letopis/index.html",
+      "bytes": 28833,
+      "sha256": "760b424e51b33398ac9a6d717f4f5e0384a6c1838ed83172a247d4d2d40fe663"
+    },
+    {
+      "path": ".codex/jev/album-sprite-expansion-20261129.md",
+      "bytes": 5592,
+      "sha256": "f01534d3763034dddd1261d26ef6484ccaf534b0163c85316b4a2f85a9b768f9"
+    },
+    {
+      "path": ".codex/jev/album-sprite-library-20261128.md",
+      "bytes": 11018,
+      "sha256": "96d6a834ac7b7ceccd6eead2a5e0110e98240a0386caa1b67d513a5527561a2e"
+    },
+    {
+      "path": ".codex/jev/asset-audit-additions-20261128.md",
+      "bytes": 8123,
+      "sha256": "49b67ac89d8136beafa479422d08bb11a3308af0b23d7e95cbd20f8f5a520e35"
+    },
+    {
+      "path": ".codex/jev/design-21-warnings-20261128.md",
+      "bytes": 10710,
+      "sha256": "246581b1550f8391e20914f63e79043c69cdc6bd5ca4916ba0557fff1348bdc3"
+    },
+    {
+      "path": ".codex/jev/design-65-fixes-20261128.md",
+      "bytes": 10119,
+      "sha256": "f3caa3c2aeac6f0664d436043f079469d0c1f018c30f8c11ba233a389d011cc5"
+    },
+    {
+      "path": ".codex/jev/draw-on-album-moments-20261129.md",
+      "bytes": 11369,
+      "sha256": "ab52aaba3029aa4202994c0adf757be1ca9d639bab42f747c9f77a70491581fe"
+    },
+    {
+      "path": ".codex/jev/scrapbook-three-albums-20261128.md",
+      "bytes": 11001,
+      "sha256": "f9e9afe68d85d0d3cbaa72ca382f6cb0cb2133d0210950ad4065a3827364770d"
+    },
+    {
+      "path": ".codex/jev/stitched-album-ui-20261129.md",
+      "bytes": 7582,
+      "sha256": "2fc170333901ecd61bba5c807ef5c7a26d4b93c01865eca563106524bba778c0"
+    },
+    {
+      "path": ".codex/jev/warm-album-landing-2026-11-28.md",
+      "bytes": 12815,
+      "sha256": "cdfc72cb746bf71aad3623d5ddd1de13ac182d3a5894eefc68d774169938ce68"
+    },
+    {
+      "path": "assets/album-sprites/README.md",
+      "bytes": 5320,
+      "sha256": "ed3b6d73770c65dd2efefec57f03e6a33417eedf4bf9e692d1969acd61bcc4a0"
+    },
+    {
+      "path": "assets/album-sprites/manifest.json",
+      "bytes": 89556,
+      "sha256": "15252add16f0365d5a0bea42ac66e3d0887dccd410667fc44ce2d3aa938917e9"
+    },
+    {
+      "path": "assets/album-sprites/pack-sources.json",
+      "bytes": 50613,
+      "sha256": "1adef97f2a4ffd40b4a72e6050c4b12d516807028fd57e6004cbc90c4c99a775"
+    },
+    {
+      "path": "assets/album-sprites/packs/calico-memory.zip",
+      "bytes": 2802072,
+      "sha256": "0b3f086d342d20394146172b2ad1388325f4e152b1eb018260bef365d0183983"
+    },
+    {
+      "path": "assets/album-sprites/packs/childhood.zip",
+      "bytes": 2843958,
+      "sha256": "fd3869d26b9476376d37343f783668e6c89b10bd84e4be7f32e58beb0b5186c8"
+    },
+    {
+      "path": "assets/album-sprites/packs/common.zip",
+      "bytes": 15865071,
+      "sha256": "57f3ff1f4592ce4de48ebaf778e3303d9db5278282ea1fcc8cae4730974934ac"
+    },
+    {
+      "path": "assets/album-sprites/packs/cutout-home.zip",
+      "bytes": 3185501,
+      "sha256": "893ea724826d49e469a91e2bd54dba210a8b162efb9d375da6675941d209217d"
+    },
+    {
+      "path": "assets/album-sprites/packs/family-celebration.zip",
+      "bytes": 2834771,
+      "sha256": "fcc6053c1d55e3ea5a0981ff89cad55131d6ae1d619e4c53c90c9ecf6aa4461b"
+    },
+    {
+      "path": "assets/album-sprites/packs/house-stories.zip",
+      "bytes": 2959285,
+      "sha256": "48015d3280ae42e1aea3cee6057167929f6f58f2ed9ba8bf8e25c3a691e72f3c"
+    },
+    {
+      "path": "assets/album-sprites/packs/letters-home.zip",
+      "bytes": 2812664,
+      "sha256": "41482779b1c4ee6f703c216e69fa36da0900aadf9254e8438101e4810434c92f"
+    },
+    {
+      "path": "assets/album-sprites/packs/light-on-dark.zip",
+      "bytes": 2182791,
+      "sha256": "074830454a76780a877a0ef776a3597614a5722aa672152e489af4b4a365c4a4"
+    },
+    {
+      "path": "assets/album-sprites/packs/little-treasures.zip",
+      "bytes": 2703001,
+      "sha256": "3d22376eaebbf51b37f8040124dff6e93b339bb5c5522b759f4397aa584dae43"
+    },
+    {
+      "path": "assets/album-sprites/packs/mothers-recipes.zip",
+      "bytes": 2829699,
+      "sha256": "633d8a64fff2aea7827932c558f8b496162d4531fa5a6850a462c416e4ea4c31"
+    },
+    {
+      "path": "assets/album-sprites/packs/photo-box.zip",
+      "bytes": 2793479,
+      "sha256": "6ebfce0370bef45e71cff5eac8c7c3584eff24a6396e310246ef9f5762120c6d"
+    },
+    {
+      "path": "assets/album-sprites/packs/starry-childhood.zip",
+      "bytes": 2584656,
+      "sha256": "789633f60666fe3a300206b512a2569803060484535c384920d3c51a54b7c569"
+    },
+    {
+      "path": "assets/album-sprites/packs/travel-notes.zip",
+      "bytes": 3187500,
+      "sha256": "6e30ef97872a5e79cc16c288f28de98e889036cf3c0df959d41a1d2c03241445"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/calico-hollyhock.png",
+      "bytes": 220470,
+      "sha256": "fcc53d4ef31b9ddac5838a0950fce93ec31f545eb4124c049b273dee013a9c87"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/cotton-bow.png",
+      "bytes": 252861,
+      "sha256": "bff171b2c749dc2393a8db9972d1cba94f8a5e3f1d583624dac24bf73c385bc2"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/crochet-scallop-edge.png",
+      "bytes": 158201,
+      "sha256": "9dc49dbc435bd988b34d649d14eda9c6d2db8f01b17a28659301dd0ec32ae957"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/embroidered-rose.png",
+      "bytes": 171848,
+      "sha256": "9e9598e912c8f5b603bd85dfa1b858fd74b7640c5830042a72b66acc6ef5d845"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/fabric-heart.png",
+      "bytes": 315864,
+      "sha256": "a3f41c1c99c83b3132e92498c4643f4931f64f8a1f522c15cd02d436d4616eb5"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/frayed-selvedge-strip.png",
+      "bytes": 238981,
+      "sha256": "f0c5eb05afecbd1a2b6e17fee6df74225803d13df9fac377a9504c61da4019e1"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/gingham.png",
+      "bytes": 382848,
+      "sha256": "2bb7470ff6f5c0c52b81c97b830fed4307113b1ac0d08aad161a69e2ae522919"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/linen-paper-trapezoid.png",
+      "bytes": 279053,
+      "sha256": "cbdd4bbf16dd6ac5bc5804a9765675d3cbc13206934e504641b3bb30731bde57"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/quilt-frame.png",
+      "bytes": 337874,
+      "sha256": "ff23802863f072e193ef7d7017ad203224fbc29660788a64f491e7c70298ef86"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/redwork-teapot.png",
+      "bytes": 196313,
+      "sha256": "a0d6d7d699a1eef3e75d5d09e0b55d531967f024a5d8d5fc5857c4772a158f9d"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/stitch.png",
+      "bytes": 64348,
+      "sha256": "a566151ca27df2bd4b304e77d1145a422b5885a477c8a9d1831a2b80fd04f233"
+    },
+    {
+      "path": "assets/album-sprites/png/calico-memory/wood-button.png",
+      "bytes": 179078,
+      "sha256": "469a8cabfff7618cfeeec41ade58394fb517fb3b0d482c9c626f2e72bb4f95e6"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/cloud.png",
+      "bytes": 231695,
+      "sha256": "8e2f6cc97c83f6cba5069bd7e2c93d3faee6e31c7960e36ba56dc2b40aca3742"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/cotton-sewn-loop.png",
+      "bytes": 192012,
+      "sha256": "eaab9479ec7f8142fd685b0b986a918e61d7bc56514bd9ad46a37c632c069c62"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/flower.png",
+      "bytes": 227847,
+      "sha256": "779e61a7d9925cc7003f2fd261ce5cec8448e75e2bb1a616240819ee97a8c2bc"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/grosgrain-fork-tab.png",
+      "bytes": 188786,
+      "sha256": "f7535707cb9d6cafd8ce0bfbf0536eb645211751f3dd881c0c1e83a5a18bf998"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/house.png",
+      "bytes": 287491,
+      "sha256": "4aeb8e460f9254506d43db8b8147a17f69c5946faf05772067694c9762910066"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/ruled-notebook-leaf.png",
+      "bytes": 314763,
+      "sha256": "23b9406339c1c8b037fbb6e1e1feed62d429f59c244f706f8a136d788f3edc1a"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/snail.png",
+      "bytes": 222215,
+      "sha256": "f423bfb7c82da2018e221d7627233f5e4831b01457bfcd3d0ec98a7414c1f419"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/sun.png",
+      "bytes": 271379,
+      "sha256": "173ac48e50b31179ed0b1b628ba0da844806606bfdc0f9d80a70b7fc64978119"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/underline.png",
+      "bytes": 65583,
+      "sha256": "77b2431ec06707d15301359a9c435ee3e1995d60760f02f2a815d8ef462fa486"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/wax-butterfly.png",
+      "bytes": 303060,
+      "sha256": "b443f0b99d53007b160b4f01b2e0b91d5d8f8c7c59ee79adf84cf2f24d7086f7"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/wax-dandelion.png",
+      "bytes": 299359,
+      "sha256": "e8b7234c706ab220d9f1b8b6c86d6cc817202de6d05973f0809791b5f022d30e"
+    },
+    {
+      "path": "assets/album-sprites/png/childhood/wax-tulips.png",
+      "bytes": 235542,
+      "sha256": "3fd37bf2a7c7e950ba8ba02f3d40ec9dada6d854e3383c83816b6aa5981ca771"
+    },
+    {
+      "path": "assets/album-sprites/png/common/apple-blossom.png",
+      "bytes": 1116414,
+      "sha256": "4590ed178644fbd0b76a026d62a4f716dbaa9234b519d791f778acb2326a74cc"
+    },
+    {
+      "path": "assets/album-sprites/png/common/bow.png",
+      "bytes": 1330910,
+      "sha256": "8b8205193e8cf6bb098071f234e352845e436f0213c6b1af320663aadd311dd9"
+    },
+    {
+      "path": "assets/album-sprites/png/common/button.png",
+      "bytes": 1291583,
+      "sha256": "a26fd99f04c0dde0df389e1fb06e96a5cbfd4c8c2f8a51ee94142ea029cf7fee"
+    },
+    {
+      "path": "assets/album-sprites/png/common/clip.png",
+      "bytes": 356497,
+      "sha256": "31738bb5687caac3dec3a85492e8ba3453c7f3e56c1c25272263284c0b0810cb"
+    },
+    {
+      "path": "assets/album-sprites/png/common/corner.png",
+      "bytes": 1069887,
+      "sha256": "a92cd5723df8e8c2baca87b6b7accd099742d46a3a21eeb25e837f6db5c56358"
+    },
+    {
+      "path": "assets/album-sprites/png/common/envelope.png",
+      "bytes": 1265558,
+      "sha256": "638e4a42890878a8707582519ffab46a1916641dc3d7b48ee91a3024b63a2278"
+    },
+    {
+      "path": "assets/album-sprites/png/common/graph-paper.png",
+      "bytes": 1625291,
+      "sha256": "dcda6f48ac0b8727800e744af186577a58f1e2d17b97f8491e295b6c1136d95f"
+    },
+    {
+      "path": "assets/album-sprites/png/common/kraft-paper.png",
+      "bytes": 2067772,
+      "sha256": "4cad31f1b2536b9c80046c157ae384a77e94144b0de64c93af83f1b22e48ec3e"
+    },
+    {
+      "path": "assets/album-sprites/png/common/letters.png",
+      "bytes": 1188573,
+      "sha256": "ba2061da7264a3255ee418c24eae55f788390dc0f7ce86fc6a155690bed519d8"
+    },
+    {
+      "path": "assets/album-sprites/png/common/lily.png",
+      "bytes": 262582,
+      "sha256": "d1af09d796e59f15c69fc9a30376ea0e1fd2db9237e43fbf1ad777151ff9017f"
+    },
+    {
+      "path": "assets/album-sprites/png/common/mat.png",
+      "bytes": 905535,
+      "sha256": "176ee1e1a2f2af066eab4b416ecc5b263e274f139791bdc9a1dac8558dbb7066"
+    },
+    {
+      "path": "assets/album-sprites/png/common/pencil.png",
+      "bytes": 319091,
+      "sha256": "28412da44d96d321fdfdb8a22a7fc8ded069029ddd5610f725bfab077d4051de"
+    },
+    {
+      "path": "assets/album-sprites/png/common/postcard.png",
+      "bytes": 1408908,
+      "sha256": "97744a7e74980cfac408962793a427bd3a39c175fa252e5f4684d6b7ab168282"
+    },
+    {
+      "path": "assets/album-sprites/png/common/tape.png",
+      "bytes": 535740,
+      "sha256": "5819bc61648dc3145be3558bd0ba88d7e6590bd3bc21ac3133246676961eebc3"
+    },
+    {
+      "path": "assets/album-sprites/png/common/ticket.png",
+      "bytes": 1136604,
+      "sha256": "2fb13c814352806689191e713be785c04ba053083202a8ba47c9c1f8d67e4528"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/bench.png",
+      "bytes": 248088,
+      "sha256": "0d86dd96bc4f4ca66c13393b3f07bf4ee1f8efa78032237254c7105205909fe0"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/caption-label.png",
+      "bytes": 198054,
+      "sha256": "8274e5cf834f3d469d6027e880eb2875ffd6b4d7f22e7f4cfe9b35f4743e0bad"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/column-rule-scrap.png",
+      "bytes": 285229,
+      "sha256": "5d0942007d36df3b058e488fc6ebcc0fd69c36a4c35cdb9ffc649e6c64976008"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/gingham-cross-tie.png",
+      "bytes": 314687,
+      "sha256": "de08ff2f5b5a23be277c450491341fafe7143db7067c186b33d8b9128313af39"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/gingham-paper.png",
+      "bytes": 383244,
+      "sha256": "9761eac85e8364d5ac5611fe773911d70a31ab6223947dfe32c96885704dce0e"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/half-round-doily.png",
+      "bytes": 272513,
+      "sha256": "dc7aa122b135cf1d053ccaa6478643e0c44d081bfbed66f32047702dbb404b24"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/paper-cat.png",
+      "bytes": 287245,
+      "sha256": "85cc6798d055d9b70f7fae4496297458f2cd465481c1137a1d9296cab451c56f"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/paper-cornflower.png",
+      "bytes": 275038,
+      "sha256": "76d380b479b561bffec4f0346e1c3f40b2d27b6a30ce130bfacd6ad3df8b8027"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/paper-marigold.png",
+      "bytes": 281505,
+      "sha256": "bf6a79f63d84e710a600de197f11bdb5e36a802e5bdd3d5ae5f277fefd8df5ac"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/rays.png",
+      "bytes": 122057,
+      "sha256": "34b842223b5f8c5ea75543cb3b87a338c4cf0a9bac616601f83f22b6e110bbd5"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/terracotta-paper.png",
+      "bytes": 306466,
+      "sha256": "411bdbbe8d016aa2f8583b747cbae76c07473730c5667df922875521c5e41ccf"
+    },
+    {
+      "path": "assets/album-sprites/png/cutout-home/turned-corner.png",
+      "bytes": 206950,
+      "sha256": "65381ddf9f647027d7560cfa7bd3b849d90a55497ae949171d4832b22f7e106c"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/bunting.png",
+      "bytes": 125583,
+      "sha256": "c96109429eedb058b91115f064fa7ad089ce9375b9f48f942ce895dab57eb840"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/candle.png",
+      "bytes": 52804,
+      "sha256": "71979f69d039e28363b0535496aa71124cbbf035ad4253d5258913dd249c63a6"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/confetti.png",
+      "bytes": 154779,
+      "sha256": "663b8bbb8dc059498dd9852032c032cfc4c790ed30bb85e379169ef6721cc7d5"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/crepe-peony.png",
+      "bytes": 373453,
+      "sha256": "3b63f4fac3d1ff79fc6e23cca3cf24bc2db9dd372e51184ba0bae08d3584cc84"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/folded-place-card.png",
+      "bytes": 256127,
+      "sha256": "4603a19759c6726f9797696ec3adbc7e9987c68ff56cc13fa05096c9a0d4d3b4"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/lace-cake-band.png",
+      "bytes": 217265,
+      "sha256": "3555a2d601f4d02808d0155a8557a2d6375b4cc7713df93f91116bd9eebd4d8e"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/pencil-paper-crown.png",
+      "bytes": 252054,
+      "sha256": "b027141c7408199cf48b15c1034b21a6db98ea0f50f96981bfeb1848ecdcc183"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/ribbon-curl.png",
+      "bytes": 135368,
+      "sha256": "d84b6c3d387d239ec140302f974506f9f0f0e3cbbc3ce40c17c29ce79203ab87"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/rosette.png",
+      "bytes": 303265,
+      "sha256": "2726524f633c897a22e2d78968c7ae61837d6e351d6343bff6622ea1183752b9"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/round-label.png",
+      "bytes": 294169,
+      "sha256": "80c5c57c74487c24f6cfcfe8d81b1023a40724780afd2aa5a00daa7b7777673d"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/satin-dahlia.png",
+      "bytes": 371497,
+      "sha256": "ac12e0cebc011d7852503b044ea688ce342f39f2fca80c8832d016c255ea13c8"
+    },
+    {
+      "path": "assets/album-sprites/png/family-celebration/woven-gift-ribbons.png",
+      "bytes": 294093,
+      "sha256": "7111f182316270c9f909711117f2321bdaf2f2dfd3df531e3473eeea3800d19c"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/curtain-ring-tie.png",
+      "bytes": 274778,
+      "sha256": "45c6ecd4334f227663fb7b6cb6a908e050745c8d011963b6d732100ed5ed8ac8"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/door.png",
+      "bytes": 266080,
+      "sha256": "6a9d60b73d76d7fa8eefb0c214ba0f7a1fad7731c7dd17c8f7caff49c54a6cf6"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/faded-wallpaper-strip.png",
+      "bytes": 244551,
+      "sha256": "89cf51baf11f67cfe418b6b2818eee57dc35182960c3489c26e8a594e5820893"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/ivy.png",
+      "bytes": 179218,
+      "sha256": "2622351494b5219fe0a7847335053633b6d0d4c0b468e662b461c2a4ade4dc9d"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/jacquard-curtain-trim.png",
+      "bytes": 190612,
+      "sha256": "62ac5750fc29a156e6f43d14b57ef6284346693134cbaee95cf03dc6203750cf"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/lamp.png",
+      "bytes": 207793,
+      "sha256": "7ec1df54c3fbe670f40b9b821413fb9003b878b629d8bad89e922ad15ba949c7"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/paper-geranium.png",
+      "bytes": 327107,
+      "sha256": "4e9a2e1169450d7735bdeb7770134479e28b4d34ca71f1622fbf98ba8cb60343"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/paper-nasturtium.png",
+      "bytes": 326419,
+      "sha256": "370f2da1e8d3f99e9e9892af73a0821c2037c140c1554c541a40954de7a42052"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/pencil-rocking-chair.png",
+      "bytes": 301397,
+      "sha256": "10df39e6ca6a7849071afc70298f2cb4c0532299070438c525012a4e3a12f9c0"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/roof.png",
+      "bytes": 187593,
+      "sha256": "5d1e38c8e9f407ac558790058bc886cac6f2daa9872315e26aed1a9ad73d034c"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/shutter.png",
+      "bytes": 194561,
+      "sha256": "05a531d8a9c725aa94c9b276d4658625c0262ce88f6f91a08be3082a3554ae19"
+    },
+    {
+      "path": "assets/album-sprites/png/house-stories/window.png",
+      "bytes": 254865,
+      "sha256": "8dd8b15bdf3577a763914c8b3302018cc1dcca3e694287ee82f3ba6ddc62fd6b"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/envelope.png",
+      "bytes": 341439,
+      "sha256": "96dbb9aebfc8502f451fde48ef20d668410468c208329a8b7256bc12a675713a"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/folded-letter.png",
+      "bytes": 306618,
+      "sha256": "82705f3dcc56fe90a0d0392a4f01a5bfd998f42ab25b7727b21302a3bd75f89e"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/ink-flourish.png",
+      "bytes": 62491,
+      "sha256": "39e198b3fdc5fbf8c20e6445435545ea9dc1ce67aeef2f9596e8baadd898ea01"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/lace-corner-tie.png",
+      "bytes": 242984,
+      "sha256": "093fca404ffdef15f1acc827c38cb9346b6e51a789dffe248382797da02542b4"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/linen-ribbon.png",
+      "bytes": 278710,
+      "sha256": "d20ccb3b324002bc2f0dfde8d2bf9872403a835e2f287eb8ad134a99c1bd3ec0"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/oval-embossed-note.png",
+      "bytes": 338026,
+      "sha256": "65fc6d82a3e487b10597591785c3d4ccd2ffee69f91054bd8e8cd5f5b195ac45"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/postmark.png",
+      "bytes": 125342,
+      "sha256": "c4c15f91a1b78d7378a9fe3e65744827ac33c5154350c8a5f60c34f04d2f858d"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/pressed-lavender.png",
+      "bytes": 145246,
+      "sha256": "18613f7fa805dd3d8d34b74b99d49c11e91633ca93ca2c1203ae554d9eb53ecc"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/sepia-quill.png",
+      "bytes": 249326,
+      "sha256": "a195c6848817484e5d8e1c263162e589233db29f773f6ca879c884e54dec7d2b"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/silk-parcel-band.png",
+      "bytes": 237987,
+      "sha256": "ae3f205925a2988045d5e2a6e83af74691bc8ddbc4b607f22eadd16fe68510dd"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/watercolour-forgetmenot.png",
+      "bytes": 220211,
+      "sha256": "efc83fcbe7f3490a92034d91de6b1f44c27599a6bf6012d22846711b3d0d2d1f"
+    },
+    {
+      "path": "assets/album-sprites/png/letters-home/wax-seal.png",
+      "bytes": 260093,
+      "sha256": "f40a1a852d39615882aa14769de3d4aa2b20ccba9d5f70c03341808a70a4c38e"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/antique-gold-braid.png",
+      "bytes": 98857,
+      "sha256": "c4f88d10da1e82e070c1a80057da92ea16772eb1b117b7ab82a572320804eb5b"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/black-herringbone-paper.png",
+      "bytes": 285208,
+      "sha256": "e7d6e4bc9ad5228265bdf8d79c7a5e65990156a9547eff2d17051e77b97a8d1f"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/brass-clamp.png",
+      "bytes": 149789,
+      "sha256": "979f1df76e1e1683800e7fb201d169c3794d65793dfb8d1040e263890da78cf5"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/chalk-wall-clock.png",
+      "bytes": 256687,
+      "sha256": "70ea1a2f02ebf6039172992bb16970609eaa77a9812ae06976d59de14996595a"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/cream-frame.png",
+      "bytes": 237383,
+      "sha256": "cd40ddac682bb94bb74a6e06b085add49703afb2584c19356a16b97f743ae5da"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/cream-perforated-note.png",
+      "bytes": 222748,
+      "sha256": "22a82cebca6ca15d9c1db519926d89b45d09b2583402622d542a6f16d5f77ef7"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/embossed-magnolia.png",
+      "bytes": 292576,
+      "sha256": "57588ab71d67bd715c923ab2092ac584c888327804ec64b4ce8d2db39c97fa1a"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/gold-line.png",
+      "bytes": 47220,
+      "sha256": "df6dae1b1d5aa2b08857e4eadc102334ce1665e6ec3a9df87f64e8be286d9279"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/ivory-laceflower.png",
+      "bytes": 228631,
+      "sha256": "a66a3b3fbb797c24cc99226af6e4b5e520b4f80f25c3b13c2c6672d802469927"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/light-corner.png",
+      "bytes": 169771,
+      "sha256": "b9ae1c6cf37a09c9a70b80e1904437c4b1234adabea9b7108e832bac5cf1059c"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/pencil-line.png",
+      "bytes": 50534,
+      "sha256": "b27e667c583c7e0bbdaf89be8d2c4d899feee7656a6dc2b7c9a65ba523a8ce0e"
+    },
+    {
+      "path": "assets/album-sprites/png/light-on-dark/torn-label.png",
+      "bytes": 139208,
+      "sha256": "0cc1a5cd8c5199770ecfa7c480b8f3a647caa1ffdc0aa6d079de4d187d591766"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/cotton-ribbon-tassel.png",
+      "bytes": 202943,
+      "sha256": "574b9091ab4b6aad8a4bda04fcfbddc92cb696538e5eba9ec39a08de5b51aa2b"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/drawing-card.png",
+      "bytes": 355175,
+      "sha256": "bad4a98c4f86e28cfc39dc0681a28a749fe84dc22dfac925648afaab59c18dda"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/dried-strawflower.png",
+      "bytes": 179360,
+      "sha256": "d1661fef741abca45d367b030410228bf3af34c297c4f59a2f68de930eac57c6"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/glassine-pocket.png",
+      "bytes": 256997,
+      "sha256": "03db3f14ae7d4f6ee12bf75383e7e6a393623b35d566884be48309a9bba4246c"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/key.png",
+      "bytes": 220576,
+      "sha256": "814a84c146ae057f558243951d010b2931210aa77cef8d6a02a3b1d579b16d4d"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/notched-keepsake-bookmark.png",
+      "bytes": 163304,
+      "sha256": "8de638092a48650b6bfb4802bdbfb58e29bbfee7f7fa49f3a5e7445713472d9b"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/paperclip.png",
+      "bytes": 92368,
+      "sha256": "17bd8dbbabc66a9f049228383e453ce4840d1818c95426173dba952b293200ea"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/pearl-button.png",
+      "bytes": 155579,
+      "sha256": "0856dca3198434ce3af92aad560d89289eea1d191d48e5ab64c1327809055fa7"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/pencil-toy-sailboat.png",
+      "bytes": 322967,
+      "sha256": "ffa866f114564844f9904292b600369b680d4e43969bdd7d02d17ebe08e94b68"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/pressed-cosmos.png",
+      "bytes": 262002,
+      "sha256": "ab77b869a9a9cd00fecb3e28d19b3701e9596787abb6df156e0ba6cf676512fc"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/pull-tab.png",
+      "bytes": 301987,
+      "sha256": "1f0f4c707f7a0b73d522e8873aba8fe895a13aae0902ceea3c1080187f8d2c06"
+    },
+    {
+      "path": "assets/album-sprites/png/little-treasures/woven-friendship-band.png",
+      "bytes": 185309,
+      "sha256": "093df6dc8f34842eb11d7120c1f7416eb2958c5a26b5268f57cf96f0ae79caa2"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/apple.png",
+      "bytes": 234559,
+      "sha256": "f73414d0e6c51ea98e83529e098534872823730c43324d432dd912b2c95a456e"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/apron-flat-tie.png",
+      "bytes": 229434,
+      "sha256": "d37c39024de1f79fbdefb04ea4432ccedf062f90cf648bf01ebe5d77e241443c"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/chive-blossom.png",
+      "bytes": 157136,
+      "sha256": "f20e0397aadccd389f325100671bd6a2824d8faf07c4d8ec3425efcbcf24e902"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/flowering-thyme.png",
+      "bytes": 210469,
+      "sha256": "785a0d78c59b5141f77aed99fd288a5cb44444fe849fb41dcd10b53e0ae96315"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/fluted-baking-round.png",
+      "bytes": 277627,
+      "sha256": "8326e9f591c594c2b8ad1392061c6881cf897218e9853ac9418a76101e835e6f"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/pantry-bracket-label.png",
+      "bytes": 244766,
+      "sha256": "0995b67dcfe12eb8195f1a8f6c1936dd7e2b024dd987801030d0ba45b07627cc"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/pencil-homemade-pie.png",
+      "bytes": 316977,
+      "sha256": "ce4cc73e976069c2012cd2ee9edb1e4df4cbe25d468a0d31fc2f1d66feb4205d"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/recipe-card.png",
+      "bytes": 283855,
+      "sha256": "b4a3cbdf7bc352982e2049928f2f93be8325e7c7da0c6337bb366a4586871bd9"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/rolling-pin.png",
+      "bytes": 107532,
+      "sha256": "773feda9eb6dcc5a69537006ab765c99ee7e68300da5cc0bac99a55791bef701"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/rosemary.png",
+      "bytes": 205535,
+      "sha256": "47dc03953521282c68f82c16157719a492fa5edb7ef73db6cb71ad218b63733f"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/tea-ring.png",
+      "bytes": 146732,
+      "sha256": "af86730c28971d065397abee2f378494fa40bca4d8183eaa774cfda03a0a2e2b"
+    },
+    {
+      "path": "assets/album-sprites/png/mothers-recipes/tea-towel.png",
+      "bytes": 410704,
+      "sha256": "85e2bfa4c149d304b60755a2a3749b1bc0c6d955b823877b2fa6a67095bcb1b6"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/archive-tab.png",
+      "bytes": 205046,
+      "sha256": "d96d13181f775b92c1949c4d7c17c88a43a426569583cfa73cdbaa6507019600"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/concertina-paper-strip.png",
+      "bytes": 209987,
+      "sha256": "871abe729ce9ff276ad23c25d69a4ceec683db8bf521ff89055b552573715bf8"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/cotton-slide-strap.png",
+      "bytes": 215280,
+      "sha256": "f7268e510b9bb2618f49524d3db2b7d52f1b31319fb9c7d06ff21ee7d5899361"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/cup-ring.png",
+      "bytes": 155689,
+      "sha256": "5bd0814d63d74a4137010b10a2c90f52dd2eadceb02802462539d4ba90c28193"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/date-card.png",
+      "bytes": 206963,
+      "sha256": "b00ca4335e5d2902926463c814aed3647af4878d2455f3517230852e6c2618bc"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/inventory-ledger-card.png",
+      "bytes": 259624,
+      "sha256": "2968b5934614041616277a7910500fba40223e21e51a62d32f664879decf249e"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/pencil-bellows-camera.png",
+      "bytes": 333884,
+      "sha256": "2b7976a98f72bc43b4441695e0fd8701a230c8fab8d4279a8c5f172cf7b47ea3"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/photo-backs.png",
+      "bytes": 287373,
+      "sha256": "92771583b6bf30d824b1d3943125b70f5dac18af691b974b8d08632e892c199e"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/photo-corner.png",
+      "bytes": 173270,
+      "sha256": "d54b65c7c36c3bab48c6f0d9b881a964b94abbd7853446bddb4b85d146a8b925"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/pressed-clover.png",
+      "bytes": 240599,
+      "sha256": "f5b29a9690c6fe1614e98219edd44a738cce334060b5e22da18452b1f5825b2a"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/pressed-pansy.png",
+      "bytes": 289863,
+      "sha256": "1706f420e131ac966ecf1e938b5bf0f86eed35c2f144382939440c2d3b383e01"
+    },
+    {
+      "path": "assets/album-sprites/png/photo-box/print-frame.png",
+      "bytes": 211539,
+      "sha256": "889f922fc9536b0461a94ff7361def9fef41a1161b56e3655c68239ea22b1152"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/chalk-kite.png",
+      "bytes": 189811,
+      "sha256": "a3dfa1fa13405bff75f01277384e5f8aedaf86a3b8618cc0786d7a19da07f383"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/constellation.png",
+      "bytes": 119498,
+      "sha256": "6e0bc146927dbe5849cd027aaef0b7cc31fc7b71021ab7fe686dd1e9181bfd3d"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/denim-cloud.png",
+      "bytes": 312105,
+      "sha256": "fd66c3d15deef3a251f281c05b69e261e420b60a5314f3c76447af55b22bfd36"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/denim-tail-ribbon.png",
+      "bytes": 230146,
+      "sha256": "afd300047c24e4efa736b5ad5730bd19fbd5a13b36b1093c55eb99d6b02cf47a"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/felt-snowdrop.png",
+      "bytes": 248508,
+      "sha256": "61bc78c531181025725127a16f6b311156c383285e375101902512c7cfb7f780"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/felt-star.png",
+      "bytes": 265661,
+      "sha256": "5f8c8424585799b8efd9f58b73826fc6b07dc3e25f7349cba64d577a6c08ce16"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/moon.png",
+      "bytes": 206957,
+      "sha256": "e2b0c5b3de29d7b5ac79b49ee23eb677d898d0cb5ef6ee1030f899ac96ea286d"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/mustard-flat-knot.png",
+      "bytes": 195457,
+      "sha256": "91dcbc161a5cc489bc3915667fa18400a218031d7453bb85463d7cebc3e745e9"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/navy-arch-paper.png",
+      "bytes": 312015,
+      "sha256": "16dbadefcc1b977499e0b087ee0d49d12cf531836e8c1ca3e0609eb2df59874f"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/orbit.png",
+      "bytes": 94098,
+      "sha256": "d2cb19c204354b0018f75a969a8ef113380949250fec803699a1bc9528f346e6"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/red-star.png",
+      "bytes": 187917,
+      "sha256": "cbc0d40da06bb320ced9796dad5e6b2cee10b0ffc5b9d97db9c3dc555b06399f"
+    },
+    {
+      "path": "assets/album-sprites/png/starry-childhood/stitched-daisy.png",
+      "bytes": 218278,
+      "sha256": "5b6866e2ead3a1d36ae28665f32fc59102768906675c52ee62d98260f42da9a5"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/compass.png",
+      "bytes": 238842,
+      "sha256": "760498130f427ef1cb327575ccb2452505ee72636a779c73a033bbe847070242"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/curled-receipt-paper.png",
+      "bytes": 313020,
+      "sha256": "396f1416686868797740f33bba4dba71da760a1f67d618445288bbe6897b902d"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/folded-canvas-webbing.png",
+      "bytes": 318191,
+      "sha256": "cfec312215aa66ba883ca362046232228e808228fb905b50b14b97e723eb4375"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/luggage-tag.png",
+      "bytes": 280688,
+      "sha256": "9b01606c63cf27f923f1ac18ed94e0705eb538e826a669d5db1fbbc46851d115"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/map.png",
+      "bytes": 328451,
+      "sha256": "0937734808f5d97b44ad45475ec5be2c5bb5783a395f6421472d8f0cbd222eb7"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/paper-hibiscus.png",
+      "bytes": 367947,
+      "sha256": "25b4e047e22640c73644b32c5b6f65d761c3fd90c6f11be9059d16335ef3e347"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/pencil-camping-tent.png",
+      "bytes": 188710,
+      "sha256": "26f9453c1846f50941fd80db3ebf7283bdf9892fb4502affb6bffdd15542afcd"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/pressed-statice.png",
+      "bytes": 256073,
+      "sha256": "bd511b3fafd244e3553ab074c5bcfacb98d595a66632097249abe7e001fc151d"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/route.png",
+      "bytes": 87721,
+      "sha256": "aeaf7f069b28dd482206ced4608e795158cd08debc274b418d023ee7573b4273"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/shoreline-cut-paper.png",
+      "bytes": 311360,
+      "sha256": "3fcd25397a2ea2b74566d476895b959c6fb45a5ce9cb80d2b9fdf7eb4a8d622e"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/ticket.png",
+      "bytes": 273211,
+      "sha256": "2263e76d5eab6f318bf118647bc689284365617e8e234c47b8f42e842071892b"
+    },
+    {
+      "path": "assets/album-sprites/png/travel-notes/train.png",
+      "bytes": 218859,
+      "sha256": "73a41887b08e7c4b97815617a7ed95706b32b0029514234e61b46956c3bcaad3"
+    },
+    {
+      "path": "assets/album-sprites/prepare_sprites.py",
+      "bytes": 18331,
+      "sha256": "8eeb2bc3556c40830f3cb85da205f1656762f011ab5d0ba55c1c5b3f72772362"
+    },
+    {
+      "path": "assets/album-sprites/prompts-expansion-20261129.json",
+      "bytes": 59035,
+      "sha256": "0de8640a6aa9e211f0cae53069a98a005471953a42b36f2af3485575514afa1a"
+    },
+    {
+      "path": "assets/album-sprites/prompts.json",
+      "bytes": 39931,
+      "sha256": "9006c6cf310d29702d082cbd202a906f6a5fa09495687258eaeee51c8e40225a"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/calico-memory-extra.png",
+      "bytes": 1985556,
+      "sha256": "c867f6a6ac31a8227e0298578d837af82bb04cadc77e80b29e1f940d010ee506"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/calico-memory.png",
+      "bytes": 2265381,
+      "sha256": "fa7e456e76e3106145d1979790f426fe9280d3ad8fdd8efa095aeafdfbd7a035"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/childhood-extra-v3.png",
+      "bytes": 2263701,
+      "sha256": "c91b33a91c85ef9eb6a3f9efbca67bf2dd658aa2b4c2e5714f465cd25638de24"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/childhood.png",
+      "bytes": 2113774,
+      "sha256": "0b196d17772c95ef311cfd187f65930789b71b9045914c9948777605f2fcbda4"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/cutout-home-extra.png",
+      "bytes": 2359736,
+      "sha256": "63221321b0a63382c51b9e30dd8481bb12e02aa42a8f7f0186f558b6c8aaa72e"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/cutout-home.png",
+      "bytes": 2244717,
+      "sha256": "94751d357fda4ac614f28f852dad1df5d6cb8cf7871d62d3c32c820ca0861d63"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/family-celebration-extra.png",
+      "bytes": 2323688,
+      "sha256": "dd11df85c564906c83df676d266ac18574a795907f5c0eb6c6e157dd59088f3d"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/family-celebration.png",
+      "bytes": 1910197,
+      "sha256": "cb1ad024eeb883fba1516f5c62c76d9ad4e91e9467de2ecc0e26a3e97667a1d5"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/house-stories-extra-v2.png",
+      "bytes": 2320799,
+      "sha256": "c9bf63310731001a0f0dd0c9d19d6e56e3909f7744c4f731e84f393b081f66f2"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/house-stories.png",
+      "bytes": 2041339,
+      "sha256": "74a1f06c2c10dfb8e00ffed520b9d307b5db985cabe0a284783f62568e5de498"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/letters-home-extra.png",
+      "bytes": 2119444,
+      "sha256": "5d6e3635fb12d1eecc249aa963d819c0380dacd14a963d569ae59fb8da59f7da"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/letters-home.png",
+      "bytes": 2054475,
+      "sha256": "5667752512f9ce16688f3c51df89bbcd3fb93710ccdaf5aac74192fa9b621200"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/light-on-dark-extra-v2.png",
+      "bytes": 2106931,
+      "sha256": "7f41df60421e4451d9e56215c986f3436082b0eddd8de25a12385eb9a809c8da"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/light-on-dark.png",
+      "bytes": 1680131,
+      "sha256": "420773389719fbb4ea4ed8c2bc47268d463be4cd623b260e4170c7eed7bb43bb"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/little-treasures-extra.png",
+      "bytes": 2111913,
+      "sha256": "bdbe5b90aef836bc4094f85166a6397a22ace4579ec3b32825c263b668a7badf"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/little-treasures.png",
+      "bytes": 2120151,
+      "sha256": "4948dc26c52f45a3bc216bd74bd77569ba75d4ace6836c9d07f7b1a5a9e643cf"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/mothers-recipes-extra-v2.png",
+      "bytes": 2109814,
+      "sha256": "1275573879b309b9d3578612cd28a84e3138a8638359246548c0bc07e1257c8a"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/mothers-recipes.png",
+      "bytes": 2126143,
+      "sha256": "1ceb39b05e40a80c410d621e1ee2693bef7958727c0ff39716692636543906a5"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/photo-box-extra.png",
+      "bytes": 2304157,
+      "sha256": "61b34885d92e610fdd65b5620f954e833dd44178ce61023d6579946a07dcb73f"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/photo-box.png",
+      "bytes": 1907878,
+      "sha256": "0891fcee92427c159c9df4fa106bc5740270e7884e6cbad5ec6b7dc3d9bca67f"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/starry-childhood-extra.png",
+      "bytes": 2060723,
+      "sha256": "3d8e494d8b97540d4ab842c76fc48058395033d7ddea77610a8a79f5730ee5de"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/starry-childhood.png",
+      "bytes": 1891293,
+      "sha256": "3368fea9657ab0d531690cc163bf2b755214ad4a8097600e6c80d652591df606"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/travel-notes-extra-v2.png",
+      "bytes": 2378759,
+      "sha256": "0a80eeb67c600704028e50da064f26496e64a6d69b29e831b0cb86039c5f7609"
+    },
+    {
+      "path": "assets/album-sprites/source-sheets/travel-notes.png",
+      "bytes": 2089496,
+      "sha256": "314aa7ebc4e01cb3e0ae26a56c1eca0e85eeefe00cc2411347dc0560357940b8"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/01-cooking.png",
+      "bytes": 2539651,
+      "sha256": "1b525318dfa2f4203e4531452db3c43a3b3363eb33a4cf04cfb8d9de26ccb677"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/01-cooking.webp",
+      "bytes": 97282,
+      "sha256": "1aa36b6cef26618a0d5824711f17d937819394c7903d90c5981b74d12261f428"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/02-grandmother.png",
+      "bytes": 2519916,
+      "sha256": "4b1677b74c39fe046e2dbcfc1056177042a57ac01dc3bb36d1b94d8d3e05d91a"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/02-grandmother.webp",
+      "bytes": 159772,
+      "sha256": "e86ac7c116e73ac92f834f5358360d85796fb4602b0f12b4def4a78d8defee64"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/03-hands-and-recipe.png",
+      "bytes": 2416808,
+      "sha256": "ae293af71b1852b86dfc4cb64d641112cc0a9dce59be249e02500d8538125dfc"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/03-hands-and-recipe.webp",
+      "bytes": 122370,
+      "sha256": "75a428856ead151fe56319815cb41d07a40375293eed64efc68b12649c81f2b0"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/04-tea-and-album.png",
+      "bytes": 2648134,
+      "sha256": "211c967860ff7d9043a45f350d0a5afdd80fdf6557c7ee57f1eb3121b52734ca"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/04-tea-and-album.webp",
+      "bytes": 106144,
+      "sha256": "6b01b5ada30b60b868b66fc0c76b34a7f8387e3b890b1799c910cbac5b713a78"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/prompts.json",
+      "bytes": 7122,
+      "sha256": "c53c62c1a55985b35fc36d6cc46b94d08458c94809b0ea57bcf1980741f2fe06"
+    },
+    {
+      "path": "assets/stories/mothers-recipe/story.json",
+      "bytes": 6483,
+      "sha256": "64e80fe9ce19468ca7e4d20ad72f68fcbeaa8cef82685dad8c49261b639d8d91"
+    },
+    {
+      "path": "concepts/album-sprites/README.md",
+      "bytes": 5454,
+      "sha256": "f3aa36248d29b33c318a2a6b053dc2f77eb51272a0d4ce1944d6994bfff4aef1"
+    },
+    {
+      "path": "concepts/album-sprites/RESULTS-EXPANSION-20261129.md",
+      "bytes": 6398,
+      "sha256": "c60b4f24fcd7b967ab81240cffbdac5a66167378e49f639eb17187d719b159e4"
+    },
+    {
+      "path": "concepts/album-sprites/RESULTS.md",
+      "bytes": 5152,
+      "sha256": "3c0610b3921838e1123d85f16b9bec849fb44119541ccc6060f8a2a7b47bfeb4"
+    },
+    {
+      "path": "concepts/album-sprites/build_library.py",
+      "bytes": 12542,
+      "sha256": "ffcc18845faf08594c568b2bcf45648bf4203a2d75ef24432f22e66671661f85"
+    },
+    {
+      "path": "concepts/album-sprites/index.html",
+      "bytes": 5626,
+      "sha256": "8ec038d2ce18c5be3ee5336071b03a4afdb6a32c7238ef14ba6244cf01855dba"
+    },
+    {
+      "path": "concepts/album-sprites/library.js",
+      "bytes": 12185,
+      "sha256": "02b925ccee3228d1fb8a49d78485212e6325d478f6aeb422f78fcf7a06e55425"
+    },
+    {
+      "path": "concepts/album-sprites/styles.css",
+      "bytes": 9635,
+      "sha256": "b70e1139d24d02182d74bff9044fa7d24b28696405b072047fd3867de5f3a092"
+    },
+    {
+      "path": "concepts/online-albums/CONCEPT.md",
+      "bytes": 8556,
+      "sha256": "c0f84952639a5cd20a98136936a1357c33cbc206cc2615e6ee23629f2f91b4d6"
+    },
+    {
+      "path": "concepts/online-albums/README.md",
+      "bytes": 12987,
+      "sha256": "ad3562415651a4d3b7889b35081eb49baac240dc889906c5b03ff3d7d82e7795"
+    },
+    {
+      "path": "concepts/online-albums/REFERENCE-PREFERENCES.md",
+      "bytes": 5591,
+      "sha256": "655739230010b7211cb911ac1acc6ff1ef9cc3285bc2f3f15f664ac346d95625"
+    },
+    {
+      "path": "concepts/online-albums/album-manifest.json",
+      "bytes": 14497,
+      "sha256": "2a7baf2f750331484e948fcaf6e91543377a350aaf5af86a390e04c4156fd340"
+    },
+    {
+      "path": "concepts/online-albums/album.css",
+      "bytes": 10721,
+      "sha256": "be40979cc1217b0a0b25609eb938d2854c1dc489e7fcc0c7c630c28a21bd11d9"
+    },
+    {
+      "path": "concepts/online-albums/albums.js",
+      "bytes": 9637,
+      "sha256": "63ac70c713f5dd5b880befbfeb0dc1e3cda4cd9d8e0bab8308219bd3c19d4fbf"
+    },
+    {
+      "path": "concepts/online-albums/app.js",
+      "bytes": 13144,
+      "sha256": "f4ee5e5f4a0b0d6c263a3c357cc85edccd7a425cdb5e73f477132c32808e881a"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 51836,
+      "sha256": "60f5ead7ff377b9daddeef56d89d1787ef989f495f186cc562012a87472c8304"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 308338,
+      "sha256": "66208aa860e72d3bf83ddade8ced769c1af36bc06030097140054d548f4206ae"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 41534,
+      "sha256": "5f8cc4aaaa84fb53a66214a6ba83fcedf92c673c3776ca0a3bed44ed90bc7574"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 294422,
+      "sha256": "20e74970b7f67a6b8daf2954f7f274d988711ab69107482084285963e010b912"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 44992,
+      "sha256": "addc282b6a5db7b138847e2a488d5a2af6ab02c765c4a93c7cd7095dbad2cb82"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 371804,
+      "sha256": "a2936ceacf71e91a43ab664a5f7bda55f7dcf966d1c04610f51d03a92f85d12b"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 49540,
+      "sha256": "bff0d1d1fd99e744b90f3493eebba74b92fad4278bc5256aca6681377d0dd0ab"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 314746,
+      "sha256": "351368f21b2aed724037748c7500065e0885909e3f887b217f80d046d1747745"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 51520,
+      "sha256": "1c1246e95e2a563b45492731d9a5f1162270f48da2c0b892d8afe2724c93f595"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums<user-home>",
+      "bytes": 341222,
+      "sha256": "c72783caf94cce68c7d3dadde22d98a0932803e4fb5b4de01ed17d9a5adb028c"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/01-small.webp",
+      "bytes": 38914,
+      "sha256": "36a94eed68a173c2228c25178eeab575877d32f52eecf4c373741b309ea90f1a"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/01.webp",
+      "bytes": 321948,
+      "sha256": "73759521f5a50d543e08bc8b72b4ca5b6917835073f58cd47de108b2be2f094d"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/02-small.webp",
+      "bytes": 49386,
+      "sha256": "9a49fa29d235677f2f0f2395a9dd8b90f6e34d2d19ff59d2b3814314a1930aba"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/02.webp",
+      "bytes": 391848,
+      "sha256": "52a0a304097032191d92ecc0b7bce4e271485f3dcc3cb49fa837052db7a4a09a"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/03-small.webp",
+      "bytes": 39300,
+      "sha256": "001bdddc62ab7fe68ab4c9c2e61aef23bef6f70b2e2ae320912aa938658b60ad"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/03.webp",
+      "bytes": 306428,
+      "sha256": "c3de13820c51c437f64f2d0f9e15002a10b581c3ad0f18f143bd0062f4b2fb1c"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/04-small.webp",
+      "bytes": 33698,
+      "sha256": "9b7c865595feac77590af720bcc04a857c59d294e9c3e0cab33a6f56758d74ee"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/04.webp",
+      "bytes": 267260,
+      "sha256": "0ff10b1e151e8d352dacc7a15b50d7a62fdded7a502f46871ab7982b637c55c4"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/05-small.webp",
+      "bytes": 34448,
+      "sha256": "171713782d1dac93a97d0d948f07cf087d7d9dff5311cbf960275b1b71e7ef26"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/night/05.webp",
+      "bytes": 256872,
+      "sha256": "1c94e6f6c3080eb22d4a41036fb4beb66c34cd3b3479157973591d597a64fc6e"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/generated/home-04.png",
+      "bytes": 3202057,
+      "sha256": "cf7f29179455d3944593f4daef99a58156acf38db95937205c5250067da98106"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/generated/home-05.png",
+      "bytes": 3343185,
+      "sha256": "78c47dcffe59536f330cb44dbd8ad77f2c3c033e68354a0df6323fd5c0a25ce0"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/generated/night-04.png",
+      "bytes": 3078144,
+      "sha256": "42d25ae701720c90f25c20f6aeec332f9ce23af95aa6ea5799b338ba81d92e1a"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/generated/night-05.png",
+      "bytes": 3026775,
+      "sha256": "0ea45990b3df1449220ff82fce0aaeb5d081b4ea4b481b5fc743c7621bb0db3e"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/generated/sunny-04.png",
+      "bytes": 2930753,
+      "sha256": "b2bb60b393090659df1c1750ceed9023f3b1b601d09ab3e05333b93fd7891143"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/generated/sunny-05.png",
+      "bytes": 2955456,
+      "sha256": "4698e724eba53d9822cd1c72c565d6d3738b3ff0fd1b09d96d5c46b4fb4bb48e"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/home-01.png",
+      "bytes": 3194516,
+      "sha256": "a0cb3a4fd3dd0eccce16b2328b325a7466da05c2e47f241e7195d4ac0e7485c0"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/home-02.png",
+      "bytes": 3231363,
+      "sha256": "775d7bf0ad125aacc7231dd54106489e74fc30f442a7d0530ddb57c81e9274a1"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/home-03.png",
+      "bytes": 3542600,
+      "sha256": "dd90e15708acc1be662b1d77dd93cb4caf8fa3547944cd71f4ab0c3a56eda640"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/night-01.png",
+      "bytes": 3330233,
+      "sha256": "6ba2f66c6ffe1964e00cfad4a22ef0cfa459ce2c8afdde43faedbed705f3c765"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/night-02.png",
+      "bytes": 3672739,
+      "sha256": "ab44931dfc49317cbcc52e0b12447d2c8311ddce8b54b6b8078bf84bad6afe29"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/night-03.png",
+      "bytes": 3220228,
+      "sha256": "654fd383857adfeef20ae96bd75aad61bcf5bba4d8a743aec86586359988c4e5"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/sunny-01.png",
+      "bytes": 3058431,
+      "sha256": "764773694acc20c8dbad93f6fb92439c8d157b330831c9c0ad3780a0694558e6"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/sunny-02.png",
+      "bytes": 3042644,
+      "sha256": "fecfe5b7e2e6f7c2cfba484885b67634c70da5781b1518133cd787dd3e90ffb3"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/originals/reference/sunny-03.png",
+      "bytes": 2967057,
+      "sha256": "3f2e8733d185beafb48e38c9bdd6880958a40a7dc1c3b167274806c97c4995ef"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/prompts.json",
+      "bytes": 15796,
+      "sha256": "e499c010c7b1dab64cab1f6a3e2cdef503f54c2b134f4ddbcfe33620552c2c92"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/01-small.webp",
+      "bytes": 33228,
+      "sha256": "b6b10c18720cae1b6cfa0fa0f71b47fe183da95f41112e44fd7cb7eaad854ade"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/01.webp",
+      "bytes": 255310,
+      "sha256": "c72107a9fb06af7782eb3606f1c63ceea46c95dca703c93f9424c4f67c9b765e"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/02-small.webp",
+      "bytes": 33062,
+      "sha256": "bf155aa181f60f9aa8f029642a51d2c14f858f0cdfaa553fccee0830d4a4415a"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/02.webp",
+      "bytes": 251768,
+      "sha256": "4bf490fa24fa99a82dc487ffe3caea9dcd02de562ce50b8e9f5a860f4992c761"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/03-small.webp",
+      "bytes": 37624,
+      "sha256": "daab1ee555a00be3ab270a76286daf64ce4f55216c2baa1f3487f34326664e37"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/03.webp",
+      "bytes": 248326,
+      "sha256": "a78c8b3689f6ab1deff890041cb541046fa2982ea8a688856f804dc698b8747f"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/04-small.webp",
+      "bytes": 37168,
+      "sha256": "7ee360bc1ff7f468528e274facba005fd4ffc76b8ad5e210e40b98170d8b3a61"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/04.webp",
+      "bytes": 252182,
+      "sha256": "bd24422ec7ad4a682ca86ae8cbde986ebe7c4c4a8b948e7e5002cfa71377adf4"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/05-small.webp",
+      "bytes": 30720,
+      "sha256": "c4d25701c45b8df7311fb2c278e0338b573ce255e9641403d514e4e3d12e72fe"
+    },
+    {
+      "path": "concepts/online-albums/assets/albums/sunny/05.webp",
+      "bytes": 237652,
+      "sha256": "4a386ea351dc8a591d66612a9a6bf9da96037fa5d5211e8db7a83b2353697fff"
+    },
+    {
+      "path": "concepts/online-albums/assets/decor/childhood.webp",
+      "bytes": 380760,
+      "sha256": "c0cc60b011163c8f1a6c523712ecefc6aacafebcfd8a6271bdc6af306e92013b"
+    },
+    {
+      "path": "concepts/online-albums/assets/decor/cutout-home.webp",
+      "bytes": 331190,
+      "sha256": "e24c13aba85911c133f03956d585968d9408e1acebf4067dbcea62388dd98b99"
+    },
+    {
+      "path": "concepts/online-albums/assets/decor/little-treasures.webp",
+      "bytes": 258144,
+      "sha256": "5a15195cc5a1aeb53448af86b5cf7bc0ddd2aac2b5f64bc77c50d1658b610fcd"
+    },
+    {
+      "path": "concepts/online-albums/assets/decor/starry-childhood.webp",
+      "bytes": 221896,
+      "sha256": "b608310ad53425f1908bb1f8a5f6498bbf8d18f01d8b206aaf8029b028b3ee54"
+    },
+    {
+      "path": "concepts/online-albums/assets/fonts/caveat-LICENSE.txt",
+      "bytes": 4477,
+      "sha256": "b586491304b9bde2b1f6cc96f8110ad9d4e559595121ff58e31c976c4143f3bc"
+    },
+    {
+      "path": "concepts/online-albums/assets/fonts/caveat-cyrillic-400-normal.woff2",
+      "bytes": 45116,
+      "sha256": "33a1c801a15c858423970f7039957bde1a1eaf481e6e2872eb327d3b1e68401b"
+    },
+    {
+      "path": "concepts/online-albums/assets/fonts/caveat-latin-400-normal.woff2",
+      "bytes": 48836,
+      "sha256": "d0b7b931b8980049327e8f8f9ac264617c8200b8422d62e886473d3d9527bad3"
+    },
+    {
+      "path": "concepts/online-albums/assets/fonts/onest-LICENSE.txt",
+      "bytes": 4471,
+      "sha256": "a7eb4d14eee286d1620b30e215072786ddd2b5831cdc5a693ed410a94eb9f99e"
+    },
+    {
+      "path": "concepts/online-albums/assets/fonts/onest-cyrillic-400-normal.woff2",
+      "bytes": 6680,
+      "sha256": "51adb4c8c5dc00b8a1974b32754665e5cc7522de621fdd3cb233e6834d98b480"
+    },
+    {
+      "path": "concepts/online-albums/assets/fonts/onest-cyrillic-600-normal.woff2",
+      "bytes": 6840,
+      "sha256": "73984d20ad8db2d013e42e345c3d9cf92192677f3a3b12e57b15d767ccf9f957"
+    },
+    {
+      "path": "concepts/online-albums/assets/fonts/onest-latin-400-normal.woff2",
+      "bytes": 14748,
+      "sha256": "93dfb945d217bb541c46e5cdef85bb86095009522fcede783215827e7ca14439"
+    },
+    {
+      "path": "concepts/online-albums/assets/fonts/onest-latin-600-normal.woff2",
+      "bytes": 15412,
+      "sha256": "a56e6d2dcc2d24fe160cbc8c08adbca5a9da776237460704f6f24e1b5f7cba36"
+    },
+    {
+      "path": "concepts/online-albums/assets/hero/night-clean-small.webp",
+      "bytes": 37622,
+      "sha256": "c970056faa36380d08580739144fdc6b94229efd780a655d946773a7b1a581d2"
+    },
+    {
+      "path": "concepts/online-albums/assets/hero/night-clean.png",
+      "bytes": 2826631,
+      "sha256": "b48c9ac70317d5639910bc372c4210dcc11f0159ac6c30e64b9a202443669e6d"
+    },
+    {
+      "path": "concepts/online-albums/assets/hero/night-clean.webp",
+      "bytes": 246778,
+      "sha256": "2dd4636df04be67e1ff1cbab348d739f4f3435cbcedd79d7a03a3161bae85f8c"
+    },
+    {
+      "path": "concepts/online-albums/assets/hero/prompt.json",
+      "bytes": 1783,
+      "sha256": "5e753e7c8b809d113a86f2487232abc46a9b20335057770f4e236fdd3aa6daa9"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/courtyard-small.webp",
+      "bytes": 26032,
+      "sha256": "b7de6ecb04634b4e4eed5a23cc37049913fc921a4890d9a2b5717c9708bdd70d"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/courtyard.webp",
+      "bytes": 159768,
+      "sha256": "48c896d61b0c3f1b93b96b42cefd80b5e4ea443ff9f5ab958f84f6d8efbbf3a8"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/family-album-small.webp",
+      "bytes": 26014,
+      "sha256": "7da250f3a796bd27708f34b99aacca94ba461b4587042b5801191e4eec932864"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/family-album.webp",
+      "bytes": 139548,
+      "sha256": "55311f2b6546b65007749b4d08a6300589f3b49edfdda6f02107e4be093bb44f"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/first-steps-small.webp",
+      "bytes": 34072,
+      "sha256": "cd6da69ef31918f4836e746ce68b26a33167417d86340ed6fac63d1e247599bf"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/first-steps.webp",
+      "bytes": 171496,
+      "sha256": "a14c79287813e54ed4b5f7ff19d24b0917817bb775a9b7d3ceea3d7802a460b4"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/generations-small.webp",
+      "bytes": 26026,
+      "sha256": "21f3dc070ee2b594d30303e13a1aaacedf4fb0bdeead0fd9a2958606994fb40b"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/generations.webp",
+      "bytes": 158214,
+      "sha256": "9eb983c141153d1dc2a7647f130f9937e6fd74b400ab07b17e5c4883a099a160"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/grandfather-small.webp",
+      "bytes": 22642,
+      "sha256": "1b2e19d7e9ae3a5218a9cb3274b579a05a72d0db88ee9744392505862f99b8b2"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/grandfather.webp",
+      "bytes": 110536,
+      "sha256": "b1cd739b59eee1ef9e810de0b497e9a07de24392669a95f39509d9d0880527d9"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/recipe-cooking-small.webp",
+      "bytes": 21632,
+      "sha256": "4d7837eaa1994745adad24799bd42188ac54694c181af19716f4b44f7868caa7"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/recipe-cooking.webp",
+      "bytes": 97282,
+      "sha256": "1aa36b6cef26618a0d5824711f17d937819394c7903d90c5981b74d12261f428"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/recipe-grandmother-small.webp",
+      "bytes": 35100,
+      "sha256": "34b34ec53405628a8cb32727bf6cc18eea0bb39fcc832f72e824f980facfa433"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/recipe-grandmother.webp",
+      "bytes": 159772,
+      "sha256": "e86ac7c116e73ac92f834f5358360d85796fb4602b0f12b4def4a78d8defee64"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/recipe-hands-small.webp",
+      "bytes": 29462,
+      "sha256": "9e0e73d8bdb129786d8fe5ece32932f8725e522e878fdeb4063ffb313bb07597"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/recipe-hands.webp",
+      "bytes": 122370,
+      "sha256": "75a428856ead151fe56319815cb41d07a40375293eed64efc68b12649c81f2b0"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/recipe-tea-small.webp",
+      "bytes": 22508,
+      "sha256": "0f56fc515c6c9291d444987b2a3b66470aa984337ab0742a237b839bbaf07a73"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/recipe-tea.webp",
+      "bytes": 106144,
+      "sha256": "6b01b5ada30b60b868b66fc0c76b34a7f8387e3b890b1799c910cbac5b713a78"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/seaside-small.webp",
+      "bytes": 19552,
+      "sha256": "c3637b258fce2b05e7ca8adb3adead658980a6ef796deab9eb4036745f6f59b3"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/seaside.webp",
+      "bytes": 87130,
+      "sha256": "d3d44d08d97f5f6fbfc2038b54cd0bae1eaf0946307f0806d459fb68a4c8a79c"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/summer-table-small.webp",
+      "bytes": 28196,
+      "sha256": "c27f0c02f57f081c33eb871c88c25e8d356c3d1c41a68956dfcef317459a9dc8"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/summer-table.webp",
+      "bytes": 129446,
+      "sha256": "fd63e132453a7c86166d8fae9c06bfb82861c10526eb509b3dbe2e120226d12e"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/train-small.webp",
+      "bytes": 14752,
+      "sha256": "cb7e84ec8a5b9b54e5448bb4f3d2bc98f7b05082f51b9eee276f2c54868ad98f"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/train.webp",
+      "bytes": 77466,
+      "sha256": "4245a3230d7187abd638c9f725b15581bb5c00700e186bc8bdcf9dcc6b3de0ba"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/wedding-small.webp",
+      "bytes": 16786,
+      "sha256": "c785986b8370fc235f10751f4df1a72a07f63a9bf81770407c79d7d07019130b"
+    },
+    {
+      "path": "concepts/online-albums/assets/images/wedding.webp",
+      "bytes": 72070,
+      "sha256": "161f66f5a9a2f4ee137abb58fda5acacd3bc23857c46c0eef232f7891fa14101"
+    },
+    {
+      "path": "concepts/online-albums/assets/materials/linen-source.png",
+      "bytes": 3162801,
+      "sha256": "3d1eda07061c8422a41317db38650ccf9b6f173b565925dff83c8697a31a9a95"
+    },
+    {
+      "path": "concepts/online-albums/assets/materials/linen.webp",
+      "bytes": 282926,
+      "sha256": "3d243b98605d482b39ef8d49b43ac14056e820e22b602303f1eac35e117a1dae"
+    },
+    {
+      "path": "concepts/online-albums/assets/materials/prompt.json",
+      "bytes": 1170,
+      "sha256": "55dc2953c15af5675a84cd0e0437a005af3859d99b15961a92edf618baf7aa23"
+    },
+    {
+      "path": "concepts/online-albums/assets/moments/lib.js",
+      "bytes": 10768,
+      "sha256": "22c172166ded3c0ea70925e9a04c37baac291ca6fa9b5a0e4c487a52acf69220"
+    },
+    {
+      "path": "concepts/online-albums/assets/moments/moments.js",
+      "bytes": 6101,
+      "sha256": "5c38a832b7e7b4e561c4336c75628e36915dab6f1b64ffa7af50b6b1f49766da"
+    },
+    {
+      "path": "concepts/online-albums/assets/moments/picture-develops/meta.json",
+      "bytes": 1412,
+      "sha256": "445636c01360436d32edc284bedbb894200c6b6fd409b42e23afd937f03cdcad"
+    },
+    {
+      "path": "concepts/online-albums/assets/moments/picture-develops/moment.css",
+      "bytes": 1946,
+      "sha256": "953f260d8501a9b3fb621cbd0dbf99512457ed41365bfe1c8d74814d5af6968e"
+    },
+    {
+      "path": "concepts/online-albums/assets/moments/picture-develops/moment.js",
+      "bytes": 9433,
+      "sha256": "dbb1d080df3b2ed139850f863ae3b5ac25d5191f1c1fb7092591bb6a404910c4"
+    },
+    {
+      "path": "concepts/online-albums/assets/motion/motion.css",
+      "bytes": 25717,
+      "sha256": "948bfb7192c908934206ef5776ac28bdd8c3499483d7347cbb24e7b6fb5c6810"
+    },
+    {
+      "path": "concepts/online-albums/assets/motion/motion.js",
+      "bytes": 23325,
+      "sha256": "e4453f1ac91d81002c5a75dccc1263285267999a8bb2453278ab63232e7062cc"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/apple-blossom-ui.webp",
+      "bytes": 20826,
+      "sha256": "6a8950372c6867a145148b8e3b68c2d7793b236ddd5dbcc4d00005542f188ca2"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/apple-blossom.webp",
+      "bytes": 87602,
+      "sha256": "b1d697abad893818010f4aa0b40ea6a4e1f6086b10eddd15231fd4eb4380c674"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/envelope-ui.webp",
+      "bytes": 23662,
+      "sha256": "8137e6b789cee1cf1fd80a2d90fb35d376a5d5646c2feda80bc18609df3911c6"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/envelope.webp",
+      "bytes": 45640,
+      "sha256": "eaa7a232cc3c1933003af2faeef19b27efa749f3108b943062524d26b588aa66"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/letters-ui.webp",
+      "bytes": 9236,
+      "sha256": "03268ca91cd86869cac11224bd4269578a333fa6717773308e149ebcdd2a65cf"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/letters-wide.webp",
+      "bytes": 106730,
+      "sha256": "a390a23e964025f89f31005429cdde6ad84299107714daa4feab68d8ed08eb4e"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/letters.webp",
+      "bytes": 50264,
+      "sha256": "cbe39cb7504a77415b44b48f16874f63e56f09597ba76f77c498f31ba4d332af"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/lily-ui.webp",
+      "bytes": 9658,
+      "sha256": "11cd771919dce60186bfe96ac52689ce546fae4764b03b5fd5518f204a09f257"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/lily.webp",
+      "bytes": 34792,
+      "sha256": "dcfc4e28937f0bb4c21819655ddfa67d630bb08b78117f92883d26f0182656c8"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/postcard.webp",
+      "bytes": 36388,
+      "sha256": "bc49a78da8f262ce97a66e1338c5806fa13eaec5d5b28c8bc224a5ae63ab1530"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/tape-ui.webp",
+      "bytes": 4174,
+      "sha256": "b2f7c7122cb0c3c3c6c5e67c4f7c5d2983554e49810ee553a50c02f6292412d1"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/tape.webp",
+      "bytes": 33716,
+      "sha256": "87471eb89b440fd2ae1fa3b92cb31c757f22575950076fd1a7b959c47d33ce39"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/ticket-ui.webp",
+      "bytes": 8662,
+      "sha256": "7533da37ebb4d970019de7b64cdd1d029c847918e9b207cb0b1972c2266d79be"
+    },
+    {
+      "path": "concepts/online-albums/assets/sprites/ticket.webp",
+      "bytes": 52702,
+      "sha256": "0d2837265a4da53b539dcc0931114a3ad7478f444b158c246a845536bcbb35d0"
+    },
+    {
+      "path": "concepts/online-albums/decor-manifest.json",
+      "bytes": 2826,
+      "sha256": "08c7037d589d4565157f75c9beafec87890a1f71b300440c47f9ff2d7471f94f"
+    },
+    {
+      "path": "concepts/online-albums/favicon.svg",
+      "bytes": 260,
+      "sha256": "9d0c5881a850d1355192ac48e4f486402892c996fb9264af95e92af7a550547a"
+    },
+    {
+      "path": "concepts/online-albums/hero-manifest.json",
+      "bytes": 1201,
+      "sha256": "f3d1dc41a2a59405b85f0eee6fdf5941f23758db1a4bd8f2545460448c56a109"
+    },
+    {
+      "path": "concepts/online-albums/hero-moments.js",
+      "bytes": 9951,
+      "sha256": "ce10e96cd9ebabbaba5696c69546666e268c18ad0ada234448f556f535a9aabd"
+    },
+    {
+      "path": "concepts/online-albums/index.html",
+      "bytes": 23035,
+      "sha256": "bd0e67fe75c274df0dfb57752d37070968452189dc1bbc52c665bd1d919baca9"
+    },
+    {
+      "path": "concepts/online-albums/materials-manifest.json",
+      "bytes": 500,
+      "sha256": "9c87bf4ca3e33a9b41d8c74153cb1894ea7144c558cfdda11ed5d3ad45bf7024"
+    },
+    {
+      "path": "concepts/online-albums/media-manifest.json",
+      "bytes": 33309,
+      "sha256": "5623b7a63793ca3e828938b64494cd028286a19c1b59c261d26ee94ef7491e56"
+    },
+    {
+      "path": "concepts/online-albums/prepare_albums.py",
+      "bytes": 3536,
+      "sha256": "f55a0c23c2d6506559e386e4d1008f6685a3c2c6385495b213ad7e6d972fc929"
+    },
+    {
+      "path": "concepts/online-albums/prepare_decor.py",
+      "bytes": 3504,
+      "sha256": "9ad02096bf0fd4f7e9ba84e387e436cb731c7af5f41510eb946d6a6e2706bf2d"
+    },
+    {
+      "path": "concepts/online-albums/prepare_hero.py",
+      "bytes": 1957,
+      "sha256": "7d9059a364409daddff910f64f76b67271e7ea5af02da36ba8c30b5813d0d4ef"
+    },
+    {
+      "path": "concepts/online-albums/prepare_materials.py",
+      "bytes": 1724,
+      "sha256": "705946a75c43b4da3dee6aa4d60be4edcdc55d7dab15045c85540fa807b98e83"
+    },
+    {
+      "path": "concepts/online-albums/prepare_media.py",
+      "bytes": 7773,
+      "sha256": "7f0c880c5c4d7d06ad249be62c99bf1b8a25909a47d573ab3982f68fcc17515e"
+    },
+    {
+      "path": "concepts/online-albums/qa/DRAW-ON-RESULTS-20261129.md",
+      "bytes": 8476,
+      "sha256": "4f94d36aa274c7c1f7c94b56b772b847374798437347d024efc35f892ff389e5"
+    },
+    {
+      "path": "concepts/online-albums/qa/RESULTS-STRICT-HISTORY-20261128.md",
+      "bytes": 15151,
+      "sha256": "cbda734bfe19d3e99a2ac5d8123e4a179d0ef146ad61df6d92d683396ca4699c"
+    },
+    {
+      "path": "concepts/online-albums/qa/RESULTS.md",
+      "bytes": 8774,
+      "sha256": "a2e57e38c92adc277bc962ef6a11272f3f4a6c60728039ca6349218427dbabde"
+    },
+    {
+      "path": "concepts/online-albums/qa/STITCHED-UI-RESULTS-20261129.md",
+      "bytes": 7045,
+      "sha256": "02a40a762055fb228dda78d15c839ddd4798278ce053c7720af383271e06af99"
+    },
+    {
+      "path": "concepts/online-albums/qa/TASTE-STRICT-HISTORY-20261128.md",
+      "bytes": 54521,
+      "sha256": "ee6a296c123617c416f8d2489b4d556d2187818cb131497259e58db7d4e9bee5"
+    },
+    {
+      "path": "concepts/online-albums/qa/TASTE.md",
+      "bytes": 4671,
+      "sha256": "89dad982fcbbdf0c60eaba34703dcb26c1c4ecd57e616f45f7d5d60f9062c3e7"
+    },
+    {
+      "path": "concepts/online-albums/qa/check.mjs",
+      "bytes": 117669,
+      "sha256": "ab2edfb98aff24f9164c97672d2f39339dc7d59c0b33cc23fd78727b789ab129"
+    },
+    {
+      "path": "concepts/online-albums/qa/check_stitched.mjs",
+      "bytes": 12756,
+      "sha256": "b4a4d30a88c94ae189cbe96a078dca17b00076bf4ff4830742beddf9bf097b1c"
+    },
+    {
+      "path": "concepts/online-albums/qa/draw-on-verification-20261129.json",
+      "bytes": 70520,
+      "sha256": "3bf73070f56a25e0f09bcb3288d1cc852877b721adf27aa99eb9d96ed3479cd7"
+    },
+    {
+      "path": "concepts/online-albums/qa/stitched-verification.json",
+      "bytes": 3279,
+      "sha256": "e810adf20c1c41f185a1b309ac115151b83a9b8aa108cf854025e4adf6dfd207"
+    },
+    {
+      "path": "concepts/online-albums/qa/verification.json",
+      "bytes": 46733,
+      "sha256": "c3033ea656de41b81183f2e79fab65e34fdd80a0aa7f75bc2e069d0ffe6e022d"
+    },
+    {
+      "path": "concepts/online-albums/share.jpg",
+      "bytes": 148903,
+      "sha256": "a05193157e0334bea4918502c50a50a7163b70b5ab7ee34592ea584421448a79"
+    },
+    {
+      "path": "concepts/online-albums/stitched-ui.css",
+      "bytes": 15571,
+      "sha256": "5b32985d294b73e49dd01a0620b0f4a7c663a19f9bb06d533d60d819d9e0a0d1"
+    },
+    {
+      "path": "concepts/online-albums/styles.css",
+      "bytes": 31046,
+      "sha256": "6d9f146dcc8d4f09e2a7bccdbc20c51a9e0b25d4f2c05ee7d21bdca25ea00582"
+    },
+    {
+      "path": "research/audit-20261128/PROMPTS.md",
+      "bytes": 5870,
+      "sha256": "77b8ac6ab750a1f6427e4dc9340817a1c64540dd263446584d068136082ded9b"
+    },
+    {
+      "path": "research/audit-20261128/REPORT.md",
+      "bytes": 13984,
+      "sha256": "86b607b42b5eb379c63f6b7bf1f8f27f678fb05220feb4269aa2a119f9d6df0d"
+    }
+  ],
+  "changedDuringCapture": []
+}

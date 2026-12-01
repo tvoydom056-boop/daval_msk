@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-29",
+  "head": "1796039",
+  "before": {
+    "branch": "site/unified-work",
+    "media_files": 1958,
+    "unique_media": 1702,
+    "kinds": {
+      "image": 1683,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "after": {
+    "branch": "site/unified-work",
+    "media_files": 2745,
+    "unique_media": 2489,
+    "kinds": {
+      "image": 2470,
+      "video": 16,
+      "audio": 3
+    },
+    "site_links": 11
+  },
+  "preservedCanonicalPaths": 1702,
+  "missingCanonicalPaths": [],
+  "identicalCanonicalEntries": 1701,
+  "changedCanonicalEntries": [
+    {
+      "path": "concepts/online-albums/styles/assets/book-pages-20261129/originals/sunny-windowsill--05.png",
+      "changes": {
+        "bytes": {
+          "before": 2935923,
+          "after": 2708755
+        }
+      },
+      "previousVersion": {
+        "gitCommit": "e55f502",
+        "bytes": 2935923,
+        "sha256": "d222e2dc2aa8413d8ec70834af780d9ab7c88192c8da97cb3d8637510e0a5915",
+        "scope": "Prior asset version retained in Git; prebuild HTML stores byte length but no SHA"
+      },
+      "currentVersion": {
+        "bytes": 2708755,
+        "sha256": "07a2bf9e42b8f7b136a4f0b2e86f04036fa6227c86645a371b8229a08141dfa8",
+        "gitCommit": "7cfa878"
+      }
+    }
+  ],
+  "addedUniqueCount": 787,
+  "requestedCategory": "Летопись: новые направления",
+  "requestedCategoryCount": 5,
+  "requestedNumbers": [
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "requestedPngShaChecks": [
+    {
+      "number": 66,
+      "path": "output/album-warm/letopis-pinterest-new-2026-11-29/66-family-case.png",
+      "sha256": "d01d6b33400143a7ec30d86cc7d2f0d67b2d7792daaeea418a32cd31b1bd9a53"
+    },
+    {
+      "number": 67,
+      "path": "output/album-warm/letopis-pinterest-new-2026-11-29/67-life-museum.png",
+      "sha256": "7290a6027f7bffe0f8d2653d37f3647dc520e79fb521f92afbc9e225edc3fa99"
+    },
+    {
+      "number": 68,
+      "path": "output/album-warm/letopis-pinterest-new-2026-11-29/68-face-and-margins.png",
+      "sha256": "a876c82b9049834478cd4bb4e984503a480ea5907d713fceaaa660a05938055f"
+    },
+    {
+      "number": 69,
+      "path": "output/album-warm/letopis-pinterest-new-2026-11-29/69-layers-of-time.png",
+      "sha256": "024159e49f7de04e6d76761904d31644d6ca7687b407346eec14b3c6bb5d5855"
+    },
+    {
+      "number": 70,
+      "path": "output/album-warm/letopis-pinterest-new-2026-11-29/70-personal-chronicle.png",
+      "sha256": "fb86b72f270bdbc0524db94ecbf6f76d1b4b24659301bd580b4bff66dca427da"
+    }
+  ],
+  "otherAddedUniqueCount": 782,
+  "otherAdditionGroups": {
+    "concepts/online-albums/styles/assets/book-pages-20261129/originals": 44,
+    "concepts/online-albums/styles/assets/retro-collage-20261129/originals": 9,
+    "archive/source-materials-20261129/album-warm/letopis-paper-50-workspace/concepts/letopis-paper-50/originals": 49,
+    "output/album-warm/five-spread-books-20261129": 18,
+    "output/album-warm/five-spread-books-20261129/prototype": 62,
+    "output/album-warm/five-spread-books-20261129/revisions": 4,
+    "output/album-warm/individual-art-20261129/qa-final/previews": 92,
+    "output/album-warm/letopis-paper-50-2026-11-29": 2,
+    "output/album-warm/previews": 6,
+    "output/album-warm/stitched-ui-2026-11-29/compact-2": 15,
+    "output/album-warm/stitched-ui-2026-11-29/compact-3": 9,
+    "output/album-warm/stitched-ui-2026-11-29/compact-final-5b": 3,
+    "output/album-warm/stitched-ui-2026-11-29/compact-final-current": 1,
+    "output/album-warm/stitched-ui-2026-11-29/compact-final": 8,
+    "output/album-warm/stitched-ui-2026-11-29/qa-1/previews": 81,
+    "output/album-warm/stitched-ui-2026-11-29/qa-final/previews": 81,
+    "output/album-warm/stitched-ui-2026-11-29": 1,
+    "output/album-warm/stitched-ui-2026-11-29/visual-v2": 10,
+    "output/album-warm/stitched": 15,
+    "output/album-warm/style-art-30-2026-11-29/art-review": 7,
+    "output/album-warm/style-atlas-30-2026-11-29/qa-1/previews": 31,
+    "output/album-warm/style-atlas-30-2026-11-29/qa-2/previews": 62,
+    "output/album-warm/style-atlas-30-2026-11-29/qa-3/previews": 51,
+    "output/album-warm/style-atlas-30-2026-11-29/qa-4/previews": 61,
+    "output/album-warm": 1,
+    "output/album-warm/five-spread-books-20261129/contacts": 3,
+    "output/album-warm/individual-art-20261129": 1,
+    "output/album-warm/povod-calm-albums-2026-11-29/qa/drafts": 2,
+    "output/album-warm/povod-time-receipts-2026-11-29/qa/drafts": 2,
+    "output/album-warm/sprite-alpha-qa": 20,
+    "output/album-warm/sprite-expansion-2026-11-29/qa": 23,
+    "output/album-warm/sprite-expansion-2026-11-29/rejected": 6,
+    "output/album-warm/style-atlas-30-2026-11-29": 2
+  },
+  "categoryChanges": {
+    "Летопись: новые направления": {
+      "before": 0,
+      "after": 5
+    },
+    "Медиа сайтов": {
+      "before": 251,
+      "after": 300
+    },
+    "Онлайн-альбомы": {
+      "before": 419,
+      "after": 1072
+    },
+    "Проверочные кадры": {
+      "before": 151,
+      "after": 231
+    }
+  },
+  "limitations": "Catalog metadata comparison; old HTML contains no media SHA. One preexisting asset was updated by parallel work; earlier version verified by byte length and retained Git blob. No generator changes or rebuild in this audit."
+}

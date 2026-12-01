@@ -1,0 +1,216 @@
+{
+  "task": "archive20",
+  "generated": 20,
+  "accepted": 20,
+  "entries": [
+    {
+      "id": "photo-reverse--02",
+      "albumId": "photo-reverse",
+      "page": 2,
+      "accepted": true,
+      "sha256": "bb89df1a9e4d171e38faa4df38f47029253807bb5b497a14db347d608eaf97a8",
+      "bytes": 2922078,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "photo-reverse--03",
+      "albumId": "photo-reverse",
+      "page": 3,
+      "accepted": true,
+      "sha256": "f9bd240ea7ae5becaf80866f84e8b4033c450001ebca024b75c641f9f2907845",
+      "bytes": 3255982,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "photo-reverse--04",
+      "albumId": "photo-reverse",
+      "page": 4,
+      "accepted": true,
+      "sha256": "8a50c350dc6ad95f491ad713b9386be59b90c1f5a8e47943d4fff31a2996fedd",
+      "bytes": 3066285,
+      "actualScenes": 1,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "photo-reverse--05",
+      "albumId": "photo-reverse",
+      "page": 5,
+      "accepted": true,
+      "sha256": "d7465d4ce871ae6bddc24153dc8c804b832e040474edcc7a63fc93eeb0255510",
+      "bytes": 2865100,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "letter-between-years--02",
+      "albumId": "letter-between-years",
+      "page": 2,
+      "accepted": true,
+      "sha256": "ede4275d74a96fa2f6f5a1ac3080bff5acc6d5dbe2e758c9a02162bfa955b347",
+      "bytes": 2964750,
+      "actualScenes": 1,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "letter-between-years--03",
+      "albumId": "letter-between-years",
+      "page": 3,
+      "accepted": true,
+      "sha256": "b899a038fc96c972a72ff3e4837cfd69bf04118421576dd5ece83c3aa3b6a55a",
+      "bytes": 3013099,
+      "actualScenes": 3,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "letter-between-years--04",
+      "albumId": "letter-between-years",
+      "page": 4,
+      "accepted": true,
+      "sha256": "1a68168fbb0948948a4d9fca5021eb396f55752df1285aac07f2ef183fb06e24",
+      "bytes": 3003962,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "letter-between-years--05",
+      "albumId": "letter-between-years",
+      "page": 5,
+      "accepted": true,
+      "sha256": "fc9508e01749eb935484c23d3ea1e67235829462230f1316981d089695aea34c",
+      "bytes": 3016478,
+      "actualScenes": 1,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "inventory-of-precious--02",
+      "albumId": "inventory-of-precious",
+      "page": 2,
+      "accepted": true,
+      "sha256": "15c898f1d13078d7e8788273406553802fea22928c1b70288ecdd704ee30f6d7",
+      "bytes": 3346471,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "inventory-of-precious--03",
+      "albumId": "inventory-of-precious",
+      "page": 3,
+      "accepted": true,
+      "sha256": "848a792d99f4ef4e00e1867571223a7921db6c8d21f8066a4c34b3d7706f5aaa",
+      "bytes": 3342026,
+      "actualScenes": 1,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "inventory-of-precious--04",
+      "albumId": "inventory-of-precious",
+      "page": 4,
+      "accepted": true,
+      "sha256": "6bf2306021667bc222ff99465991f55427b2e3853e8539ae7e9d52f2713aff7c",
+      "bytes": 3228145,
+      "actualScenes": 3,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "inventory-of-precious--05",
+      "albumId": "inventory-of-precious",
+      "page": 5,
+      "accepted": true,
+      "sha256": "9d7766f26ef6bb9002c2d43664fca9ada26ecd647588867ef6a8d283ce5d1bc9",
+      "bytes": 3424353,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "dark-velvet--02",
+      "albumId": "dark-velvet",
+      "page": 2,
+      "accepted": true,
+      "sha256": "1be03aff45153b8ba32881583f5276569f97b95dfb1b42192d37850f9cad56a8",
+      "bytes": 2869912,
+      "actualScenes": 1,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "dark-velvet--03",
+      "albumId": "dark-velvet",
+      "page": 3,
+      "accepted": true,
+      "sha256": "adf55c2ae218b4f7bee1a75d4bfe7fb50718e7a629a717240eb1f9204492ad90",
+      "bytes": 2821128,
+      "actualScenes": 3,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "dark-velvet--04",
+      "albumId": "dark-velvet",
+      "page": 4,
+      "accepted": true,
+      "sha256": "1beec2c25e44c6af9b0b340cdfd06c7ae7846a32b9f7c2c9d136a4c1541d1222",
+      "bytes": 2868479,
+      "actualScenes": 1,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "dark-velvet--05",
+      "albumId": "dark-velvet",
+      "page": 5,
+      "accepted": true,
+      "sha256": "8707ce07443f239078d45b0e6889808c3609946aed6bd26d8460d556a91be38a",
+      "bytes": 2866076,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "family-date-ribbon--02",
+      "albumId": "family-date-ribbon",
+      "page": 2,
+      "accepted": true,
+      "sha256": "7547e1356c509ceb92fac64606e1738a994bf9d0712fe731156faf8e285cc703",
+      "bytes": 3148508,
+      "actualScenes": 3,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "family-date-ribbon--03",
+      "albumId": "family-date-ribbon",
+      "page": 3,
+      "accepted": true,
+      "sha256": "fd375a5befd12606ef77b4f318106589c5a52fdbbbd3e30d2b398857fdae03b3",
+      "bytes": 3083323,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "family-date-ribbon--04",
+      "albumId": "family-date-ribbon",
+      "page": 4,
+      "accepted": true,
+      "sha256": "1646767fff4dd37adf33943a06ea7b6d8a65508c7b2999f5a14a4b8b6a63c71b",
+      "bytes": 3151349,
+      "actualScenes": 4,
+      "review": "No critical defect observed in individual full-image inspection."
+    },
+    {
+      "id": "family-date-ribbon--05",
+      "albumId": "family-date-ribbon",
+      "page": 5,
+      "accepted": true,
+      "sha256": "889dd818aa470a0c9ba2846daf36b98f5e779b3dfc5892ad1c2442c0d36d2442",
+      "bytes": 3157156,
+      "actualScenes": 2,
+      "review": "No critical defect observed in individual full-image inspection."
+    }
+  ],
+  "checks": {
+    "acceptedPngs": 20,
+    "pngDimensions": "1536x1024",
+    "byteIdenticalToBuiltInOutput": 20,
+    "metadataTitlesAndRelativeReferences": 20,
+    "protectedFirstOriginalsUnchanged": 5,
+    "fivePageContactSheets": 5,
+    "visualReview": "Each output inspected individually; every five-page contact inspected. This is GPT art review, not user approval or browser QA."
+  }
+}

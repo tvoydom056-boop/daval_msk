@@ -1,0 +1,6 @@
+{
+  "prompt": "Use case: precise-object-edit. Edit target is the single attached open flax/denim handmade album spread. Change ONLY the photographic content within the TWO right-hand rectangular prints. Zoom OUT inside each of those two existing print borders enough that the whole girl's hair bun in the upper photograph and the whole older woman's hair in the lower photograph are visible, with 35-45px of natural room/background above their full hair contours within each print. Currently both hair silhouettes are clipped by the print top edge; correct this. Keep their calm closed-mouth expressions, identities, clothing, activity (dumplings above, checking dough below), the two photo borders, positions, dimensions, paper, binding, center fold, entire left kneading-hands photograph and Russian title EXACTLY unchanged. Preserve every other pixel/composition as closely as possible. Same landscape1536x1024. No added words, no extra photos, no change to whole-book silhouette, no smiles with teeth. All people fictional.",
+  "tool": "OpenAI built-in imagegen",
+  "nativeReview": "PASS: both whole hair contours visible, calm expressions, three scenes and book geometry retained",
+  "userApproval": false
+}

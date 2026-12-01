@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-29",
+  "galleryStatus": 200,
+  "inlineJsSyntax": true,
+  "categoryCount": 5,
+  "titles": [
+    "71. Красный каталог",
+    "72. Поля биографии",
+    "73. Семейная экспозиция",
+    "74. Человек и время",
+    "75. Тихая картотека"
+  ],
+  "assets": [
+    {
+      "number": 71,
+      "status": 200,
+      "bytes": 2435199,
+      "hashMatches": true
+    },
+    {
+      "number": 72,
+      "status": 200,
+      "bytes": 2044404,
+      "hashMatches": true
+    },
+    {
+      "number": 73,
+      "status": 200,
+      "bytes": 2383682,
+      "hashMatches": true
+    },
+    {
+      "number": 74,
+      "status": 200,
+      "bytes": 1863286,
+      "hashMatches": true
+    },
+    {
+      "number": 75,
+      "status": 200,
+      "bytes": 2182925,
+      "hashMatches": true
+    }
+  ],
+  "zipStatus": 200,
+  "zipBytes": 10910114,
+  "zipMatchesLocal": true
+}

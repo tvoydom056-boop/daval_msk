@@ -1,4 +1,4 @@
-import { WORLDS, MASCOTS, STYLE_POSTERS, OTHER_OCCASIONS_TEASER, PLANS } from './data.js';
+import { WORLDS, CRAFT_ACCENTS, STYLE_POSTERS, OTHER_OCCASIONS_TEASER, PLANS } from './data.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -7,18 +7,18 @@ const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<':
 const stage = $('#stage');
 const pillsBox = $('#world-pills');
 const modal = $('#poster-modal');
+const lightbox = $('#photo-lightbox');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 const isPreviewShot = new URLSearchParams(location.search).get('preview') === '1';
 const lazyAttr = isPreviewShot ? '' : ' loading="lazy"';
 
 let activeWorldId = WORLDS[0].id;
 let spreadIndex = 0;
-let isTurning = false;
+let activeTurn = null;
 let activeCatalogTab = 'winter';
-let selectedMascotId = MASCOTS[0].id;
+let selectedAccentId = CRAFT_ACCENTS[0].id;
 let lastPosterTrigger = null;
-let revealObserver = null;
+let lastLightboxTrigger = null;
 let touchStartX = 0;
 let touchStartY = 0;
 
@@ -26,11 +26,7 @@ const formDraft = { name: '', contact: '', occasion: 'Новый год', plan: 
 
 const mediaUrl = p => `./media/${p}`;
 const spriteUrl = name => name.endsWith('.svg') ? `./media/sprites/${name}` : `./media/sprites/${name}.webp`;
-const getMascot = () => MASCOTS.find(m => m.id === selectedMascotId) || MASCOTS[0];
-
-if (!isPreviewShot && !reducedMotion.matches) {
-  document.documentElement.classList.add('js-ready');
-}
+const getAccent = () => CRAFT_ACCENTS.find(a => a.id === selectedAccentId) || CRAFT_ACCENTS[0];
 
 function tornSvg(cls) {
   return `<svg class="torn-divider ${cls}" viewBox="0 0 1440 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0,14 L36,6 L74,17 L116,8 L164,19 L212,7 L260,16 L312,9 L364,19 L418,7 L474,17 L530,8 L586,18 L642,6 L700,17 L758,8 L814,19 L872,7 L930,17 L988,8 L1046,18 L1102,7 L1160,17 L1218,8 L1276,18 L1334,7 L1390,16 L1440,10 L1440,28 L0,28 Z"/></svg>`;
@@ -50,46 +46,160 @@ function renderWorldPills() {
   `).join('');
 }
 
+function photoAttrs(img, title, sub, kicker) {
+  return `data-zoom-img="${esc(img)}" data-zoom-title="${esc(title)}" data-zoom-sub="${esc(sub || '')}" data-zoom-kicker="${esc(kicker || 'Кадр из альбома')}"`;
+}
+
 function renderSpreadSlide(sp, idx) {
   const activeCls = idx === 0 ? ' is-active' : '';
   const ariaHidden = idx === 0 ? 'false' : 'true';
-  if (sp.type === 'editorial') {
-    return `<div class="book-slide${activeCls}" data-slide="${idx}" data-paper="${esc(sp.paper || 'cream')}" aria-hidden="${ariaHidden}">
-      <div class="spread-inner spread-editorial">
-        <div class="ed-photo-wrap" data-slot="Разворот ${idx + 1}: главное фото">
-          <img class="deco ed-corner ed-corner-tl" src="${spriteUrl('corner')}" alt="" aria-hidden="true">
-          <img class="deco ed-corner ed-corner-br" src="${spriteUrl('corner')}" alt="" aria-hidden="true">
-          <img src="${mediaUrl(sp.photo)}" alt="${esc(sp.title)}" decoding="async">
+  const paper = esc(sp.paper || 'cream');
+
+  if (sp.type === 'asymmetric') {
+    const f = sp.feature;
+    const [p0, p1] = sp.pair;
+    return `<div class="book-slide${activeCls}" data-slide="${idx}" data-paper="${paper}" aria-hidden="${ariaHidden}">
+      <div class="spread-pages">
+        <div class="page-half page-left" data-paper="${paper}">
+          <div class="s1-left-stack">
+            <div>
+              <p class="spread-kicker">${esc(sp.kicker)}</p>
+              <h3 class="spread-title">${esc(sp.title)}</h3>
+              <p class="spread-lead">${esc(sp.leadNote)}</p>
+            </div>
+            <button type="button" class="album-photo-btn s1-feature-card" ${photoAttrs(f.img, f.title, f.sub, sp.kicker)} data-slot="Разворот ${idx + 1}: главный кадр">
+              <img class="s1-tape" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
+              <div class="photo-img-box"><img src="${mediaUrl(f.img)}" alt="${esc(f.title)}" decoding="async"></div>
+              <div class="kraft-cap"><strong>${esc(f.title)}</strong><span>${esc(f.sub)}</span></div>
+            </button>
+          </div>
         </div>
-        <div class="book-stitches" aria-hidden="true"><span>x</span><span>x</span><span>x</span><span>x</span><span>x</span></div>
-        <div class="ed-right">
-          <p class="spread-kicker">${esc(sp.kicker)}</p>
-          <h3>${esc(sp.title)}</h3>
-          <p>${esc(sp.text)}</p>
-          <div class="ed-bottom">
-            <div class="ed-sticky"><p>${esc(sp.note)}</p></div>
-            <figure class="ed-mini" data-slot="Разворот ${idx + 1}: мини-снимок">
-              <img src="${mediaUrl(sp.mini)}" alt="${esc(sp.miniCaption)}" decoding="async">
-              <figcaption>${esc(sp.miniCaption)}</figcaption>
-            </figure>
+        <div class="page-half page-right" data-paper="${paper}">
+          <div class="s1-right-stack">
+            <button type="button" class="album-photo-btn s1-pair-top" ${photoAttrs(p0.img, p0.title, p0.sub, sp.kicker)} data-slot="Разворот ${idx + 1}: верхний кадр">
+              <img class="s1-tape" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
+              <div class="photo-img-box"><img src="${mediaUrl(p0.img)}" alt="${esc(p0.title)}" decoding="async"></div>
+              <div class="kraft-cap"><strong>${esc(p0.title)}</strong><span>${esc(p0.sub)}</span></div>
+            </button>
+            <button type="button" class="album-photo-btn s1-pair-bottom" ${photoAttrs(p1.img, p1.title, p1.sub, sp.kicker)} data-slot="Разворот ${idx + 1}: нижний кадр">
+              <img class="ed-corner ed-corner-tl" src="${spriteUrl('corner')}" alt="" aria-hidden="true">
+              <img class="ed-corner ed-corner-br" src="${spriteUrl('corner')}" alt="" aria-hidden="true">
+              <div class="photo-img-box"><img src="${mediaUrl(p1.img)}" alt="${esc(p1.title)}" decoding="async"></div>
+              <div class="kraft-cap"><strong>${esc(p1.title)}</strong><span>${esc(p1.sub)}</span></div>
+            </button>
           </div>
         </div>
       </div>
     </div>`;
   }
 
-  return `<div class="book-slide${activeCls}" data-slide="${idx}" data-paper="${esc(sp.paper || 'cream')}" aria-hidden="${ariaHidden}">
-    <div class="spread-inner">
-      <div class="spread-trio-head">
-        <p class="spread-kicker">${esc(sp.kicker)}</p>
-        <h3>${esc(sp.title)}</h3>
+  if (sp.type === 'editorial') {
+    return `<div class="book-slide${activeCls}" data-slide="${idx}" data-paper="${paper}" aria-hidden="${ariaHidden}">
+      <div class="spread-pages">
+        <div class="page-half page-left" data-paper="${paper}">
+          <button type="button" class="album-photo-btn s2-photo-card" ${photoAttrs(sp.photo, sp.title, sp.photoDate, sp.kicker)} data-slot="Разворот ${idx + 1}: портрет">
+            <img class="ed-corner ed-corner-tl" src="${spriteUrl('corner')}" alt="" aria-hidden="true">
+            <img class="ed-corner ed-corner-tr" src="${spriteUrl('corner')}" alt="" aria-hidden="true">
+            <img class="ed-corner ed-corner-bl" src="${spriteUrl('corner')}" alt="" aria-hidden="true">
+            <img class="ed-corner ed-corner-br" src="${spriteUrl('corner')}" alt="" aria-hidden="true">
+            <div class="photo-img-box"><img src="${mediaUrl(sp.photo)}" alt="${esc(sp.title)}" decoding="async"></div>
+            <p class="s2-date-cap">${esc(sp.photoDate)}</p>
+          </button>
+        </div>
+        <div class="page-half page-right" data-paper="${paper}">
+          <div class="s2-right-stack">
+            <div>
+              <p class="spread-kicker">${esc(sp.kicker)}</p>
+              <h3 class="spread-title">${esc(sp.title)}</h3>
+              <p class="spread-lead">${esc(sp.text)}</p>
+            </div>
+            <div class="s2-bottom-row">
+              <button type="button" class="vellum-card" data-vellum-toggle aria-expanded="false">
+                <img class="vellum-clip" src="${spriteUrl('paperclip')}" alt="" aria-hidden="true">
+                <span class="vellum-label">${esc(sp.vellumTitle)}</span>
+                <span class="vellum-secret">${esc(sp.note)}</span>
+                <span class="vellum-hint">${esc(sp.vellumHint)}</span>
+              </button>
+              <button type="button" class="album-photo-btn ed-mini-btn" ${photoAttrs(sp.mini, sp.miniCaption, sp.kicker, sp.kicker)} data-slot="Разворот ${idx + 1}: мини-снимок">
+                <div class="photo-img-box"><img src="${mediaUrl(sp.mini)}" alt="${esc(sp.miniCaption)}" decoding="async"></div>
+                <span>${esc(sp.miniCaption)}</span>
+              </button>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="spread-trio-grid">
-        ${sp.cards.map((c, ci) => `<figure class="scrap-card t${ci}" data-slot="Разворот ${idx + 1}: карточка ${ci + 1}">
-          <img class="scrap-tape" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
-          <div class="scrap-card-img"><img src="${mediaUrl(c.img)}" alt="${esc(c.title)}" decoding="async"></div>
-          <figcaption><strong>${esc(c.title)}</strong><span>${esc(c.sub)}</span></figcaption>
-        </figure>`).join('')}
+    </div>`;
+  }
+
+  if (sp.type === 'cinema') {
+    const m = sp.mainPhoto;
+    return `<div class="book-slide${activeCls}" data-slide="${idx}" data-paper="${paper}" aria-hidden="${ariaHidden}">
+      <div class="spread-pages">
+        <div class="page-half page-left" data-paper="${paper}">
+          <div class="s3-left-stack">
+            <p class="spread-kicker">${esc(sp.kicker)}</p>
+            <div class="velvet-kraft-banner"><h3>${esc(sp.title)}</h3></div>
+            <p class="spread-lead">${esc(sp.text)}</p>
+            <button type="button" class="album-photo-btn velvet-main-card" ${photoAttrs(m.img, m.title, m.sub, sp.kicker)} data-slot="Разворот ${idx + 1}: кадр на бархате">
+              <div class="photo-img-box"><img src="${mediaUrl(m.img)}" alt="${esc(m.title)}" decoding="async"></div>
+              <div class="kraft-cap"><strong>${esc(m.title)}</strong><span>${esc(m.sub)}</span></div>
+            </button>
+          </div>
+        </div>
+        <div class="page-half page-right" data-paper="${paper}">
+          <div class="cinema-stage">
+            <div class="cinema-amber-glow" aria-hidden="true"></div>
+            <div class="filmstrip-track" data-slot="Разворот ${idx + 1}: 35-мм фотоплёнка">
+              <img class="s1-tape" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
+              <span class="film-top-label">${esc(sp.filmLabel)}</span>
+              ${sp.filmFrames.map(fr => `<button type="button" class="album-photo-btn film-frame-btn" ${photoAttrs(fr.img, fr.title, fr.sub, sp.filmLabel)}>
+                <div class="photo-img-box"><img src="${mediaUrl(fr.img)}" alt="${esc(fr.title)}" decoding="async"></div>
+                <span class="film-frame-cap">${esc(fr.title)}</span>
+              </button>`).join('')}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>`;
+  }
+
+  // Spread 4: letter-spread (archival parchment with interactive pull-out wish envelope)
+  const mp = sp.morningPhoto;
+  return `<div class="book-slide${activeCls}" data-slide="${idx}" data-paper="${paper}" aria-hidden="${ariaHidden}">
+    <div class="spread-pages">
+      <div class="page-half page-left" data-paper="${paper}">
+        <div class="s4-left-stack">
+          <div>
+            <p class="spread-kicker">${esc(sp.kicker)}</p>
+            <h3 class="spread-title">${esc(sp.title)}</h3>
+          </div>
+          <div class="spread-mini-env" data-mini-env>
+            <div class="mini-wish-card">
+              <p class="mini-wish-text">${esc(sp.wishCard)}</p>
+              <p class="mini-wish-sign">${esc(sp.wishSign)}</p>
+              <a href="#order" class="mini-wish-cta">Сделать такой же из ваших фото</a>
+            </div>
+            <button type="button" class="mini-env-pocket" data-mini-env-toggle aria-expanded="false">
+              <img class="mini-env-seal" src="${spriteUrl('wax-seal')}" alt="" aria-hidden="true">
+              <strong>${esc(sp.envelopeTitle)}</strong>
+              <span>${esc(sp.envelopeHint)}</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="page-half page-right" data-paper="${paper}">
+        <div class="s4-right-stack">
+          <img class="s4-stamp" src="${spriteUrl('ny-postmark-2027.svg')}" alt="" aria-hidden="true">
+          <button type="button" class="album-photo-btn s4-morning-card" ${photoAttrs(mp.img, mp.title, mp.sub, sp.kicker)} data-slot="Разворот ${idx + 1}: утренний кадр">
+            <img class="s1-tape" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
+            <div class="photo-img-box"><img src="${mediaUrl(mp.img)}" alt="${esc(mp.title)}" decoding="async"></div>
+            <div class="kraft-cap"><strong>${esc(mp.title)}</strong><span>${esc(mp.sub)}</span></div>
+          </button>
+          <div class="s4-wishes-box">
+            <h4>${esc(sp.wishesHeading)}</h4>
+            <ul>${sp.wishes.map(item => `<li>${esc(item)}</li>`).join('')}</ul>
+          </div>
+        </div>
       </div>
     </div>
   </div>`;
@@ -129,51 +239,31 @@ function updateCatalogGrid(tab) {
   });
 }
 
-function updateMascotEverywhere(mascotId) {
-  selectedMascotId = mascotId;
-  const m = getMascot();
-  $$('[data-mascot-pick]', stage).forEach(btn => {
-    const active = btn.dataset.mascotPick === m.id;
+function updateAccentEverywhere(accentId) {
+  selectedAccentId = accentId;
+  const acc = getAccent();
+  $$('[data-accent-pick]', stage).forEach(btn => {
+    const active = btn.dataset.accentPick === acc.id;
     btn.classList.toggle('is-active', active);
     btn.setAttribute('aria-pressed', String(active));
   });
 
-  const heroWrap = $('#hero-mascot-wrap');
-  const heroImg = $('#hero-mascot-img');
-  const postImg = $('#postcard-mascot-img');
-
-  if (heroWrap && heroImg) {
-    heroWrap.classList.add('is-swapping');
+  const heroEmblem = $('#hero-accent-img');
+  const postEmblem = $('#postcard-accent-img');
+  if (heroEmblem) {
+    heroEmblem.classList.add('is-swapping');
     setTimeout(() => {
-      heroImg.src = spriteUrl(m.sprite);
-      heroImg.alt = m.alt;
-      heroWrap.classList.remove('is-swapping');
-    }, reducedMotion.matches ? 0 : 120);
+      heroEmblem.src = spriteUrl(acc.sprite);
+      heroEmblem.alt = acc.alt;
+      heroEmblem.classList.remove('is-swapping');
+    }, reducedMotion.matches ? 0 : 110);
   }
-  if (postImg) {
-    postImg.src = spriteUrl(m.sprite);
-    postImg.alt = m.alt;
+  if (postEmblem) {
+    postEmblem.src = spriteUrl(acc.sprite);
+    postEmblem.alt = acc.alt;
   }
-  const activeLabel = $('#mascot-active-label');
-  if (activeLabel) activeLabel.textContent = m.label;
-}
-
-function setupRevealObserver() {
-  if (revealObserver) revealObserver.disconnect();
-  if (isPreviewShot || reducedMotion.matches || !('IntersectionObserver' in window)) {
-    $$('[data-reveal]', stage).forEach(el => el.classList.add('is-visible'));
-    return;
-  }
-  revealObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, { rootMargin: '0px 0px 80px 0px', threshold: 0.01 });
-
-  $$('[data-reveal]', stage).forEach(el => revealObserver.observe(el));
+  const activeLabel = $('#accent-active-label');
+  if (activeLabel) activeLabel.textContent = acc.label;
 }
 
 function saveFormDraft() {
@@ -185,59 +275,45 @@ function saveFormDraft() {
 }
 
 function renderWorld(worldId) {
+  if (activeTurn) { activeTurn.cancel(); activeTurn = null; }
   saveFormDraft();
   const w = WORLDS.find(x => x.id === worldId) || WORLDS[0];
   activeWorldId = w.id;
   spreadIndex = 0;
-  isTurning = false;
 
   document.body.dataset.world = w.id;
   const metaTheme = $('meta[name="theme-color"]');
   if (metaTheme) metaTheme.content = w.themeColor;
   renderWorldPills();
 
-  const hc = w.heroCollage || { scrap: 'ny-kraft-scrap', sprig: 'ny-spruce-sprig', cone: 'ny-pine-cone', bauble: 'ny-bauble.svg' };
-  const mascot = getMascot();
-  const firstPaper = w.spreads[0]?.paper || 'cream';
+  const accent = getAccent();
 
   stage.innerHTML = `
     <section class="craft-hero" id="top">
       ${w.plaid ? '<div class="plaid-ribbon plaid-ribbon-top" aria-hidden="true"></div>' : ''}
       <div class="wrap hero-collage">
         <div class="torn-card-wrap">
-          <img class="deco hero-card-sprig" data-parallax="-0.3" src="${spriteUrl(hc.sprig)}" alt="" aria-hidden="true">
           <div class="torn-hero-card">
             <p class="hero-stamp-line">${esc(w.stamp)}</p>
             <h1>${esc(w.titleLine1)}<br><span>${esc(w.titleLine2)}</span></h1>
             <p class="hero-hand-sub">${esc(w.handSub)}</p>
             <p class="hero-lead">${esc(w.lead)}</p>
             <div class="hero-cta-row">
-              <a href="#album-spread" class="craft-btn">Листать альбом</a>
-              <a href="#order" class="craft-btn craft-btn-paper">Заказать к Новому году</a>
+              <a href="#album-spread" class="craft-btn">Листать ${w.spreads.length} разворота</a>
+              <a href="#order" class="craft-btn craft-btn-paper">Заказать к 31 декабря</a>
             </div>
-            <p class="hero-price-meta">Форматы от <strong>1 990 ₽</strong> · как в этом примере («История») - <strong>4 490 ₽</strong> · готово за 2-4 дня</p>
+            <p class="hero-price-meta">${w.heroMeta}</p>
           </div>
+          <img class="hero-card-emblem" id="hero-accent-img" src="${spriteUrl(accent.sprite)}" alt="${esc(accent.alt)}" decoding="async">
         </div>
 
-        <div class="hero-photo-stage" id="hero-photo-stage">
-          <img class="deco hero-kraft-scrap" data-parallax="-0.25" src="${spriteUrl(hc.scrap)}" alt="" aria-hidden="true">
-          <img class="deco hero-spruce-back" data-parallax="0.35" src="${spriteUrl(hc.sprig)}" alt="" aria-hidden="true">
-
-          <div class="hero-main-frame" data-slot="Главное фото обложки: ${esc(w.tab)}">
-            <img class="deco hero-tape-a" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
-            <img class="deco hero-tape-b" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
-            <img src="${mediaUrl(w.heroPhoto)}" alt="${esc(w.heroPhotoAlt)}" fetchpriority="high" decoding="async">
-            ${hc.bauble ? `<img class="deco hero-bauble" src="${spriteUrl(hc.bauble)}" alt="" aria-hidden="true">` : `<img class="deco hero-bauble" src="${spriteUrl(w.sprites.hero)}" alt="" aria-hidden="true">`}
-
-            <figure class="hero-mini-pin" data-parallax="0.22" data-slot="Дополнительное фото на обложке">
-              <img class="hero-mini-tape" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
-              <img src="${mediaUrl(w.heroMini)}" alt="${esc(w.heroMiniCaption)}" decoding="async">
-              <figcaption>${esc(w.heroMiniCaption)}</figcaption>
-            </figure>
-
-            <img class="deco hero-cone" data-parallax="0.4" src="${spriteUrl(hc.cone)}" alt="" aria-hidden="true">
-            <div class="hero-mascot-wrap" id="hero-mascot-wrap" data-parallax="0.5">
-              <img class="hero-mascot-img" id="hero-mascot-img" src="${spriteUrl(mascot.sprite)}" alt="${esc(mascot.alt)}" decoding="async">
+        <div class="hero-photo-stage">
+          <img class="hero-kraft-scrap" src="${spriteUrl('ny-kraft-scrap')}" alt="" aria-hidden="true">
+          <div class="hero-deckled-wrap">
+            <img class="hero-tape-a" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
+            <img class="hero-tape-b" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
+            <div class="hero-deckled-frame" data-slot="Главное фото обложки: ${esc(w.tab)}">
+              <img src="${mediaUrl(w.heroPhoto)}" alt="${esc(w.heroPhotoAlt)}" fetchpriority="high" decoding="async">
             </div>
           </div>
         </div>
@@ -248,19 +324,17 @@ function renderWorld(worldId) {
       <div class="wrap">
         <div class="spread-top-note">
           <h2>Раскрытый альбом-разворот</h2>
-          <span>Листайте 3 живых разворота кнопками, стрелками клавиатуры или свайпом</span>
+          <span>Листайте ${w.spreads.length} разных разворота, нажмите на любой кадр для приближения и вытяните записку в финале</span>
         </div>
         <div class="cloth-book" id="cloth-book" tabindex="0">
-          ${w.isWinter ? `<img class="book-corner-sprig" src="${spriteUrl('ny-spruce-sprig')}" alt="" aria-hidden="true">` : ''}
-          <div class="book-pages" id="book-pages" data-paper="${esc(firstPaper)}">
+          <div class="book-pages" id="book-pages">
             ${w.spreads.map((sp, i) => renderSpreadSlide(sp, i)).join('')}
-            <div class="book-turn-leaf" id="book-turn-leaf" aria-hidden="true"></div>
           </div>
         </div>
         <div class="book-pager">
           <button type="button" class="craft-btn craft-btn-paper" id="book-prev">Назад</button>
-          <div class="pager-tabs" role="tablist" aria-label="Номера разворотов">
-            ${w.spreads.map((_, i) => `<button type="button" role="tab" class="pager-dot${i === 0 ? ' is-active' : ''}" data-go-spread="${i}" aria-selected="${i === 0 ? 'true' : 'false'}">${i + 1}</button>`).join('')}
+          <div class="pager-tabs" role="tablist" aria-label="Развороты альбома">
+            ${w.spreads.map((sp, i) => `<button type="button" role="tab" class="pager-dot${i === 0 ? ' is-active' : ''}" data-go-spread="${i}" aria-selected="${i === 0 ? 'true' : 'false'}">${i + 1}<span> · ${esc(sp.label)}</span></button>`).join('')}
           </div>
           <span class="pager-status" id="pager-status" aria-live="polite">1 / ${w.spreads.length}</span>
           <button type="button" class="craft-btn craft-btn-paper" id="book-next">Дальше</button>
@@ -271,15 +345,12 @@ function renderWorld(worldId) {
     <section class="strip-band" aria-label="Как собирается ваш альбом">
       <div class="wrap">
         <div class="strip-head">
-          <div>
-            <p class="strip-kicker">${esc(w.stripHead?.kicker || 'Как собирается ваш альбом')}</p>
-            <h2>${esc(w.stripHead?.title || 'Живые детали вместо шаблонов')}</h2>
-          </div>
+          <p class="strip-kicker">${esc(w.stripHead?.kicker || 'Как собирается ваш альбом')}</p>
+          <h2>${esc(w.stripHead?.title || 'Живые детали вместо шаблонов')}</h2>
         </div>
         <div class="strip-grid">
-          ${w.strip.map((item, i) => `<figure class="strip-frame s${i}" data-reveal data-slot="Кадр ленты ${i + 1}">
+          ${w.strip.map((item, i) => `<figure class="strip-frame s${i}" data-slot="Кадр ленты ${i + 1}">
             <img class="strip-tape" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
-            ${item.deco ? `<img class="strip-deco" src="${spriteUrl(item.deco)}" alt="" aria-hidden="true">` : ''}
             <div class="strip-photo-box">
               <img src="${mediaUrl(item.img)}" alt="${esc(item.label)}"${lazyAttr} decoding="async">
             </div>
@@ -296,24 +367,17 @@ function renderWorld(worldId) {
     <section class="pockets-section" id="pockets">
       ${tornSvg('torn-top')}
       <div class="wrap">
-        <div class="pockets-header-row">
-          <div class="pockets-head">
-            <h2>${esc(w.pocketsTitle)}</h2>
-            <p>${esc(w.pocketsSub)}</p>
-          </div>
-          <div class="pockets-vignette" aria-hidden="true">
-            <img class="vig-spruce" src="${spriteUrl('ny-spruce-sprig')}" alt="">
-            <img class="vig-film" src="${spriteUrl('ny-filmstrip')}" alt="">
-            <img class="vig-cassette" src="${spriteUrl('ny-cassette')}" alt="">
-            <img class="vig-cone" src="${spriteUrl('ny-pine-cone')}" alt="">
-          </div>
+        <div class="pockets-head">
+          <h2>${esc(w.pocketsTitle)}</h2>
+          <p>${esc(w.pocketsSub)}</p>
         </div>
 
         <div class="pockets-layout">
           <div class="pockets-grid">
-            ${w.pockets.map((p, i) => `<button type="button" class="pocket-card" data-pocket="${i}" data-reveal aria-expanded="false">
+            ${w.pockets.map((p, i) => `<button type="button" class="pocket-card" data-pocket="${i}" aria-expanded="false">
               <div class="pocket-photo" data-slot="Кармашек ${i + 1}: ${esc(p.tag)}">
-                ${p.sticker ? `<img class="pocket-sticker" src="${spriteUrl(p.sticker)}" alt="" aria-hidden="true">` : ''}
+                <img class="pocket-clip" src="${spriteUrl('paperclip')}" alt="" aria-hidden="true">
+                ${p.dateBadge ? `<span class="pocket-date">${esc(p.dateBadge)}</span>` : ''}
                 <img src="${mediaUrl(p.img)}" alt="${esc(p.tag)}"${lazyAttr} decoding="async">
               </div>
               <div class="pocket-pouch">
@@ -326,7 +390,7 @@ function renderWorld(worldId) {
             </button>`).join('')}
           </div>
 
-          <aside class="craft-receipt" data-reveal aria-label="Чек тёплых мелочей">
+          <aside class="craft-receipt" aria-label="Чек тёплых мелочей">
             <img class="receipt-tape" src="${spriteUrl('tape')}" alt="" aria-hidden="true">
             <img class="receipt-stamp" src="${spriteUrl('ny-postmark-2027.svg')}" alt="" aria-hidden="true">
             <div class="receipt-head"><strong>${esc(w.receipt.shop)}</strong><span>${esc(w.receipt.date)}</span></div>
@@ -349,8 +413,10 @@ function renderWorld(worldId) {
               <h2>${esc(w.envelope.heading)}</h2>
               <p class="env-closed-msg">${esc(w.envelope.to)} · нажмите на кнопку, чтобы снять сургучную печать и развернуть рукописное письмо.</p>
               <div class="env-letter-reveal">
-                <p class="env-letter-text">${esc(w.envelope.letter)}</p>
-                <p class="env-letter-sign">${esc(w.envelope.sign)}</p>
+                <div class="env-letter-inner">
+                  <p class="env-letter-text">${esc(w.envelope.letter)}</p>
+                  <p class="env-letter-sign">${esc(w.envelope.sign)}</p>
+                </div>
               </div>
               <div class="env-seal-row">
                 <img class="env-wax-sprite" src="${spriteUrl('wax-seal')}" alt="" aria-hidden="true">
@@ -365,7 +431,6 @@ function renderWorld(worldId) {
               <span class="env-voice-badge">Запись ${esc(w.envelope.voiceDur)}</span>
               <p class="env-voice-honest">Демо-макет: в готовом альбоме здесь звучит живой голос близких. В демонстрации звук отключён.</p>
             </div>
-            ${w.isWinter ? `<img class="env-corner-sprig" src="${spriteUrl('ny-spruce-sprig')}" alt="" aria-hidden="true">` : ''}
           </div>
         </div>
       </div>
@@ -390,19 +455,19 @@ function renderWorld(worldId) {
           ${renderPosterCards(activeCatalogTab)}
         </div>
 
-        <div class="mascot-tray" id="mascot-picker">
-          <div class="mascot-tray-head">
+        <div class="accent-tray" id="accent-picker">
+          <div class="accent-tray-head">
             <div>
-              <p class="section-eyebrow">Детали и персонажи · меняется прямо на странице</p>
-              <h3>Выберите зимний акцент для обложки и открытки</h3>
+              <p class="section-eyebrow">Бумага и акцент · меняется прямо на странице</p>
+              <h3>Выберите сдержанный акцент для переплёта и открытки</h3>
             </div>
-            <p>Сейчас на обложке и открытке заказа: <strong id="mascot-active-label">${esc(mascot.label)}</strong>. Можно добавить уютного мишку или котика, ретро-кассету или оставить только хвою без зверушек.</p>
+            <p>Сейчас выбран: <strong id="accent-active-label">${esc(accent.label)}</strong>. Декор ложится только на уголок карточки и открытки, никогда не закрывая лица на ваших фотографиях.</p>
           </div>
-          <div class="mascot-grid" role="group" aria-label="Выбор зимнего персонажа или декора">
-            ${MASCOTS.map(m => `<button type="button" class="mascot-card${m.id === selectedMascotId ? ' is-active' : ''}" data-mascot-pick="${esc(m.id)}" aria-pressed="${m.id === selectedMascotId}">
-              <span class="mascot-thumb"><img src="${spriteUrl(m.sprite)}" alt="${esc(m.alt)}"${lazyAttr} decoding="async"></span>
-              <strong>${esc(m.label)}</strong>
-              <span>${esc(m.note)}</span>
+          <div class="accent-grid" role="group" aria-label="Выбор бумажного акцента">
+            ${CRAFT_ACCENTS.map(a => `<button type="button" class="accent-card${a.id === selectedAccentId ? ' is-active' : ''}" data-accent-pick="${esc(a.id)}" aria-pressed="${a.id === selectedAccentId}">
+              <span class="accent-thumb"><img src="${spriteUrl(a.sprite)}" alt="${esc(a.alt)}"${lazyAttr} decoding="async"></span>
+              <strong>${esc(a.label)}</strong>
+              <span>${esc(a.note)}</span>
             </button>`).join('')}
           </div>
         </div>
@@ -420,7 +485,6 @@ function renderWorld(worldId) {
         <div class="plans-row">
           ${PLANS.map(pl => `<article class="folder-plan${pl.main ? ' is-main' : ''}">
             <span class="folder-tab">${esc(pl.tabLabel)}</span>
-            ${pl.main ? `<img class="folder-sprig" src="${spriteUrl('ny-spruce-sprig')}" alt="" aria-hidden="true">` : ''}
             ${pl.badge ? `<span class="folder-badge">${esc(pl.badge)}</span>` : ''}
             <h3>${esc(pl.name)}</h3>
             <p class="folder-price">${esc(pl.price)}</p>
@@ -435,8 +499,7 @@ function renderWorld(worldId) {
 
         <div class="postcard-form-box">
           <img class="postcard-garland" src="${spriteUrl('ny-pine-garland')}" alt="" aria-hidden="true">
-          <img class="postcard-bauble" src="${spriteUrl('ny-bauble.svg')}" alt="" aria-hidden="true">
-          <img class="postcard-mascot" id="postcard-mascot-img" src="${spriteUrl(mascot.sprite)}" alt="${esc(mascot.alt)}"${lazyAttr} decoding="async">
+          <img class="postcard-emblem" id="postcard-accent-img" src="${spriteUrl(accent.sprite)}" alt="${esc(accent.alt)}"${lazyAttr} decoding="async">
 
           <div class="postcard-inner">
             <img class="postcard-postmark" src="${spriteUrl('ny-postmark-2027.svg')}" alt="" aria-hidden="true">
@@ -444,11 +507,11 @@ function renderWorld(worldId) {
             <div class="postcard-left">
               <p class="section-eyebrow">Новогодняя почтовая карточка</p>
               <h2>Соберём ваш альбом за 2-4 дня</h2>
-              <p>Выберите формат, оставьте контакт и пару слов о близких. В готовый бриф для Telegram автоматически подставятся ваш стиль и выбранный декор.</p>
+              <p>Выберите формат, оставьте контакт и пару слов о близких. В готовый бриф для Telegram автоматически подставятся выбранный стиль и акцент оформления.</p>
               <p class="deadline-note">Чтобы спокойно успеть к 31 декабря без спешки, лучше написать до 26-27 декабря. Если нужно срочно - соберём за сутки (+1 000 ₽).</p>
               <ol class="mini-steps">
                 <li><strong>01</strong> Присылаете фото и 5-10 тёплых фактов в Telegram (можно голосом).</li>
-                <li><strong>02</strong> Оформляем развороты, конверт и чек и присылаем закрытую ссылку на проверку.</li>
+                <li><strong>02</strong> Оформляем 4 разворота, конверт и чек и присылаем закрытую ссылку на проверку.</li>
                 <li><strong>03</strong> Дарите ссылкой под бой курантов или с печатной открыткой с QR-кодом под ёлку.</li>
               </ol>
               <ul class="trust-bullets">
@@ -480,7 +543,7 @@ function renderWorld(worldId) {
                 </select>
               </label>
               <label class="form-wide" for="f-date">Дата праздника (необязательно)<input id="f-date" name="date" maxlength="60" placeholder="Например, 31 декабря или 1 января"></label>
-              <label class="form-wide" for="f-about">Кому подарок и какой стиль понравился<textarea id="f-about" name="about" maxlength="600" placeholder="Например: новогодний семейный альбом в стиле «Самое тёплое - рядом», около 25 фото, мишка на обложке и письмо"></textarea></label>
+              <label class="form-wide" for="f-about">Кому подарок и какой стиль понравился<textarea id="f-about" name="about" maxlength="600" placeholder="Например: новогодний семейный альбом в стиле «Самое тёплое - рядом», около 25 фото и голосовое письмо"></textarea></label>
               <p class="form-demo-note form-wide">Это демонстрационный сайт: форма проверяет поля локально и ничего не отправляет на сервер. Нажмите «Скопировать бриф для Telegram», чтобы передать заявку вручную.</p>
               <button type="button" class="craft-btn" id="copy-brief">Скопировать бриф для Telegram</button>
               <button type="submit" class="craft-btn craft-btn-ghost">Проверить поля</button>
@@ -520,7 +583,7 @@ function renderWorld(worldId) {
     </footer>
   `;
 
-  // Restore draft values + sync occasion with active world if untouched
+  // Restore draft values + sync occasion
   const form = $('#order-form');
   form.elements.name.value = formDraft.name;
   form.elements.contact.value = formDraft.contact;
@@ -533,62 +596,141 @@ function renderWorld(worldId) {
     : 'Новый год';
   form.elements.occasion.value = formDraft.occasion || defaultOcc;
   syncWeddingPlans();
-  setupRevealObserver();
   bindBookTouchSwipe();
 }
 
+/* Clone a page half cleanly without duplicate IDs or interactive tab stops */
+function clonePageHalf(pageEl) {
+  const copy = pageEl.cloneNode(true);
+  copy.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
+  copy.querySelectorAll('a, button').forEach(n => n.setAttribute('tabindex', '-1'));
+  return copy;
+}
+
+/* True Double-Sided WAAPI 3D Page-Turn Engine (interruptible, zero flash, zero height jump) */
 function goSpread(nextIdx, dir = 1) {
   const slides = $$('[data-slide]', stage);
   const pages = $('#book-pages');
-  const leaf = $('#book-turn-leaf');
-  if (!slides.length || isTurning) return;
+  if (!slides.length || !pages) return;
 
   const target = (nextIdx + slides.length) % slides.length;
   if (target === spreadIndex) return;
 
+  if (activeTurn) {
+    activeTurn.cancel();
+    activeTurn = null;
+  }
+
   const prevSlide = slides[spreadIndex];
   const nextSlide = slides[target];
-  const nextPaper = nextSlide.dataset.paper || 'cream';
+  const nextDir = dir >= 0;
 
-  const commitSwap = () => {
-    prevSlide.classList.remove('is-active', 'just-turned');
-    prevSlide.setAttribute('aria-hidden', 'true');
+  // Update active state immediately beneath opaque turning scene -> zero flash on cleanup
+  prevSlide.classList.remove('is-active');
+  prevSlide.setAttribute('aria-hidden', 'true');
+  spreadIndex = target;
+  nextSlide.classList.add('is-active');
+  nextSlide.setAttribute('aria-hidden', 'false');
 
-    spreadIndex = target;
-    if (pages) pages.dataset.paper = nextPaper;
+  $$('[data-go-spread]', stage).forEach((d, i) => {
+    const active = i === spreadIndex;
+    d.classList.toggle('is-active', active);
+    d.setAttribute('aria-selected', String(active));
+  });
+  const st = $('#pager-status');
+  if (st) st.textContent = `${spreadIndex + 1} / ${slides.length}`;
 
-    nextSlide.classList.remove('just-turned');
-    void nextSlide.offsetWidth;
-    nextSlide.classList.add('is-active', 'just-turned');
-    nextSlide.setAttribute('aria-hidden', 'false');
-
-    $$('[data-go-spread]', stage).forEach((d, i) => {
-      const active = i === spreadIndex;
-      d.classList.toggle('is-active', active);
-      d.setAttribute('aria-selected', String(active));
-    });
-    const st = $('#pager-status');
-    if (st) st.textContent = `${spreadIndex + 1} / ${slides.length}`;
-  };
-
-  if (reducedMotion.matches || !leaf || window.innerWidth <= 920) {
-    commitSwap();
+  if (reducedMotion.matches || window.innerWidth <= 920 || typeof Element.prototype.animate !== 'function') {
     return;
   }
 
-  isTurning = true;
-  leaf.classList.remove('flip-next', 'flip-prev');
-  void leaf.offsetWidth;
-  leaf.classList.add(dir >= 0 ? 'flip-next' : 'flip-prev');
+  const fromLeft = $('.page-left', prevSlide);
+  const fromRight = $('.page-right', prevSlide);
+  const toLeft = $('.page-left', nextSlide);
+  const toRight = $('.page-right', nextSlide);
+  if (!fromLeft || !fromRight || !toLeft || !toRight) return;
 
-  setTimeout(() => {
-    commitSwap();
-  }, 270);
+  const scene = document.createElement('div');
+  scene.className = 'book-turn-scene';
+  scene.setAttribute('aria-hidden', 'true');
 
-  setTimeout(() => {
-    leaf.classList.remove('flip-next', 'flip-prev');
-    isTurning = false;
-  }, 630);
+  const staticLeft = document.createElement('div');
+  staticLeft.className = 'turn-static-half';
+  staticLeft.dataset.side = 'left';
+  staticLeft.append(clonePageHalf(nextDir ? fromLeft : toLeft));
+
+  const staticRight = document.createElement('div');
+  staticRight.className = 'turn-static-half';
+  staticRight.dataset.side = 'right';
+  staticRight.append(clonePageHalf(nextDir ? toRight : fromRight));
+
+  const castShadow = document.createElement('div');
+  castShadow.className = 'turn-cast-shadow';
+  (nextDir ? staticRight : staticLeft).append(castShadow);
+
+  const leaf = document.createElement('div');
+  leaf.className = 'turn-leaf';
+  leaf.dataset.direction = nextDir ? 'next' : 'prev';
+
+  const front = document.createElement('div');
+  front.className = 'turn-face turn-face-front';
+  front.append(clonePageHalf(nextDir ? fromRight : fromLeft));
+  const frontSheen = document.createElement('div');
+  frontSheen.className = 'turn-sheen';
+  front.append(frontSheen);
+
+  const back = document.createElement('div');
+  back.className = 'turn-face turn-face-back';
+  back.append(clonePageHalf(nextDir ? toLeft : toRight));
+  const backSheen = document.createElement('div');
+  backSheen.className = 'turn-sheen';
+  back.append(backSheen);
+
+  leaf.append(front, back);
+  scene.append(staticLeft, staticRight, leaf);
+  pages.append(scene);
+
+  const duration = 750;
+  const easing = 'cubic-bezier(0.42, 0.04, 0.24, 1)';
+  const endAngle = nextDir ? -180 : 180;
+
+  const animLeaf = leaf.animate([
+    { transform: 'translateZ(1px) rotateY(0deg)' },
+    { transform: `translateZ(1px) rotateY(${endAngle}deg)` }
+  ], { duration, easing, fill: 'both' });
+
+  const animShadow = castShadow.animate([
+    { opacity: 0.26 },
+    { opacity: 0.32, offset: 0.42 },
+    { opacity: 0 }
+  ], { duration, easing, fill: 'both' });
+
+  const animFrontSheen = frontSheen.animate([
+    { opacity: 0 },
+    { opacity: 0.55, offset: 0.48 },
+    { opacity: 0 }
+  ], { duration, easing, fill: 'both' });
+
+  const animBackSheen = backSheen.animate([
+    { opacity: 0 },
+    { opacity: 0.55, offset: 0.52 },
+    { opacity: 0 }
+  ], { duration, easing, fill: 'both' });
+
+  const cleanup = () => {
+    scene.remove();
+    if (activeTurn?.scene === scene) activeTurn = null;
+  };
+
+  activeTurn = {
+    scene,
+    cancel() {
+      [animLeaf, animShadow, animFrontSheen, animBackSheen].forEach(a => a.cancel());
+      cleanup();
+    }
+  };
+
+  animLeaf.finished.then(cleanup, () => {});
 }
 
 function bindBookTouchSwipe() {
@@ -641,56 +783,27 @@ function closePosterModal() {
   lastPosterTrigger = null;
 }
 
+function openLightbox(btn) {
+  if (!lightbox) return;
+  lastLightboxTrigger = btn;
+  $('#lightbox-kicker').textContent = btn.dataset.zoomKicker || 'Кадр из альбома';
+  $('#lightbox-title').textContent = btn.dataset.zoomTitle || '';
+  $('#lightbox-sub').textContent = btn.dataset.zoomSub || '';
+  $('#lightbox-frame').innerHTML = `<img src="${mediaUrl(btn.dataset.zoomImg)}" alt="${esc(btn.dataset.zoomTitle || '')}">`;
+  lightbox.showModal();
+  $('#lightbox-close').focus();
+}
+
+function closeLightbox() {
+  if (lightbox?.open) lightbox.close();
+  if (lastLightboxTrigger && document.contains(lastLightboxTrigger)) lastLightboxTrigger.focus();
+  lastLightboxTrigger = null;
+}
+
 function closeNav() {
   $('#nav-toggle').setAttribute('aria-expanded', 'false');
   $('#top-nav').classList.remove('is-open');
 }
-
-/* Lightweight rAF Hero Parallax + Delegated 3D Scrap-Card Tilt (desktop fine pointer only) */
-let parallaxRaf = 0;
-let lastPointerEvent = null;
-
-function applyHeroParallax() {
-  parallaxRaf = 0;
-  if (!lastPointerEvent || reducedMotion.matches || !finePointer.matches) return;
-  const hero = $('.craft-hero', stage);
-  if (!hero) return;
-  const rect = hero.getBoundingClientRect();
-  if (rect.bottom < 0 || rect.top > window.innerHeight) return;
-  const nx = ((lastPointerEvent.clientX - rect.left) / Math.max(1, rect.width) - 0.5) * 2;
-  const ny = ((lastPointerEvent.clientY - rect.top) / Math.max(1, rect.height) - 0.5) * 2;
-  $$('[data-parallax]', hero).forEach(el => {
-    const f = Number(el.dataset.parallax) || 0;
-    el.style.setProperty('--px', `${(nx * f * 14).toFixed(1)}px`);
-    el.style.setProperty('--py', `${(ny * f * 10).toFixed(1)}px`);
-  });
-}
-
-document.addEventListener('pointermove', e => {
-  if (reducedMotion.matches || !finePointer.matches) return;
-
-  if (e.target.closest('.craft-hero')) {
-    lastPointerEvent = e;
-    if (!parallaxRaf) parallaxRaf = requestAnimationFrame(applyHeroParallax);
-  }
-
-  const card = e.target.closest('.scrap-card');
-  if (card) {
-    const r = card.getBoundingClientRect();
-    const px = (e.clientX - r.left) / Math.max(1, r.width) - 0.5;
-    const py = (e.clientY - r.top) / Math.max(1, r.height) - 0.5;
-    card.style.setProperty('--rx', `${(-py * 7).toFixed(2)}deg`);
-    card.style.setProperty('--ry', `${(px * 8).toFixed(2)}deg`);
-  }
-}, { passive: true });
-
-document.addEventListener('pointerout', e => {
-  const card = e.target.closest('.scrap-card');
-  if (card && !card.contains(e.relatedTarget)) {
-    card.style.setProperty('--rx', '0deg');
-    card.style.setProperty('--ry', '0deg');
-  }
-});
 
 document.addEventListener('click', e => {
   if (e.target.closest('#nav-toggle')) {
@@ -721,6 +834,34 @@ document.addEventListener('click', e => {
     return;
   }
 
+  const vellum = e.target.closest('[data-vellum-toggle]');
+  if (vellum) {
+    const lifted = vellum.classList.toggle('is-lifted');
+    vellum.setAttribute('aria-expanded', String(lifted));
+    return;
+  }
+
+  const miniEnvBtn = e.target.closest('[data-mini-env-toggle]');
+  if (miniEnvBtn) {
+    const wrap = miniEnvBtn.closest('[data-mini-env]');
+    if (wrap) {
+      const opening = wrap.classList.toggle('is-open');
+      miniEnvBtn.setAttribute('aria-expanded', String(opening));
+    }
+    return;
+  }
+
+  const zoomBtn = e.target.closest('[data-zoom-img]');
+  if (zoomBtn) {
+    openLightbox(zoomBtn);
+    return;
+  }
+
+  if (e.target.closest('#lightbox-close') || e.target === lightbox) {
+    closeLightbox();
+    return;
+  }
+
   const pocket = e.target.closest('[data-pocket]');
   if (pocket) {
     const opening = !pocket.classList.contains('is-open');
@@ -745,9 +886,9 @@ document.addEventListener('click', e => {
     return;
   }
 
-  const mascotBtn = e.target.closest('[data-mascot-pick]');
-  if (mascotBtn) {
-    updateMascotEverywhere(mascotBtn.dataset.mascotPick);
+  const accBtn = e.target.closest('[data-accent-pick]');
+  if (accBtn) {
+    updateAccentEverywhere(accBtn.dataset.accentPick);
     return;
   }
 
@@ -791,14 +932,14 @@ document.addEventListener('click', e => {
   if (e.target.closest('#copy-brief')) {
     const form = $('#order-form');
     const planObj = PLANS.find(p => p.id === form.elements.plan.value);
-    const mascot = getMascot();
+    const accent = getAccent();
     const brief = [
       'Заявка «Повод · Альбомы»:',
       `Имя: ${form.elements.name.value.trim() || 'Не указано'}`,
       `Контакт: ${form.elements.contact.value.trim() || 'Не указан'}`,
       `Повод: ${form.elements.occasion.value}`,
       `Формат: ${planObj ? `${planObj.name} (${planObj.price})` : form.elements.plan.value}`,
-      `Зимний декор: ${mascot.label}`,
+      `Акцент оформления: ${accent.label}`,
       `Дата: ${form.elements.date.value.trim() || 'Уточним в переписке'}`,
       `Идея и стиль: ${form.elements.about.value.trim() || 'Расскажу в переписке'}`
     ].join('\n');
@@ -845,10 +986,8 @@ document.addEventListener('keydown', e => {
   }
 });
 
-modal?.addEventListener('cancel', e => {
-  e.preventDefault();
-  closePosterModal();
-});
+modal?.addEventListener('cancel', e => { e.preventDefault(); closePosterModal(); });
+lightbox?.addEventListener('cancel', e => { e.preventDefault(); closeLightbox(); });
 
 const initialWorld = new URLSearchParams(location.search).get('world');
 renderWorld(WORLDS.some(w => w.id === initialWorld) ? initialWorld : WORLDS[0].id);

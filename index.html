@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1e3326">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='8' fill='%231e3326'/%3E%3Ctext x='11' y='35' font-family='sans-serif' font-size='36' font-weight='600' fill='%23f6ead8'%3E%D0%BF%3C/text%3E%3C/svg%3E">
+    <title>Повод · Новогодний сайт-альбом - тёплый подарок под ключ к 31 декабря</title>
+    <meta name="description" content="Личный новогодний сайт-альбом из ваших фотографий: живые развороты, кармашки воспоминаний, чек года и конверт с голосом близких. Собираем под ключ за 2-4 дня.">
+    <link rel="stylesheet" href="./fonts.css">
+    <link rel="stylesheet" href="./styles.css?v=20261206">
+  </head>
+  <body data-world="pine">
+    <a class="skip-link" href="#stage">К альбому</a>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="#top" class="brand" id="brand-home">
+          <span class="brand-stamp">ДЕМО</span>
+          <span class="brand-sep" aria-hidden="true">|</span>
+          <span class="brand-name">повод<span>.</span> альбомы</span>
+        </a>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="top-nav">Меню</button>
+
+        <nav class="top-nav" id="top-nav" aria-label="Разделы сайта">
+          <a href="#album-spread">Развороты</a>
+          <a href="#pockets">Кармашки и чек</a>
+          <a href="#envelope-letter">Конверт</a>
+          <a href="#catalog">Новогодние стили</a>
+          <a href="#order" class="nav-cta">Заказать к Новому году</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="world-bar" role="region" aria-label="Выбор новогоднего настроения альбома">
+      <div class="world-bar-inner">
+        <span class="world-bar-label">Новогоднее настроение:</span>
+        <div class="world-pills" id="world-pills" role="tablist" aria-label="Новогодние миры"></div>
+        <a href="#other-occasions" class="world-bar-more">Другие праздники</a>
+      </div>
+    </div>
+
+    <main id="stage" tabindex="-1">
+      <noscript>
+        <div class="noscript-box">
+          <h1>Повод · Новогодний сайт-альбом</h1>
+          <p>Включите JavaScript, чтобы листать развороты альбома, открывать кармашки воспоминаний, выбирать новогодний декор и распечатывать конверт с письмом.</p>
+        </div>
+      </noscript>
+    </main>
+
+    <button type="button" class="slot-toggle" id="slot-toggle" aria-pressed="false">Слоты медиа</button>
+
+    <dialog id="poster-modal" class="poster-modal" aria-labelledby="poster-modal-title">
+      <div class="poster-modal-box">
+        <div class="poster-modal-head">
+          <div>
+            <p class="poster-modal-kicker" id="poster-modal-kicker">Авторский стиль</p>
+            <h2 id="poster-modal-title">Название стиля</h2>
+          </div>
+          <button type="button" class="craft-btn craft-btn-ghost" id="poster-modal-close">Закрыть</button>
+        </div>
+        <p class="poster-modal-mood" id="poster-modal-mood"></p>
+        <div class="poster-modal-view" id="poster-modal-view"></div>
+        <div class="poster-modal-foot">
+          <small>Статичный визуальный концепт оформления. В вашем альбоме будут ваши фотографии, имена и живые разделы.</small>
+          <a href="#order" class="craft-btn" id="poster-modal-pick">Заказать альбом в этом стиле</a>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="./app.js?v=20261206"></script>
+  </body>
+</html>

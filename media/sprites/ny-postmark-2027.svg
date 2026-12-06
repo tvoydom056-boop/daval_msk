@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 120" fill="none" aria-hidden="true">
+  <defs>
+    <filter id="stamp-ink" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#stamp-ink)" stroke="#7a2b26" fill="#7a2b26" opacity="0.78">
+    <!-- Outer double circle -->
+    <circle cx="64" cy="60" r="50" fill="none" stroke-width="2.4" stroke-dasharray="11 2 22 1.5 18 2"/>
+    <circle cx="64" cy="60" r="43" fill="none" stroke-width="1.3"/>
+    <!-- Inner horizontal date rules -->
+    <line x1="25" y1="46" x2="103" y2="46" stroke-width="1.4"/>
+    <line x1="25" y1="74" x2="103" y2="74" stroke-width="1.4"/>
+    <!-- Stamp text -->
+    <text x="64" y="36" text-anchor="middle" font-family="Onest, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.2" stroke="none">ПОЧТА · ПОВОД</text>
+    <text x="64" y="65" text-anchor="middle" font-family="Onest, sans-serif" font-size="16" font-weight="700" letter-spacing="1.6" stroke="none">31.12.2026</text>
+    <text x="64" y="88" text-anchor="middle" font-family="Onest, sans-serif" font-size="9" font-weight="700" letter-spacing="2" stroke="none">НОВЫЙ ГОД 2027</text>
+    <!-- Small star accents -->
+    <circle cx="30" cy="60" r="2" stroke="none"/>
+    <circle cx="98" cy="60" r="2" stroke="none"/>
+    <!-- Wavy postal cancellation lines -->
+    <path d="M118 35 Q136 27 154 35 T190 35 T226 35 T254 35" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M122 50 Q140 42 158 50 T194 50 T230 50 T256 50" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M122 65 Q140 57 158 65 T194 65 T230 65 T256 65" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M118 80 Q136 72 154 80 T190 80 T226 80 T254 80" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>

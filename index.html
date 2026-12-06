@@ -6,9 +6,9 @@
     <meta name="theme-color" content="#1e3326">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='8' fill='%231e3326'/%3E%3Ctext x='11' y='35' font-family='sans-serif' font-size='36' font-weight='600' fill='%23f6ead8'%3E%D0%BF%3C/text%3E%3C/svg%3E">
     <title>Повод · Новогодний сайт-альбом - тёплый подарок под ключ к 31 декабря</title>
-    <meta name="description" content="Личный новогодний сайт-альбом из ваших фотографий: живые развороты, кармашки воспоминаний, чек года и конверт с голосом близких. Собираем под ключ за 2-4 дня.">
+    <meta name="description" content="Личный новогодний сайт-альбом из ваших фотографий: 4 живых разворота, кармашки воспоминаний, чек года и конверт с голосом близких. Собираем вручную за 2-4 дня.">
     <link rel="stylesheet" href="./fonts.css">
-    <link rel="stylesheet" href="./styles.css?v=20261206">
+    <link rel="stylesheet" href="./styles.css?v=20261206c">
   </head>
   <body data-world="pine">
     <a class="skip-link" href="#stage">К альбому</a>
@@ -27,8 +27,8 @@
           <a href="#album-spread">Развороты</a>
           <a href="#pockets">Кармашки и чек</a>
           <a href="#envelope-letter">Конверт</a>
-          <a href="#catalog">Новогодние стили</a>
-          <a href="#order" class="nav-cta">Заказать к Новому году</a>
+          <a href="#catalog">Зимние стили</a>
+          <a href="#order" class="nav-cta">Заказать к 31 декабря</a>
         </nav>
       </div>
     </header>
@@ -45,7 +45,7 @@
       <noscript>
         <div class="noscript-box">
           <h1>Повод · Новогодний сайт-альбом</h1>
-          <p>Включите JavaScript, чтобы листать развороты альбома, открывать кармашки воспоминаний, выбирать новогодний декор и распечатывать конверт с письмом.</p>
+          <p>Включите JavaScript, чтобы листать 4 разворота альбома, открывать кармашки воспоминаний и распечатывать конверт с письмом.</p>
         </div>
       </noscript>
     </main>
@@ -70,6 +70,20 @@
       </div>
     </dialog>
 
-    <script type="module" src="./app.js?v=20261206"></script>
+    <dialog id="photo-lightbox" class="photo-lightbox" aria-labelledby="lightbox-title">
+      <div class="lightbox-box">
+        <div class="lightbox-head">
+          <div>
+            <p class="lightbox-kicker" id="lightbox-kicker">Кадр из альбома</p>
+            <h2 id="lightbox-title">Подпись</h2>
+          </div>
+          <button type="button" class="craft-btn craft-btn-ghost" id="lightbox-close">Закрыть</button>
+        </div>
+        <div class="lightbox-frame" id="lightbox-frame"></div>
+        <p class="lightbox-sub" id="lightbox-sub"></p>
+      </div>
+    </dialog>
+
+    <script type="module" src="./app.js?v=20261206b"></script>
   </body>
 </html>

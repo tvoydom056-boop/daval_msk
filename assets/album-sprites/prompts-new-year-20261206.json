@@ -1,0 +1,68 @@
+{
+  "generated_for": "povod-albums New Year Flagship",
+  "date": "2026-12-06",
+  "status": "deferred_due_to_503_capacity",
+  "note": "Saved prompts for future generation when gemini-3.1-flash-image capacity is available. Current build reuses existing repo RGBA PNG sprites and Pillow composites.",
+  "assets": [
+    {
+      "id": "ny-pine-branch",
+      "target": "assets/album-sprites/png/new-year-craft/ny-pine-branch.png",
+      "prompt": "Isolated vintage scrapbook paper-cutout illustration of a lush evergreen spruce pine branch with tiny matte red holly berries and two small brown pinecones, warm tactile oil-pastel and gouache texture, muted forest green (#2E4F3A) and cranberry (#8F3028), soft natural paper grain, centered with generous whitespace on pure solid white background, no drop shadow, no text, no watermark."
+    },
+    {
+      "id": "ny-mandarin-slice",
+      "target": "assets/album-sprites/png/new-year-craft/ny-mandarin-slice.png",
+      "prompt": "Isolated vintage hand-painted oil-pastel scrapbook sticker of a peeled fresh New Year mandarin orange with two green leaves and two orange segments beside it, warm muted tangerine (#D87638) and olive leaf green, subtle cotton paper texture, centered on pure solid white background, no shadow, no text."
+    },
+    {
+      "id": "ny-bauble-bow",
+      "target": "assets/album-sprites/png/new-year-craft/ny-bauble-bow.png",
+      "prompt": "Isolated vintage antique matte glass Christmas ornament bauble in warm champagne gold and cranberry red tied with a hand-knotted red-and-cream tartan plaid fabric ribbon bow, subtle tactile painterly texture, editorial craft aesthetic, centered on pure solid white background, no drop shadow, no text."
+    },
+    {
+      "id": "ny-bear-scarf",
+      "target": "assets/album-sprites/png/new-year-craft/ny-bear-scarf.png",
+      "prompt": "Charming vintage Soviet-era postcard / Nordic picture-book illustration of a cute plush brown teddy bear wearing a cozy knitted burgundy-and-cream striped winter scarf, holding a tiny kraft-wrapped gift box, warm oil-pastel and colored pencil texture, gentle soulful eyes, isolated on pure solid white background, die-cut sticker feel, no text, no shadow."
+    },
+    {
+      "id": "ny-cat-garland",
+      "target": "assets/album-sprites/png/new-year-craft/ny-cat-garland.png",
+      "prompt": "Charming editorial storybook illustration of a cozy ginger-and-cream tabby cat peeking playfully over an edge with a warm golden miniature Christmas fairy light glowing near its paw, tactile gouache and oil-pastel texture, warm palette, isolated on pure solid white background, no text, no shadow."
+    },
+    {
+      "id": "ny-bunny-mitten",
+      "target": "assets/album-sprites/png/new-year-craft/ny-bunny-mitten.png",
+      "prompt": "Charming vintage winter storybook illustration of a tiny fluffy white winter bunny peeking out of a chunky knitted cranberry-red wool mitten with Nordic snowflake pattern, warm oil-pastel and paper grain texture, isolated on pure solid white background, no text, no shadow."
+    },
+    {
+      "id": "ny-kraft-scrap",
+      "target": "assets/album-sprites/png/new-year-craft/ny-kraft-scrap.png",
+      "prompt": "Flat overhead scan of a torn irregular rectangular piece of warm vintage brown kraft paper with natural fibrous ragged torn edges, blank empty surface with no text, isolated on pure solid white background, no shadow."
+    },
+    {
+      "id": "ny-paper-star-3d",
+      "target": "assets/album-sprites/png/new-year-craft/ny-paper-star-3d.png",
+      "prompt": "Flat overhead photograph of a handmade folded 3D origami Christmas star crafted from warm antique cream handmade cotton paper with subtle deckled fibers and soft warm highlights, inspired by Nordic craft albums, isolated on pure solid white background, no text."
+    },
+    {
+      "id": "ny-cassette-film",
+      "target": "assets/album-sprites/png/new-year-craft/ny-cassette-film.png",
+      "prompt": "Flat overhead tactile scrapbook collage cutout of a vintage warm beige-and-burgundy audio cassette tape overlapping a curved strip of dark sepia 35mm photographic film negative, muted analog editorial palette, isolated on pure solid white background, no text, no shadow."
+    },
+    {
+      "id": "ny-postmark-2027",
+      "target": "assets/album-sprites/png/new-year-craft/ny-postmark-2027.png",
+      "prompt": "Distressed vintage circular postal rubber stamp cancellation mark with wavy lines in faded cranberry-burgundy ink (#7A2B26) reading 2027 and small snow star motif, analog ink grain, isolated on pure solid white background."
+    },
+    {
+      "id": "book-spread-cream",
+      "target": "povod-albums/media/book-bg/book-spread-cream.webp",
+      "prompt": "Direct flat overhead top-down photograph of an empty open vintage cloth-bound hardcover scrapbook lying flat on a clean surface, burgundy linen cover edges visible around the perimeter, thick stacked deckled cream antique cotton paper pages with realistic center sewn spine gutter and subtle natural page shadow, completely blank empty pages with ZERO photos and ZERO text, warm soft lamp light, 3:2 landscape."
+    },
+    {
+      "id": "book-spread-fir",
+      "target": "povod-albums/media/book-bg/book-spread-fir.webp",
+      "prompt": "Direct flat overhead top-down photograph of an empty open handmade hardcover photo album with oatmeal natural linen binding and thick deep fir-green archival cotton paper pages (#243E2F), visible delicate center linen stitching along the spine and layered page edges, completely blank empty pages with ZERO photos, ZERO stickers, and ZERO text, warm studio lighting, 3:2 landscape."
+    }
+  ]
+}

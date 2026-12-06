@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 164" fill="none" aria-hidden="true">
+  <defs>
+    <radialGradient id="bauble-grad" cx="36%" cy="32%" r="64%">
+      <stop offset="0%" stop-color="#c95b49"/>
+      <stop offset="46%" stop-color="#8f2f27"/>
+      <stop offset="86%" stop-color="#5c1b17"/>
+      <stop offset="100%" stop-color="#421210"/>
+    </radialGradient>
+    <linearGradient id="cap-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a57c45"/>
+      <stop offset="35%" stop-color="#e5c589"/>
+      <stop offset="70%" stop-color="#b68a4d"/>
+      <stop offset="100%" stop-color="#7c5a2c"/>
+    </linearGradient>
+    <linearGradient id="band-gold" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#c69d5c" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#f2ddb0" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#a67c40" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+  <!-- Twine string -->
+  <path d="M60 4 C58 14, 62 24, 60 36" stroke="#c8ad84" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Brass hanging loop -->
+  <circle cx="60" cy="40" r="6" stroke="url(#cap-gold)" stroke-width="2.6"/>
+  <!-- Vintage ribbed brass cap -->
+  <rect x="47" y="45" width="26" height="14" rx="3" fill="url(#cap-gold)"/>
+  <line x1="53" y1="46" x2="53" y2="58" stroke="#7a5729" stroke-width="1.2" opacity="0.6"/>
+  <line x1="60" y1="46" x2="60" y2="58" stroke="#7a5729" stroke-width="1.2" opacity="0.6"/>
+  <line x1="67" y1="46" x2="67" y2="58" stroke="#7a5729" stroke-width="1.2" opacity="0.6"/>
+  <!-- Glass bauble sphere -->
+  <circle cx="60" cy="104" r="48" fill="url(#bauble-grad)"/>
+  <!-- Vintage hand-painted gold equator band & stars -->
+  <path d="M14 100 Q60 116 106 100" stroke="url(#band-gold)" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M16 109 Q60 124 104 109" stroke="#f0d7a2" stroke-width="1.2" stroke-dasharray="3 5" fill="none" opacity="0.7"/>
+  <!-- Small painted four-point stars -->
+  <path d="M40 94 L42 99 L47 101 L42 103 L40 108 L38 103 L33 101 L38 99 Z" fill="#f2ddb0" opacity="0.82"/>
+  <path d="M78 96 L79.5 100 L83.5 101.5 L79.5 103 L78 107 L76.5 103 L72.5 101.5 L76.5 100 Z" fill="#f2ddb0" opacity="0.78"/>
+  <!-- Matte warm specular highlight -->
+  <ellipse cx="43" cy="81" rx="11" ry="16" transform="rotate(-24 43 81)" fill="#f8dec2" opacity="0.22"/>
+  <ellipse cx="38" cy="74" rx="4.5" ry="7" transform="rotate(-24 38 74)" fill="#fff3e2" opacity="0.34"/>
+  <!-- Subtle rim light -->
+  <circle cx="60" cy="104" r="47.2" stroke="#f5dbb3" stroke-width="1" opacity="0.22"/>
+</svg>

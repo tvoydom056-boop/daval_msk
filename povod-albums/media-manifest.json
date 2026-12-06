@@ -1,0 +1,202 @@
+{
+  "textures/linen.webp": {
+    "width": 1254,
+    "height": 1254
+  },
+  "sprites/wax-seal.webp": {
+    "width": 280,
+    "height": 280
+  },
+  "sprites/tape.webp": {
+    "width": 280,
+    "height": 127
+  },
+  "sprites/corner.webp": {
+    "width": 278,
+    "height": 280
+  },
+  "sprites/lavender.webp": {
+    "width": 145,
+    "height": 280
+  },
+  "sprites/forgetmenot.webp": {
+    "width": 200,
+    "height": 280
+  },
+  "sprites/postmark.webp": {
+    "width": 280,
+    "height": 182
+  },
+  "sprites/star-gold.webp": {
+    "width": 280,
+    "height": 272
+  },
+  "sprites/star-red.webp": {
+    "width": 280,
+    "height": 271
+  },
+  "sprites/daisy.webp": {
+    "width": 197,
+    "height": 280
+  },
+  "sprites/ribbon.webp": {
+    "width": 276,
+    "height": 280
+  },
+  "sprites/gingham.webp": {
+    "width": 280,
+    "height": 229
+  },
+  "sprites/moon.webp": {
+    "width": 232,
+    "height": 280
+  },
+  "sprites/bunting.webp": {
+    "width": 280,
+    "height": 115
+  },
+  "sprites/peony.webp": {
+    "width": 280,
+    "height": 261
+  },
+  "albums/pe036.webp": {
+    "width": 960,
+    "height": 1200
+  },
+  "albums/pe037.webp": {
+    "width": 960,
+    "height": 1200
+  },
+  "albums/pe038.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe039.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe040.webp": {
+    "width": 1200,
+    "height": 1200
+  },
+  "albums/pe046.webp": {
+    "width": 960,
+    "height": 1200
+  },
+  "albums/pe047.webp": {
+    "width": 960,
+    "height": 1200
+  },
+  "albums/pe048.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe049.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe050.webp": {
+    "width": 1200,
+    "height": 1200
+  },
+  "albums/pe013.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe014.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe016.webp": {
+    "width": 960,
+    "height": 1200
+  },
+  "albums/pe018.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe019.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe020.webp": {
+    "width": 1200,
+    "height": 1200
+  },
+  "albums/pe008.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe009.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe028.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe029.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe030.webp": {
+    "width": 1200,
+    "height": 1200
+  },
+  "albums/pe022.webp": {
+    "width": 960,
+    "height": 1200
+  },
+  "albums/pe023.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe024.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe025.webp": {
+    "width": 1200,
+    "height": 1200
+  },
+  "albums/pe033.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "albums/pe034.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "concepts/09-new-year-a.webp": {
+    "width": 880,
+    "height": 1320
+  },
+  "concepts/10-new-year-b.webp": {
+    "width": 880,
+    "height": 1320
+  },
+  "concepts/03-valentine-a.webp": {
+    "width": 880,
+    "height": 1320
+  },
+  "concepts/04-valentine-b.webp": {
+    "width": 880,
+    "height": 1320
+  },
+  "concepts/01-birthday-a.webp": {
+    "width": 880,
+    "height": 1320
+  },
+  "concepts/02-birthday-b.webp": {
+    "width": 880,
+    "height": 1320
+  },
+  "concepts/05-wedding-a.webp": {
+    "width": 880,
+    "height": 1320
+  },
+  "concepts/07-travel-a.webp": {
+    "width": 880,
+    "height": 1320
+  }
+}

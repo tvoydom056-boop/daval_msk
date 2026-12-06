@@ -433,9 +433,9 @@ body[data-world="linen"] .world-pill.is-active { background: var(--accent); colo
 }
 .hero-deckled-frame > img {
   width: 100%;
-  aspect-ratio: 4 / 3.08;
+  aspect-ratio: 4 / 2.85;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: 58% 24%;
   border-radius: 1px;
 }
 .hero-tape-a {
@@ -485,6 +485,202 @@ body[data-world="linen"] .world-pill.is-active { background: var(--accent); colo
   border: 2px solid var(--book-border);
   box-shadow: 0 34px 64px -22px rgba(0, 0, 0, 0.74), inset 0 1px 0 rgba(255, 255, 255, 0.18);
   transition: background-color 0.4s var(--ease), border-color 0.4s;
+}
+
+/* Art-Directed Raster Book Stage (stationary real cover + double-sided 3D WAAPI leaf turn) */
+.cloth-book.is-art-book {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  max-width: 1080px;
+  margin-inline: auto;
+}
+.art-book-figure {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  line-height: 0;
+  overflow: visible;
+}
+.art-book-shell {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 34px 66px -26px rgba(0, 0, 0, 0.78);
+  user-select: none;
+}
+.art-book-page {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  clip-path: inset(var(--leaf-top) calc(100% - var(--leaf-right)) calc(100% - var(--leaf-bottom)) var(--leaf-left));
+  user-select: none;
+}
+.art-turn-scene {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  transform-style: preserve-3d;
+  perspective-origin: 50% 50%;
+  overflow: visible;
+  opacity: 1;
+  filter: none;
+  clip-path: none;
+  isolation: auto;
+}
+.art-turn-static {
+  position: absolute;
+  top: var(--leaf-top);
+  height: calc(var(--leaf-bottom) - var(--leaf-top));
+  overflow: hidden;
+}
+.art-turn-static[data-side="left"] {
+  left: var(--leaf-left);
+  width: calc(var(--leaf-gutter) - var(--leaf-left));
+}
+.art-turn-static[data-side="right"] {
+  left: var(--leaf-gutter);
+  width: calc(var(--leaf-right) - var(--leaf-gutter));
+}
+.art-turn-cast {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+}
+.art-turn-static[data-side="right"] .art-turn-cast {
+  background: linear-gradient(90deg, rgba(14, 9, 5, 0.56) 0%, rgba(14, 9, 5, 0.2) 38%, transparent 82%);
+}
+.art-turn-static[data-side="left"] .art-turn-cast {
+  background: linear-gradient(270deg, rgba(14, 9, 5, 0.56) 0%, rgba(14, 9, 5, 0.2) 38%, transparent 82%);
+}
+.art-turn-leaf {
+  position: absolute;
+  top: var(--leaf-top);
+  height: calc(var(--leaf-bottom) - var(--leaf-top));
+  transform-style: preserve-3d;
+  z-index: 6;
+  will-change: transform;
+}
+.art-turn-leaf[data-direction="next"] {
+  left: var(--leaf-gutter);
+  width: calc(var(--leaf-right) - var(--leaf-gutter));
+  transform-origin: left center;
+}
+.art-turn-leaf[data-direction="prev"] {
+  left: var(--leaf-left);
+  width: calc(var(--leaf-gutter) - var(--leaf-left));
+  transform-origin: right center;
+}
+.art-turn-face {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  background: #f5ebd9;
+}
+.art-turn-front { transform: translateZ(0.2px); }
+.art-turn-back { transform: rotateY(180deg) translateZ(0.2px); }
+.art-turn-tex {
+  display: block;
+  position: absolute;
+  max-width: none;
+  object-fit: fill;
+}
+.art-turn-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, rgba(18, 10, 5, 0.34) 0%, rgba(255, 248, 232, 0.14) 22%, rgba(18, 10, 5, 0.16) 100%);
+}
+.art-turn-back .art-turn-sheen {
+  background: linear-gradient(270deg, rgba(18, 10, 5, 0.34) 0%, rgba(255, 248, 232, 0.14) 22%, rgba(18, 10, 5, 0.16) 100%);
+}
+
+/* Caption bar & subtle action buttons beneath the art book */
+.art-book-meta {
+  max-width: 1080px;
+  margin: 14px auto 0;
+  padding: 14px 18px;
+  border-radius: 8px;
+  background: rgba(14, 24, 18, 0.38);
+  border: 1px dashed rgba(247, 239, 227, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+}
+.art-book-meta-text { max-width: 680px; }
+.art-book-meta-kicker {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: #ecc98a;
+}
+.art-book-meta h3 {
+  font-family: Caveat, cursive;
+  font-size: 30px;
+  line-height: 1.06;
+  color: #fff8eb;
+  margin-top: 2px;
+}
+.art-book-meta p {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--on-bg-muted);
+  margin-top: 3px;
+}
+.art-book-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.art-book-action-btn {
+  min-height: 38px;
+  padding: 7px 14px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 248, 238, 0.32);
+  background: rgba(255, 250, 244, 0.1);
+  color: var(--on-bg);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.18s, transform 0.18s var(--ease);
+}
+.art-book-action-btn:hover { background: rgba(255, 250, 244, 0.2); transform: translate3d(0, -1px, 0); }
+.art-leaves-btn { display: none; }
+
+/* Mobile split-page reader for crisp close-up reading on 375px */
+.art-reader-leaves { display: none; }
+@media (max-width: 700px) {
+  .art-leaves-btn { display: inline-flex; align-items: center; }
+  .art-reader-leaves:not([hidden]) {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 14px;
+  }
+  .art-leaf-crop {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 18px 34px -18px rgba(0, 0, 0, 0.65);
+  }
+  .art-leaf-crop img {
+    display: block;
+    width: 200%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+  }
+  .art-leaf-crop.is-right img { transform: translateX(-50%); }
 }
 
 /* Strictly fixed desktop height across all 4 spreads -> 0px jump */

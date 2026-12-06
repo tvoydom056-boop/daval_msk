@@ -1,4 +1,5 @@
 import { WORLDS, CRAFT_ACCENTS, STYLE_POSTERS, OTHER_OCCASIONS_TEASER, PLANS } from './data.js';
+import { applyBookGeometry, runArtBookTurn } from './book-turn.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
@@ -287,6 +288,9 @@ function renderWorld(worldId) {
   renderWorldPills();
 
   const accent = getAccent();
+  const hasArtBook = Boolean(w.artBook?.spreads?.length);
+  const spreadList = hasArtBook ? w.artBook.spreads : w.spreads;
+  const firstArt = hasArtBook ? w.artBook.spreads[0] : null;
 
   stage.innerHTML = `
     <section class="craft-hero" id="top">
@@ -299,7 +303,7 @@ function renderWorld(worldId) {
             <p class="hero-hand-sub">${esc(w.handSub)}</p>
             <p class="hero-lead">${esc(w.lead)}</p>
             <div class="hero-cta-row">
-              <a href="#album-spread" class="craft-btn">Листать ${w.spreads.length} разворота</a>
+              <a href="#album-spread" class="craft-btn">Листать ${spreadList.length} разворота</a>
               <a href="#order" class="craft-btn craft-btn-paper">Заказать к 31 декабря</a>
             </div>
             <p class="hero-price-meta">${w.heroMeta}</p>
@@ -324,19 +328,43 @@ function renderWorld(worldId) {
       <div class="wrap">
         <div class="spread-top-note">
           <h2>Раскрытый альбом-разворот</h2>
-          <span>Листайте ${w.spreads.length} разных разворота, нажмите на любой кадр для приближения и вытяните записку в финале</span>
+          <span>${hasArtBook ? 'Листайте 4 живых разворота кнопками, стрелками клавиатуры или свайпом - обложка остаётся неподвижной' : `Листайте ${spreadList.length} разных разворота, нажмите на любой кадр для приближения и вытяните записку в финале`}</span>
         </div>
-        <div class="cloth-book" id="cloth-book" tabindex="0">
-          <div class="book-pages" id="book-pages">
-            ${w.spreads.map((sp, i) => renderSpreadSlide(sp, i)).join('')}
+        ${hasArtBook ? `
+          <div class="cloth-book is-art-book" id="cloth-book" tabindex="0">
+            <figure class="art-book-figure" id="art-book-figure" data-slot="Раскрытый альбом: 4 разворота в единой обложке">
+              <img class="art-book-shell" src="${mediaUrl(firstArt.img)}" width="1440" height="960" alt="" aria-hidden="true" decoding="async">
+              <img class="art-book-page" id="art-book-page" src="${mediaUrl(firstArt.img)}" width="1440" height="960" alt="${esc(firstArt.title)}" decoding="async">
+            </figure>
+            <div class="art-reader-leaves" id="art-reader-leaves" hidden>
+              <div class="art-leaf-crop is-left"><img id="art-leaf-left" src="${mediaUrl(firstArt.img)}" alt="Левая страница разворота"></div>
+              <div class="art-leaf-crop is-right"><img id="art-leaf-right" src="${mediaUrl(firstArt.img)}" alt="Правая страница разворота"></div>
+            </div>
           </div>
-        </div>
+          <div class="art-book-meta" id="art-book-meta">
+            <div class="art-book-meta-text">
+              <p class="art-book-meta-kicker" id="art-meta-kicker">${esc(firstArt.kicker)}</p>
+              <h3 id="art-meta-title">${esc(firstArt.title)}</h3>
+              <p id="art-meta-note">${esc(firstArt.note)}</p>
+            </div>
+            <div class="art-book-actions">
+              <button type="button" class="art-book-action-btn art-leaves-btn" id="art-leaves-toggle" aria-expanded="false">Читать по страницам</button>
+              <button type="button" class="art-book-action-btn" id="art-book-zoom" data-zoom-img="${esc(firstArt.img)}" data-zoom-title="${esc(firstArt.title)}" data-zoom-sub="${esc(firstArt.note)}" data-zoom-kicker="${esc(firstArt.kicker)}">Увеличить разворот</button>
+            </div>
+          </div>
+        ` : `
+          <div class="cloth-book" id="cloth-book" tabindex="0">
+            <div class="book-pages" id="book-pages">
+              ${w.spreads.map((sp, i) => renderSpreadSlide(sp, i)).join('')}
+            </div>
+          </div>
+        `}
         <div class="book-pager">
           <button type="button" class="craft-btn craft-btn-paper" id="book-prev">Назад</button>
           <div class="pager-tabs" role="tablist" aria-label="Развороты альбома">
-            ${w.spreads.map((sp, i) => `<button type="button" role="tab" class="pager-dot${i === 0 ? ' is-active' : ''}" data-go-spread="${i}" aria-selected="${i === 0 ? 'true' : 'false'}">${i + 1}<span> · ${esc(sp.label)}</span></button>`).join('')}
+            ${spreadList.map((sp, i) => `<button type="button" role="tab" class="pager-dot${i === 0 ? ' is-active' : ''}" data-go-spread="${i}" aria-selected="${i === 0 ? 'true' : 'false'}">${i + 1}<span> · ${esc(sp.label)}</span></button>`).join('')}
           </div>
-          <span class="pager-status" id="pager-status" aria-live="polite">1 / ${w.spreads.length}</span>
+          <span class="pager-status" id="pager-status" aria-live="polite">1 / ${spreadList.length}</span>
           <button type="button" class="craft-btn craft-btn-paper" id="book-next">Дальше</button>
         </div>
       </div>
@@ -596,6 +624,14 @@ function renderWorld(worldId) {
     : 'Новый год';
   form.elements.occasion.value = formDraft.occasion || defaultOcc;
   syncWeddingPlans();
+  if (hasArtBook) {
+    const fig = $('#art-book-figure');
+    if (fig) applyBookGeometry(fig, w.artBook.bounds);
+    w.artBook.spreads.forEach(sp => {
+      const pre = new Image();
+      pre.src = mediaUrl(sp.img);
+    });
+  }
   bindBookTouchSwipe();
 }
 
@@ -607,8 +643,74 @@ function clonePageHalf(pageEl) {
   return copy;
 }
 
-/* True Double-Sided WAAPI 3D Page-Turn Engine (interruptible, zero flash, zero height jump) */
-function goSpread(nextIdx, dir = 1) {
+/* True Double-Sided WAAPI 3D Page-Turn Engine (supports both Art Book & HTML 2-page spreads) */
+async function goSpread(nextIdx, dir = 1) {
+  const w = WORLDS.find(x => x.id === activeWorldId) || WORLDS[0];
+
+  if (w.artBook?.spreads?.length) {
+    const list = w.artBook.spreads;
+    const target = (nextIdx + list.length) % list.length;
+    if (target === spreadIndex) return;
+
+    if (activeTurn) {
+      activeTurn.cancel();
+      activeTurn = null;
+    }
+
+    const fromSp = list[spreadIndex];
+    const toSp = list[target];
+    spreadIndex = target;
+
+    const fig = $('#art-book-figure');
+    const pageImg = $('#art-book-page');
+    const fromSrc = mediaUrl(fromSp.img);
+    const toSrc = mediaUrl(toSp.img);
+
+    const updateArtMeta = () => {
+      if (pageImg) {
+        pageImg.src = toSrc;
+        pageImg.alt = toSp.title;
+      }
+      const mk = $('#art-meta-kicker');
+      const mt = $('#art-meta-title');
+      const mn = $('#art-meta-note');
+      if (mk) mk.textContent = toSp.kicker;
+      if (mt) mt.textContent = toSp.title;
+      if (mn) mn.textContent = toSp.note;
+
+      const zoomBtn = $('#art-book-zoom');
+      if (zoomBtn) {
+        zoomBtn.dataset.zoomImg = toSp.img;
+        zoomBtn.dataset.zoomTitle = toSp.title;
+        zoomBtn.dataset.zoomSub = toSp.note;
+        zoomBtn.dataset.zoomKicker = toSp.kicker;
+      }
+      const ll = $('#art-leaf-left');
+      const lr = $('#art-leaf-right');
+      if (ll) ll.src = toSrc;
+      if (lr) lr.src = toSrc;
+
+      $$('[data-go-spread]', stage).forEach((d, i) => {
+        const active = i === spreadIndex;
+        d.classList.toggle('is-active', active);
+        d.setAttribute('aria-selected', String(active));
+      });
+      const st = $('#pager-status');
+      if (st) st.textContent = `${spreadIndex + 1} / ${list.length}`;
+    };
+
+    if (!fig || reducedMotion.matches || typeof Element.prototype.animate !== 'function') {
+      updateArtMeta();
+      return;
+    }
+
+    const { handle, finished } = await runArtBookTurn(fig, fromSrc, toSrc, dir, w.artBook.bounds, updateArtMeta);
+    activeTurn = handle;
+    await finished;
+    if (activeTurn === handle) activeTurn = null;
+    return;
+  }
+
   const slides = $$('[data-slide]', stage);
   const pages = $('#book-pages');
   if (!slides.length || !pages) return;
@@ -827,6 +929,17 @@ document.addEventListener('click', e => {
 
   if (e.target.closest('#book-prev')) { goSpread(spreadIndex - 1, -1); return; }
   if (e.target.closest('#book-next')) { goSpread(spreadIndex + 1, 1); return; }
+  if (e.target.closest('#art-leaves-toggle')) {
+    const btn = $('#art-leaves-toggle');
+    const box = $('#art-reader-leaves');
+    if (btn && box) {
+      const opening = box.hidden;
+      box.hidden = !opening;
+      btn.setAttribute('aria-expanded', String(opening));
+      btn.textContent = opening ? 'Скрыть по страницам' : 'Читать по страницам';
+    }
+    return;
+  }
   const dot = e.target.closest('[data-go-spread]');
   if (dot) {
     const idx = Number(dot.dataset.goSpread);
